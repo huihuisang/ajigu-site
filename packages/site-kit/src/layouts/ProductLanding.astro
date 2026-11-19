@@ -73,6 +73,7 @@ const footerLinks = page.footerLinks.some((link) => link.href === "https://ajigu
         </div>
       </section>
     )}
+    <slot name="before-sections" />
     <ProductSections sections={page.sections} client:load />
   </main>
   <SiteFooter

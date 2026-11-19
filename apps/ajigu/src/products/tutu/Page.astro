@@ -2,13 +2,36 @@
 import { migrateContent } from "@ajigu/site-kit/urls";
 import pages from "./content/pages.json";
 import product from "./content/product.json";
+import editor from "./content/editor.json";
+import EditorTour from "./components/EditorTour.astro";
+import type { ProductPage } from "@ajigu/site-kit/models";
 import ProductLanding from "@ajigu/site-kit/layouts/ProductLanding.astro";
 import ComparisonPreview from "./components/ComparisonPreview";
 
 interface Props {
   page: (typeof pages)[number];
 }
-const page = migrateContent(Astro.props.page, "tutu");
+const base = migrateContent(Astro.props.page, "tutu");
+const copy = editor[base.locale as keyof typeof editor];
+const guideSuffix = base.locale.startsWith("zh-") ? "zh-hans/" : "";
+const page: ProductPage = {
+  ...base,
+  claim: copy.claim,
+  intro: copy.intro,
+  actions: [...base.actions, { href: "#editor-tour", label: copy.tour }],
+  footerLinks: [...base.footerLinks, { href: `/tutu/guides/${guideSuffix}`, label: copy.guide }],
+  metadata: {
+    ...base.metadata,
+    title: copy.title,
+    meta: base.metadata.meta.map((tag) => {
+      if (tag.property === "og:title") return { ...tag, content: copy.title };
+      if (tag.name === "description" || tag.property === "og:description") {
+        return { ...tag, content: copy.intro };
+      }
+      return tag;
+    }),
+  },
+};
 const identity = migrateContent(product, "tutu");
 ---
 
@@ -20,4 +43,5 @@ const identity = migrateContent(product, "tutu");
     offset={product.comparison.offset}
     client:load
   />
+  <EditorTour slot="before-sections" copy={copy} guideSuffix={guideSuffix} />
 </ProductLanding>

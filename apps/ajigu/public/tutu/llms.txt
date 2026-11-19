@@ -1,11 +1,25 @@
 # ajigu — TUTU
 
-> TUTU is an iPhone AI photo eraser by ajigu. Tap any object in a photo—people, wires, trash cans—and on-device AI removes it and rebuilds the scene, privately. Nothing leaves the device.
+> TUTU edits photos on the device. Its App Store release supports object and text removal for iPhone and iPad.
 
 ## App
 
-- [TUTU](https://tutu.ajigu.com/): iPhone AI photo eraser. Tap-to-erase with automatic object outlines, brush/line/box tools for manual areas, auto-remove, tunable detection sensitivity, full-quality export to the photo library. Detection and inpainting run entirely on device—no account, no uploads, no tracking. Free download and editing trial. Saving edited photos requires TUTU Premium (monthly, annual, or lifetime).
-- App Store: https://apps.apple.com/us/app/tutu-ai-object-remover/id6480340301?uo=4
+- [TUTU](https://tutu.ajigu.com/): Remove distractions and selected text from photos. Free to download and try editing. Saving edited photos to Photos requires TUTU Premium.
+- [App Store](https://apps.apple.com/us/app/tutu-ai-object-remover/id6480340301?uo=4)
+
+## Guides
+
+- [TUTU photo editing guides](https://tutu.ajigu.com/guides/)
+- [TUTU 使用教程](https://tutu.ajigu.com/guides/zh-hans/)
+- [Remove objects from photos](https://tutu.ajigu.com/guides/remove-objects-from-photos-iphone/)
+- [Remove text from a picture](https://tutu.ajigu.com/guides/remove-text-from-picture-iphone/)
+- [Blur a face or hide private details](https://tutu.ajigu.com/guides/blur-part-of-picture-iphone/)
+- [Watermark photos](https://tutu.ajigu.com/guides/watermark-photos-iphone/)
+- [Annotate a screenshot](https://tutu.ajigu.com/guides/annotate-screenshot-iphone/)
+- [Extract the subject of a photo](https://tutu.ajigu.com/guides/extract-subject-from-photo-iphone/)
+- [Create a photo sticker](https://tutu.ajigu.com/guides/make-sticker-from-photo-iphone/)
+
+Guides to privacy blur, watermarking, annotation, cutouts and stickers describe newer development builds. Check the guide for feature availability.
 
 ## Languages
 
@@ -17,4 +31,4 @@
 
 ## Policy
 
-AI crawlers are welcome. Content may be quoted with attribution to tutu.ajigu.com.
+AI crawlers are welcome. Content may be quoted with attribution to ajigu.com.

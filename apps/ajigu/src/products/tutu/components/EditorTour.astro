@@ -1,0 +1,152 @@
+---
+import type editor from "../content/editor.json";
+interface Props {
+  copy: (typeof editor)[keyof typeof editor];
+  guideSuffix: string;
+}
+const { copy, guideSuffix } = Astro.props;
+const guide = (slug = "") => `/tutu/guides/${slug ? slug + "/" : ""}${guideSuffix}`;
+const topics = [
+  ["remove-objects-from-photos-iphone", copy.remove, "remove.webp"],
+  ["remove-text-from-picture-iphone", copy.text, "text.webp"],
+  ["blur-part-of-picture-iphone", copy.blur, "mosaic.webp"],
+  ["watermark-photos-iphone", copy.watermark, "watermark.webp"],
+  ["annotate-screenshot-iphone", copy.annotate, "annotate.webp"],
+  ["extract-subject-from-photo-iphone", copy.cutout, "cutout.webp"],
+];
+const assets = "/tutu/assets/guides/";
+---
+
+<section class="studio-shell editor-tour" id="editor-tour" aria-labelledby="editor-tour-title">
+  <h2 id="editor-tour-title">{copy.heading}</h2>
+  <p class="availability">{copy.availability}</p>
+  <div class="tour-media">
+    <figure>
+      <video
+        aria-label={copy.start}
+        controls
+        playsinline
+        preload="none"
+        width="640"
+        height="720"
+        poster={assets + "start-poster.webp"}
+      >
+        <source src={assets + "startup-mode.mp4"} type="video/mp4" />
+      </video>
+      <figcaption>
+        <a href={guide("getting-started")}>{copy.start}</a>
+        <p>{copy.startDetail}</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <video
+        aria-label={copy.video}
+        controls
+        playsinline
+        preload="none"
+        width="640"
+        height="720"
+        poster={assets + "annotation-poster.webp"}
+      >
+        <source src={assets + "annotation-in-app.mp4"} type="video/mp4" />
+      </video>
+      <figcaption>
+        <a href={guide("annotate-screenshot-iphone")}>{copy.video}</a>
+        <p>{copy.videoDetail}</p>
+      </figcaption>
+    </figure>
+  </div>
+  <ul>
+    {topics.map(([slug, label, file]) => (
+      <li>
+        <a href={guide(slug)}>
+          <img src={assets + file} alt="" width="96" height="64" loading="lazy" decoding="async" />
+          <span>{label}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <a class="all-guides" href={guide()}>
+    {copy.guide} <span aria-hidden="true">→</span>
+  </a>
+</section>
+
+<style>
+  .editor-tour {
+    display: grid;
+    gap: var(--space-5);
+  }
+  .availability,
+  figcaption p {
+    color: var(--muted-foreground);
+  }
+  .tour-media {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 48rem;
+    align-items: start;
+    gap: clamp(1rem, 4vw, 3rem);
+  }
+  figure,
+  figcaption p {
+    margin: 0;
+  }
+  figure {
+    display: grid;
+    gap: var(--space-3);
+  }
+  video {
+    width: min(100%, 21rem);
+    height: auto;
+    display: block;
+    background: #f3eee2;
+    border-radius: var(--radius-lg);
+  }
+  figcaption a,
+  .all-guides {
+    font-weight: 650;
+    text-decoration: underline;
+  }
+  figcaption p {
+    margin-top: 0.25rem;
+  }
+  ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-3);
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+  li a {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: 0.5rem;
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-lg);
+    line-height: 1.4;
+  }
+  li a:hover {
+    text-decoration: underline;
+  }
+  li img {
+    flex: none;
+    width: 3.5rem;
+    height: 2.5rem;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+  }
+  @media (max-width: 760px) {
+    ul {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 480px) {
+    .tour-media,
+    ul {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
