@@ -1,11 +1,11 @@
 ---
 import GuideArticleLayout from "../../../components/GuideArticleLayout.astro";
 import { storyProduct } from "../../../content/story-products";
-import { tutuGuides } from "../content/guides";
+import { tutuGuides, tutuGuideVersions } from "../content/guides";
 import { resourceMetadata } from "../../../content/resource-meta";
 import { origin } from "@ajigu/site-kit/urls";
 import { tutuEditorial, type EditorialLocale } from "../content/editorials";
-import { storeLink } from "../content/store";
+import { tutuGuideStoreLink } from "../content/store";
 import story from "../content/story.json";
 import TutuSite from "./TutuSite.astro";
 
@@ -16,43 +16,63 @@ interface Props {
 const { slug, locale } = Astro.props;
 const guide = tutuEditorial(slug, locale);
 if (!guide) throw new Error(`Unknown TUTU guide: ${slug}`);
-const chinese = locale === "zh-Hans";
-const home = chinese ? "/tutu/zh-hans/" : "/tutu/";
-const catalog = chinese ? "/tutu/guides/zh-hans/" : "/tutu/guides/";
+const home = `/tutu/${locale === "en" ? "" : `${locale.toLowerCase()}/`}`;
 const copy = story[locale];
 const directory = tutuGuides(locale);
 const entry = directory.entries.find(({ href }) => href === guide.href)!;
-const labels = chinese
-  ? {
-      author: "ajigu 编辑团队",
-      steps: "操作步骤",
-      media: guide.video ? "演示视频与截图" : "消除前后截图",
-      questions: "常见问题",
-      sources: "参考资料",
-      version:
-        "TUTU iPhone 需要 iOS 17 或更新版本。素材录于 1.1.0。截至 2026 年 12 月 3 日，商店版 1.0.5 支持物体和文字消除，四种模式按新版界面演示。系统「标记」的步骤可单独使用。",
-      download: "在 App Store 下载 TUTU",
-    }
-  : {
-      author: "ajigu editorial team",
-      steps: "Step-by-step instructions",
-      media: guide.video ? "Video and screenshot" : "Before-and-after screenshot",
-      questions: "Common questions",
-      sources: "Sources",
-      version:
-        "TUTU requires iOS 17 or later. The screenshots and clips are from version 1.1.0. As of December 3, 2026, App Store version 1.0.5 supports object and text removal. The Apple Markup instructions work independently of TUTU.",
-      download: "Download TUTU on the App Store",
-    };
+const mediaLabels = {
+  en: guide.video ? "Video and screenshot" : "Before-and-after screenshot",
+  "zh-Hans": guide.video ? "演示视频与截图" : "消除前后截图",
+  ja: guide.video ? "操作動画と画面例" : "編集画面の例",
+  ko: guide.video ? "시연 영상과 화면 예시" : "편집 화면 예시",
+};
+const labels = {
+  en: {
+    author: "ajigu editorial team",
+    steps: "Step-by-step instructions",
+    questions: "Common questions",
+    sources: "Sources",
+    version:
+      "TUTU requires iOS 17 or later. The screenshots and clips are from version 1.1.0. As of December 3, 2026, App Store version 1.0.5 supports object and text removal. The Apple Markup instructions work independently of TUTU.",
+    download: "Download TUTU on the App Store",
+  },
+  "zh-Hans": {
+    author: "ajigu 编辑团队",
+    steps: "操作步骤",
+    questions: "常见问题",
+    sources: "参考资料",
+    version:
+      "TUTU iPhone 需要 iOS 17 或更新版本。素材录于 1.1.0。截至 2026 年 12 月 3 日，商店版 1.0.5 支持物体和文字消除，四种模式按新版界面演示。系统「标记」的步骤可单独使用。",
+    download: "在 App Store 下载 TUTU",
+  },
+  ja: {
+    author: "ajigu 編集チーム",
+    steps: "操作手順",
+    questions: "よくある質問",
+    sources: "参考資料",
+    version: tutuGuideVersions.ja,
+    download: "App StoreでTUTUをダウンロード",
+  },
+  ko: {
+    author: "ajigu 편집팀",
+    steps: "편집 순서",
+    questions: "자주 묻는 질문",
+    sources: "참고 자료",
+    version: tutuGuideVersions.ko,
+    download: "App Store에서 TUTU 다운로드",
+  },
+}[locale];
+const mediaLabel = mediaLabels[locale];
 const contents = [
   { id: "steps", title: labels.steps },
-  { id: "demo", title: labels.media },
+  { id: "demo", title: mediaLabel },
   ...guide.sections,
   { id: "questions", title: labels.questions },
   { id: "sources", title: labels.sources },
 ];
 const breadcrumbs = [
   { name: "TUTU", href: home },
-  { name: copy.guides, href: catalog },
+  { name: copy.guides, href: directory.href },
   { name: guide.title, href: guide.href },
 ];
 const metadata = resourceMetadata({
@@ -104,7 +124,7 @@ metadata.meta = metadata.meta.map((tag) => {
     byline={labels.author}
     updated={guide.updated}
     closingNote={copy.downloadBenefits}
-    action={{ href: storeLink, label: labels.download }}
+    action={{ href: tutuGuideStoreLink(locale), label: labels.download }}
   >
     <Fragment slot="intro">
       {guide.intro.map((paragraph) => (
@@ -125,29 +145,29 @@ metadata.meta = metadata.meta.map((tag) => {
     </section>
 
     <section id="demo" class="editorial-section">
-      <h2>{labels.media}</h2>
+      <h2>{mediaLabel}</h2>
       <figure class="editorial-demo">
         <div class="editorial-art">
           {guide.video && (
             <video
               src={guide.video.src}
               poster={guide.video.poster}
-              width="480"
-              height="1040"
+              width={guide.video.width}
+              height={guide.video.height}
               preload="none"
               controls
               playsinline
-              aria-label={labels.media}
+              aria-label={mediaLabel}
             >
-              <a href={guide.video.src}>{labels.media}</a>
+              <a href={guide.video.src}>{mediaLabel}</a>
             </video>
           )}
-          <a href={guide.screenshot}>
+          <a href={guide.screenshot.src}>
             <img
-              src={guide.screenshot}
+              src={guide.screenshot.src}
               alt={guide.imageAlt}
-              width="600"
-              height="1304"
+              width={guide.screenshot.width}
+              height={guide.screenshot.height}
               loading="lazy"
               decoding="async"
             />

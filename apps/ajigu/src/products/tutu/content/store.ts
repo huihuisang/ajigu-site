@@ -1,5 +1,13 @@
 export const storeLink = "https://apps.apple.com/us/app/tutu-ai-object-remover/id6480340301?uo=4";
 
+export function tutuGuideStoreLink(locale: string) {
+  if (locale === "ja" || locale === "ko") {
+    const storefront = locale === "ja" ? "jp" : "kr";
+    return `https://apps.apple.com/${storefront}/app/tutu-ai-object-remover/id6480340301?uo=4`;
+  }
+  return storeLink;
+}
+
 import type { ProductReviewData } from "@ajigu/site-kit/models";
 
 export const storeReviews: ProductReviewData = {

@@ -5,6 +5,7 @@ import StoreDownload from "../../../products/tutu/components/StoreDownload.astro
 import { resourceMetadata } from "../../../content/resource-meta";
 import pages from "../../../products/tutu/content/pages.json";
 import story from "../../../products/tutu/content/story.json";
+import { tutuGuideDirectoryPath } from "../../../products/tutu/content/editorials";
 import editor from "../../../products/tutu/content/editor.json";
 
 export function getStaticPaths() {
@@ -18,7 +19,7 @@ const locale = page.locale as keyof typeof story;
 const copy = story[locale];
 const suffix = locale === "en" ? "" : `${locale.toLowerCase()}/`;
 const route = `/tutu/help/${suffix}`;
-const guides = locale.startsWith("zh-") ? "/tutu/guides/zh-hans/" : "/tutu/guides/";
+const guides = tutuGuideDirectoryPath(locale);
 const faq = page.sections.find(({ id }) => id === "faq")!;
 const languages = page.languages.map((link) => ({
   ...link,

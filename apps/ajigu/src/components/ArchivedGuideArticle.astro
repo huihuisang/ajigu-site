@@ -10,6 +10,7 @@ import {
 } from "../content/product-guides";
 import { productSource, storyProduct } from "../content/story-products";
 import { resourceMetadata } from "../content/resource-meta";
+import { tutuGuideLanguages } from "../products/tutu/content/editorials";
 import GuideArticleLayout from "./GuideArticleLayout.astro";
 
 interface Props {
@@ -23,16 +24,19 @@ const guide = { ...entry, title: archive.title };
 const product = storyProduct(id);
 const catalog = productGuides(id, catalogLocale);
 const source = productSource(id, locale);
-const languages = $('link[rel="alternate"][hreflang]:not([hreflang="x-default"])')
-  .map((_, link) => {
-    const code = $(link).attr("hreflang")!;
-    return {
-      code,
-      label: new Intl.DisplayNames([code], { type: "language" }).of(code) || code,
-      href: new URL(migrateURL($(link).attr("href")!, id), origin).pathname,
-    };
-  })
-  .get();
+const languages =
+  id === "tutu"
+    ? tutuGuideLanguages(guide.href.split("/")[3])
+    : $('link[rel="alternate"][hreflang]:not([hreflang="x-default"])')
+        .map((_, link) => {
+          const code = $(link).attr("hreflang")!;
+          return {
+            code,
+            label: new Intl.DisplayNames([code], { type: "language" }).of(code) || code,
+            href: new URL(migrateURL($(link).attr("href")!, id), origin).pathname,
+          };
+        })
+        .get();
 if (languages.length === 0) languages.push({ code: locale, label: locale, href: guide.href });
 const metadata = resourceMetadata({
   route: guide.href,

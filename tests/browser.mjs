@@ -241,7 +241,13 @@ try {
         assert.equal(await page.locator("#guides .story-guide-card").count(), 3);
         assert.equal(
           await page.locator("#guides .story-all-guides a").getAttribute("href"),
-          entry.language.startsWith("zh-") ? "/tutu/guides/zh-hans/" : "/tutu/guides/",
+          {
+            en: "/tutu/guides/",
+            "zh-Hans": "/tutu/guides/zh-hans/",
+            "zh-Hant": "/tutu/guides/zh-hans/",
+            ja: "/tutu/guides/ja/",
+            ko: "/tutu/guides/ko/",
+          }[entry.language],
         );
       }
       const icons = await page.locator(".app-icon").evaluateAll((elements) =>

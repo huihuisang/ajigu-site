@@ -41,9 +41,54 @@ const destinations = new Set(),
   articles = new Set(),
   matrix = [],
   editorials = [];
+const tutuLocales = { en: "", "zh-Hans": "zh-hans/", ja: "ja/", ko: "ko/" };
+const tutuAlternates = (slug = "") => {
+  const base = "/tutu/guides/" + (slug ? `${slug}/` : "");
+  return Object.fromEntries(
+    [...Object.entries(tutuLocales), ["x-default", ""]].map(([locale, suffix]) => [
+      locale,
+      `https://ajigu.com${base}${suffix}`,
+    ]),
+  );
+};
+const alternates = (page) =>
+  page
+    .locator('link[rel="alternate"][hreflang]')
+    .evaluateAll((links) => links.map((link) => [link.hreflang, link.href]));
+const checkTutuSEO = async (page, expected, locale, sitemap) => {
+  const canonical = expected[locale];
+  assert.equal(await page.locator("html").getAttribute("lang"), locale);
+  assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"), canonical);
+  const entries = await alternates(page);
+  assert.equal(entries.length, Object.keys(expected).length, canonical);
+  assert.deepEqual(Object.fromEntries(entries), expected, canonical);
+  assert.ok(sitemap.has(canonical), canonical);
+  const robots = await page
+    .locator('meta[name="robots"]')
+    .evaluateAll((tags) => tags.map((tag) => tag.content).join(" "));
+  assert.doesNotMatch(robots, /noindex/i, canonical);
+};
+
+const checkTutuStore = async (page, locale) => {
+  const market = locale === "ja" ? "jp" : "kr";
+  const download = new URL(
+    await page.locator("#download a[data-slot=button]").getAttribute("href"),
+  );
+  assert.equal(download.origin, "https://apps.apple.com");
+  assert.match(download.pathname, new RegExp(`^/${market}/app/.*id6480340301$`));
+};
+
 try {
   const page = await browser.newPage({ locale: "en-US", reducedMotion: "reduce" });
   const errors = [];
+  const sitemapResponse = await page.request.get(origin + "/sitemap.xml");
+  assert.ok(sitemapResponse.ok());
+  const sitemapXML = load(await sitemapResponse.text(), { xmlMode: true });
+  const sitemap = new Set(
+    sitemapXML("loc")
+      .map((_, node) => sitemapXML(node).text())
+      .get(),
+  );
   page.on("pageerror", (error) => errors.push(error.message));
   for (const entry of cases) {
     await page.setViewportSize({ width: 390, height: 900 });
@@ -64,6 +109,23 @@ try {
     await all.click();
     await page.waitForURL(target);
     destinations.add(target);
+    if (entry.id === "tutu") {
+      const guideLocale = entry.locale === "zh-Hant" ? "zh-Hans" : entry.locale;
+      const expected = tutuAlternates();
+      assert.equal(new URL(target).pathname, new URL(expected[guideLocale]).pathname);
+      await checkTutuSEO(page, expected, guideLocale, sitemap);
+      if (["ja", "ko"].includes(guideLocale)) {
+        await checkTutuStore(page, guideLocale);
+        const dates = await page
+          .locator(".story-guide-card time")
+          .evaluateAll((nodes) => nodes.map(({ dateTime }) => dateTime));
+        assert.deepEqual(dates, Array(8).fill("2026-12-03"));
+        const help = await page.request.get(origin + `/tutu/help/${guideLocale}/`);
+        assert.ok(help.ok());
+        const helpPage = load(await help.text());
+        assert.equal(helpPage(".story-topic-panel a").attr("href"), new URL(target).pathname);
+      }
+    }
     assert.equal(await page.locator(".story-breadcrumb [aria-current=page]").count(), 1);
     const links = await page
       .locator(".story-guide-card h2 a")
@@ -72,6 +134,7 @@ try {
       featured.every((href) => links.includes(href)),
       entry.route,
     );
+    if (entry.id === "tutu") assert.equal(links.length, 8, target);
     for (const href of links.filter((link) => !articles.has(link))) {
       const response = await page.request.get(href);
       assert.ok(response.ok(), href);
@@ -129,9 +192,13 @@ try {
       articles: links.length,
     });
     if (
-      ["/tutu/guides/zh-hans/", "/dailyapod/guides/", "/loglift/guides/"].includes(
-        new URL(target).pathname,
-      )
+      [
+        "/tutu/guides/zh-hans/",
+        "/tutu/guides/ja/",
+        "/tutu/guides/ko/",
+        "/dailyapod/guides/",
+        "/loglift/guides/",
+      ].includes(new URL(target).pathname)
     ) {
       for (const image of await page.locator(".story-guide-card img").all()) {
         await image.scrollIntoViewIfNeeded();
@@ -139,47 +206,52 @@ try {
       }
       await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
       await page.screenshot({
-        path: path.join(evidence, `${entry.id}-directory.png`),
+        path: path.join(evidence, `${entry.id}-${entry.locale}-directory.png`),
         fullPage: true,
       });
     }
   }
   const topics = await read("../apps/ajigu/src/products/tutu/content/editorial-media.json");
   for (const [slug, topic] of Object.entries(topics)) {
-    for (const [locale, suffix] of [
-      ["en", ""],
-      ["zh-Hans", "zh-hans/"],
-    ]) {
+    for (const [locale, suffix] of Object.entries(tutuLocales)) {
       const route = `/tutu/guides/${slug}/${suffix}`;
       await page.setViewportSize({ width: 320, height: 840 });
       await page.goto(origin + route, { waitUntil: "domcontentloaded" });
+      await checkTutuSEO(page, tutuAlternates(slug), locale, sitemap);
+      if (!topic.shot && (locale === "en" || locale === "zh-Hans")) continue;
       const article = page.locator("article.guide-article-reading");
-      assert.equal(await page.locator("html").getAttribute("lang"), locale);
-      assert.equal(
-        await page.locator('link[rel="canonical"]').getAttribute("href"),
-        `https://ajigu.com${route}`,
-      );
-      const alternatives = await page
-        .locator('link[rel="alternate"][hreflang]')
-        .evaluateAll((links) =>
-          Object.fromEntries(links.map((link) => [link.hreflang, link.href])),
-        );
-      assert.deepEqual(alternatives, {
-        en: `https://ajigu.com/tutu/guides/${slug}/`,
-        "zh-Hans": `https://ajigu.com/tutu/guides/${slug}/zh-hans/`,
-        "x-default": `https://ajigu.com/tutu/guides/${slug}/`,
-      });
+      const title = (await article.locator("h1").textContent()).trim();
+      assert.equal(await page.title(), `${title} | TUTU`, route);
+      assert.ok(await page.locator('meta[name="description"]').getAttribute("content"), route);
       assert.equal(await article.locator("#steps li").count(), 4);
+      assert.ok((await article.locator("#questions h3").count()) >= 2, route);
+      if (["ja", "ko"].includes(locale)) {
+        await checkTutuStore(page, locale);
+        assert.match(
+          await article.locator(".editorial-meta").textContent(),
+          /1\.0\.5.*Premium/s,
+          route,
+        );
+        if (topic.shot)
+          assert.match(
+            await article.locator("#demo img").getAttribute("src"),
+            new RegExp(`/app-store-1\.1/${locale}/`),
+            route,
+          );
+      }
       const anchors = await article
         .locator("nav a[href^='#']")
         .evaluateAll((links) => links.map((link) => document.querySelectorAll(link.hash).length));
-      assert.ok(anchors.length >= 7 && anchors.every((count) => count === 1));
+      assert.ok(
+        anchors.length >= (["ja", "ko"].includes(locale) ? 5 : 7) &&
+          anchors.every((count) => count === 1),
+      );
       await article.locator('nav a[href="#demo"]').click();
       const screenshot = article.locator("#demo img");
       await screenshot.scrollIntoViewIfNeeded();
       await screenshot.evaluate((image) => image.decode());
       const video = article.locator("#demo video");
-      assert.equal(await video.count(), Number(topic.video));
+      assert.equal(await video.count(), Number(Boolean(topic.video)));
       if (topic.video) {
         await video.evaluate((player) => player.play());
         await page.waitForFunction(() => document.querySelector("#demo video").currentTime > 0);
@@ -207,7 +279,7 @@ try {
         await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
         await page.screenshot({ path: path.join(evidence, "tutu-privacy-article.png") });
       }
-      editorials.push({ route, video: topic.video });
+      editorials.push({ route, video: Boolean(topic.video) });
     }
   }
   assert.deepEqual(errors, []);
@@ -219,7 +291,7 @@ try {
     `${cases.length} product entries, ${destinations.size} directories and ${articles.size} article links passed.`,
   );
   console.log(
-    `${editorials.length} bilingual editorial pages and ${editorials.filter(({ video }) => video).length} inline clips passed.`,
+    `${editorials.length} editorial pages and ${editorials.filter(({ video }) => video).length} inline clips passed.`,
   );
 } finally {
   await browser.close();

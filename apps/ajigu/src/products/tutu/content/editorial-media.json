@@ -23,5 +23,38 @@
     "shot": "annotation",
     "video": true,
     "related": ["blur-part-of-picture-iphone", "watermark-photos-iphone"]
+  },
+  "getting-started": {
+    "cover": "/tutu/assets/feature-previews/startup-mode-cover.webp",
+    "screenshot": "/tutu/assets/guides/start-poster.webp",
+    "video": {
+      "src": "/tutu/assets/guides/startup-mode.mp4",
+      "poster": "/tutu/assets/guides/start-poster.webp",
+      "width": 640,
+      "height": 720
+    },
+    "width": 640,
+    "height": 720,
+    "related": [
+      "remove-objects-from-photos-iphone",
+      "blur-part-of-picture-iphone",
+      "annotate-screenshot-iphone"
+    ]
+  },
+  "extract-subject-from-photo-iphone": {
+    "cover": "/tutu/assets/feature-previews/subject-cutout-cover.webp",
+    "screenshot": "/tutu/assets/feature-previews/subject-cutout.webp",
+    "video": false,
+    "width": 900,
+    "height": 1000,
+    "related": ["make-sticker-from-photo-iphone", "remove-objects-from-photos-iphone"]
+  },
+  "make-sticker-from-photo-iphone": {
+    "cover": "/tutu/assets/feature-previews/photo-sticker.webp",
+    "screenshot": "/tutu/assets/feature-previews/photo-sticker.webp",
+    "video": false,
+    "width": 900,
+    "height": 1000,
+    "related": ["extract-subject-from-photo-iphone", "annotate-screenshot-iphone"]
   }
 }

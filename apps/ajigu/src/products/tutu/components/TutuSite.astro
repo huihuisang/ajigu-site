@@ -5,6 +5,7 @@ import type { LanguageLink, Metadata } from "@ajigu/site-kit/models";
 import { storyProduct } from "../../../content/story-products";
 import editor from "../content/editor.json";
 import story from "../content/story.json";
+import { tutuGuideDirectoryPath } from "../content/editorials";
 
 interface Props {
   metadata: Metadata;
@@ -33,7 +34,7 @@ const links = [
   product={storyProduct("tutu")}
   productRoute={`/tutu/${suffix}`}
   intro={editor[locale].intro}
-  guideHref={locale.startsWith("zh-") ? "/tutu/guides/zh-hans/" : "/tutu/guides/"}
+  guideHref={tutuGuideDirectoryPath(locale)}
   guideLabel={copy.allGuides}
   {helpHref}
   faqHref={`${helpHref}#faq`}

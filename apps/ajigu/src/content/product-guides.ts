@@ -6,7 +6,7 @@ import { getStoryCopy } from "@ajigu/site-kit/story-copy";
 import type { GuideCatalog, GuideEntry, LanguageLink } from "@ajigu/site-kit/models";
 import { productSource, storyProductIds, storyProducts, type StoryProduct } from "./story-products";
 import { tutuGuides } from "../products/tutu/content/guides";
-import { tutuEditorialRoutes } from "../products/tutu/content/editorials";
+import { tutuEditorialRoutes, tutuGuideLocales } from "../products/tutu/content/editorials";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
 import nameplate from "./nameplate.json";
@@ -21,7 +21,7 @@ const docs = import.meta.glob<string>(
 );
 export const archivedGuideHTML = (path: string) => docs[`../../public${path}index.html`];
 const languagesById: Record<StoryProduct, string[]> = {
-  tutu: ["en", "zh-Hans"],
+  tutu: Object.keys(tutuGuideLocales),
   moodsk: ["en", "zh-Hans"],
   dailyapod: ["en", "zh-Hans", "zh-Hant", "ja", "ko"],
   gosleep: ["en", "zh-Hans", "ja"],

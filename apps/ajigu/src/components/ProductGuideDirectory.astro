@@ -9,6 +9,8 @@ import { resourceMetadata } from "../content/resource-meta";
 import StoreDownload from "../products/tutu/components/StoreDownload.astro";
 import story from "../products/tutu/content/story.json";
 import editor from "../products/tutu/content/editor.json";
+import { tutuGuideLocale } from "../products/tutu/content/editorials";
+import { tutuGuideStoreLink } from "../products/tutu/content/store";
 
 interface Props {
   id: StoryProduct;
@@ -20,7 +22,8 @@ const source = productSource(id, locale);
 const catalog = productGuides(id, locale);
 const copy = getStoryCopy(locale);
 const languages = guideLanguages(id);
-const tutuLocale = locale === "zh-Hans" ? "zh-Hans" : "en";
+const tutuLocale = tutuGuideLocale(locale);
+const localizedTutu = id === "tutu" && (tutuLocale === "ja" || tutuLocale === "ko");
 const tutuCopy = story[tutuLocale];
 const tutuTasks = editor[tutuLocale];
 const topicTitles =
@@ -34,7 +37,8 @@ const topicTitles =
         tutuTasks.cutout,
       ]
     : catalog.topics.map((entry) => entry.title);
-const helpHref = id === "tutu" ? `/tutu/help/${locale === "zh-Hans" ? "zh-hans/" : ""}` : undefined;
+const helpSuffix = tutuLocale === "en" ? "" : `${tutuLocale.toLowerCase()}/`;
+const helpHref = id === "tutu" ? `/tutu/help/${helpSuffix}` : undefined;
 const help = helpHref || `${source.route}#faq`;
 const metadata = resourceMetadata({
   route: catalog.href,
@@ -110,7 +114,9 @@ const metadata = resourceMetadata({
         <p>{id === "tutu" ? tutuCopy.downloadBenefits : source.intro}</p>
       </header>
       <div class="story-store">
-        {id === "tutu" ? (
+        {localizedTutu ? (
+          <LinkButton href={tutuGuideStoreLink(tutuLocale)} label={tutuTasks.downloadHeading} />
+        ) : id === "tutu" ? (
           <StoreDownload id="guide-store" label={source.action.label} copy={tutuCopy} />
         ) : (
           <LinkButton {...source.action} />
