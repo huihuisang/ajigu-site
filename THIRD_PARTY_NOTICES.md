@@ -39,3 +39,4 @@ as website runtime assets.
 The TUTU guide media derives from the TUTU project’s existing sample photos,
 fictional chat, and app walkthrough captures. Guide pages link to Apple’s user
 documentation for system Photos and Markup features.
+The TUTU landing page uses cropped captures from the same editor walkthroughs.

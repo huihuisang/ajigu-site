@@ -15,6 +15,7 @@ import {
   NavigationMenuLink,
 } from "@ajigu/ui/components/navigation-menu";
 import type { LanguageLink } from "../models";
+import { AppIcon } from "./AppIcon";
 import type { StudioCopy } from "../copy";
 import { explicitLanguageHref, saveLanguagePreference } from "../scripts/language";
 
@@ -30,8 +31,12 @@ interface Props {
   onLanguageChange?: (code: string) => void;
   appId?: string;
   minimal?: boolean;
+  productBrand?: boolean;
 }
 export function SiteHeader({
+  name,
+  appId,
+  productBrand,
   route,
   home,
   contactPage,
@@ -42,6 +47,12 @@ export function SiteHeader({
 }: Props) {
   const [menuOpen, setMenuOpen] = useState(false);
   const current = languages.find((entry) => entry.code === language) || languages[0];
+  const brandName = productBrand ? name : "ajigu";
+  const brandHref = productBrand
+    ? explicitLanguageHref(route, language)
+    : home
+      ? route
+      : "https://ajigu.com/";
   const links: { href: string; label: string; current?: boolean }[] = home
     ? [
         { href: contactPage ? `${route}#apps` : "#apps", label: copy.work },
@@ -55,19 +66,25 @@ export function SiteHeader({
     <header className="studio-header">
       <div className="studio-nav studio-shell">
         <a
-          className="studio-brand brand"
-          href={home ? route : "https://ajigu.com/"}
-          aria-label="ajigu"
+          className={
+            productBrand ? "studio-brand studio-product-brand brand" : "studio-brand brand"
+          }
+          href={brandHref}
+          aria-label={brandName}
         >
-          <img
-            className="studio-brand-icon"
-            src="/assets/logo.webp"
-            alt=""
-            width={36}
-            height={36}
-            decoding="async"
-          />
-          <span className="studio-brand-name">ajigu</span>
+          {productBrand && appId ? (
+            <AppIcon id={appId} size={32} />
+          ) : (
+            <img
+              className="studio-brand-icon"
+              src="/assets/logo.webp"
+              alt=""
+              width={36}
+              height={36}
+              decoding="async"
+            />
+          )}
+          <span className={productBrand ? undefined : "studio-brand-name"}>{brandName}</span>
         </a>
         <NavigationMenu aria-label={copy.work} className="ml-auto">
           <NavigationMenuList>

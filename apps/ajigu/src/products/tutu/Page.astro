@@ -3,8 +3,10 @@ import { migrateContent } from "@ajigu/site-kit/urls";
 import pages from "./content/pages.json";
 import product from "./content/product.json";
 import editor from "./content/editor.json";
+import ModeGallery from "./components/ModeGallery.astro";
 import EditorTour from "./components/EditorTour.astro";
 import type { ProductPage } from "@ajigu/site-kit/models";
+import { EditorialSection } from "@ajigu/site-kit/components/EditorialSection";
 import ProductLanding from "@ajigu/site-kit/layouts/ProductLanding.astro";
 import ComparisonPreview from "./components/ComparisonPreview";
 
@@ -14,17 +16,43 @@ interface Props {
 const base = migrateContent(Astro.props.page, "tutu");
 const copy = editor[base.locale as keyof typeof editor];
 const guideSuffix = base.locale.startsWith("zh-") ? "zh-hans/" : "";
+const sectionHeadings: Record<string, string> = {
+  how: copy.workflowHeading,
+  features: copy.featuresHeading,
+  faq: copy.faqHeading,
+  download: copy.downloadHeading,
+};
+const title = `${copy.heroHeading} | TUTU`;
+const sections = base.sections.map((section) => ({
+  ...section,
+  title: sectionHeadings[section.id] ?? section.title,
+}));
+const workflow = sections.find((section) => section.id === "how" && section.items?.length);
+const features = sections.find((section) => section.id === "features");
 const page: ProductPage = {
   ...base,
-  claim: copy.claim,
+  heading: copy.heroHeading,
+  showcaseTitle: copy.demoHeading,
+  sections: sections.filter((section) => section !== workflow && section !== features),
   intro: copy.intro,
-  actions: [...base.actions, { href: "#editor-tour", label: copy.tour }],
+  note: copy.note,
+  actions: [
+    ...base.actions.map((action) =>
+      action.href === "#how" ? { ...action, label: copy.workflowAction } : action,
+    ),
+    { href: "#editor-tour", label: copy.tour },
+  ],
   footerLinks: [...base.footerLinks, { href: `/tutu/guides/${guideSuffix}`, label: copy.guide }],
   metadata: {
     ...base.metadata,
-    title: copy.title,
+    title,
+    structuredData: base.metadata.structuredData.map((entry) =>
+      entry["@type"] === "SoftwareApplication"
+        ? { ...entry, operatingSystem: "iOS, iPadOS, macOS", description: copy.intro }
+        : entry,
+    ),
     meta: base.metadata.meta.map((tag) => {
-      if (tag.property === "og:title") return { ...tag, content: copy.title };
+      if (tag.property === "og:title") return { ...tag, content: title };
       if (tag.name === "description" || tag.property === "og:description") {
         return { ...tag, content: copy.intro };
       }
@@ -35,7 +63,8 @@ const page: ProductPage = {
 const identity = migrateContent(product, "tutu");
 ---
 
-<ProductLanding page={page} product={identity}>
+<ProductLanding page={page} product={identity} brandInHeader showcaseWorkflow={workflow}>
+  <ModeGallery slot="hero-gallery" copy={copy} guideSuffix={guideSuffix} />
   <ComparisonPreview
     slot="demo"
     locale={page.locale}
@@ -43,5 +72,8 @@ const identity = migrateContent(product, "tutu");
     offset={product.comparison.offset}
     client:load
   />
-  <EditorTour slot="before-sections" copy={copy} guideSuffix={guideSuffix} />
+  <Fragment slot="before-sections">
+    {features && <EditorialSection section={features} itemHeadings />}
+    <EditorTour copy={copy} guideSuffix={guideSuffix} />
+  </Fragment>
 </ProductLanding>

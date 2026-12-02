@@ -34,7 +34,9 @@ const assets = "/tutu/assets/guides/";
         <source src={assets + "startup-mode.mp4"} type="video/mp4" />
       </video>
       <figcaption>
-        <a href={guide("getting-started")}>{copy.start}</a>
+        <h3>
+          <a href={guide("getting-started")}>{copy.start}</a>
+        </h3>
         <p>{copy.startDetail}</p>
       </figcaption>
     </figure>
@@ -51,7 +53,9 @@ const assets = "/tutu/assets/guides/";
         <source src={assets + "annotation-in-app.mp4"} type="video/mp4" />
       </video>
       <figcaption>
-        <a href={guide("annotate-screenshot-iphone")}>{copy.video}</a>
+        <h3>
+          <a href={guide("annotate-screenshot-iphone")}>{copy.video}</a>
+        </h3>
         <p>{copy.videoDetail}</p>
       </figcaption>
     </figure>
@@ -61,7 +65,7 @@ const assets = "/tutu/assets/guides/";
       <li>
         <a href={guide(slug)}>
           <img src={assets + file} alt="" width="96" height="64" loading="lazy" decoding="async" />
-          <span>{label}</span>
+          <h3>{label}</h3>
         </a>
       </li>
     ))}
@@ -101,6 +105,10 @@ const assets = "/tutu/assets/guides/";
     display: block;
     background: #f3eee2;
     border-radius: var(--radius-lg);
+  }
+  figcaption h3,
+  li h3 {
+    font: inherit;
   }
   figcaption a,
   .all-guides {

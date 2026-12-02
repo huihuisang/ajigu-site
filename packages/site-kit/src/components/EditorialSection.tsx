@@ -4,7 +4,15 @@ import { Card, CardHeader, CardTitle, CardContent } from "@ajigu/ui/components/c
 import { LinkButton } from "@ajigu/ui/components/link-button";
 import { Faq } from "./Faq";
 import type { EditorialSection as Section } from "../models";
-export function EditorialSection({ section }: { section: Section }) {
+export function EditorialSection({
+  section,
+  ordered = false,
+  itemHeadings = false,
+}: {
+  section: Section;
+  ordered?: boolean;
+  itemHeadings?: boolean;
+}) {
   if (section.questions) return <Faq title={section.title} questions={section.questions} />;
   return (
     <section className="content-section studio-shell" id={section.id}>
@@ -12,12 +20,28 @@ export function EditorialSection({ section }: { section: Section }) {
       {section.body && (
         <div className="section-body prose" dangerouslySetInnerHTML={{ __html: section.body }} />
       )}
-      {!!section.items?.length && (
+      {ordered && !!section.items?.length && (
+        <ol className="workflow-steps">
+          {section.items.map((step) => (
+            <li key={step.title}>
+              <h3>{formatShortText(step.title)}</h3>
+              <div className="prose" dangerouslySetInnerHTML={{ __html: step.body }} />
+            </li>
+          ))}
+        </ol>
+      )}
+      {!ordered && !!section.items?.length && (
         <div className="editorial-grid">
           {section.items.map((item, i) => (
             <Card key={i}>
               <CardHeader>
-                <CardTitle>{formatShortText(item.title)}</CardTitle>
+                {itemHeadings ? (
+                  <CardTitle asChild>
+                    <h3>{formatShortText(item.title)}</h3>
+                  </CardTitle>
+                ) : (
+                  <CardTitle>{formatShortText(item.title)}</CardTitle>
+                )}
               </CardHeader>
               <CardContent>
                 <div className="prose" dangerouslySetInnerHTML={{ __html: item.body }} />

@@ -5,6 +5,8 @@ import { DisplayTitle } from "./DisplayTitle";
 interface Props {
   id: string;
   name: string;
+  heading?: string;
+  hasGallery?: boolean;
   claim?: string;
   intro: string;
   art?: ReactNode;
@@ -16,6 +18,8 @@ interface Props {
 export function ProductHero({
   id,
   name,
+  heading,
+  hasGallery,
   claim,
   intro,
   art,
@@ -24,10 +28,21 @@ export function ProductHero({
   note,
 }: Props) {
   return (
-    <section className="product-hero studio-shell" id="hero">
+    <section
+      className={
+        hasGallery ? "product-hero product-hero-gallery studio-shell" : "product-hero studio-shell"
+      }
+      id="hero"
+    >
       <div className="product-heading" data-enter>
-        <AppIcon id={id} size={72} />
-        <h1>{name}</h1>
+        {heading ? (
+          <h1 className="product-primary-heading">{heading}</h1>
+        ) : (
+          <>
+            <AppIcon id={id} size={72} />
+            <h1>{name}</h1>
+          </>
+        )}
         {claim && (
           <p className="product-claim">
             <DisplayTitle text={formatShortText(claim)} />

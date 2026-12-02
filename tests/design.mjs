@@ -44,16 +44,14 @@ try {
   assert.ok(await page.locator('[role="slider"]').getAttribute("aria-label"));
   for (let repeat = 0; repeat < 2; repeat++) {
     await page.locator('a[href="#how"]').first().click();
-    await page.locator('#how [data-slot="accordion-trigger"]').waitFor();
-    assert.equal(
-      await page.locator('#how [data-slot="accordion-trigger"]').getAttribute("aria-expanded"),
-      "true",
-    );
-    await page.locator('#how [data-slot="accordion-trigger"]').click();
-    assert.equal(
-      await page.locator('#how [data-slot="accordion-trigger"]').getAttribute("aria-expanded"),
-      "false",
-    );
+    await page.waitForFunction(() => {
+      const heading = document.querySelector("#showcase #how h2").getBoundingClientRect();
+      const headerBottom = document.querySelector(".studio-header").getBoundingClientRect().bottom;
+      return (
+        location.hash === "#how" && heading.top >= headerBottom && heading.bottom <= innerHeight
+      );
+    });
+    assert.equal(await page.locator("#showcase #how ol > li").count(), 3);
   }
   await page.goto(preview.origins.tutu + "/#%", { waitUntil: "networkidle" });
   await page.goto(preview.origins.dailyapod + "/", { waitUntil: "networkidle" });

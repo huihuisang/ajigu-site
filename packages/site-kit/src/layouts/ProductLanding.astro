@@ -3,18 +3,23 @@ import SiteLayout from "./SiteLayout.astro";
 import { SiteHeader } from "../components/SiteHeader";
 import { SiteFooter } from "../components/SiteFooter";
 import { ProductHero } from "../components/ProductHero";
+import { EditorialSection } from "../components/EditorialSection";
 import { ProductSections } from "../components/ProductSections";
 import { LinkButton } from "@ajigu/ui/components/link-button";
 import { getCopy } from "../copy";
-import type { ProductPage, ProductIdentity } from "../models";
+import type { EditorialSection as Section, ProductPage, ProductIdentity } from "../models";
 
 interface Props {
   page: ProductPage;
   product: ProductIdentity;
+  brandInHeader?: boolean;
+  showcaseWorkflow?: Section;
 }
-const { page, product } = Astro.props;
+const { page, product, brandInHeader = false, showcaseWorkflow } = Astro.props;
 const copy = getCopy(page.locale);
 const demoTitles: Record<string, string> = copy.demos;
+const demoTitle = page.showcaseTitle || demoTitles[product.id] || copy.tryTitle;
+const hasHeroGallery = Astro.slots.has("hero-gallery");
 const footerLinks = page.footerLinks.some((link) => link.href === "https://ajigu.com/")
   ? page.footerLinks
   : [...page.footerLinks, { href: "https://ajigu.com/", label: "ajigu" }];
@@ -32,6 +37,7 @@ const footerLinks = page.footerLinks.some((link) => link.href === "https://ajigu
   <SiteHeader
     client:load
     appId={product.id}
+    productBrand={brandInHeader}
     name={product.name}
     icon={product.icon}
     route={page.route}
@@ -42,9 +48,15 @@ const footerLinks = page.footerLinks.some((link) => link.href === "https://ajigu
   <main class="detail-flow" id={page.mainId}>
     <ProductHero
       id={product.id}
-      customArt={product.id === "moodsk"}
+      customArt={product.id === "moodsk" || hasHeroGallery}
+      hasGallery={hasHeroGallery}
       name={product.name}
-      claim={page.claim || (page.heading !== product.name ? page.heading : undefined)}
+      heading={brandInHeader ? page.heading : undefined}
+      claim={
+        brandInHeader
+          ? undefined
+          : page.claim || (page.heading !== product.name ? page.heading : undefined)
+      }
       intro={page.intro}
       note={page.note}
     >
@@ -59,16 +71,20 @@ const footerLinks = page.footerLinks.some((link) => link.href === "https://ajigu
         ))}
       </Fragment>
 
-      {product.id === "moodsk" && (
-        <div slot="art" id="showcase">
-          <slot name="demo" />
-        </div>
-      )}
+      <Fragment slot="art">
+        {product.id === "moodsk" && (
+          <div id="showcase">
+            <slot name="demo" />
+          </div>
+        )}
+        <slot name="hero-gallery" />
+      </Fragment>
     </ProductHero>
     {product.id !== "moodsk" && (
       <section class="studio-demo studio-shell" id="showcase">
+        {showcaseWorkflow && <EditorialSection section={showcaseWorkflow} ordered />}
         <div class="demo-content" id={product.id === "dailyapod" ? "gallery" : undefined}>
-          <h2>{page.showcaseTitle || demoTitles[product.id] || copy.tryTitle}</h2>
+          {showcaseWorkflow ? <h3>{demoTitle}</h3> : <h2>{demoTitle}</h2>}
           <slot name="demo" />
         </div>
       </section>

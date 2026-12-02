@@ -1,4 +1,5 @@
 import * as React from "react";
+import { Slot } from "radix-ui";
 import { cn } from "@ajigu/ui/lib/utils";
 
 function Card({ className, ...props }: React.ComponentProps<"div">) {
@@ -27,9 +28,14 @@ function CardHeader({ className, ...props }: React.ComponentProps<"div">) {
   );
 }
 
-function CardTitle({ className, ...props }: React.ComponentProps<"div">) {
+function CardTitle({
+  className,
+  asChild = false,
+  ...props
+}: React.ComponentProps<"div"> & { asChild?: boolean }) {
+  const Title = asChild ? Slot.Root : "div";
   return (
-    <div
+    <Title
       data-slot="card-title"
       className={cn("leading-none font-semibold", className)}
       {...props}

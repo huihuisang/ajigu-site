@@ -89,6 +89,7 @@ try {
       });
       assert.equal(response.status(), 200);
       const galleryPage = (await page.locator(".studio-gallery").count()) > 0;
+      const tutuPage = entry.site === "tutu";
       await page.waitForFunction(
         (language) => document.documentElement.lang === language,
         entry.language,
@@ -208,9 +209,29 @@ try {
         }
       }
       if (entry.site !== "moodsk" && !galleryPage) {
-        const mockup = page.locator(".product-art img");
-        assert.equal(await mockup.count(), 1);
-        assert.ok(await mockup.evaluate((img) => img.naturalWidth > 0));
+        const screenshots = page.locator(".product-art img");
+        assert.equal(await screenshots.count(), tutuPage ? 4 : 1);
+        assert.ok(
+          await screenshots.evaluateAll((images) => images.every((img) => img.naturalWidth > 0)),
+        );
+      }
+      if (tutuPage) {
+        const heading = await page.locator("main h1").textContent();
+        const editorModes = {
+          en: /Remove objects.*blur.*annotate.*watermark/,
+          "zh-Hans": /消除.*打码.*标注.*水印/,
+          "zh-Hant": /移除.*遮蔽.*標註.*浮水印/,
+          ja: /消去.*ぼかし.*注釈.*透かし/,
+          ko: /지우기.*모자이크.*주석.*워터마크/,
+        };
+        assert.match(heading, editorModes[entry.language]);
+        assert.doesNotMatch(heading, /iPhone|iPad|Mac/i);
+        assert.match(await page.locator("#hero .product-intro").textContent(), /iPhone.*iPad.*Mac/);
+        assert.equal(await page.title(), `${heading} | TUTU`);
+        assert.equal(await page.locator(".studio-nav .studio-brand").textContent(), "TUTU");
+        assert.equal(await page.locator(".product-art h2").count(), 1);
+        assert.equal(await page.locator(".product-art h3 a[href^='/tutu/guides/']").count(), 4);
+        assert.equal(await page.locator("#features h3").count(), 6);
       }
       const icons = await page.locator(".app-icon").evaluateAll((elements) =>
         elements.map((el) => {
@@ -227,7 +248,7 @@ try {
       assert.ok(icons.length > 0);
       for (const icon of icons) {
         assert.equal(icon.width, icon.height);
-        assert.equal(icon.width, galleryPage ? 64 : 72);
+        assert.equal(icon.width, galleryPage ? 64 : tutuPage ? 32 : 72);
         assert.equal(icon.radius, "22%");
         assert.notEqual(icon.shadow, "none");
         assert.equal(icon.loaded, true);
