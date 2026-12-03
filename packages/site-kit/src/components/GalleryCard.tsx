@@ -15,7 +15,7 @@ interface Props {
   href: string;
   platform: string;
   description: string;
-  file: string;
+  media: { file: string } | { screenshots: { src: string; width: number; height: number }[] };
   facts: {
     releaseDate: string | null;
     releaseDateEstimated?: boolean;
@@ -24,19 +24,27 @@ interface Props {
   };
   copy: StudioCopy["gallery"];
 }
-export function GalleryCard({ id, name, href, platform, description, file, facts, copy }: Props) {
+export function GalleryCard({ id, name, href, platform, description, media, facts, copy }: Props) {
   return (
     <a className={`work-tile work-tile--${id}`} data-product-id={id} href={href} aria-label={name}>
       <Card className="gallery-card">
         <CardContent className="gallery-stage">
-          <img
-            className="gallery-mockup"
-            src={`/gallery/${file}`}
-            alt=""
-            width="1600"
-            height="1200"
-            decoding="async"
-          />
+          {"screenshots" in media ? (
+            <div className="gallery-mockup gallery-screenshots">
+              {media.screenshots.map((screenshot) => (
+                <img key={screenshot.src} {...screenshot} alt="" decoding="async" />
+              ))}
+            </div>
+          ) : (
+            <img
+              className="gallery-mockup"
+              src={`/gallery/${media.file}`}
+              alt=""
+              width="1600"
+              height="1200"
+              decoding="async"
+            />
+          )}
         </CardContent>
         <CardHeader className="gallery-caption">
           <div className="gallery-summary">

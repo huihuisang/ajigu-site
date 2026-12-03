@@ -1,7 +1,8 @@
 # Gallery mockups
 
-Each gallery tile displays one complete WebP image. Device frames, masks and
-screenshots are production inputs here; they are not browser layers.
+Gallery tiles using device mockups display one complete WebP image. Device frames,
+masks and screenshots are production inputs here; they are not browser layers.
+The TUTU tile shares the localized App Store previews from its product page.
 The exported WebP canvas is transparent. CSS supplies the surrounding surface;
 do not flatten a background color into the device artwork.
 
@@ -32,8 +33,8 @@ The product screenshot selector also includes native Discoveries, APOD search
 results for `Nebula`, and a Favorites list populated through the native controls.
 These screenshots use live content from the same 2.6.8 (287) build.
 The older media fixtures with mismatched titles were excluded. Nameplate uses a
-fresh browser capture. TUTU uses its verified native iPad screenshot. Go Sleep and
-Moodsk reuse the previously verified native screenshots.
+fresh browser capture. TUTU's retained iPad mockup uses its verified native
+screenshot. Go Sleep and Moodsk reuse the previously verified native screenshots.
 
 LogLift uses a lossless capture of the installed 0.1.0 (1) app's camera-selection
 home, taken on 2026-11-02 in Simplified Chinese with Dark appearance. The app was

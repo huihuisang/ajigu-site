@@ -72,6 +72,18 @@
   height: 100%;
   object-fit: contain;
 }
+.gallery-screenshots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(4px, 1vw, 10px);
+}
+.gallery-screenshots img {
+  display: block;
+  width: auto;
+  height: 90%;
+  border-radius: clamp(4px, 1vw, 10px);
+}
 .gallery-caption {
   container-type: normal;
   display: block;

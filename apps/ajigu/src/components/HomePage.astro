@@ -10,6 +10,7 @@ import { getCopy } from "@ajigu/site-kit/copy";
 
 import gallery from "../content/gallery.json";
 import productFacts from "../content/product-facts.json";
+import { tutuStorePreview } from "../products/tutu/content/store-preview";
 import "../styles/gallery.css";
 
 interface Props {
@@ -58,7 +59,11 @@ const products = page.products.toSorted((left, right) =>
           href={product.url}
           platform={product.platform}
           description={product.description}
-          file={gallery[product.id as keyof typeof gallery].file}
+          media={
+            product.id === "tutu"
+              ? { screenshots: tutuStorePreview(page.locale).featuredScreenshots }
+              : { file: gallery[product.id as keyof typeof gallery].file }
+          }
           facts={productFacts[product.id as keyof typeof productFacts]}
           copy={copy.gallery}
         />

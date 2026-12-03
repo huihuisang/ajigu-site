@@ -20,7 +20,7 @@ const matrix = [],
   errors = [],
   fonts = [];
 try {
-  const context = await browser.newContext({ reducedMotion: "reduce" });
+  const context = await browser.newContext({ locale: "en-US", reducedMotion: "reduce" });
   const page = await context.newPage();
   page.on("pageerror", (error) => errors.push(error.message));
   page.on("response", (response) => {
@@ -79,7 +79,9 @@ try {
             stage: box(card.querySelector(".gallery-stage")),
             stageBackground: getComputedStyle(card.querySelector(".gallery-stage")).backgroundColor,
             image: box(card.querySelector(".gallery-mockup")),
-            imageLoaded: card.querySelector("img").naturalWidth > 0,
+            imageLoaded: [...card.querySelectorAll(".gallery-stage img")].every(
+              (image) => image.naturalWidth > 0,
+            ),
             icon: box(card.querySelector(".app-icon")),
             summary: box(card.querySelector(".gallery-summary")),
             name: box(card.querySelector('[data-slot="card-title"]')),

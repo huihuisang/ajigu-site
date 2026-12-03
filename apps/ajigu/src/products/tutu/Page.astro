@@ -7,6 +7,7 @@ import type pages from "./content/pages.json";
 import editor from "./content/editor.json";
 import story from "./content/story.json";
 import { storeReviews } from "./content/store";
+import { tutuStorePreview } from "./content/store-preview";
 import { tutuFeaturePreviews, tutuGuides } from "./content/guides";
 import ComparisonPreview from "./components/ComparisonPreview";
 import AppPreview from "./components/AppPreview.astro";
@@ -48,18 +49,8 @@ const metadata = {
     return tag;
   }),
 };
-const mediaLocale = locale === "en" ? "en-US" : locale;
-const media = `/tutu/assets/app-store-1.1/${mediaLocale}`;
-const screenshot = (file: string) => ({
-  src: `${media}/${file}.webp`,
-  width: 600,
-  height: 1304,
-});
-const featuredModes = [
-  { ...screenshot("mosaic"), alt: copy.modeAlt.blur },
-  { ...screenshot("erase"), alt: copy.modeAlt.remove },
-  { ...screenshot("annotation"), alt: copy.modeAlt.annotate },
-];
+const { directory: media, screenshot, featuredScreenshots } = tutuStorePreview(locale);
+const modeDescriptions = [copy.modeAlt.blur, copy.modeAlt.remove, copy.modeAlt.annotate];
 const featureItems = [
   [copy.remove],
   [copy.text, screenshot("text-erase")],
@@ -105,8 +96,13 @@ const features = featureItems.map(([title, image], i) => ({
       </Fragment>
       <ReviewProof slot="proof" {locale} data={storeReviews} label={labels.ratings} />
       <div slot="art" class="story-hero-art tutu-store-art">
-        {featuredModes.map((image, i) => (
-          <img {...image} decoding="async" fetchpriority={i === 1 ? "high" : undefined} />
+        {featuredScreenshots.map((image, i) => (
+          <img
+            {...image}
+            alt={modeDescriptions[i]}
+            decoding="async"
+            fetchpriority={i === 1 ? "high" : undefined}
+          />
         ))}
       </div>
     </ProductHero>

@@ -22,6 +22,9 @@ const matrix = [],
   errors = [],
   externalFonts = [];
 const locale = { en: "en", zh: "zh-Hans", zht: "zh-Hant", ja: "ja", ko: "ko" };
+const tutuCopy = JSON.parse(
+  await readFile(new URL("../apps/ajigu/src/products/tutu/content/editor.json", import.meta.url)),
+);
 const logliftPages = JSON.parse(
   await readFile(
     new URL("../apps/ajigu/src/products/loglift/content/pages.json", import.meta.url),
@@ -143,7 +146,22 @@ try {
         );
         assert.deepEqual(clipped, [], `${entry.route}@${width}: clipped gallery copy`);
 
-        assert.equal(await page.locator(".gallery-stage img").count(), 8);
+        assert.equal(await page.locator(".gallery-mockup").count(), 8);
+        const tutu = page.locator('[data-product-id="tutu"]');
+        await expect(tutu).toHaveAttribute("href", `https://ajigu.com/tutu${entry.route}`);
+        await expect(tutu.locator(".gallery-platform")).toHaveText("iPhone · iPad · Mac");
+        await expect(tutu.locator('[data-slot="card-description"]')).toHaveText(
+          tutuCopy[entry.language].heroHeading,
+        );
+        const mediaLocale = entry.language === "en" ? "en-US" : entry.language;
+        assert.deepEqual(
+          await tutu
+            .locator(".gallery-stage img")
+            .evaluateAll((images) => images.map((image) => image.getAttribute("src"))),
+          ["mosaic", "erase", "annotation"].map(
+            (mode) => `/tutu/assets/app-store-1.1/${mediaLocale}/${mode}.webp`,
+          ),
+        );
         assert.deepEqual(
           await page
             .locator(".gallery-mockup")

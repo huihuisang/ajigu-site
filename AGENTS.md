@@ -9,6 +9,7 @@ This pnpm workspace owns the ajigu website and its listed applications. Use [REA
 - Push only when the user explicitly requests it for the current change.
 - Keep source and publication boundaries in the README. Build the public artifact through the workspace scripts and deploy only with explicit authorization.
 - Preserve locale routing, permanent redirects, public asset ownership, and third-party notices.
+- Updating a product page also requires checking its entry cards, including the homepage gallery. Keep previews, summaries, and product facts aligned in every supported locale, and verify that the cards open the updated page.
 
 ## Verification
 

@@ -54,8 +54,8 @@
         "url": "https://tutu.ajigu.com/",
         "art": "tutu-before.png",
         "icon": "tutu-icon.png",
-        "platform": "iPhone · iPad",
-        "description": "Give your photos a cleaner frame."
+        "platform": "iPhone · iPad · Mac",
+        "description": "Remove objects, blur, annotate, and watermark photos"
       },
       {
         "id": "nameplate",
@@ -306,8 +306,8 @@
         "url": "https://tutu.ajigu.com/zh-hans/",
         "art": "tutu-before.png",
         "icon": "tutu-icon.png",
-        "platform": "iPhone · iPad",
-        "description": "轻轻一点，让照片更干净。"
+        "platform": "iPhone · iPad · Mac",
+        "description": "消除照片里的杂物，打码、标注和加水印"
       },
       {
         "id": "nameplate",
@@ -536,8 +536,8 @@
         "url": "https://tutu.ajigu.com/zh-hant/",
         "art": "tutu-before.png",
         "icon": "tutu-icon.png",
-        "platform": "iPhone · iPad",
-        "description": "輕輕一點，讓照片更乾淨。"
+        "platform": "iPhone · iPad · Mac",
+        "description": "移除照片雜物、遮蔽隱私、標註及加浮水印"
       },
       {
         "id": "nameplate",
@@ -766,8 +766,8 @@
         "url": "https://tutu.ajigu.com/ja/",
         "art": "tutu-before.png",
         "icon": "tutu-icon.png",
-        "platform": "iPhone · iPad",
-        "description": "写真を、もっとすっきり。"
+        "platform": "iPhone · iPad · Mac",
+        "description": "写真の不要物の消去、ぼかし、注釈、透かし"
       },
       {
         "id": "nameplate",
@@ -996,8 +996,8 @@
         "url": "https://tutu.ajigu.com/ko/",
         "art": "tutu-before.png",
         "icon": "tutu-icon.png",
-        "platform": "iPhone · iPad",
-        "description": "사진을 더 깔끔하게."
+        "platform": "iPhone · iPad · Mac",
+        "description": "사진 속 물체 지우기, 모자이크, 주석, 워터마크"
       },
       {
         "id": "nameplate",
