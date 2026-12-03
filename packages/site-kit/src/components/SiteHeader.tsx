@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ChevronDown, Languages } from "@ajigu/ui/icons";
+import { ChevronDown, Languages, Menu } from "@ajigu/ui/icons";
 import { Button } from "@ajigu/ui/components/button";
 import {
   DropdownMenu,
@@ -14,7 +14,8 @@ import {
   NavigationMenuItem,
   NavigationMenuLink,
 } from "@ajigu/ui/components/navigation-menu";
-import type { LanguageLink } from "../models";
+import { LinkButton } from "@ajigu/ui/components/link-button";
+import type { LanguageLink, Link } from "../models";
 import { AppIcon } from "./AppIcon";
 import type { StudioCopy } from "../copy";
 import { explicitLanguageHref, saveLanguagePreference } from "../scripts/language";
@@ -32,11 +33,17 @@ interface Props {
   appId?: string;
   minimal?: boolean;
   productBrand?: boolean;
+  productRoute?: string;
+  productLinks?: Link[];
+  productAction?: Link;
 }
 export function SiteHeader({
   name,
   appId,
   productBrand,
+  productRoute,
+  productLinks,
+  productAction,
   route,
   home,
   contactPage,
@@ -49,22 +56,24 @@ export function SiteHeader({
   const current = languages.find((entry) => entry.code === language) || languages[0];
   const brandName = productBrand ? name : "ajigu";
   const brandHref = productBrand
-    ? explicitLanguageHref(route, language)
+    ? explicitLanguageHref(productRoute || route, language)
     : home
       ? route
       : "https://ajigu.com/";
-  const links: { href: string; label: string; current?: boolean }[] = home
-    ? [
-        { href: contactPage ? `${route}#apps` : "#apps", label: copy.work },
-        { href: `${route}contact/`, label: copy.contact, current: contactPage },
-      ]
-    : [
-        { href: "#features", label: copy.features },
-        { href: "#faq", label: copy.faq },
-      ];
+  const links: { href: string; label: string; current?: boolean }[] =
+    productLinks ||
+    (home
+      ? [
+          { href: contactPage ? `${route}#apps` : "#apps", label: copy.work },
+          { href: `${route}contact/`, label: copy.contact, current: contactPage },
+        ]
+      : [
+          { href: "#features", label: copy.features },
+          { href: "#faq", label: copy.faq },
+        ]);
   return (
     <header className="studio-header">
-      <div className="studio-nav studio-shell">
+      <div className={`studio-nav studio-shell${productLinks ? " studio-story-nav" : ""}`}>
         <a
           className={
             productBrand ? "studio-brand studio-product-brand brand" : "studio-brand brand"
@@ -86,7 +95,10 @@ export function SiteHeader({
           )}
           <span className={productBrand ? undefined : "studio-brand-name"}>{brandName}</span>
         </a>
-        <NavigationMenu aria-label={copy.work} className="ml-auto">
+        <NavigationMenu
+          aria-label={copy.work}
+          className={productLinks ? "story-nav-links" : "ml-auto"}
+        >
           <NavigationMenuList>
             {links.map((link) => (
               <NavigationMenuItem key={link.href}>
@@ -99,52 +111,77 @@ export function SiteHeader({
             ))}
           </NavigationMenuList>
         </NavigationMenu>
-        <DropdownMenu open={menuOpen} onOpenChange={setMenuOpen}>
-          <DropdownMenuTrigger asChild>
-            <Button variant="ghost" size="sm" aria-label="Language" className="language-switcher">
-              <span className="language-label">{current.label}</span>
-              <Languages className="compact-language" aria-hidden="true" />
-              <ChevronDown data-icon="inline-end" />
-            </Button>
-          </DropdownMenuTrigger>
-          <DropdownMenuContent align="end">
-            <DropdownMenuGroup>
-              {languages.map((entry) => (
-                <DropdownMenuItem key={entry.code} asChild>
-                  <a
-                    href={explicitLanguageHref(entry.href, entry.code)}
-                    data-language={entry.code}
-                    data-lang={entry.code === "zht" ? "zh-Hant" : entry.code}
-                    lang={entry.code === "zht" ? "zh-Hant" : entry.code}
-                    aria-current={entry.code === language ? "page" : undefined}
-                    onClick={(event) => {
-                      saveLanguagePreference(entry.code);
-                      if (onLanguageChange) {
-                        event.preventDefault();
-                        setMenuOpen(false);
-                        onLanguageChange(entry.code);
-                      }
-                    }}
-                  >
-                    {entry.label}
-                  </a>
+        {productLinks && (
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <Button variant="ghost" size="icon" aria-label={copy.work} className="story-nav-menu">
+                <Menu />
+              </Button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end">
+              {links.map((link) => (
+                <DropdownMenuItem key={link.href} asChild>
+                  <a href={link.href}>{link.label}</a>
                 </DropdownMenuItem>
               ))}
-            </DropdownMenuGroup>
-          </DropdownMenuContent>
-        </DropdownMenu>
+            </DropdownMenuContent>
+          </DropdownMenu>
+        )}
+        {productAction && <LinkButton {...productAction} />}
+        {!productLinks && (
+          <DropdownMenu open={menuOpen} onOpenChange={setMenuOpen}>
+            <DropdownMenuTrigger asChild>
+              <Button variant="ghost" size="sm" aria-label="Language" className="language-switcher">
+                <span className="language-label">{current.label}</span>
+                <Languages className="compact-language" aria-hidden="true" />
+                <ChevronDown data-icon="inline-end" />
+              </Button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end">
+              <DropdownMenuGroup>
+                {languages.map((entry) => (
+                  <DropdownMenuItem key={entry.code} asChild>
+                    <a
+                      href={explicitLanguageHref(entry.href, entry.code)}
+                      data-language={entry.code}
+                      data-lang={entry.code === "zht" ? "zh-Hant" : entry.code}
+                      lang={entry.code === "zht" ? "zh-Hant" : entry.code}
+                      aria-current={entry.code === language ? "page" : undefined}
+                      onClick={(event) => {
+                        saveLanguagePreference(entry.code);
+                        if (onLanguageChange) {
+                          event.preventDefault();
+                          setMenuOpen(false);
+                          onLanguageChange(entry.code);
+                        }
+                      }}
+                    >
+                      {entry.label}
+                    </a>
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuGroup>
+            </DropdownMenuContent>
+          </DropdownMenu>
+        )}
         <noscript>
           <nav className="language-fallback" aria-label="Language">
-            {languages.map((entry) => (
-              <a
-                key={entry.code}
-                href={explicitLanguageHref(entry.href, entry.code)}
-                lang={entry.code === "zht" ? "zh-Hant" : entry.code}
-                aria-current={entry.code === language ? "page" : undefined}
-              >
-                {entry.label}
+            {productLinks?.map((link) => (
+              <a key={link.href} href={link.href}>
+                {link.label}
               </a>
             ))}
+            {!productLinks &&
+              languages.map((entry) => (
+                <a
+                  key={entry.code}
+                  href={explicitLanguageHref(entry.href, entry.code)}
+                  lang={entry.code === "zht" ? "zh-Hant" : entry.code}
+                  aria-current={entry.code === language ? "page" : undefined}
+                >
+                  {entry.label}
+                </a>
+              ))}
           </nav>
         </noscript>
       </div>

@@ -20,15 +20,14 @@
     "watermark": "Add text watermarks to photos",
     "annotate": "Add arrows and numbers to screenshots",
     "cutout": "Extract a subject or make a photo sticker",
-    "tour": "See walkthroughs",
+    "tour": "Watch app preview",
     "galleryHeading": "Photo cleanup, privacy blur, markup, and watermarks",
     "galleryNote": "The screenshots show the newer editor. The current App Store release supports object and text removal.",
     "note": "Requires iOS or iPadOS 17+, or macOS 14.3+. Try editing for free. Saving to Photos requires Premium.",
     "modeAlt": {
-      "remove": "TUTU selects a beach umbrella for removal",
-      "blur": "Pixelation covers names and numbers in a sample chat",
-      "annotate": "A red arrow, rectangle, and number mark a beach photo",
-      "watermark": "A diagonal TUTU text watermark repeats across a beach photo"
+      "remove": "TUTU removes a traffic cone from a seaside street",
+      "blur": "TUTU pixelates the number on a sample car's license plate",
+      "annotate": "A red circle and arrow mark a blue door handle"
     },
     "workflowAction": "See the object removal steps"
   },
@@ -53,15 +52,14 @@
     "watermark": "给照片加文字水印",
     "annotate": "给截图加箭头与序号",
     "cutout": "抠出照片主体或制作贴纸",
-    "tour": "观看编辑引导",
+    "tour": "观看 App 预览",
     "galleryHeading": "消除、打码、标注和水印",
     "galleryNote": "截图展示新版编辑器。App Store 当前版本支持物体和文字消除。",
     "note": "适用 iOS 或 iPadOS 17 及以上、macOS 14.3 及以上。可免费试用编辑，保存到相册需要 Premium。",
     "modeAlt": {
-      "remove": "TUTU 在海边照片中选中要消除的遮阳伞",
-      "blur": "马赛克遮盖示例聊天里的姓名和号码",
-      "annotate": "用红色箭头、方框和序号标注海边照片",
-      "watermark": "海边照片上重复铺着斜向的 TUTU 文字水印"
+      "remove": "TUTU 消除海边街景里的交通路锥",
+      "blur": "TUTU 给示例汽车的车牌号码打码",
+      "annotate": "红色圆圈和箭头标出蓝色门上的把手"
     },
     "workflowAction": "查看消除步骤"
   },
@@ -86,15 +84,14 @@
     "watermark": "為照片加上文字浮水印",
     "annotate": "在截圖加上箭頭與序號",
     "cutout": "擷取照片主體或製作貼圖",
-    "tour": "觀看編輯引導",
+    "tour": "觀看 App 預覽",
     "galleryHeading": "移除、遮蔽、標註和浮水印",
     "galleryNote": "截圖呈現新版編輯器。App Store 目前版本支援移除物件和文字。",
     "note": "適用 iOS 或 iPadOS 17 及以上、macOS 14.3 及以上。可免費試用編輯，儲存至相簿需要 Premium。",
     "modeAlt": {
-      "remove": "TUTU 在海邊照片中選取要移除的遮陽傘",
-      "blur": "馬賽克遮蔽範例對話中的姓名與號碼",
-      "annotate": "紅色箭頭、方框與序號標註海邊照片",
-      "watermark": "海邊照片上重複排列斜向的 TUTU 文字浮水印"
+      "remove": "TUTU 移除海邊街景裡的交通錐",
+      "blur": "TUTU 用馬賽克遮蔽範例車牌號碼",
+      "annotate": "紅色圓圈和箭頭標出藍色門上的把手"
     },
     "workflowAction": "查看移除步驟"
   },
@@ -119,15 +116,14 @@
     "watermark": "写真に文字の透かしを入れる",
     "annotate": "スクリーンショットに矢印や番号を追加",
     "cutout": "被写体を切り抜く・写真のステッカーを作る",
-    "tour": "編集の実演を見る",
+    "tour": "アプリプレビューを見る",
     "galleryHeading": "写り込みの消去・ぼかし・注釈・透かし",
     "galleryNote": "スクリーンショットは新しいエディタの画面です。現在のApp Store版は物や文字の消去に対応しています。",
     "note": "iOS・iPadOS 17以降、macOS 14.3以降に対応。編集は無料で試せます。写真ライブラリへの保存にはPremiumが必要です。",
     "modeAlt": {
-      "remove": "TUTUで消したいビーチパラソルを選択",
-      "blur": "チャットの見本で名前と番号をモザイク処理",
-      "annotate": "海辺の写真に赤い矢印、四角形、番号を追加",
-      "watermark": "海辺の写真に斜めのTUTUの透かしを繰り返し配置"
+      "remove": "TUTUで海沿いの通りからカラーコーンを消去",
+      "blur": "見本の車のナンバープレートをモザイク処理",
+      "annotate": "赤い丸と矢印で青いドアの取っ手を示す"
     },
     "workflowAction": "消去の手順を見る"
   },
@@ -152,15 +148,14 @@
     "watermark": "사진에 텍스트 워터마크 넣기",
     "annotate": "스크린샷에 화살표와 번호 넣기",
     "cutout": "피사체 추출 및 사진 스티커 만들기",
-    "tour": "편집 시연 보기",
+    "tour": "앱 미리보기",
     "galleryHeading": "사진 지우기, 개인정보 가리기, 주석, 워터마크",
     "galleryNote": "스크린샷은 새 편집기 화면입니다. 현재 App Store 버전은 물체와 글자 지우기를 지원합니다.",
     "note": "iOS 또는 iPadOS 17 이상, macOS 14.3 이상이 필요합니다. 편집은 무료로 체험할 수 있으며 사진 보관함에 저장하려면 Premium이 필요합니다.",
     "modeAlt": {
-      "remove": "TUTU에서 해변 사진의 파라솔을 지우기 위해 선택한 화면",
-      "blur": "예시 채팅에서 이름과 번호를 모자이크 처리한 화면",
-      "annotate": "해변 사진에 빨간 화살표, 사각형, 번호를 추가한 화면",
-      "watermark": "해변 사진에 TUTU 워터마크를 대각선으로 반복한 화면"
+      "remove": "TUTU로 바닷가 거리의 교통안전 고깔을 지운 화면",
+      "blur": "TUTU로 예시 차량의 번호판에 모자이크를 씌운 화면",
+      "annotate": "빨간 원과 화살표로 파란 문 손잡이를 표시한 화면"
     },
     "workflowAction": "물체 지우는 방법 보기"
   }

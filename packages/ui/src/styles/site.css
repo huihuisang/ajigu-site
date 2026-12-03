@@ -181,29 +181,38 @@ body {
   height: 100%;
   object-fit: cover;
 }
-.product-heading {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: var(--space-5);
-  max-width: 800px;
-  margin: var(--space-16) auto var(--space-12);
-}
-.product-heading h1 {
-  font-size: clamp(48px, 5vw, 68px);
-}
-.product-hero-gallery {
+.product-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
   align-items: center;
   gap: var(--heading-gap);
+  padding-top: var(--space-16);
+}
+.product-hero-gallery {
+  grid-template-columns: minmax(0, 1fr);
   padding-top: var(--space-12);
 }
 .product-hero-gallery .product-heading {
-  margin: 0;
-  max-width: none;
+  align-items: center;
+  text-align: center;
+}
+.product-hero-gallery .product-actions {
+  justify-content: center;
+}
+.product-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   gap: var(--space-4);
+}
+.product-identity {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+.studio-design .product-identity h1 {
+  font-size: var(--type-card);
+  overflow-wrap: anywhere;
 }
 .studio-design .product-primary-heading {
   font-size: clamp(2rem, 4.2vw, 3.5rem);
@@ -211,11 +220,11 @@ body {
 .product-claim {
   color: var(--ink-heading);
   font-family: var(--font-display);
-  font-size: clamp(26px, 2.6vw, 36px);
+  font-size: min(var(--type-hero), 60px);
   font-weight: 600;
-  line-height: 1.18;
+  line-height: 1.08;
   letter-spacing: -0.025em;
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 .product-intro {
   color: var(--muted-foreground);
@@ -226,7 +235,6 @@ body {
 .product-actions {
   display: flex;
   align-items: center;
-  justify-content: center;
   flex-wrap: wrap;
   gap: var(--control-gap);
   margin-top: var(--space-2);
@@ -244,17 +252,10 @@ body {
   box-shadow: var(--shadow-panel);
   max-width: 100%;
 }
-.product-art > img,
-.product-art > picture > img {
+.product-art > img {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 620px;
-  object-fit: contain;
-}
-.product-art img[src$="-mockup.webp"] {
-  aspect-ratio: 16/9;
-  object-fit: contain;
 }
 .studio-demo,
 .demo-content {
@@ -262,7 +263,7 @@ body {
   flex-direction: column;
   gap: var(--section-content-gap);
 }
-.studio-demo > .content-section:has(.workflow-steps) {
+.studio-demo > .content-section {
   width: 100%;
 }
 .workflow-steps {
@@ -283,9 +284,6 @@ body {
 .workflow-steps h3 {
   margin-block: var(--space-2);
   color: var(--ink-heading);
-}
-.product-tutu #features .editorial-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
 }
 .demo-surface {
   border: 1px solid var(--border);
@@ -351,6 +349,9 @@ body {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
   gap: var(--grid-gap);
+}
+#features .editorial-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
 }
 .editorial-grid [data-slot="card"] {
   gap: var(--space-4);
@@ -609,6 +610,9 @@ body {
   }
 }
 @media (max-width: 640px) {
+  .workflow-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .studio-nav {
     min-height: 56px;
     gap: 8px;
@@ -622,13 +626,6 @@ body {
   }
   .language-switcher {
     max-width: 120px;
-  }
-  .product-heading {
-    margin-top: 48px;
-    gap: 16px;
-  }
-  .product-heading h1 {
-    font-size: 48px;
   }
   .demo-surface {
     padding: var(--card-padding);
@@ -867,7 +864,7 @@ body {
   font-size: var(--type-body);
   line-height: var(--leading-body);
 }
-.content-section#download {
+.content-section:is(#download, .product-closing) {
   align-items: center;
   padding: var(--card-padding);
   border: 1px solid var(--hairline);
@@ -876,7 +873,7 @@ body {
   box-shadow: var(--shadow-panel);
   text-align: center;
 }
-.content-section#download .editorial-links {
+.product-closing .editorial-links {
   justify-content: center;
 }
 /* Only marketing surfaces use continuous corners; product UI keeps its geometry. */
@@ -888,7 +885,7 @@ body {
     .demo-surface,
     .nameplate-preview,
     .gallery-preview,
-    .content-section#download,
+    .content-section:is(#download, .product-closing),
     .editorial-grid [data-slot="card"]
   ) {
     corner-shape: superellipse(1.25);
@@ -906,6 +903,10 @@ body {
   }
 }
 @media (max-width: 760px) {
+  .product-hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: var(--space-10);
+  }
   .studio-nav .language-label {
     display: none;
   }
@@ -914,16 +915,6 @@ body {
   }
 }
 
-@media (max-width: 760px) {
-  .product-hero-gallery {
-    padding-top: var(--space-10);
-  }
-}
-@media (max-width: 640px) {
-  .workflow-steps {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
 @media (max-width: 420px) {
   .studio-nav:has(.studio-product-brand) {
     gap: var(--space-1);

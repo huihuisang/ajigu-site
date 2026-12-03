@@ -17,10 +17,32 @@ import dailyapod from "../products/dailyapod/content/pages.json";
 import tutu from "../products/tutu/content/pages.json";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
+import ProductGuideDirectory from "../components/ProductGuideDirectory.astro";
+import ProductGuideArticle from "../components/ProductGuideArticle.astro";
+import ArchivedGuideArticle from "../components/ArchivedGuideArticle.astro";
+import TutuEditorialGuide from "../products/tutu/components/EditorialGuide.astro";
+import { tutuEditorialRoutes } from "../products/tutu/content/editorials";
+import { archivedGuideRoutes, guideDirectories, guideArticles } from "../content/product-guides";
 import { productPath } from "@ajigu/site-kit/urls";
 
 export function getStaticPaths() {
   return [
+    ...tutuEditorialRoutes.map((editorial) => ({
+      params: { route: editorial.href.slice(1, -1) },
+      props: { editorial },
+    })),
+    ...guideDirectories.map((directory) => ({
+      params: { route: directory.href.slice(1, -1) },
+      props: { directory },
+    })),
+    ...guideArticles.map((guide) => ({
+      params: { route: guide.href.slice(1, -1) },
+      props: { guide },
+    })),
+    ...archivedGuideRoutes.map((archive) => ({
+      params: { route: archive.entry.href.slice(1, -1) },
+      props: { archive },
+    })),
     ...homes.map((home) => ({
       params: { route: home.route.slice(1, -1) || undefined },
       props: { home },
@@ -71,6 +93,10 @@ const {
   tutuPage,
   logliftPage,
   walkboxPage,
+  directory,
+  guide,
+  archive,
+  editorial,
 } = Astro.props;
 ---
 
@@ -84,3 +110,8 @@ const {
 {tutuPage && <TutuPage page={tutuPage} />}
 {logliftPage && <LogLiftPage page={logliftPage} />}
 {walkboxPage && <WalkBoxPage page={walkboxPage} />}
+
+{directory && <ProductGuideDirectory id={directory.id} locale={directory.locale} />}
+{guide && <ProductGuideArticle {guide} />}
+{archive && <ArchivedGuideArticle {archive} />}
+{editorial && <TutuEditorialGuide slug={editorial.slug} locale={editorial.locale} />}

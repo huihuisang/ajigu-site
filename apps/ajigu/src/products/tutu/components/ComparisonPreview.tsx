@@ -1,22 +1,15 @@
 import { useState, type CSSProperties } from "react";
-import { Media } from "@ajigu/site-kit/components/Media";
 import { Slider } from "@ajigu/ui/components/slider";
 import { getCopy } from "@ajigu/site-kit/copy";
 
-export default function ComparisonPreview({
-  locale,
-  aspect,
-  offset,
-}: {
-  locale: string;
-  aspect: string;
-  offset: number;
-}) {
+const base = "/tutu/assets/app-store-1.1";
+
+export default function ComparisonPreview({ locale }: { locale: string }) {
   const copy = getCopy(locale);
   const [position, setPosition] = useState(50);
   const style = {
-    "--photo-aspect": aspect,
-    "--photo-offset": `${offset}%`,
+    "--photo-aspect": "1",
+    "--photo-offset": "0",
     "--compare": `${position}%`,
   } as CSSProperties;
   return (
@@ -26,9 +19,21 @@ export default function ComparisonPreview({
       </div>
       <div className="comparison-demo" data-compare-demo style={style}>
         <div className="compare-viewport">
-          <Media file="tutu-before.webp" alt={copy.original} />
+          <img
+            src={`${base}/erase-before.webp`}
+            alt={copy.original}
+            width={800}
+            height={800}
+            loading="lazy"
+          />
           <div className="compare-result">
-            <Media file="tutu-after.webp" alt={copy.result} />
+            <img
+              src={`${base}/erase-after.webp`}
+              alt={copy.result}
+              width={800}
+              height={800}
+              loading="lazy"
+            />
           </div>
           <span className="compare-line" aria-hidden="true" />
         </div>

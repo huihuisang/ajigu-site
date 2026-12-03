@@ -1,103 +1,165 @@
 ---
-import SiteLayout from "./SiteLayout.astro";
-import { SiteHeader } from "../components/SiteHeader";
-import { SiteFooter } from "../components/SiteFooter";
+import ProductStoryLayout from "./ProductStoryLayout.astro";
 import { ProductHero } from "../components/ProductHero";
-import { EditorialSection } from "../components/EditorialSection";
+import { ProductStory, ProductPlatforms, ProductGuidePreview } from "../components/ProductStory";
+import { ProductReviews, ReviewProof } from "../components/ProductReviews";
 import { ProductSections } from "../components/ProductSections";
 import { LinkButton } from "@ajigu/ui/components/link-button";
-import { getCopy } from "../copy";
-import type { EditorialSection as Section, ProductPage, ProductIdentity } from "../models";
+import { getCopy, formatShortText } from "../copy";
+import { getStoryCopy } from "../story-copy";
+import type { ProductPage, ProductIdentity, GuideCatalog, ProductReviewData } from "../models";
 
 interface Props {
   page: ProductPage;
   product: ProductIdentity;
-  brandInHeader?: boolean;
-  showcaseWorkflow?: Section;
+  catalog: GuideCatalog;
+  platforms: readonly string[];
+  closingSectionId?: string;
+  reviews?: ProductReviewData;
 }
-const { page, product, brandInHeader = false, showcaseWorkflow } = Astro.props;
+const { page, product, catalog, platforms, reviews, closingSectionId = "download" } = Astro.props;
 const copy = getCopy(page.locale);
-const demoTitles: Record<string, string> = copy.demos;
-const demoTitle = page.showcaseTitle || demoTitles[product.id] || copy.tryTitle;
-const hasHeroGallery = Astro.slots.has("hero-gallery");
-const footerLinks = page.footerLinks.some((link) => link.href === "https://ajigu.com/")
-  ? page.footerLinks
-  : [...page.footerLinks, { href: "https://ajigu.com/", label: "ajigu" }];
+const labels = getStoryCopy(page.locale);
+const features = page.sections.find((section) => section.id === "features");
+const workflow = page.sections.find((section) => ["how", "workflow"].includes(section.id));
+const workflowSource =
+  workflow ||
+  (product.id === "moodsk"
+    ? page.sections.find((section) => section.id === "section-3")
+    : features);
+const workflowMedia = Astro.slots.has("workflow-media");
+const featuresMedia = Astro.slots.has("demo");
+const guides = page.sections.find((section) => section.id === "guides");
+const closing = page.sections.find((section) => section.id === closingSectionId);
+const details = page.sections.filter(
+  (section) => ![workflow, features, guides, closing].includes(section),
+);
+const links = closing?.links?.length ? closing.links : page.actions.slice(0, 1);
+const heading = formatShortText(page.claim || page.heading);
+const workflowIntro =
+  workflow?.body ||
+  (!workflowMedia && page.showcaseTitle && !workflow ? page.showcaseTitle : undefined);
 ---
 
-<SiteLayout
+<ProductStoryLayout
+  {product}
   metadata={page.metadata}
   locale={page.locale}
+  route={page.route}
+  productRoute={page.route}
   languages={page.languages}
-  product={product.id}
+  intro={page.intro}
+  guideHref={catalog.href}
+  mainId={page.mainId}
+  faqHref={details.some(({ id }) => id === "faq") ? "#faq" : undefined}
+  hasReviews={!!reviews}
+  copyright={page.footerText}
+  links={page.footerLinks}
+  landing
 >
-  <a class="studio-skip" href={`#${page.mainId}`}>
-    {copy.skip}
-  </a>
-  <SiteHeader
-    client:load
-    appId={product.id}
-    productBrand={brandInHeader}
-    name={product.name}
-    icon={product.icon}
-    route={page.route}
-    copy={copy}
-    languages={page.languages}
-    language={page.locale}
-  />
-  <main class="detail-flow" id={page.mainId}>
+  <ProductStory id={page.mainId}>
     <ProductHero
+      slot="hero"
       id={product.id}
-      customArt={product.id === "moodsk" || hasHeroGallery}
-      hasGallery={hasHeroGallery}
       name={product.name}
-      heading={brandInHeader ? page.heading : undefined}
-      claim={
-        brandInHeader
-          ? undefined
-          : page.claim || (page.heading !== product.name ? page.heading : undefined)
-      }
+      {heading}
       intro={page.intro}
-      note={page.note}
+      centered
     >
       <Fragment slot="actions">
         {page.actions.map((link, index) => (
           <LinkButton
-            href={link.href}
-            label={link.label}
-            external={link.external}
+            {...link}
             variant={index === 0 ? "default" : index === 1 ? "outline" : "link"}
           />
         ))}
       </Fragment>
-
-      <Fragment slot="art">
-        {product.id === "moodsk" && (
-          <div id="showcase">
-            <slot name="demo" />
-          </div>
-        )}
-        <slot name="hero-gallery" />
-      </Fragment>
+      {reviews && <ReviewProof slot="proof" locale={page.locale} data={reviews} />}
     </ProductHero>
-    {product.id !== "moodsk" && (
-      <section class="studio-demo studio-shell" id="showcase">
-        {showcaseWorkflow && <EditorialSection section={showcaseWorkflow} ordered />}
-        <div class="demo-content" id={product.id === "dailyapod" ? "gallery" : undefined}>
-          {showcaseWorkflow ? <h3>{demoTitle}</h3> : <h2>{demoTitle}</h2>}
-          <slot name="demo" />
+
+    <ProductPlatforms slot="platforms" locale={page.locale} {platforms} />
+
+    <section slot="workflow" class="studio-shell story-section" id="showcase">
+      <div class="story-section-heading" id="how">
+        {workflow && workflow.id !== "how" && <span id={workflow.id}></span>}
+        <h2>
+          {formatShortText(
+            workflow?.title || (workflowMedia && page.showcaseTitle) || labels.workflow,
+          )}
+        </h2>
+        {workflowIntro && <div class="prose" set:html={workflowIntro} />}
+      </div>
+      {workflowMedia ? (
+        <slot name="workflow-media" />
+      ) : (
+        <ol class="workflow-steps">
+          {workflowSource?.items?.slice(0, 3).map(({ title, body }) => (
+            <li>
+              <h3>{formatShortText(title.replace(/^\d+[.、．]\s*/u, ""))}</h3>
+              <div class="prose" set:html={body} />
+            </li>
+          ))}
+        </ol>
+      )}
+      {page.note && <p class="story-section-note">{page.note}</p>}
+    </section>
+
+    {features && (
+      <section slot="features" class="studio-shell story-section" id="features">
+        <header class="story-section-heading">
+          <h2>{formatShortText(features.title)}</h2>
+          {features.body && <div class="prose" set:html={features.body} />}
+        </header>
+        <div
+          class:list={[
+            "story-feature-content",
+            featuresMedia &&
+              ["dailyapod", "gosleep", "nameplate"].includes(product.id) &&
+              "story-tour",
+          ]}
+        >
+          <ul class="story-tour-options story-feature-options">
+            {features.items?.map(({ title, body }) => (
+              <li class="story-tour-option">
+                <h3>{formatShortText(title)}</h3>
+                <div class="prose" set:html={body} />
+              </li>
+            ))}
+          </ul>
+          {featuresMedia && (
+            <div
+              class="story-feature-preview"
+              id={product.id === "dailyapod" ? "gallery" : undefined}
+            >
+              <slot name="demo" />
+            </div>
+          )}
         </div>
       </section>
     )}
-    <slot name="before-sections" />
-    <ProductSections sections={page.sections} client:load />
-  </main>
-  <SiteFooter
-    signatureLabel={copy.signatureLabel}
-    client:load
-    name={product.name}
-    links={footerLinks}
-    copyright={page.footerText}
-  />
-  <slot name="scripts" />
-</SiteLayout>
+
+    {reviews && <ProductReviews slot="reviews" locale={page.locale} data={reviews} />}
+
+    <ProductGuidePreview slot="guides" locale={page.locale} {catalog} title={guides?.title}>
+      {(details.length > 0 || Astro.slots.has("after-features")) && (
+        <div class="story-guide-resources">
+          <slot name="after-features" />
+          {details.length > 0 && <ProductSections sections={details} client:load />}
+        </div>
+      )}
+    </ProductGuidePreview>
+
+    <section slot="closing" class="studio-shell story-section story-download" id="download">
+      {closing && closing.id !== "download" && <span id={closing.id}></span>}
+      <header class="story-section-heading">
+        <h2>{formatShortText(closing?.title || page.actions[0].label)}</h2>
+      </header>
+      <div class="story-store">
+        {links.map((link) => (
+          <LinkButton {...link} />
+        ))}
+      </div>
+      {closing?.body && <div class="story-download-note prose" set:html={closing.body} />}
+    </section>
+  </ProductStory>
+</ProductStoryLayout>

@@ -1,4 +1,6 @@
 ---
+import { productGuides } from "../../content/product-guides";
+import { storyProducts } from "../../content/story-products";
 import ProductLanding from "@ajigu/site-kit/layouts/ProductLanding.astro";
 import pages from "./content/pages.json";
 import product from "./content/product.json";
@@ -9,11 +11,16 @@ interface Props {
 const { page } = Astro.props;
 ---
 
-<ProductLanding page={page} product={product}>
-  <p slot="demo" class="walkbox-caption">
+<ProductLanding
+  page={page}
+  catalog={productGuides("walkbox", page.locale)}
+  platforms={storyProducts.walkbox[1]}
+  product={product}
+>
+  <p slot="workflow-media" class="walkbox-caption">
     {page.previewCaption}
   </p>
-  <ol slot="demo" class="walkbox-steps">
+  <ol slot="workflow-media" class="walkbox-steps">
     {page.steps.map((step) => (
       <li>
         <figure>

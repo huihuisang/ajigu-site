@@ -177,13 +177,20 @@ Edit studio content in `apps/ajigu/src/content/`, shared copy in
 `apps/ajigu/src/products/typenote/content/`. Product interactions are React components;
 marketing layout and metadata are shared workspace modules.
 
-For the four route-based product modules, edit `apps/ajigu/src/products/<product>/content/pages.json`
-and the app's React demo components. They use `ProductLanding.astro` from the shared
-site kit. Editorial section HTML is trusted source checked into the app; do not
-insert user input or fetched HTML. Moodsk retains its local six-scene renderer in
-`apps/ajigu/public/moodsk/showcase/`.
+All eight product pages share `ProductStory`, `ProductStoryLayout.astro` and
+the guide card components in `packages/site-kit`. The route-based adapters use
+`ProductLanding.astro` or provide product media and copy to the same story slots.
+TypeNote renders the shared story from its query-based language island. The
+product navigation carries the primary action, and language links live in the
+product footer.
 
-Legal, support, tutorial and guide pages remain in `apps/ajigu/public/<product>`.
+Guide directories and article routes are registered in
+`apps/ajigu/src/content/product-guides.ts`. Archived articles under
+`apps/ajigu/public/<product>` supply their original copy and media to
+`GuideArticleLayout.astro`. Editorial guides and generated workflows use the
+same layout. All articles end with related guide cards and the product action.
+Use `pnpm test:guides` to verify entry points, card grids and article layouts.
+
 The import baseline in each product module’s `compatibility.json` records original URLs and file hashes,
 including documented metadata repairs. Update it only for reviewed changes.
 The old product repositories remain intact as historical deployment targets;

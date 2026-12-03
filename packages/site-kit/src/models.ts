@@ -65,3 +65,34 @@ export interface EditorialSection {
   links?: Link[];
   questions?: Question[];
 }
+
+export interface GuideEntry {
+  href: string;
+  cover: string;
+  index: string;
+  title: string;
+  description: string;
+  category: string;
+  time?: string;
+}
+
+export interface GuideCatalog {
+  language: string;
+  href: string;
+  title: string;
+  description: string;
+  version?: string;
+  entries: GuideEntry[];
+  featured: GuideEntry[];
+  topics: GuideEntry[];
+  published?: string;
+  date?: string;
+}
+
+export interface ProductReviewData {
+  href: string;
+  region: "US" | "CN";
+  score: number;
+  count: number;
+  excerpts: { author: string; text: string; language: string }[];
+}

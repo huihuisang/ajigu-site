@@ -1,0 +1,95 @@
+---
+import SiteLayout from "./SiteLayout.astro";
+import "./product-story.css";
+import { SiteHeader } from "../components/SiteHeader";
+import { ProductStoryFooter } from "../components/ProductStoryFooter";
+import { getCopy } from "../copy";
+import { getStoryCopy } from "../story-copy";
+import type { LanguageLink, Link, Metadata, ProductIdentity } from "../models";
+
+interface Props {
+  product: ProductIdentity;
+  metadata: Metadata;
+  locale: string;
+  route: string;
+  productRoute: string;
+  languages: LanguageLink[];
+  intro: string;
+  guideHref: string;
+  guideLabel?: string;
+  mainId?: string;
+  landing?: boolean;
+  hasReviews?: boolean;
+  faqHref?: string;
+  helpHref?: string;
+  copyright?: string;
+  links?: Link[];
+}
+const {
+  product,
+  metadata,
+  locale,
+  route,
+  productRoute,
+  languages,
+  intro,
+  guideHref,
+  guideLabel,
+  mainId = "main",
+  landing,
+  hasReviews,
+  faqHref,
+  helpHref,
+  copyright,
+  links,
+} = Astro.props;
+const nav = getCopy(locale);
+const copy = getStoryCopy(locale);
+const anchor = (id: string) => `${landing ? "" : productRoute}#${id}`;
+const navigation = [
+  { href: anchor("features"), label: nav.features },
+  ...(hasReviews ? [{ href: anchor("reviews"), label: copy.reviews }] : []),
+  { href: helpHref || guideHref, label: copy.guides },
+];
+---
+
+<SiteLayout metadata={metadata} {locale} product={product.id} languages={landing ? languages : []}>
+  <a class="studio-skip" href={`#${mainId}`}>
+    {nav.skip}
+  </a>
+  <SiteHeader
+    client:load
+    appId={product.id}
+    productBrand
+    {productRoute}
+    productLinks={navigation}
+    productAction={{
+      href: "#download",
+      label: product.id === "nameplate" ? nav.openEditor : copy.getApp,
+    }}
+    name={product.name}
+    icon={product.icon}
+    {route}
+    copy={nav}
+    {languages}
+    language={locale}
+  />
+  <slot />
+  <ProductStoryFooter
+    client:load
+    id={product.id}
+    name={product.name}
+    {locale}
+    {intro}
+    {productRoute}
+    {languages}
+    {guideHref}
+    {guideLabel}
+    {helpHref}
+    {faqHref}
+    {landing}
+    {hasReviews}
+    {copyright}
+    {links}
+  />
+</SiteLayout>

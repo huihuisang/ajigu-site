@@ -10,7 +10,9 @@
     "./models": "./src/models.ts",
     "./layouts/*": "./src/layouts/*",
     "./scripts/*": "./src/scripts/*.ts",
-    "./urls": "./config/urls.mjs"
+    "./urls": "./config/urls.mjs",
+    "./story-copy": "./src/story-copy.ts",
+    "./guide-indexes": "./config/guide-indexes.mjs"
   },
   "peerDependencies": {
     "react": "^19.0.0",

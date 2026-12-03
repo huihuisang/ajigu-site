@@ -1,0 +1,42 @@
+---
+import { LinkButton } from "@ajigu/ui/components/link-button";
+import { QrCode } from "@ajigu/ui/icons";
+import { storeLink } from "../content/store";
+interface Props {
+  id: string;
+  label: string;
+  copy: { qr: string; scan: string; close: string };
+}
+const { id, label, copy } = Astro.props;
+---
+
+<tutu-store class="story-store">
+  <LinkButton href={storeLink} label={label} />
+  <button type="button" class="story-qr-trigger" aria-label={copy.qr} aria-haspopup="dialog" hidden>
+    <QrCode size={22} aria-hidden="true" />
+  </button>
+  <dialog class="story-qr" aria-labelledby={id}>
+    <h2 id={id}>{label}</h2>
+    <a href={storeLink} aria-label={label}>
+      <img src="/tutu/assets/store-qr.png" alt="" width="312" height="312" loading="lazy" />
+    </a>
+    <p>{copy.scan}</p>
+    <form method="dialog">
+      <button class="story-qr-close" autofocus>
+        {copy.close}
+      </button>
+    </form>
+  </dialog>
+</tutu-store>
+<script>
+  class TutuStore extends HTMLElement {
+    connectedCallback() {
+      const trigger = this.querySelector<HTMLButtonElement>(".story-qr-trigger");
+      const dialog = this.querySelector<HTMLDialogElement>("dialog");
+      if (!trigger || !dialog || !dialog.showModal) return;
+      trigger.hidden = false;
+      trigger.onclick = () => dialog.showModal();
+    }
+  }
+  if (!customElements.get("tutu-store")) customElements.define("tutu-store", TutuStore);
+</script>

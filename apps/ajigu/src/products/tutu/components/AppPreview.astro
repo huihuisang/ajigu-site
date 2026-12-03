@@ -1,0 +1,98 @@
+---
+import { Button } from "@ajigu/ui/components/button";
+import { LinkButton } from "@ajigu/ui/components/link-button";
+
+interface Props {
+  video: string;
+  poster: string;
+  label: string;
+  close: string;
+}
+
+const { video, poster, label, close } = Astro.props;
+---
+
+<tutu-app-preview>
+  <LinkButton href={video} label={label} variant="outline" />
+  <dialog aria-labelledby="tutu-app-preview-title">
+    <h2 id="tutu-app-preview-title">{label}</h2>
+    <video
+      controls
+      playsinline
+      preload="none"
+      poster={poster}
+      src={video}
+      aria-label={label}
+    ></video>
+    <form method="dialog">
+      <Button variant="outline" autoFocus>
+        {close}
+      </Button>
+    </form>
+  </dialog>
+</tutu-app-preview>
+
+<script>
+  class TutuAppPreview extends HTMLElement {
+    connectedCallback() {
+      const link = this.querySelector("a");
+      const dialog = this.querySelector("dialog");
+      const video = this.querySelector("video");
+      if (!link || !dialog || !video || !dialog.showModal) return;
+
+      link.setAttribute("aria-haspopup", "dialog");
+      link.onclick = (event) => {
+        if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+        event.preventDefault();
+        dialog.showModal();
+        void video.play().catch(() => {});
+      };
+      dialog.onclose = () => {
+        video.pause();
+        link.focus();
+      };
+    }
+  }
+
+  if (!customElements.get("tutu-app-preview")) {
+    customElements.define("tutu-app-preview", TutuAppPreview);
+  }
+</script>
+
+<style>
+  dialog {
+    position: fixed;
+    inset: 0;
+    width: min(360px, calc(100% - var(--space-5)));
+    max-height: calc(100dvh - var(--space-5));
+    margin: auto;
+    padding: var(--space-4);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-panel);
+    background: var(--surface-control);
+    color: var(--ink);
+    text-align: center;
+    box-shadow: var(--shadow-panel);
+  }
+
+  dialog[open] {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-3);
+  }
+
+  dialog::backdrop {
+    background: rgb(21 23 26 / 55%);
+  }
+
+  h2 {
+    font-weight: 600;
+  }
+
+  video {
+    aspect-ratio: 576 / 1248;
+    width: min(100%, calc((100dvh - 142px) * 576 / 1248));
+    border-radius: var(--radius-control);
+    background: black;
+  }
+</style>

@@ -1,0 +1,306 @@
+---
+import { ArrowRight } from "@ajigu/ui/icons";
+import { LinkButton } from "@ajigu/ui/components/link-button";
+import { GuideCards } from "@ajigu/site-kit/components/GuideCards";
+import { normalizeLocale } from "@ajigu/site-kit/copy";
+import { getStoryCopy } from "@ajigu/site-kit/story-copy";
+import type { GuideCatalog, GuideEntry, Link, ProductIdentity } from "@ajigu/site-kit/models";
+
+interface Props {
+  product: ProductIdentity;
+  productRoute: string;
+  locale: string;
+  catalog: GuideCatalog;
+  guide: Pick<GuideEntry, "href" | "title" | "index" | "category" | "time">;
+  contents: { id: string; title: string }[];
+  related?: string[];
+  cover?: string;
+  byline?: string;
+  updated?: string;
+  closingTitle?: string;
+  closingNote?: string;
+  action: Link;
+}
+const {
+  product,
+  productRoute,
+  locale,
+  catalog,
+  guide,
+  contents,
+  related = [],
+  cover,
+  byline,
+  updated,
+  closingTitle,
+  closingNote,
+  action,
+} = Astro.props;
+const copy = getStoryCopy(locale);
+const labels = {
+  en: {
+    breadcrumb: "Breadcrumb",
+    contents: "On this page",
+    more: "More guides",
+    all: "All guides",
+    updated: "Updated",
+    download: `Download ${product.name}`,
+  },
+  "zh-Hans": {
+    breadcrumb: "面包屑",
+    contents: "本文目录",
+    more: "更多教程",
+    all: "全部教程",
+    updated: "更新于",
+    download: `下载 ${product.name}`,
+  },
+  "zh-Hant": {
+    breadcrumb: "麵包屑",
+    contents: "本文目錄",
+    more: "更多教學",
+    all: "全部教學",
+    updated: "更新於",
+    download: `下載 ${product.name}`,
+  },
+  ja: {
+    breadcrumb: "パンくずリスト",
+    contents: "目次",
+    more: "その他のガイド",
+    all: "すべてのガイド",
+    updated: "更新日",
+    download: `${product.name} をダウンロード`,
+  },
+  ko: {
+    breadcrumb: "이동 경로",
+    contents: "목차",
+    more: "더 많은 가이드",
+    all: "모든 가이드",
+    updated: "업데이트",
+    download: `${product.name} 다운로드`,
+  },
+  de: {
+    breadcrumb: "Brotkrumennavigation",
+    contents: "Auf dieser Seite",
+    more: "Weitere Anleitungen",
+    all: "Alle Anleitungen",
+    updated: "Aktualisiert",
+    download: `${product.name} laden`,
+  },
+  fr: {
+    breadcrumb: "Fil d’Ariane",
+    contents: "Sur cette page",
+    more: "Plus de guides",
+    all: "Tous les guides",
+    updated: "Mis à jour",
+    download: `Télécharger ${product.name}`,
+  },
+}[normalizeLocale(locale)];
+const cards = new Map(catalog.entries.map((entry) => [entry.href, entry]));
+const picks = [
+  ...new Set([...related, ...catalog.featured.map(({ href }) => href), ...cards.keys()]),
+]
+  .filter((href) => href !== guide.href && cards.has(href))
+  .slice(0, 3)
+  .map((href) => cards.get(href)!);
+const date =
+  updated &&
+  new Intl.DateTimeFormat(locale, {
+    dateStyle: "medium",
+    timeZone: "UTC",
+  }).format(new Date(updated));
+---
+
+<main class="studio-shell story-library guide-article-page" id="main">
+  <article class="story-guide-article guide-article-reading">
+    <nav class="story-breadcrumb" aria-label={labels.breadcrumb}>
+      <a href={productRoute}>{product.name}</a>
+      <span aria-hidden="true">/</span>
+      <a href={catalog.href}>{copy.guides}</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{guide.title}</span>
+    </nav>
+    <header class="story-library-heading">
+      <p class="story-meta guide-article-category">
+        {guide.index} · {guide.category}
+      </p>
+      <h1>{guide.title}</h1>
+      {(byline || guide.time || date) && (
+        <p class="guide-article-meta">
+          {byline && <span>{byline}</span>}
+          {guide.time && <span>{guide.time}</span>}
+          {date && (
+            <span>
+              {labels.updated} <time datetime={updated}>{date}</time>
+            </span>
+          )}
+        </p>
+      )}
+    </header>
+
+    {Astro.slots.has("intro") && (
+      <div class="prose guide-article-intro">
+        <slot name="intro" />
+      </div>
+    )}
+    {contents.length > 0 && (
+      <nav class="guide-article-contents" aria-labelledby="article-contents">
+        <h2 id="article-contents">{labels.contents}</h2>
+        <ul>
+          {contents.map(({ id, title }) => (
+            <li>
+              <a href={`#${id}`}>{title}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
+
+    {cover && <img class="guide-article-cover" src={cover} alt="" decoding="async" />}
+    <div class="guide-article-body prose">
+      <slot />
+    </div>
+  </article>
+
+  <section id="related" class="guide-article-related" aria-labelledby="more-guides">
+    <header>
+      <h2 id="more-guides">{labels.more}</h2>
+      <a href={catalog.href}>
+        {labels.all}
+        <ArrowRight size={18} aria-hidden="true" />
+      </a>
+    </header>
+    {picks.length > 0 && <GuideCards {catalog} entries={picks} />}
+  </section>
+
+  <section class="story-download" id="download" aria-labelledby="guide-download">
+    <header class="story-section-heading">
+      <h2 id="guide-download">
+        {closingTitle || (product.id === "nameplate" ? product.name : labels.download)}
+      </h2>
+      {closingNote && <p>{closingNote}</p>}
+    </header>
+    <LinkButton {...action} />
+  </section>
+</main>
+
+<style>
+  .guide-article-page {
+    gap: var(--section-gap);
+  }
+
+  .guide-article-reading {
+    display: grid;
+    gap: var(--space-8);
+    width: min(100%, 760px);
+    margin-inline: auto;
+  }
+
+  .guide-article-category {
+    color: var(--ink-secondary);
+  }
+
+  .guide-article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+    font-size: 0.9em;
+    color: var(--muted-foreground);
+  }
+
+  .guide-article-contents {
+    display: grid;
+    gap: var(--space-3);
+    padding: var(--space-5);
+    background: var(--fill-paper);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-panel);
+  }
+
+  .guide-article-contents ul {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .guide-article-contents a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .guide-article-cover {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: var(--radius-panel);
+  }
+
+  .guide-article-body {
+    display: grid;
+    gap: var(--space-4);
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+
+  .guide-article-body :global([id]) {
+    scroll-margin-top: 110px;
+  }
+
+  .guide-article-body :global(h2) {
+    color: var(--ink-heading);
+    font-size: var(--type-card);
+  }
+
+  .guide-article-body > :global(h2:not(:first-child)) {
+    margin-top: var(--space-4);
+  }
+
+  .guide-article-body :global(section) {
+    display: grid;
+    gap: var(--space-3);
+  }
+
+  .guide-article-body :global(figure) {
+    display: grid;
+    gap: var(--space-2);
+    justify-items: start;
+    min-width: 0;
+  }
+
+  .guide-article-body :global(figure img),
+  .guide-article-body :global(figure video) {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius-control);
+  }
+
+  .guide-article-body :global(figcaption) {
+    color: var(--muted-foreground);
+    font-size: 0.9em;
+  }
+
+  .guide-article-related {
+    display: grid;
+    gap: var(--space-5);
+  }
+
+  .guide-article-related > header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-3);
+  }
+
+  .guide-article-related h2 {
+    color: var(--ink-heading);
+    font-size: var(--type-card);
+  }
+
+  .guide-article-related a {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 44px;
+    font-weight: 650;
+  }
+</style>

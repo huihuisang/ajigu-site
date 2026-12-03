@@ -1,0 +1,73 @@
+---
+import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
+import { productGuides, guideArticles, type GeneratedGuide } from "../content/product-guides";
+import { productSource, storyProduct } from "../content/story-products";
+import { resourceMetadata } from "../content/resource-meta";
+import GuideArticleLayout from "./GuideArticleLayout.astro";
+
+interface Props {
+  guide: GeneratedGuide;
+}
+const { guide } = Astro.props;
+const { id, locale } = guide;
+const product = storyProduct(id);
+const source = productSource(id, locale);
+const catalog = productGuides(id, locale);
+const contents = guide.steps.map(({ title }, index) => ({ id: `step-${index + 1}`, title }));
+const translated = guideArticles.filter((item) => item.id === id && item.index === guide.index);
+const languages = translated.map((item) => ({
+  code: item.locale,
+  label: new Intl.DisplayNames([item.locale], { type: "language" }).of(item.locale) || item.locale,
+  href: item.href,
+}));
+const metadata = resourceMetadata({
+  route: guide.href,
+  title: `${guide.title} | ${product.name}`,
+  description: guide.description,
+  languages,
+  product: id,
+});
+---
+
+<ProductStoryLayout
+  {product}
+  route={guide.href}
+  productRoute={source.route}
+  intro={source.intro}
+  {locale}
+  {languages}
+  {metadata}
+  guideHref={catalog.href}
+  faqHref={`${source.route}#faq`}
+>
+  <GuideArticleLayout
+    {product}
+    productRoute={source.route}
+    {locale}
+    {catalog}
+    {guide}
+    {contents}
+    cover={guide.cover}
+    action={source.action}
+  >
+    <p slot="intro">{guide.description}</p>
+    {guide.body && <div class="prose" set:html={guide.body} />}
+    {guide.steps.length > 0 && (
+      <ol class="workflow-steps">
+        {guide.steps.map((step, index) => (
+          <li id={contents[index].id}>
+            <h2>{step.title}</h2>
+            {guide.trustedHtml ? (
+              <div class="prose" set:html={step.body} />
+            ) : (
+              <p class="prose">{step.body}</p>
+            )}
+            {step.image && (
+              <img src={step.image} alt={step.alt} width="1206" height="2622" loading="lazy" />
+            )}
+          </li>
+        ))}
+      </ol>
+    )}
+  </GuideArticleLayout>
+</ProductStoryLayout>

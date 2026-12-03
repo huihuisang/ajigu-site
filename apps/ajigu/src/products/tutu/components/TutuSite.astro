@@ -1,0 +1,44 @@
+---
+import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
+import { getCopy } from "@ajigu/site-kit/copy";
+import type { LanguageLink, Metadata } from "@ajigu/site-kit/models";
+import { storyProduct } from "../../../content/story-products";
+import editor from "../content/editor.json";
+import story from "../content/story.json";
+
+interface Props {
+  metadata: Metadata;
+  locale: keyof typeof story;
+  route: string;
+  languages: LanguageLink[];
+  mainId?: string;
+  landing?: boolean;
+}
+const { locale } = Astro.props;
+const copy = story[locale];
+const suffix = locale === "en" ? "" : `${locale.toLowerCase()}/`;
+const helpHref = `/tutu/help/${suffix}`;
+const links = [
+  {
+    href: "https://huisang.notion.site/Privacy-Policy-3174c763eda14336852f7cd94efaa514",
+    label: copy.privacy,
+  },
+  { href: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/", label: copy.terms },
+  { href: `/${suffix}contact/`, label: getCopy(locale).contact },
+];
+---
+
+<ProductStoryLayout
+  {...Astro.props}
+  product={storyProduct("tutu")}
+  productRoute={`/tutu/${suffix}`}
+  intro={editor[locale].intro}
+  guideHref={locale.startsWith("zh-") ? "/tutu/guides/zh-hans/" : "/tutu/guides/"}
+  guideLabel={copy.allGuides}
+  {helpHref}
+  faqHref={`${helpHref}#faq`}
+  {links}
+  hasReviews
+>
+  <slot />
+</ProductStoryLayout>

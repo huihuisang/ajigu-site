@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawn } from "node:child_process";
 import { sites, studioPaths, legacySites } from "../packages/site-kit/config/paths.mjs";
+import { guideIndexes, isArchivedGuide } from "../packages/site-kit/config/guide-indexes.mjs";
 import { transformPublic, writeRedirects } from "./site-output.mjs";
 
 export async function preparePublic(name) {
@@ -82,11 +83,15 @@ export async function preparePublic(name) {
     await cp(path.join(locations.root, "packages/site-kit/media", file), destination);
   }
   for (const site of Object.keys(legacySites)) {
-    await cp(
-      path.join(locations.root, "apps/ajigu/public", site),
-      path.join(locations.public, site),
-      { recursive: true },
-    );
+    const productPublic = path.join(locations.root, "apps/ajigu/public", site);
+    const generated = new Set(guideIndexes[site]);
+    await cp(productPublic, path.join(locations.public, site), {
+      recursive: true,
+      filter: (source) => {
+        const file = path.relative(productPublic, source);
+        return !generated.has(file) && !isArchivedGuide(site, file);
+      },
+    });
     if (site === "typenote") continue;
     const contract = JSON.parse(
       await readFile(

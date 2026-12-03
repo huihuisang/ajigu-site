@@ -38,13 +38,10 @@ export function ProductSections({ sections }: { sections: Section[] }) {
       document.removeEventListener("click", follow);
     };
   }, [sections]);
-  const features = sections.find((s) => s.id === "features");
-  const rest = sections.filter((s) => !["features", "faq", "download"].includes(s.id));
+  const rest = sections.filter((s) => s.id !== "faq");
   const faq = sections.find((s) => s.id === "faq");
-  const download = sections.find((s) => s.id === "download");
   return (
     <>
-      {features && <EditorialSection section={features} />}
       {!ready && rest.map((s) => <EditorialSection key={s.id} section={s} />)}
       {ready && rest.length > 0 && (
         <div className="studio-shell product-details">
@@ -60,8 +57,7 @@ export function ProductSections({ sections }: { sections: Section[] }) {
           </Accordion>
         </div>
       )}
-      {faq && <EditorialSection section={faq} />}{" "}
-      {download && <EditorialSection section={download} />}
+      {faq && <EditorialSection section={faq} />}
     </>
   );
 }

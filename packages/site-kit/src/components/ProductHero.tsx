@@ -6,31 +6,34 @@ interface Props {
   id: string;
   name: string;
   heading?: string;
-  hasGallery?: boolean;
   claim?: string;
   intro: string;
-  art?: ReactNode;
-  customArt?: boolean;
   actions?: ReactNode;
-  children?: ReactNode;
+  proof?: ReactNode;
   note?: string;
+  hasGallery?: boolean;
+  centered?: boolean;
+  art?: ReactNode;
 }
 export function ProductHero({
   id,
   name,
   heading,
-  hasGallery,
   claim,
   intro,
-  art,
-  customArt = false,
   actions,
+  proof,
   note,
+  hasGallery,
+  centered,
+  art,
 }: Props) {
   return (
     <section
       className={
-        hasGallery ? "product-hero product-hero-gallery studio-shell" : "product-hero studio-shell"
+        hasGallery || centered
+          ? "product-hero product-hero-gallery studio-shell"
+          : "product-hero studio-shell"
       }
       id="hero"
     >
@@ -38,10 +41,10 @@ export function ProductHero({
         {heading ? (
           <h1 className="product-primary-heading">{heading}</h1>
         ) : (
-          <>
+          <div className="product-identity">
             <AppIcon id={id} size={72} />
             <h1>{name}</h1>
-          </>
+          </div>
         )}
         {claim && (
           <p className="product-claim">
@@ -50,10 +53,11 @@ export function ProductHero({
         )}
         <p className="product-intro">{intro}</p>
         <div className="product-actions">{actions}</div>
+        {proof}
         {note && <p className="product-note">{note}</p>}
       </div>
       <div className="product-art">
-        {customArt ? (
+        {hasGallery ? (
           art
         ) : (
           <img

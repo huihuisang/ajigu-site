@@ -39,4 +39,11 @@ as website runtime assets.
 The TUTU guide media derives from the TUTU project’s existing sample photos,
 fictional chat, and app walkthrough captures. Guide pages link to Apple’s user
 documentation for system Photos and Markup features.
-The TUTU landing page uses cropped captures from the same editor walkthroughs.
+The TUTU landing page uses localized iOS 1.1.0 App Store exports from the TUTU
+project's four-modes set. The Store layouts and preview titles are localized.
+The underlying editor screens are captured in Simplified Chinese. The product
+shots use generated example photos with edits made in TUTU.
+The expanded TUTU guides reuse these screenshots, matching editor outcomes
+and short ranges from the same localized App Store preview.
+The cutout, photo sticker, and startup previews use TUTU's beach sample photos,
+the app's subject extraction engine, and editor and onboarding captures.

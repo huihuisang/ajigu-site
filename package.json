@@ -23,7 +23,8 @@
     "test:contact": "node tests/contact.mjs",
     "test:locale": "node tests/locale-routing.mjs",
     "test:store": "node tests/store-downloads.mjs",
-    "test:redirects": "node tests/redirects.mjs"
+    "test:redirects": "node tests/redirects.mjs",
+    "test:guides": "node tests/product-guides.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.64.1",

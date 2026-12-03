@@ -1,0 +1,372 @@
+{
+  "remove-objects-from-photos-iphone": {
+    "title": "How to remove objects from photos on iPhone",
+    "description": "Remove a cone, person, or cable from an iPhone photo. See when to use Apple Clean Up, how to mark an object in TUTU, and how to fix visible patches.",
+    "intro": [
+      "For one small object against a simple background, try Clean Up in Apple Photos if your iPhone supports it. Open the photo, tap Edit, choose Clean Up, then tap, brush over, or circle the distraction. In TUTU, open the photo, choose Remove, mark the object and its shadow, and compare the result with the original before saving.",
+      "The example below removes a traffic cone from a seaside street. The same sequence works for a stray bag or a small passerby. When an object covers a face, sign, or other detail you need to keep, try a tighter selection or crop the picture instead."
+    ],
+    "steps": [
+      {
+        "title": "Open the full-resolution photo",
+        "text": "Choose the original from your library. Zoom in to check what touches the object: a shadow, reflection, pavement seam, or another person's outline. Identify the detail that should remain straight after the edit."
+      },
+      {
+        "title": "Choose the tool that matches the shape",
+        "text": "In Remove, try Tap for an item that the editor recognizes as a separate object. Use a rectangle for a compact object with space around it. Use the brush for a thin cable, a curved edge, or anything close to a detail you want to keep."
+      },
+      {
+        "title": "Include the evidence the object leaves behind",
+        "text": "For the traffic cone, include the base and the full cast shadow. For a reflection, look at the matching area in windows and glossy floors. Include a small margin around the object, then run removal or wait for it to finish if automatic processing is on."
+      },
+      {
+        "title": "Inspect the repair, then save a copy",
+        "text": "Compare the original and result at the same zoom. Follow the long lines near the repaired patch, then zoom out and check whether the area draws your eye. Undo and use a smaller selection if a line kinks or stone patterns repeat. Save to Photos when the copy is ready. TUTU Premium is required to save to Photos."
+      }
+    ],
+    "imageAlt": "App Store screenshot showing the same seaside street before and after the traffic cone was removed in TUTU",
+    "mediaNote": "In the clip, the rectangle includes both the orange cone and its shadow. After the repair, check the paving around the base and the edge of the flowerpot. The app interface in the clip is in Simplified Chinese.",
+    "sections": [
+      {
+        "id": "choose-a-method",
+        "title": "When to use Apple Clean Up, a removal app, or a crop",
+        "paragraphs": [
+          "Apple Photos is the quickest place to start when Clean Up is available and the target is small. Apple lists the supported devices, software and region requirements on its support page. If the button is missing, check those requirements before looking for a hidden setting. TUTU's Remove mode is useful when you want to switch between selection tools or inspect each pass separately.",
+          "Crop when the distraction sits near the edge and there is room to spare. Removing an object replaces part of the image with an estimated background. Cropping keeps the visible area intact, which matters for an image used as a record. Keep the unedited original in either case."
+        ]
+      },
+      {
+        "id": "repair-awkward-areas",
+        "title": "How to remove people and cables without bending the background",
+        "paragraphs": [
+          "A small person against a distant wall can usually be marked as one object. If the person overlaps a railing, work in smaller areas so the repair has visible rail sections nearby. On a beach photo, include feet and the shadow on the sand. Remove other people one at a time so you can undo only the pass that distorted the image.",
+          "For a cable crossing the sky, brush along the cable in sections. Change the brush size near rooflines and branches. Finish the sky segment before the edge segment, then compare the repaired edge at full zoom. If the wire crosses fine lettering or a face, try cropping or keep that part of the image unchanged."
+        ]
+      },
+      {
+        "id": "check-the-result",
+        "title": "What to check before sharing the edited photo",
+        "paragraphs": [
+          "Look for doubled stones, repeating leaves, smudged shadows and straight lines that suddenly change angle. Turn the comparison on and off at the same magnification. At the size your recipient will see, the crop and brightness of the picture should explain where to look without the repaired area becoming the focus.",
+          "A successful visual repair does not recover what was hidden behind the object. If the photo documents a condition, identity, location, or event, keep the original and make clear that anything you share as a cleaned-up version was edited."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can I remove someone from a photo without downloading an app?",
+        "text": "On supported iPhones, Photos → Edit → Clean Up can remove a small background person. Crop if they are near the edge. If their body overlaps your main subject, both routes can affect the composition or nearby detail."
+      },
+      {
+        "title": "Why did the cone disappear but its shadow stay?",
+        "text": "The shadow was outside your selection. Undo the edit, then mark the cone and its full shadow together. A separate pass can also work when the shadow crosses a different surface."
+      },
+      {
+        "title": "Can I use Remove on names or numbers in a screenshot?",
+        "text": "For private information, cover the entire value and inspect the exported copy before sharing. Use text removal for unwanted lettering on an image you are allowed to edit when the background needs to look continuous."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple Support: requirements to use Clean Up in Photos",
+        "href": "https://support.apple.com/en-us/121429"
+      }
+    ]
+  },
+  "remove-text-from-picture-iphone": {
+    "title": "How to remove text from a picture on iPhone",
+    "description": "Remove a word from a photo on iPhone. Compare stroke removal and rectangle removal, fix faint lettering, and choose a safer approach for private text.",
+    "intro": [
+      "Open the image in TUTU, choose the Text tool in Remove, and select the word or line to erase. Use Strokes to target the letters closely. Choose Rectangle if a thick outline, sticker background, or shadow also needs to disappear.",
+      "The example shows the word DRAFT on a pale wall. The goal is to keep the painted wall, blue trim, and shadows looking continuous. If the words contain a private number or name, a solid cover is a better fit for sharing a redacted copy."
+    ],
+    "steps": [
+      {
+        "title": "Decide what the edit should accomplish",
+        "text": "Keep the original picture. If the text sits at the edge and nothing important is beside it, crop. If the text is a label on a wall or a decorative stamp you own, use removal. For a password, ID, address, or other sensitive text, use an opaque cover instead."
+      },
+      {
+        "title": "Let the editor locate the words",
+        "text": "In TUTU's Remove mode, select Text and let recognition finish. Zoom into your target. Select the words you want gone and leave nearby lettering unselected. If several words form one unwanted block, select that block before applying the edit."
+      },
+      {
+        "title": "Choose Strokes or Rectangle",
+        "text": "Start with Strokes when you want to preserve texture between letters. Choose Rectangle when thick outlines, letter shadows or a solid label need to go with the word. Inspect exactly what the selected box overlaps before you remove it."
+      },
+      {
+        "title": "Check for ghosts and export",
+        "text": "Compare at the same zoom. Look for faint edges left by the text or seams around the repaired rectangle. Undo and switch methods if the background is distorted. When a word is not detected, try a manual brush or rectangle in Remove. Saving to Photos requires TUTU Premium."
+      }
+    ],
+    "imageAlt": "TUTU App Store screenshot comparing the word DRAFT on a wall with the wall after the word is removed",
+    "mediaNote": "Compare the two crops near the top of the screenshot. The recognized word is marked in the original, and the edited result shows the wall without it. Check the wall and blue trim at the same zoom in your own photo.",
+    "sections": [
+      {
+        "id": "strokes-or-rectangle",
+        "title": "Strokes or rectangle: how to choose",
+        "paragraphs": [
+          "Strokes is the useful first test when the letters are thin, dark, and separated by visible texture. Keeping most of the background can make the repair less noticeable. Use Rectangle for a boxed date stamp, wide outlined lettering, or text whose shadow crosses between letters.",
+          "For two words on different surfaces, edit them separately. A word across plain sky and a word across a tiled wall call for different selection sizes. A single wide selection makes the repair guess how to continue both patterns at once."
+        ]
+      },
+      {
+        "id": "unclear-text",
+        "title": "What if the iPhone cannot recognize the letters?",
+        "paragraphs": [
+          "Styled fonts, a curved surface, low contrast and small letters can all leave a word unselected. Zoom in to see which characters the tool found. If recognition still misses the word, mark the visible strokes with the manual brush, or enclose the word and its drop shadow in a small rectangle.",
+          "Use manual marking when the tool combines the unwanted word and a word you want to keep. A narrow brush gives you more control near the neighboring text. Check the spaces between both words after removal."
+        ]
+      },
+      {
+        "id": "private-text",
+        "title": "Text removal versus hiding private information",
+        "paragraphs": [
+          "An ID card can show the same number in several places, including a barcode or a line of tiny print. A screenshot can repeat a name in the header and quoted text. Use an opaque cover for identifiers and check each copy of the value before exporting.",
+          "Open the actual exported image and zoom in, then share that copy. Keep the unedited original private. If you only want viewers to ignore lettering in the background of a photo and it is yours to edit, text removal can produce a cleaner-looking image."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can I erase the text without losing the photo's texture?",
+        "text": "Try Strokes first, especially when there is visible texture between letters. If an outline remains, mark only the outline or use a small Rectangle rather than selecting the whole wall."
+      },
+      {
+        "title": "Why can I still read parts of the word?",
+        "text": "The selected strokes may omit a shadow, outline or a character. Compare with the original and fill that gap in a second pass, or undo and select the whole word with Rectangle."
+      },
+      {
+        "title": "Can removal reveal the exact image underneath a label?",
+        "text": "The editor estimates a patch from visible surroundings. Use the original unlabelled photo if you need to know what was actually underneath."
+      }
+    ],
+    "sources": [
+      {
+        "title": "TUTU App Store listing and text removal release notes",
+        "href": "https://apps.apple.com/us/app/id6480340301"
+      }
+    ]
+  },
+  "blur-part-of-picture-iphone": {
+    "title": "How to blur part of a picture on iPhone",
+    "description": "Blur a face, pixelate a license plate, or cover private text in an iPhone screenshot. Learn when to use each effect and how to check the exported image.",
+    "intro": [
+      "To blur only part of an iPhone photo, open the image in TUTU, choose Mosaic, mark the area, then choose Blur or Pixelate. Use a solid cover for readable identifiers such as a name, tracking number or QR code. The edit only protects what you cover.",
+      "The examples use a fictional license plate and sample ID card. For a one-off solid cover on an iPhone, you can also use a filled shape in Apple Markup and inspect the exported image. A soft blur is better suited to an incidental detail where reconstruction or recognition is not a concern."
+    ],
+    "steps": [
+      {
+        "title": "List what someone could recognize",
+        "text": "Check the face, plate number, name, address, or code you intended to cover. Also scan thumbnails, mirrors, quoted text and the top of the screenshot. Crop away everything that does not need to be shared."
+      },
+      {
+        "title": "Open Mosaic and pick a selection method",
+        "text": "For a face or other available detection category, try automatic detection and review every suggested area. Add a manual area for anything missed. For a license plate, draw a box that includes the whole plate and enough space around the characters."
+      },
+      {
+        "title": "Choose Blur, Pixelate, or Solid Cover",
+        "text": "Use Blur when the goal is a softer visual treatment. Use Pixelate for visible mosaic blocks. Use Solid Cover when a short number, name, barcode, or other identifier must be unreadable. Extend the cover past the outermost edges."
+      },
+      {
+        "title": "Reopen the exported image before sending",
+        "text": "Inspect the file you will actually attach, not the editor canvas. Zoom in on each covered area. For a QR code, cover the entire code or crop it out. Check that you have selected the edited copy in the share picker. Saving from TUTU to Photos requires Premium."
+      }
+    ],
+    "imageAlt": "TUTU App Store screenshot showing a sample license plate before and after mosaic treatment",
+    "mediaNote": "The clip shows a manual cover on the license plate, then a sample identity card with the portrait and text treated separately. Before sharing a real document, cover every identifier with an opaque shape. The recorded interface is in Simplified Chinese.",
+    "sections": [
+      {
+        "id": "choose-effect",
+        "title": "What is the difference between blur, pixelation and a solid cover?",
+        "paragraphs": [
+          "Blur smooths nearby pixels, so outlines and colors can remain recognizable. Pixelation groups them into blocks, but a small number or a face can still be guessed from coarse shapes or context. An opaque cover replaces the visible region with one color. Use it for text and machine-readable codes, then verify the flattened image.",
+          "For a face in a crowd, check reflections, badges, or clothing that can identify a person even after the face is hidden. For a vehicle, check the second plate, window reflections, or a side sticker if your intention is to hide identifying details."
+        ]
+      },
+      {
+        "id": "screenshot-check",
+        "title": "How to hide a name or number in an iPhone screenshot",
+        "paragraphs": [
+          "List the places where the information repeats. In a chat, search the header, quoted messages, profile pictures and notifications. In a receipt, check the account number, store location, barcode and small print. Crop unused edges before placing solid covers on the remaining values.",
+          "When using Apple Markup, choose a filled shape, position it over the whole value, and visually check that the fill is opaque. Share a flattened image copy, not an editable document that might let someone move an overlay. Review the actual attachment after it is added."
+        ]
+      },
+      {
+        "id": "review-next",
+        "title": "What to do when automatic face detection misses someone",
+        "paragraphs": [
+          "Detection may miss faces in profile, far away, or partly hidden by another person. Zoom in and add a manual area. Resize it to include the edges of the face and check it after exporting.",
+          "If you are making a tutorial screenshot, hide private details first. Then place arrows, circles or numbers in a separate pass so you can read the instructions without needing to reveal the original information."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can the iPhone blur a specific part of a photo without an app?",
+        "text": "For basic concealment, a filled shape in Apple Markup can hide a selected area. For an adjustable blur or mosaic over an arbitrary part of the image, use a photo editor with a manual selection tool."
+      },
+      {
+        "title": "Can I blur a license plate by choosing automatic face detection?",
+        "text": "Use a manual rectangle for the plate. Face detection targets people, and the same edit may miss another plate or a reflection elsewhere in the frame."
+      },
+      {
+        "title": "Is a black pen stroke enough to hide a password?",
+        "text": "Use a fully opaque solid shape with a margin and inspect the exported image. Some pen styles or strokes leave gaps or transparency that reveal parts of the text."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple Support: add filled shapes, text and more with Markup",
+        "href": "https://support.apple.com/guide/iphone/iphcdb1d0bc7/ios"
+      }
+    ]
+  },
+  "watermark-photos-iphone": {
+    "title": "How to watermark photos on iPhone",
+    "description": "Add a text watermark to an iPhone photo. Choose a corner label or repeated proof watermark, then set opacity, spacing, and angle for readability.",
+    "intro": [
+      "For one visible credit in a corner, add a text box with Apple Markup. For a repeated text watermark across a proof photo, open the image in TUTU, choose Watermark, enter your text and adjust spacing, angle and opacity. Save a separate copy for sharing.",
+      "A watermark helps people identify who made an image or understand that it is a proof. The example uses one short line repeated over a coastline photo, with the opacity reduced until both the text and the bright shoreline can be read."
+    ],
+    "steps": [
+      {
+        "title": "Decide whether you need a credit or a proof label",
+        "text": "Use one small credit when the viewer needs a clean image and a clear author name. Use repeated text across the image for proofs likely to be cropped. Pick a short name, job reference or label such as PROOF. Avoid putting a phone number or other private detail in a public export."
+      },
+      {
+        "title": "Enter the watermark text",
+        "text": "Open the photo in TUTU and choose Watermark. Enter the text and check both the lightest and darkest regions of the picture. Keep the message on one line if you can, so that it stays readable at a phone preview size."
+      },
+      {
+        "title": "Set scale, spacing and angle before opacity",
+        "text": "Start with the text size. Move repeats farther apart if they hide fine details. Adjust the angle to avoid following the horizon or another strong line. Lower opacity a little at a time and check contrast in both bright and dark areas."
+      },
+      {
+        "title": "Export and check a thumbnail",
+        "text": "Open the saved copy and view it at the size you expect people to see. If the credit disappears at that size, move it onto a quieter area or adjust opacity. If a proof mark dominates the subject, make the pattern less dense. Saving to Photos from TUTU requires Premium."
+      }
+    ],
+    "imageAlt": "TUTU App Store screenshot showing a repeated text watermark over a coastline photo",
+    "mediaNote": "In the recording, the text covers a shoreline photo and the opacity slider changes how strongly it appears. Watch a word over the sea and another over the pale rocks to compare the effect. The recorded interface is in Simplified Chinese.",
+    "sections": [
+      {
+        "id": "what-a-watermark-does",
+        "title": "What is a photo watermark, and where should it go?",
+        "paragraphs": [
+          "A visible watermark is text or a graphic placed over a photo. Put a small credit in a calm corner with some breathing room so the name reads cleanly. For a proof that may be cropped or forwarded, repeating a short label over the subject makes it harder to lose the context from every crop.",
+          "The watermark travels with the exported photo. A visible mark can still be cropped, covered or edited. Keep the unmarked original separately and share only the version appropriate for the recipient."
+        ]
+      },
+      {
+        "id": "adjust-visibility",
+        "title": "How to find an opacity that works on a real photo",
+        "paragraphs": [
+          "There is no single correct opacity. Test the result at the sharing size and at full size. Over light sand, choose a readable placement or opacity. Over a dark jacket or sea, make sure the mark does not pull more attention than the subject.",
+          "Change one setting at a time. If two lines read as one dense pattern, widen the spacing before reducing opacity. If the texture is busy, try a quieter corner or a simpler word. A value such as 47% is an example for one photo. Start with what looks readable on your own image."
+        ]
+      },
+      {
+        "id": "single-label",
+        "title": "How to add one text label with Apple Markup",
+        "paragraphs": [
+          "Open the photo in Photos, enter editing and open Markup. Add a text box, type your credit, and move it away from the subject. Use a copy of the image if you also want an untouched version handy.",
+          "For proof sets, repeat the same short wording and judge each image individually. A landscape and a close-up can need different spacing even with the same label. Zoom out before sending to catch a watermark that is hard to read in a message thumbnail."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can I add a watermark on iPhone without an app?",
+        "text": "Use a single text box in Apple Markup. For a repeat pattern with a spacing, angle, and opacity workflow, use a dedicated watermark editor such as TUTU."
+      },
+      {
+        "title": "Will a watermark prevent someone from copying my photo?",
+        "text": "A visible watermark can identify a credit or proof version, but it does not prevent copying. Keep your original, and choose what quality and version to share."
+      },
+      {
+        "title": "Why is my watermark hard to read?",
+        "text": "Check its size and contrast at the size of a message preview. Try moving it away from texture, increasing opacity slightly, or shortening the wording."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple Support: add a text box in Markup",
+        "href": "https://support.apple.com/guide/iphone/iphcdb1d0bc7/ios"
+      }
+    ]
+  },
+  "annotate-screenshot-iphone": {
+    "title": "How to annotate a screenshot on iPhone",
+    "description": "Add an arrow, circle, number, or magnifier to an iPhone screenshot. See how to choose a mark and make an instructional screenshot easy to read.",
+    "intro": [
+      "Use an arrow for one action, a circle around an area, and numbers when the reader must follow a sequence. On iPhone, Apple Markup can add an arrow, shape, or text label. In TUTU, open the screenshot and choose Annotate for arrows, shapes, numbering and a magnifier.",
+      "The recording shows a circle and arrow on a blue door, then a magnifier on a lighthouse postcard. The same placement works for a tiny setting or button in a screenshot: keep the original label visible, and point to the exact control."
+    ],
+    "steps": [
+      {
+        "title": "Prepare a clean copy of the screenshot",
+        "text": "Keep enough of the surrounding screen for the reader to orient themselves. Crop out unrelated areas, and use opaque covers on any private names, numbers or notifications before adding instructions."
+      },
+      {
+        "title": "Place the first arrow or circle",
+        "text": "In TUTU choose Annotate, select the arrow or an ellipse, then drag it into place. Put the arrow tip just outside the button label. Keep the middle of a circle clear enough to read its target."
+      },
+      {
+        "title": "Add numbers or a magnifier if the reader needs them",
+        "text": "Put a number beside each control when order matters. If the label is too small at chat-preview size, use a magnifier for that spot. Keep it clear of the original controls so readers can find the same place on their own screen."
+      },
+      {
+        "title": "Read the exported copy on a phone",
+        "text": "Reopen the saved image at ordinary viewing size. You should be able to see what to tap first without zooming or guessing which item the arrow points to. Review private details again. Saving to Photos from TUTU requires Premium."
+      }
+    ],
+    "imageAlt": "TUTU App Store screenshot showing a circle and arrow highlighting a blue door handle",
+    "mediaNote": "The recording shows the arrow pointing toward the circle on the door handle and a magnifier frame adjusted on a lighthouse postcard. The recorded interface is in Simplified Chinese.",
+    "sections": [
+      {
+        "id": "which-mark",
+        "title": "What is the best mark for a screenshot?",
+        "paragraphs": [
+          "Use an arrow if a reader must tap a control, or if two controls with similar shapes sit close together. A circle works for an area the reader should inspect. A short label adds context when the visible button does not explain what happens after you tap.",
+          "For a sequence such as Settings → Privacy → an app switch, separate the screens if possible. Use one number on each image or keep numbers next to each current target. Avoid long arrows crossing unrelated controls. Make contrast strong enough on both light and dark surfaces."
+        ]
+      },
+      {
+        "id": "apple-markup",
+        "title": "How to draw an arrow or circle with Apple Markup",
+        "paragraphs": [
+          "Open the screenshot in Photos and enter editing, then open Markup. Use the add control and choose a shape or text. An arrow points to the action; a circle or ellipse highlights an area. Drag and resize the shape until the system text underneath is still readable.",
+          "Try the built-in tools first for a quick one-off screenshot. When several controls need ordered markers or a small area needs a dedicated magnifier, use the editor whose tools match that result."
+        ]
+      },
+      {
+        "id": "magnify-and-review",
+        "title": "How to magnify one detail without hiding the original",
+        "paragraphs": [
+          "Magnify only the small area that matters, such as a part number or a toggle label. Place the magnified circle where it does not cover another step. On versions that offer the magnifier's style handle, choose a border with enough contrast against the background.",
+          "Share a screenshot with someone who has not seen the workflow when possible. If they point to the wrong control, adjust the arrow tip. If they cannot read the label at normal size, simplify the crop or use a magnifier before adding more annotation."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "How do I circle something in a photo on iPhone?",
+        "text": "In Apple Markup, add a circle or draw a closed shape. In TUTU Annotate, choose an ellipse and drag around the subject. Leave a margin so the border does not obscure text or an important edge."
+      },
+      {
+        "title": "Should I add an arrow or a number?",
+        "text": "Use one arrow for one target. Use a numbered sequence when there are several targets and the order matters."
+      },
+      {
+        "title": "Should I annotate or hide private details first?",
+        "text": "Hide private details first and check the exported copy. Then annotate the areas the reader needs to see. An arrow or hollow circle leaves the underlying information visible."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple Support: add arrows, shapes and text with Markup",
+        "href": "https://support.apple.com/guide/iphone/iphcdb1d0bc7/ios"
+      }
+    ]
+  }
+}

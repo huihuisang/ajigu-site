@@ -54,7 +54,19 @@ try {
         assert.equal(await primary.getAttribute("href"), entry.actions[0].href);
         assert.ok((await page.locator(`#download a[href*="id${id}"]`).count()) > 0);
         assert.ok(await page.locator(`#download a[href*="id${id}"]`).first().isVisible());
-        assert.ok((await page.locator(`footer a[href*="id${id}"]`).count()) > 0);
+        if (product === "tutu") {
+          await page.locator('footer a[href="#download"]').click();
+          await page.waitForURL("**/#download");
+          assert.ok(await page.locator(`#download a[href*="id${id}"]`).first().isVisible());
+          if (mode === "no-script") {
+            const href = await page.locator("tutu-app-preview a").getAttribute("href");
+            const response = await page.request.head(new URL(href, page.url()).href);
+            assert.ok(response.ok());
+            assert.match(response.headers()["content-type"], /^video\/mp4/);
+          }
+        } else {
+          assert.ok((await page.locator(`footer a[href*="id${id}"]`).count()) > 0);
+        }
         assert.equal(await page.locator('a[href*="testflight.apple.com"]').count(), 0);
         assert.doesNotMatch(
           await page.locator("body").innerText(),

@@ -9,7 +9,7 @@
 - [Go Sleep](https://gosleep.ajigu.com/): iPhone sleep sound tracker. Organizes likely snoring, possible sleep talking, and cough-like sounds into clear night reports, Snore Load trends, and shareable Sound Matches. Free with Pro upgrade.
 - [TypeNote](https://typenote.ajigu.com/): Free macOS menu bar app that turns your keyboard into a musical instrument. 128 instrument sounds, play melodies by typing (Jianpu/MusicXML/MIDI), under 8ms latency, open source.
 - [DailyApod](https://dailyapod.ajigu.com/): iPhone app for NASA Astronomy Picture of the Day (APOD). Browse the archive since 1995, search, favourites with iCloud sync, home screen widgets and caption translation. Free with Pro upgrade.
-- [Moodsk](https://moodsk.ajigu.com/): macOS icon editor for files and folders. Design icons from images, SF Symbols or text, apply them one by one or in batches, create folders with icons already set, and restore defaults from Finder with the bundled extension. Free with curated pack purchases.
+- [Moodsk](https://ajigu.com/moodsk/): Mac desktop customization for macOS 14 or later. Match wallpapers and folder icons, add desktop widgets, and use cursor effects. Free to download with free folder colors and Soap Bubbles. All Access unlocks editor output and the full catalog. [Desktop customization guide](https://ajigu.com/moodsk/tutorials/customize-mac-desktop/).
 - [TUTU](https://ajigu.com/tutu/): On-device photo editing for iPhone and iPad. The App Store release removes objects and text from photos. The [TUTU guides](https://ajigu.com/tutu/guides/) also cover newer editor features, including privacy blur, watermarks, annotation and subject cutouts. Saving edited photos to Photos in the App Store release requires Premium.
 
 ## Policy

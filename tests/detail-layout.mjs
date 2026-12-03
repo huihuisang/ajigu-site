@@ -73,6 +73,7 @@ async function inspect(page, entry, width) {
       .filter((el) => !el.parentElement.closest(".studio-shell"))
       .map((el) => ({
         id: el.id || el.className,
+        closing: el.matches("#download,.product-closing"),
         ...box(el),
         contentGaps: [el, ...el.querySelectorAll(".content-section,.demo-content")]
           .filter((root) => root.matches(".content-section,.studio-demo,.demo-content"))
@@ -81,10 +82,10 @@ async function inspect(page, entry, width) {
               .slice(1)
               .map((child, i) => box(child).top - box(children(root)[i]).bottom),
           ),
-        headings: [...el.querySelectorAll("h2")]
-          .filter(
-            (h) => h.closest(".content-section,.studio-demo") === el && !h.closest(".demo-surface"),
-          )
+        headings: [
+          ...el.querySelectorAll(":scope > h2, :scope > :is(.demo-content,.content-section) > h2"),
+        ]
+          .filter(() => el.matches(".content-section,.studio-demo"))
           .map((h) => ({
             ...box(h),
             nextTop: children(h.parentElement)[
@@ -94,11 +95,45 @@ async function inspect(page, entry, width) {
       }));
     return {
       modules,
+      hero: {
+        heading: box(document.querySelector(".product-heading")),
+        art: box(document.querySelector(".product-art")),
+      },
+      primaryAction: document.querySelector(".product-actions a[data-variant=default]").href,
+      closingAction: document.querySelector(
+        "main :is(#download,.product-closing) a[data-variant=default]",
+      )?.href,
+      steps: document.querySelectorAll(
+        "#showcase :is(#how > .workflow-steps, #how + .workflow-steps) > li",
+      ).length,
       footer: box(document.querySelector(".footer-inner")),
+      headerLanguages: document.querySelectorAll(".studio-header .language-switcher").length,
+      footerLanguages: document.querySelectorAll(".story-footer-languages a").length,
+      footerBorder: getComputedStyle(document.querySelector(".footer-inner")).borderTopWidth,
       overflow: document.documentElement.scrollWidth > innerWidth,
     };
   });
   assert.ok(metrics.modules.length >= 4, `${entry.site}${entry.route}: missing modules`);
+  const ids = metrics.modules.map(({ id }) => id);
+  assert.deepEqual(ids, [
+    "hero",
+    "platforms",
+    "showcase",
+    "features",
+    ...(["tutu", "dailyapod", "gosleep"].includes(entry.site) ? ["reviews"] : []),
+    "guides",
+    "download",
+  ]);
+  assert.equal(metrics.modules.at(-1).closing, true);
+  assert.equal(metrics.closingAction, metrics.primaryAction);
+  if (entry.site === "tutu" || entry.route.startsWith("/nameplate/about/")) {
+    assert.equal(metrics.steps, 3);
+  }
+  const { heading, art } = metrics.hero;
+  assert.ok(heading.bottom < art.top);
+  assert.equal(metrics.headerLanguages, 0);
+  assert.ok(metrics.footerLanguages >= 2);
+  assert.equal(metrics.footerBorder, "0px");
   assert.equal(metrics.overflow, false, `${entry.site}${entry.route}@${width}: overflow`);
   const left = Math.max(width <= 760 ? 16 : 24, (width - 1080) / 2);
   const gap = width <= 760 ? 72 : Math.min(136, Math.max(88, width * 0.09));
@@ -106,10 +141,16 @@ async function inspect(page, entry, width) {
     const label = `${entry.site}${entry.route}@${width}/${module.id}`;
     near(module.left, left, `${label} left`);
     near(module.right, width - left, `${label} right`);
-    if (index) near(module.top - metrics.modules[index - 1].bottom, gap, `${label} gap`);
+    if (index) {
+      near(
+        module.top - metrics.modules[index - 1].bottom,
+        module.id === "platforms" ? gap * 0.45 : gap,
+        `${label} gap`,
+      );
+    }
     for (const spacing of module.contentGaps) near(spacing, 24, `${label} content gap`);
     for (const heading of module.headings) {
-      if (module.id === "download") {
+      if (module.closing) {
         near((heading.left + heading.right) / 2, width / 2, `${label} heading center`);
       } else {
         near(heading.left, left, `${label} heading left`);
@@ -136,7 +177,9 @@ try {
         entry.language,
         `${entry.site}${entry.route} @ ${width}: ${page.url()}`,
       );
-      await page.locator('#faq [data-slot="accordion-trigger"]').first().waitFor();
+      if (entry.site !== "tutu") {
+        await page.locator('#faq [data-slot="accordion-trigger"]').first().waitFor();
+      }
       matrix.push({ ...entry, width, ...(await inspect(page, entry, width)) });
       if (entry.site === "moodsk") await inspectMoodskChapters(page, `${entry.route}@${width}`);
       if (width !== 1440 && width !== 320) continue;
@@ -162,6 +205,10 @@ try {
         expanded.push({ ...entry, width, chapter: i, ...bounds });
         await triggers.nth(i).click();
       }
+      if (entry.site === "tutu") {
+        await page.locator("footer #faq").click();
+        assert.match(page.url(), /\/tutu\/help\/(?:[\w-]+\/)?#faq$/);
+      }
       const faq = page.locator('#faq [data-slot="accordion-trigger"]').first();
       await faq.focus();
       await page.keyboard.press("Enter");
@@ -178,6 +225,7 @@ try {
       await pagePlain.setViewportSize({ width, height: 960 });
       await pagePlain.goto(preview.origins[entry.site] + entry.route, { waitUntil: "networkidle" });
       fallback.push({ ...entry, width, ...(await inspect(pagePlain, entry, width)) });
+      if (entry.site === "tutu") await pagePlain.locator("footer #faq").click();
       assert.ok(await pagePlain.locator(".faq-static article").count());
     }
   }

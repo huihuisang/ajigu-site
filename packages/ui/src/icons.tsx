@@ -3,6 +3,8 @@ export {
   Download,
   ChevronDown,
   Languages,
+  Menu,
+  QrCode,
   ArrowUpRight,
   ArrowDown,
   Sparkles,

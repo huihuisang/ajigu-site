@@ -1,0 +1,27 @@
+{
+  "remove-objects-from-photos-iphone": {
+    "shot": "erase",
+    "video": true,
+    "related": ["remove-text-from-picture-iphone", "blur-part-of-picture-iphone"]
+  },
+  "remove-text-from-picture-iphone": {
+    "shot": "text-erase",
+    "video": false,
+    "related": ["remove-objects-from-photos-iphone", "blur-part-of-picture-iphone"]
+  },
+  "blur-part-of-picture-iphone": {
+    "shot": "mosaic",
+    "video": true,
+    "related": ["remove-text-from-picture-iphone", "annotate-screenshot-iphone"]
+  },
+  "watermark-photos-iphone": {
+    "shot": "watermark",
+    "video": true,
+    "related": ["annotate-screenshot-iphone", "blur-part-of-picture-iphone"]
+  },
+  "annotate-screenshot-iphone": {
+    "shot": "annotation",
+    "video": true,
+    "related": ["blur-part-of-picture-iphone", "watermark-photos-iphone"]
+  }
+}

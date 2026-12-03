@@ -12,11 +12,27 @@ import {
   productPath,
   migrateContent,
 } from "../packages/site-kit/config/urls.mjs";
+import {
+  guideArchiveContent,
+  guideIndexes,
+  guideIndexContent,
+  isArchivedGuide,
+} from "../packages/site-kit/config/guide-indexes.mjs";
 import { files } from "./site-output.mjs";
 import { migrateText } from "../packages/site-kit/config/urls.mjs";
+import tutuEn from "../apps/ajigu/src/products/tutu/content/editorial-en.json" with { type: "json" };
+import tutuZh from "../apps/ajigu/src/products/tutu/content/editorial-zh-hans.json" with { type: "json" };
 
 const digest = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const json = async (file) => JSON.parse(await readFile(file, "utf8"));
+const guideEntries = ($) =>
+  $(".story-guide-card")
+    .map((_, article) => ({
+      title: $(article).find("h2 a").text().trim(),
+      href: $(article).find("h2 a").attr("href"),
+      description: $(article).find("h2 + p").text().trim(),
+    }))
+    .get();
 const urlFile = (directory, pathname) =>
   path.join(directory, decodeURIComponent(pathname), pathname.endsWith("/") ? "index.html" : "");
 export async function checkBuild() {
@@ -75,8 +91,10 @@ export async function checkBuild() {
       .map((_, el) => $(el).html())
       .get())
       JSON.parse(text);
-    for (const el of $("a[href],img[src],script[src],link[href],source[src]").toArray()) {
-      const href = $(el).attr("src") || $(el).attr("href");
+    for (const el of $(
+      "a[href],img[src],script[src],link[href],source[src],video[src],video[poster]",
+    ).toArray()) {
+      const href = $(el).attr("src") || $(el).attr("href") || $(el).attr("poster");
       if (!href || /^(?:data:|#|mailto:|tel:|javascript:)/.test(href)) continue;
       const target = new URL(href, url);
       assert.ok(
@@ -145,12 +163,82 @@ export async function checkBuild() {
         const transformed = load(await readFile(path.join(locations.site, site, file), "utf8"));
         original("script,style").remove();
         transformed("script,style").remove();
-        const normalize = (text) => text.replace(/\s+/g, "");
-        assert.equal(
-          normalize(transformed("body").text()),
-          normalize(migrateText(original("body").text(), site)),
-          `${site}: changed document content ${file}`,
-        );
+        const editorialSlug =
+          site === "tutu" && file.match(/^guides\/([^/]+)\/(?:zh-hans\/)?index\.html$/)?.[1];
+        const editorials = site === "tutu" ? (file.includes("/zh-hans/") ? tutuZh : tutuEn) : {};
+        if (editorialSlug && Object.hasOwn(editorials, editorialSlug)) {
+          const article = editorials[editorialSlug];
+          assert.equal(transformed("article h1").text(), article.title, file);
+          assert.equal(transformed("article #steps li").length, article.steps.length, file);
+          for (const { id, title } of article.sections) {
+            assert.equal(transformed(`#${id} h2`).text(), title, file);
+          }
+        } else if (guideIndexes[site]?.includes(file)) {
+          const expected = guideIndexContent(original, site);
+          assert.equal(transformed("main h1").text(), expected.title);
+          assert.equal(transformed(".story-library-heading p").text(), expected.description);
+          assert.deepEqual(
+            guideEntries(transformed),
+            expected.entries.map((entry) => {
+              const slug = entry.href.split("/")[2];
+              const editorial = Object.hasOwn(editorials, slug) ? editorials[slug] : undefined;
+              return {
+                title: editorial?.title ?? entry.title,
+                href: migrateURL(entry.href, site),
+                description: editorial?.description ?? entry.description,
+              };
+            }),
+            file,
+          );
+        } else if (isArchivedGuide(site, file)) {
+          const expected = guideArchiveContent(original);
+          const normalize = (text) => text.replace(/\s+/g, "");
+          const body = transformed(".guide-article-body");
+          assert.equal(transformed(".guide-article-reading h1").text(), expected.title, file);
+          assert.equal(
+            normalize(body.text()),
+            normalize(migrateText(expected.bodyText, site)),
+            `${site}: changed guide body ${file}`,
+          );
+          const attachments = ($, root) =>
+            $(root)
+              .find("img[src], video[src], video[poster], source[src]")
+              .toArray()
+              .flatMap((item) =>
+                ["src", "poster"].map((attribute) => $(item).attr(attribute)).filter(Boolean),
+              );
+          const archiveBody = load(`<div id="article">${expected.body}</div>`);
+          assert.deepEqual(
+            attachments(transformed, body),
+            attachments(archiveBody, archiveBody("#article")).map((href) => migrateURL(href, site)),
+            `${site}: guide media ${file}`,
+          );
+          const links = ($, root) =>
+            $(root)
+              .find("a[href]")
+              .map((_, anchor) => $(anchor).attr("href"))
+              .get();
+          assert.deepEqual(
+            links(transformed, body),
+            links(archiveBody, archiveBody("#article")).map((href) => migrateURL(href, site)),
+            `${site}: guide body links ${file}`,
+          );
+          for (const link of original('link[rel="alternate"][hreflang]').toArray()) {
+            const locale = original(link).attr("hreflang");
+            assert.equal(
+              transformed(`link[rel="alternate"][hreflang="${locale}"]`).attr("href"),
+              migrateURL(original(link).attr("href"), site),
+              `${site}: guide language ${file}`,
+            );
+          }
+        } else {
+          const normalize = (text) => text.replace(/\s+/g, "");
+          assert.equal(
+            normalize(transformed("body").text()),
+            normalize(migrateText(original("body").text(), site)),
+            `${site}: changed document content ${file}`,
+          );
+        }
       }
       if (file !== "CNAME" && !file.endsWith(".html"))
         assert.equal(

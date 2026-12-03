@@ -1,4 +1,7 @@
 ---
+import { productReviews } from "../../content/store-reviews";
+import { productGuides } from "../../content/product-guides";
+import { storyProducts } from "../../content/story-products";
 import { migrateContent } from "@ajigu/site-kit/urls";
 import pages from "./content/pages.json";
 import product from "./content/product.json";
@@ -12,6 +15,13 @@ const page = migrateContent(Astro.props.page, "dailyapod");
 const identity = migrateContent(product, "dailyapod");
 ---
 
-<ProductLanding page={page} product={identity}>
+<ProductLanding
+  reviews={productReviews.dailyapod}
+  page={page}
+  catalog={productGuides("dailyapod", page.locale)}
+  platforms={storyProducts.dailyapod[1]}
+  product={identity}
+  closingSectionId="section-4"
+>
   <GalleryPreview slot="demo" locale={page.locale} client:load />
 </ProductLanding>

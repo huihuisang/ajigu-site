@@ -65,7 +65,16 @@ const inspect = (page) =>
       return box(range);
     };
     const trigger = nav.querySelector(".language-switcher");
+    const story = nav.classList.contains("studio-story-nav");
+    const storyLinks = nav.querySelector(".story-nav-links");
+    const action = nav.querySelector('[data-variant="default"]');
+    const footerLanguages = document.querySelector(".story-footer-languages");
     return {
+      story,
+      linkGroup: storyLinks ? box(storyLinks) : null,
+      action: action ? box(action) : null,
+      footerLanguages: footerLanguages ? box(footerLanguages) : null,
+      footer: box(document.querySelector(".footer-inner")),
       nav: box(nav),
       trigger: trigger ? box(trigger) : null,
       language: trigger?.textContent,
@@ -104,47 +113,55 @@ try {
       try {
         await page.goto(preview.origins.ajigu + entry.route, { waitUntil: "commit" });
         await page.locator(".studio-nav").waitFor({ state: "visible" });
-        await page.waitForFunction(
-          () => getComputedStyle(document.querySelector(".studio-nav")).display === "flex",
+        await page.waitForFunction(() =>
+          ["flex", "grid"].includes(
+            getComputedStyle(document.querySelector(".studio-nav")).display,
+          ),
         );
         await page.evaluate(() => document.fonts.ready);
         const before = await inspect(page);
-        assert.ok(
-          before.trigger,
-          `${entry.route}@${width}: language button exists before scripts load`,
-        );
-        assert.equal(before.fallback, 0, "Language links do not flash before hydration");
+        assert.equal(before.fallback, 0, "Fallback links do not flash before hydration");
         release();
         await page.waitForLoadState("networkidle");
-        await page.getByRole("button", { name: "Language", exact: true }).click();
-        await page.getByRole("menu").waitFor({ state: "visible" });
-        await page.keyboard.press("Escape");
+        if (!before.story) {
+          assert.ok(before.trigger);
+          await page.getByRole("button", { name: "Language", exact: true }).click();
+          await page.getByRole("menu").waitFor({ state: "visible" });
+          await page.keyboard.press("Escape");
+        } else if (width === 390) {
+          await page.locator(".story-nav-menu").click();
+          await page.getByRole("menu").waitFor({ state: "visible" });
+          await page.keyboard.press("Escape");
+        }
         const after = await inspect(page);
         assert.equal(after.overflow, false);
-        // TypeNote applies its query language after the English static render.
-        const translated = entry.route.startsWith("/typenote/") && entry.locale !== "en";
-        assert.equal(before.language !== after.language, translated);
-        for (const key of translated
-          ? ["right", "top", "height"]
-          : ["left", "top", "width", "height"]) {
-          assert.ok(
-            Math.abs(before.trigger[key] - after.trigger[key]) < 1,
-            `${entry.route}@${width}: stable trigger ${key}`,
-          );
+        if (after.story) {
+          assert.equal(after.trigger, null);
+          assert.ok(after.action.right <= after.nav.right);
+          assert.ok(Math.abs(after.footerLanguages.right - after.footer.right) < 1);
+          if (width === 1440) {
+            assert.ok(
+              Math.abs(
+                after.linkGroup.left + after.linkGroup.right - after.nav.left - after.nav.right,
+              ) < 2,
+            );
+            for (const link of after.links)
+              assert.ok(Math.abs(link.center - after.action.center) < 1);
+          }
+        } else {
+          for (const key of ["left", "top", "width", "height"]) {
+            assert.ok(Math.abs(before.trigger[key] - after.trigger[key]) < 1);
+          }
+          for (const link of after.links) {
+            assert.ok(Math.abs(link.center - after.trigger.center) < 1);
+            assert.equal(link.decoration, "none");
+          }
         }
-        for (const key of ["left", "top", "width", "height"])
+        for (const key of ["left", "top", "width", "height"]) {
           assert.ok(
             Math.abs(before.nav[key] - after.nav[key]) < 1,
             `${entry.route}@${width}: stable header ${key}`,
           );
-        for (const link of after.links) {
-          assert.ok(Math.abs(link.center - after.trigger.center) < 1);
-          assert.equal(link.decoration, "none");
-          if (after.label)
-            assert.ok(
-              Math.abs(link.text.center - after.label.center) < 1,
-              `${entry.route}@${width}: text is vertically centered`,
-            );
         }
         matrix.push({ ...entry, width, before, after });
         if (entry.route === "/" || entry.route === "/gosleep/") {
@@ -167,10 +184,10 @@ try {
   });
   const page = await plain.newPage();
   await page.goto(preview.origins.ajigu + "/gosleep/");
-  assert.equal(await page.locator(".language-fallback a").count(), fallbackLanguages.length);
+  assert.equal(await page.locator(".story-footer-languages a").count(), fallbackLanguages.length);
   for (const language of fallbackLanguages) {
     const actual = new URL(
-      await page.locator(`.language-fallback a[lang="${language.code}"]`).getAttribute("href"),
+      await page.locator(`.story-footer-languages a[lang="${language.code}"]`).getAttribute("href"),
       preview.origins.ajigu,
     );
     const expected = new URL(productPath("gosleep", language.href), preview.origins.ajigu);
@@ -178,11 +195,11 @@ try {
     if (/^en(?:-|$)/.test(language.code))
       assert.equal(actual.searchParams.get("lang"), language.code);
   }
-  for (const link of await page.locator(".language-fallback a").all())
+  for (const link of await page.locator(".story-footer-languages a").all())
     assert.ok(await link.isVisible());
   assert.equal(await page.locator(".language-switcher").isVisible(), false);
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
-  await page.locator('.language-fallback a[lang="ja"]').click();
+  await page.locator('.story-footer-languages a[lang="ja"]').click();
   await page.waitForURL("**/gosleep/ja/");
   assert.equal(await page.locator("html").getAttribute("lang"), "ja");
   await plain.close();

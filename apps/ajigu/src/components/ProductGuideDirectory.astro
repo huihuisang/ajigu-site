@@ -1,0 +1,122 @@
+---
+import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
+import { GuideCards } from "@ajigu/site-kit/components/GuideCards";
+import { LinkButton } from "@ajigu/ui/components/link-button";
+import { getStoryCopy } from "@ajigu/site-kit/story-copy";
+import { productGuides, guideLanguages } from "../content/product-guides";
+import { productSource, storyProduct, type StoryProduct } from "../content/story-products";
+import { resourceMetadata } from "../content/resource-meta";
+import StoreDownload from "../products/tutu/components/StoreDownload.astro";
+import story from "../products/tutu/content/story.json";
+import editor from "../products/tutu/content/editor.json";
+
+interface Props {
+  id: StoryProduct;
+  locale: string;
+}
+const { id, locale } = Astro.props;
+const product = storyProduct(id);
+const source = productSource(id, locale);
+const catalog = productGuides(id, locale);
+const copy = getStoryCopy(locale);
+const languages = guideLanguages(id);
+const tutuLocale = locale === "zh-Hans" ? "zh-Hans" : "en";
+const tutuCopy = story[tutuLocale];
+const tutuTasks = editor[tutuLocale];
+const topicTitles =
+  id === "tutu"
+    ? [
+        tutuTasks.remove,
+        tutuTasks.text,
+        tutuTasks.blur,
+        tutuTasks.watermark,
+        tutuTasks.annotate,
+        tutuTasks.cutout,
+      ]
+    : catalog.topics.map((entry) => entry.title);
+const helpHref = id === "tutu" ? `/tutu/help/${locale === "zh-Hans" ? "zh-hans/" : ""}` : undefined;
+const help = helpHref || `${source.route}#faq`;
+const metadata = resourceMetadata({
+  route: catalog.href,
+  title: catalog.title,
+  description: catalog.description,
+  languages,
+  product: id,
+  structuredData: [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: catalog.title,
+      inLanguage: locale,
+      url: `https://ajigu.com${catalog.href}`,
+      hasPart: catalog.entries.map(({ title, href }) => ({
+        "@type": "Article",
+        headline: title,
+        url: `https://ajigu.com${href}`,
+      })),
+    },
+  ],
+});
+---
+
+<ProductStoryLayout
+  {product}
+  route={catalog.href}
+  productRoute={source.route}
+  intro={source.intro}
+  {locale}
+  {languages}
+  {metadata}
+  guideHref={catalog.href}
+  faqHref={helpHref ? `${helpHref}#faq` : help}
+  {helpHref}
+  hasReviews={["tutu", "dailyapod", "gosleep"].includes(id)}
+>
+  <main class="studio-shell story-library" id="main">
+    <nav class="story-breadcrumb" aria-label={copy.guides}>
+      <a href={source.route}>{product.name}</a>
+      <span aria-hidden="true">/</span>
+      {helpHref && (
+        <>
+          <a href={helpHref}>{tutuCopy.help}</a>
+          <span aria-hidden="true">/</span>
+        </>
+      )}
+      <span aria-current="page">{copy.guides}</span>
+    </nav>
+    <header class="story-library-heading">
+      <h1>{catalog.title}</h1>
+      <p>{catalog.description}</p>
+    </header>
+    <nav class="story-topic-panel" aria-labelledby="start-heading">
+      <h2 id="start-heading">{copy.start}</h2>
+      <ul>
+        {catalog.topics.map((entry, index) => (
+          <li>
+            <a href={entry.href}>{topicTitles[index]}</a>
+          </li>
+        ))}
+      </ul>
+      {catalog.version && (
+        <p>
+          {catalog.version} {helpHref && <a href={helpHref}>{tutuCopy.help} →</a>}
+        </p>
+      )}
+    </nav>
+    <GuideCards entries={catalog.entries} {catalog} summaries />
+    <section class="story-download" id="download">
+      <header class="story-section-heading">
+        <h2>{id === "tutu" ? tutuTasks.downloadHeading : source.action.label}</h2>
+        <p>{id === "tutu" ? tutuCopy.downloadBenefits : source.intro}</p>
+      </header>
+      <div class="story-store">
+        {id === "tutu" ? (
+          <StoreDownload id="guide-store" label={source.action.label} copy={tutuCopy} />
+        ) : (
+          <LinkButton {...source.action} />
+        )}
+        {helpHref && <a href={helpHref}>{tutuCopy.help} →</a>}
+      </div>
+    </section>
+  </main>
+</ProductStoryLayout>

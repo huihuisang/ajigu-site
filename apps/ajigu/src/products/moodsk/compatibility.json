@@ -7,13 +7,13 @@
       "locale": "en-GB",
       "actions": [
         {
-          "href": "https://apps.apple.com/gb/app/moodsk-folder-icon-maker/id6752535811?mt=12",
-          "label": "Download on the App Store",
+          "href": "https://apps.apple.com/app/id6752535811?mt=12",
+          "label": "Download on the Mac App Store",
           "external": false
         },
         {
-          "href": "#features",
-          "label": "See what it can do",
+          "href": "/tutorials/customize-mac-desktop/",
+          "label": "See the desktop makeover guide",
           "external": false
         },
         {
@@ -28,13 +28,13 @@
       "locale": "zh-Hans",
       "actions": [
         {
-          "href": "https://apps.apple.com/cn/app/moodsk-%E6%96%87%E4%BB%B6%E5%A4%B9%E5%9B%BE%E6%A0%87%E5%88%B6%E4%BD%9C/id6752535811?mt=12",
-          "label": "App Store 下载",
+          "href": "https://apps.apple.com/cn/app/id6752535811?mt=12",
+          "label": "从 Mac App Store 下载",
           "external": false
         },
         {
-          "href": "#features",
-          "label": "看看它能做什么",
+          "href": "/zh-hans/tutorials/customize-mac-desktop/",
+          "label": "看桌面美化教程",
           "external": false
         },
         {
@@ -90,7 +90,7 @@
   "compatibility": {
     "404.html": "4131c796893ecfa83ad5fddfab1255d4dc7be355c0074d018b476f0c7d06f6b2",
     "CNAME": "577482d8c18dd5fa7867c0bea3fd17b4846f148a7ca8761593b4ec2f9cde34f0",
-    "about/index.html": "0481a6a5d59a3cc259de39a2ce5ba32e3e57f4da65d8c038d2fa469dec0274b5",
+    "about/index.html": "b3ec6406d41b268e2ba4456ee37b74518424bb88b59b35b32329b733698efbbd",
     "assets/ajigu-logo.png": "ce5eadb6f5a41f24c93400c052442943806ab9dde08297da16e7c6cbd8d1cc27",
     "assets/appicon.jpg": "f53f13d8181b32a8baf00bab3e565eb42bdcf3cbcf8fe8cdfe1dec8138682226",
     "assets/apple-touch-icon.png": "699f2495978cc7a2f0fa4e5a293702ac165b3e42270e11019fdc1e7708777e9f",
@@ -181,8 +181,8 @@
     "assets/tutorials/finder-after-detail.svg": "baf12288f1db02b3b51971eaa2b8de11a352408bf5b8e8c8159958a0a6029730",
     "assets/tutorials/finder-before-detail.svg": "8ee49923f1464c6bfbfa4354c94ba31d7777c9f7ec7ccbcb6019caa1d64d643e",
     "assets/tutorials/finder-colours-detail.svg": "a9ea9bba037f3fd4e25012d8d7a574ff501a648ee0bab7d885035437bc9f326e",
-    "ja/about/index.html": "02768ad7a9fdfbfacee676f028f9a42a1e3f8c0c73a44c914e92566582330a55",
-    "ko/about/index.html": "deb9c80fda9b33edfc8a884b7a7bec7fcd2e7a03947215965ad19a69f9502bdb",
+    "ja/about/index.html": "285afcd05a3c50904079a8356af6e05bd33fcb922cee5053d2abb0bc5acd1c0f",
+    "ko/about/index.html": "0928fc81e9684a3f334a322c3c1eb8aed5bbeceec3b33030b0d3daeeddbc7762",
     "language.js": "228433795670a8389d8de64c45f22be930dafe720a347877556cbc7cd031fb77",
     "llms.txt": "7768e64816af6b192c280ee6b4a3a77f2c555e97a1586458aa26647ac2f8d50a",
     "main.js": "1c8fa184aac43040f85f8eef1dcedc180333656d119ec5adf0eb3a174bca44f7",
@@ -194,19 +194,21 @@
     "showcase/glass.mjs": "fbe9a7f9ff3cfe60cdeb462666ac153f21e9113a999b22f15021b98bdf325d1d",
     "showcase/motion.mjs": "46748f7eab7a97b5f3d2dacd980ae19e19c1a5b2e043458ef7a9676bd7a2469d",
     "showcase/style.css": "22e5eedbb701979b16336d06a10113ec70bbd6664f2216d537117dc87d81495c",
-    "sitemap.xml": "9aa9701a530fa0f32e312b761862a092a1f8bac507f3b04c8a06947f876faf82",
+    "sitemap.xml": "6d182e759aedf52fc4b44a14c1ecaf661f84f6a170b5c17891c3f07e4f2d8bad",
     "styles.css": "065c81f296b55ea5a2640e1d35264f9cf324336560086f3a159e2f1b767d55dc",
     "support/index.html": "37588a72a2b87c824229062d62499998b52857a67ecf12705c738cd7ad36d7ec",
     "tutorials.css": "bfb7498ed6b0fe54a75d4318ef60dd675e9b6cb9074df7a87bd8fcde923e751c",
-    "tutorials/change-folder-icons-on-mac/index.html": "4ea8a01bae5668d2077846cbe9241342fb46f992b46eca18e62813d5498416a3",
-    "tutorials/folder-color-system-on-mac/index.html": "a117c256b89135e56f9a7125e3061ce0ce6e1a8a87f7d0084616ab3ff1dc86b4",
-    "tutorials/folder-icons-with-text/index.html": "5789e49a597452be5632e370956c7fd9c0f91850cdd02447e3a366625ad78e17",
-    "tutorials/index.html": "7a0589755ca44860b5714347a74ffb4fc99733a8a744c4c2c22e6a1791ae9c74",
-    "zh-hans/about/index.html": "41886e0eb101be4dc2b255e08f92d3d1d79010846abc3554d23b06775fb2e35f",
-    "zh-hans/tutorials/change-folder-icons-on-mac/index.html": "9f29ac1777686945f6f58585d2adad68e4fbcfcc9decff2775bdd50fdda77788",
-    "zh-hans/tutorials/folder-color-system-on-mac/index.html": "09fa9d73c12251a0e211c4c3ccbb51309892b6af245379695aec3b4ad8a96221",
-    "zh-hans/tutorials/folder-icons-with-text/index.html": "4ba6d607495532f9f81e01803ab3b59036e8b003df8a6aaca8081405c7096679",
-    "zh-hans/tutorials/index.html": "c26f2bce0be2f791841e161d68cd85b4359698ca3d0049270c76b9b9eae08e3f"
+    "tutorials/change-folder-icons-on-mac/index.html": "5051fc8cc50580d17cf8acc30ba55278b417f86d4ea0d4b4d5134b61fcd61329",
+    "tutorials/customize-mac-desktop/index.html": "308b8327edf66a6991c22c6782b3cdbd0b260b297370c7a867e141c6520fe021",
+    "tutorials/folder-color-system-on-mac/index.html": "f6c96efefc9f72b6fb231315e66c91cb6ef8b2f9508d585e1c8ba83632becbee",
+    "tutorials/folder-icons-with-text/index.html": "3a6cda9c0dbc0ce6472fe9662a65c9bd40cd1b3bb6126172dbac1acc86fa1724",
+    "tutorials/index.html": "8126525135624a032dcfbf85fbc38fa730cb4b640f0411f977d607ea6abe35ca",
+    "zh-hans/about/index.html": "15318ac16d9b1c54ad371c955cf2418fb148b753f3c7af1754e8807486bc85d2",
+    "zh-hans/tutorials/change-folder-icons-on-mac/index.html": "dde0afee2e515a76ae8d8cb3d68ba846f15e548daa90778ee716be0435c3c175",
+    "zh-hans/tutorials/customize-mac-desktop/index.html": "37c8c8235d47c2ee9e3b9856fcbaded2ed8cca5cbde79098c29214c1ce33852f",
+    "zh-hans/tutorials/folder-color-system-on-mac/index.html": "822c50922c4005eaa38c38a9a37b7d0be924516a6263bcaa4a2371098a6a59a7",
+    "zh-hans/tutorials/folder-icons-with-text/index.html": "27502fd419bff126db25396ddad8ea60bf86536ca1ec45910408ea776a68a54b",
+    "zh-hans/tutorials/index.html": "49bb8845c65e6f42312c11c9f30b62814fe3e9209aee55c04a2c3cd91b8ec350"
   },
   "legacyStudio": {
     "studio/style.css": "626b5c4ff0b19f0c339816a6b785231182e55bdb0f19dd2dddbb9efa101415fa",

@@ -115,7 +115,7 @@ try {
       assert.deepEqual(metric.missingAnchors, []);
       assert.doesNotMatch(await page.locator("main").innerText(), /<br\s*\/?>/i);
       if (entry.route.startsWith("/loglift/")) {
-        assert.match(await page.locator(".product-claim").textContent(), /Rec\.709/);
+        assert.match(await page.locator("#hero h1").textContent(), /Rec\.709/);
       }
       if (galleryPage) {
         assert.equal(await page.locator(".work-tile").count(), 8);
@@ -208,9 +208,9 @@ try {
           }
         }
       }
-      if (entry.site !== "moodsk" && !galleryPage) {
+      if (!galleryPage) {
         const screenshots = page.locator(".product-art img");
-        assert.equal(await screenshots.count(), tutuPage ? 4 : 1);
+        assert.equal(await screenshots.count(), tutuPage ? 3 : 1);
         assert.ok(
           await screenshots.evaluateAll((images) => images.every((img) => img.naturalWidth > 0)),
         );
@@ -229,9 +229,20 @@ try {
         assert.match(await page.locator("#hero .product-intro").textContent(), /iPhone.*iPad.*Mac/);
         assert.equal(await page.title(), `${heading} | TUTU`);
         assert.equal(await page.locator(".studio-nav .studio-brand").textContent(), "TUTU");
-        assert.equal(await page.locator(".product-art h2").count(), 1);
-        assert.equal(await page.locator(".product-art h3 a[href^='/tutu/guides/']").count(), 4);
-        assert.equal(await page.locator("#features h3").count(), 6);
+        assert.deepEqual(
+          await page
+            .locator("#hero .product-heading > *")
+            .evaluateAll((nodes) => nodes.map((el) => el.tagName)),
+          ["H1", "P", "DIV", "A"],
+        );
+        assert.equal(await page.locator(".product-art h2,.product-art a").count(), 0);
+        assert.equal(await page.locator("#features h3").count(), 8);
+        assert.equal(await page.locator("#reviews blockquote").count(), 3);
+        assert.equal(await page.locator("#guides .story-guide-card").count(), 3);
+        assert.equal(
+          await page.locator("#guides .story-all-guides a").getAttribute("href"),
+          entry.language.startsWith("zh-") ? "/tutu/guides/zh-hans/" : "/tutu/guides/",
+        );
       }
       const icons = await page.locator(".app-icon").evaluateAll((elements) =>
         elements.map((el) => {
@@ -248,7 +259,7 @@ try {
       assert.ok(icons.length > 0);
       for (const icon of icons) {
         assert.equal(icon.width, icon.height);
-        assert.equal(icon.width, galleryPage ? 64 : tutuPage ? 32 : 72);
+        assert.equal(icon.width, galleryPage ? 64 : 32);
         assert.equal(icon.radius, "22%");
         assert.notEqual(icon.shadow, "none");
         assert.equal(icon.loaded, true);
@@ -256,7 +267,7 @@ try {
       if (entry.route.includes("/nameplate/about/")) {
         const cta = page.locator(".product-actions a[data-slot=button]");
         assert.equal(await cta.count(), 1);
-        assert.ok(await cta.evaluate((button) => button.getBoundingClientRect().height >= 44));
+        assert.ok(await cta.evaluate((button) => button.offsetHeight >= 44));
       }
       assert.ok(await page.title());
       assert.equal(await page.locator("astro-dev-overlay, vite-error-overlay").count(), 0);
@@ -271,7 +282,11 @@ try {
           }
           scrollTo({ top: 0, behavior: "instant" });
           await Promise.race([
-            Promise.all([...document.images].map((img) => img.decode().catch(() => {}))),
+            Promise.all(
+              [...document.images]
+                .filter((img) => img.getClientRects().length)
+                .map((img) => img.decode().catch(() => {})),
+            ),
             new Promise((_, reject) =>
               setTimeout(() => reject(new Error("Images did not finish decoding")), 10000),
             ),
@@ -279,7 +294,9 @@ try {
         });
         assert.deepEqual(
           await page.evaluate(() =>
-            [...document.images].filter((img) => !img.naturalWidth).map((img) => img.src),
+            [...document.images]
+              .filter((img) => img.getClientRects().length && !img.naturalWidth)
+              .map((img) => img.src),
           ),
           [],
         );
@@ -333,9 +350,8 @@ try {
     );
     assert.equal(await video.evaluate((element) => element.muted), true);
     assert.equal(await page.locator("[data-core-step]").count(), 3);
-    await page.locator(".language-switcher").click();
     const next = logliftPages[(logliftPages.indexOf(detail) + 1) % logliftPages.length];
-    await page.locator(`[data-language="${next.locale}"]`).click();
+    await page.locator(`.story-footer-languages [data-language="${next.locale}"]`).click();
     const nextURL = new URL(next.route, preview.origins.ajigu);
     if (/^en(?:-|$)/.test(next.locale)) nextURL.searchParams.set("lang", next.locale);
     await page.waitForURL(nextURL.href);
@@ -380,8 +396,7 @@ try {
       await expect.poll(() => shot.evaluate((image) => image.naturalWidth)).toBe(1206);
     }
     const next = walkboxPages[(walkboxPages.indexOf(detail) + 1) % walkboxPages.length];
-    await page.locator(".language-switcher").click();
-    await page.locator(`[data-language="${next.locale}"]`).click();
+    await page.locator(`.story-footer-languages [data-language="${next.locale}"]`).click();
     await page.waitForURL((url) => url.pathname === next.route);
     await page.locator(`.product-actions a[href="${next.footerLinks[0].href}"]`).click();
     await page.waitForURL((url) => url.pathname === next.footerLinks[0].href);
@@ -433,8 +448,7 @@ try {
     await page.locator('footer.site-footer a[href="https://ajigu.com/"]').first().click();
     await page.waitForURL(preview.origins.ajigu + homeAfterSelection);
     await page.goto(preview.origins[site] + "/", { waitUntil: "networkidle" });
-    await page.locator(".language-switcher").click();
-    await page.locator('[data-language="zh-Hans"]').click();
+    await page.locator('.story-footer-languages [data-language="zh-Hans"]').click();
     await page.waitForURL(preview.origins[site] + "/zh-hans/");
     assert.equal(await page.locator("html").getAttribute("lang"), "zh-Hans");
     homeAfterSelection = "/zh-hans/";
@@ -529,17 +543,15 @@ try {
   await page.waitForFunction(
     () => document.querySelector("[data-sound]").getAttribute("aria-pressed") === "true",
   );
-  await page.locator(".language-switcher").click();
-  await page.locator('[data-lang="ja"]').click();
+  await page.locator('.story-footer-languages [data-lang="ja"]').click();
   assert.equal(await page.locator("[data-note-output]").textContent(), "音符 5");
   assert.match(page.url(), /lang=ja/);
   assert.equal(await page.locator("[data-note-input]").inputValue(), "hello");
-  assert.equal(await page.locator(".language-switcher").getAttribute("aria-expanded"), "false");
-  await page.locator(".language-switcher").click();
-  await page.keyboard.press("Escape");
-  assert.equal(await page.locator(".language-switcher").getAttribute("aria-expanded"), "false");
-  await expect(page.getByRole("menu", { includeHidden: true })).toHaveCount(0);
-  await expect(page.locator(".language-switcher")).toBeFocused();
+  await expect(page.locator('.story-footer-languages [aria-current="page"]')).toHaveAttribute(
+    "data-lang",
+    "ja",
+  );
+  await expect(page.locator(".studio-header .language-switcher")).toHaveCount(0);
   await page.locator('[data-note="7"]').focus();
   await page.keyboard.press("Enter");
   await expect(page.locator("[data-note-output]")).toHaveText(/7$/);
@@ -586,7 +598,7 @@ try {
         await page.locator('link[rel="canonical"]').getAttribute("href"),
         "https://ajigu.com/typenote" + route,
       );
-      assert.ok((await page.locator(".shell").innerText()).length > 500);
+      assert.ok((await page.locator(".guide-article-body").innerText()).length > 350);
       assert.ok((await page.locator("h2").count()) >= 4);
       matrix.push({ site: "typenote", route, width, guide: "passed" });
     }
@@ -618,8 +630,7 @@ try {
   });
   await blockedPage.goto(preview.origins.typenote + "/?lang=zh", { waitUntil: "networkidle" });
   await blockedPage.waitForFunction(() => document.documentElement.lang === "zh-Hans");
-  await blockedPage.locator(".language-switcher").click();
-  await blockedPage.locator('[data-lang="ko"]').click();
+  await blockedPage.locator('.story-footer-languages [data-lang="ko"]').click();
   assert.equal(await blockedPage.locator("html").getAttribute("lang"), "ko");
   await blocked.close();
   for (const site of ["ajigu", ...Object.keys(legacySites)]) {

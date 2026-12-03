@@ -1,79 +1,186 @@
 ---
 import { migrateContent } from "@ajigu/site-kit/urls";
-import pages from "./content/pages.json";
-import product from "./content/product.json";
+import { ProductReviews, ReviewProof } from "@ajigu/site-kit/components/ProductReviews";
+import { ProductHero } from "@ajigu/site-kit/components/ProductHero";
+import { ProductFeatureTour } from "@ajigu/site-kit/components/ProductFeatureTour";
+import type pages from "./content/pages.json";
 import editor from "./content/editor.json";
-import ModeGallery from "./components/ModeGallery.astro";
-import EditorTour from "./components/EditorTour.astro";
-import type { ProductPage } from "@ajigu/site-kit/models";
-import { EditorialSection } from "@ajigu/site-kit/components/EditorialSection";
-import ProductLanding from "@ajigu/site-kit/layouts/ProductLanding.astro";
+import story from "./content/story.json";
+import { storeReviews } from "./content/store";
+import { tutuFeaturePreviews, tutuGuides } from "./content/guides";
 import ComparisonPreview from "./components/ComparisonPreview";
+import AppPreview from "./components/AppPreview.astro";
+import {
+  ProductStory,
+  ProductPlatforms,
+  ProductGuidePreview,
+} from "@ajigu/site-kit/components/ProductStory";
+import StoreDownload from "./components/StoreDownload.astro";
+import TutuSite from "./components/TutuSite.astro";
 
 interface Props {
   page: (typeof pages)[number];
 }
-const base = migrateContent(Astro.props.page, "tutu");
-const copy = editor[base.locale as keyof typeof editor];
-const guideSuffix = base.locale.startsWith("zh-") ? "zh-hans/" : "";
-const sectionHeadings: Record<string, string> = {
-  how: copy.workflowHeading,
-  features: copy.featuresHeading,
-  faq: copy.faqHeading,
-  download: copy.downloadHeading,
-};
+const page = migrateContent(Astro.props.page, "tutu");
+const locale = page.locale as keyof typeof editor;
+const copy = editor[locale];
+const labels = story[locale];
+const catalog = tutuGuides(locale);
+const workflow = page.sections.find(({ id }) => id === "how")!;
+const download = page.sections.find(({ id }) => id === "download")!;
+const storeAction = page.actions[0];
 const title = `${copy.heroHeading} | TUTU`;
-const sections = base.sections.map((section) => ({
-  ...section,
-  title: sectionHeadings[section.id] ?? section.title,
-}));
-const workflow = sections.find((section) => section.id === "how" && section.items?.length);
-const features = sections.find((section) => section.id === "features");
-const page: ProductPage = {
-  ...base,
-  heading: copy.heroHeading,
-  showcaseTitle: copy.demoHeading,
-  sections: sections.filter((section) => section !== workflow && section !== features),
-  intro: copy.intro,
-  note: copy.note,
-  actions: [
-    ...base.actions.map((action) =>
-      action.href === "#how" ? { ...action, label: copy.workflowAction } : action,
-    ),
-    { href: "#editor-tour", label: copy.tour },
-  ],
-  footerLinks: [...base.footerLinks, { href: `/tutu/guides/${guideSuffix}`, label: copy.guide }],
-  metadata: {
-    ...base.metadata,
-    title,
-    structuredData: base.metadata.structuredData.map((entry) =>
+const metadata = {
+  ...page.metadata,
+  title,
+  structuredData: page.metadata.structuredData
+    .filter((entry) => entry["@type"] !== "FAQPage")
+    .map((entry) =>
       entry["@type"] === "SoftwareApplication"
         ? { ...entry, operatingSystem: "iOS, iPadOS, macOS", description: copy.intro }
         : entry,
     ),
-    meta: base.metadata.meta.map((tag) => {
-      if (tag.property === "og:title") return { ...tag, content: title };
-      if (tag.name === "description" || tag.property === "og:description") {
-        return { ...tag, content: copy.intro };
-      }
-      return tag;
-    }),
-  },
+  meta: page.metadata.meta.map((tag) => {
+    if (tag.property === "og:title") return { ...tag, content: title };
+    if (tag.name === "description" || tag.property === "og:description") {
+      return { ...tag, content: copy.intro };
+    }
+    return tag;
+  }),
 };
-const identity = migrateContent(product, "tutu");
+const mediaLocale = locale === "en" ? "en-US" : locale;
+const media = `/tutu/assets/app-store-1.1/${mediaLocale}`;
+const screenshot = (file: string) => ({
+  src: `${media}/${file}.webp`,
+  width: 600,
+  height: 1304,
+});
+const featuredModes = [
+  { ...screenshot("mosaic"), alt: copy.modeAlt.blur },
+  { ...screenshot("erase"), alt: copy.modeAlt.remove },
+  { ...screenshot("annotation"), alt: copy.modeAlt.annotate },
+];
+const featureItems = [
+  [copy.remove],
+  [copy.text, screenshot("text-erase")],
+  [copy.blur, screenshot("mosaic")],
+  [copy.watermark, screenshot("watermark")],
+  [copy.annotate, screenshot("annotation")],
+  [copy.cutout, tutuFeaturePreviews.cutout],
+  [labels.sticker, tutuFeaturePreviews.sticker],
+  [copy.start, tutuFeaturePreviews.startup],
+] as const;
+const features = featureItems.map(([title, image], i) => ({
+  title,
+  image,
+  body: labels.featureDescriptions[i],
+}));
 ---
 
-<ProductLanding page={page} product={identity} brandInHeader showcaseWorkflow={workflow}>
-  <ModeGallery slot="hero-gallery" copy={copy} guideSuffix={guideSuffix} />
-  <ComparisonPreview
-    slot="demo"
-    locale={page.locale}
-    aspect={product.comparison.aspect}
-    offset={product.comparison.offset}
-    client:load
-  />
-  <Fragment slot="before-sections">
-    {features && <EditorialSection section={features} itemHeadings />}
-    <EditorTour copy={copy} guideSuffix={guideSuffix} />
-  </Fragment>
-</ProductLanding>
+<TutuSite
+  locale={locale}
+  route={page.route}
+  languages={page.languages}
+  metadata={metadata}
+  mainId={page.mainId}
+  landing
+>
+  <ProductStory id={page.mainId}>
+    <ProductHero
+      slot="hero"
+      id="tutu"
+      name="TUTU"
+      heading={copy.heroHeading}
+      intro={copy.intro}
+      hasGallery
+    >
+      <Fragment slot="actions">
+        <StoreDownload id="hero-store" label={storeAction.label} copy={labels} />
+        <AppPreview
+          video={`${media}/preview.mp4`}
+          poster={`${media}/poster.webp`}
+          label={copy.tour}
+          close={labels.close}
+        />
+      </Fragment>
+      <ReviewProof slot="proof" {locale} data={storeReviews} label={labels.ratings} />
+      <div slot="art" class="story-hero-art tutu-store-art">
+        {featuredModes.map((image, i) => (
+          <img {...image} decoding="async" fetchpriority={i === 1 ? "high" : undefined} />
+        ))}
+      </div>
+    </ProductHero>
+
+    <ProductPlatforms slot="platforms" {locale} platforms={["iPhone", "iPad", "Mac"]} />
+
+    <section slot="workflow" class="studio-shell story-section" id="showcase">
+      <div class="story-section-heading" id="how">
+        <h2>{copy.workflowHeading}</h2>
+        <p>{labels.workflowIntro}</p>
+      </div>
+      <ol class="workflow-steps">
+        {workflow.items?.map((item) => (
+          <li>
+            <h3>{item.title}</h3>
+            <div class="prose" set:html={item.body} />
+          </li>
+        ))}
+      </ol>
+      <p class="story-section-note">{copy.note}</p>
+    </section>
+
+    <section slot="features" class="studio-shell story-section" id="features">
+      <header class="story-section-heading">
+        <h2>{copy.galleryHeading}</h2>
+        <p>{copy.galleryNote}</p>
+      </header>
+      <ProductFeatureTour items={features} client:load>
+        <ComparisonPreview locale={locale} client:load />
+      </ProductFeatureTour>
+    </section>
+
+    <ProductReviews
+      slot="reviews"
+      {locale}
+      data={storeReviews}
+      title={labels.reviewHeading}
+      label={labels.ratings}
+    />
+
+    <ProductGuidePreview
+      slot="guides"
+      {locale}
+      {catalog}
+      title={copy.heading}
+      intro={labels.guideIntro}
+      headingId="editor-tour"
+      label={labels.allGuides}
+    />
+
+    <section slot="closing" class="studio-shell story-section story-download" id="download">
+      <header class="story-section-heading">
+        <h2>{copy.downloadHeading}</h2>
+        <p>{labels.downloadIntro}</p>
+      </header>
+      <StoreDownload id="closing-store" label={storeAction.label} copy={labels} />
+      <div class="story-download-note">
+        <p class="story-meta">{labels.downloadBenefits}</p>
+        <div class="prose" set:html={download.body} />
+      </div>
+    </section>
+  </ProductStory>
+</TutuSite>
+
+<style>
+  .tutu-store-art img {
+    width: min(32%, 218px);
+  }
+
+  @media (max-width: 639px) {
+    .tutu-store-art {
+      left: auto;
+      width: 100%;
+      transform: none;
+    }
+  }
+</style>

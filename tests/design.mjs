@@ -42,6 +42,7 @@ try {
   await page.goto(preview.origins.tutu + "/", { waitUntil: "networkidle" });
   // The translated name is verified independently of the visual comparison.
   assert.ok(await page.locator('[role="slider"]').getAttribute("aria-label"));
+  await page.emulateMedia({ reducedMotion: "reduce" });
   for (let repeat = 0; repeat < 2; repeat++) {
     await page.locator('a[href="#how"]').first().click();
     await page.waitForFunction(() => {
@@ -51,7 +52,171 @@ try {
         location.hash === "#how" && heading.top >= headerBottom && heading.bottom <= innerHeight
       );
     });
-    assert.equal(await page.locator("#showcase #how ol > li").count(), 3);
+    assert.equal(await page.locator("#showcase #how + ol > li").count(), 3);
+  }
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  const features = page.locator(".story-tour-option button");
+  const dots = page.locator(".story-tour-dots button");
+  const tourAssets = [
+    "text-erase",
+    "mosaic",
+    "watermark",
+    "annotation",
+    "subject-cutout",
+    "photo-sticker",
+    "startup-mode",
+  ];
+  for (const [i, asset] of tourAssets.entries()) {
+    await features.nth(i + 1).click();
+    assert.equal(await dots.nth(i + 1).getAttribute("aria-pressed"), "true");
+    const screenshot = page.locator("#feature-preview > img").nth(i);
+    assert.ok(await screenshot.isVisible());
+    assert.ok((await screenshot.getAttribute("src")).endsWith(`/${asset}.webp`));
+    const size = await screenshot.evaluate(async (img) => {
+      await img.decode();
+      return [img.naturalWidth, img.naturalHeight];
+    });
+    if (i >= 4) {
+      assert.deepEqual(size, [900, 1000]);
+      await screenshot.screenshot({ path: path.join(evidence, `tutu-feature-${asset}.png`) });
+    }
+  }
+  await dots.first().click();
+  assert.ok(await page.locator("#feature-preview [role=slider]").isVisible());
+  assert.deepEqual(
+    await page.locator("#feature-preview .compare-viewport img").evaluateAll((images) =>
+      Promise.all(
+        images.map(async (image) => {
+          await image.decode();
+          return [image.getAttribute("src"), image.naturalWidth, image.naturalHeight];
+        }),
+      ),
+    ),
+    ["before", "after"].map((phase) => [
+      `/tutu/assets/app-store-1.1/erase-${phase}.webp`,
+      800,
+      800,
+    ]),
+  );
+  await page.setViewportSize({ width: 390, height: 844 });
+  const comparison = await page.locator("#feature-preview .demo-surface").boundingBox();
+  const controls = await page.locator(".story-tour-dots").boundingBox();
+  assert.ok(controls.y >= comparison.y + comparison.height, "Mobile controls overlap the preview");
+  const videoRequests = [];
+  const recordVideo = (request) => {
+    if (new URL(request.url()).pathname.endsWith("/preview.mp4")) videoRequests.push(request.url());
+  };
+  page.on("request", recordVideo);
+  for (const [route, language] of [
+    ["/?lang=en", "en-US"],
+    ["/zh-hans/", "zh-Hans"],
+    ["/zh-hant/", "zh-Hant"],
+    ["/ja/", "ja"],
+    ["/ko/", "ko"],
+  ]) {
+    await page.goto(preview.origins.tutu + route, { waitUntil: "networkidle" });
+    const source = `/tutu/assets/app-store-1.1/${language}`;
+    const shots = page.locator(".tutu-store-art img");
+    assert.deepEqual(
+      await shots.evaluateAll((images) =>
+        Promise.all(
+          images.map(async (image) => {
+            await image.decode();
+            return [image.getAttribute("src"), image.naturalWidth, image.naturalHeight];
+          }),
+        ),
+      ),
+      ["mosaic", "erase", "annotation"].map((shot) => [`${source}/${shot}.webp`, 600, 1304]),
+    );
+    const watch = page.locator("tutu-app-preview a");
+    assert.equal(await watch.getAttribute("href"), `${source}/preview.mp4`);
+    assert.equal(videoRequests.length, 0, "App preview video loads before interaction");
+    if (language === "zh-Hans") {
+      await page.locator("#hero").screenshot({
+        path: path.join(evidence, "tutu-app-store-hero-mobile.png"),
+      });
+    }
+    await watch.click();
+    const player = page.locator("tutu-app-preview dialog");
+    assert.ok(await player.isVisible());
+    await page.waitForFunction(() => {
+      const video = document.querySelector("tutu-app-preview video");
+      return !video.paused && video.currentTime > 0;
+    });
+    assert.equal(await player.locator("video").getAttribute("poster"), `${source}/poster.webp`);
+    if (language === "zh-Hans") {
+      await player.screenshot({ path: path.join(evidence, "tutu-app-preview-mobile.png") });
+    }
+    await page.keyboard.press("Escape");
+    await page.waitForFunction(() => document.querySelector("tutu-app-preview video").paused);
+    assert.equal(await player.isVisible(), false);
+    assert.ok(await watch.evaluate((link) => document.activeElement === link));
+    videoRequests.length = 0;
+  }
+  page.off("request", recordVideo);
+  await page.setViewportSize({ width: 1440, height: 1120 });
+  await page.goto(preview.origins.tutu + "/zh-hans/", { waitUntil: "networkidle" });
+  await page.locator("#hero").screenshot({ path: path.join(evidence, "tutu-app-store-hero.png") });
+  await page.locator("#features .compare-viewport").screenshot({
+    path: path.join(evidence, "tutu-app-store-comparison.png"),
+  });
+  await page.setViewportSize({ width: 1200, height: 900 });
+  for (const section of ["hero", "download"]) {
+    const qr = page.locator(`#${section} .story-qr-trigger`);
+    const dialog = page.locator(`#${section} .story-qr`);
+    await qr.click();
+    assert.ok(await dialog.isVisible());
+    assert.ok(
+      await dialog.locator("img").evaluate(async (img) => {
+        await img.decode();
+        return img.naturalWidth > 0;
+      }),
+    );
+    await page.keyboard.press("Escape");
+    assert.equal(await dialog.isVisible(), false);
+  }
+  for (const locale of ["en", "zh-hans"]) {
+    const suffix = locale === "en" ? "" : "zh-hans/";
+    await page.goto(preview.origins.tutu + `/${suffix}?lang=${locale}`, {
+      waitUntil: "networkidle",
+    });
+    const hotLinks = await page
+      .locator("#guides .story-guide-card a")
+      .evaluateAll((links) => links.map((link) => link.pathname));
+    await page.locator(".story-all-guides a").click();
+    assert.equal(new URL(page.url()).pathname, `/tutu/guides/${suffix}`);
+    assert.equal(await page.locator(".story-breadcrumb [aria-current=page]").count(), 1);
+    assert.equal(await page.locator(".story-topic-panel a").count(), 7);
+    const cards = page.locator(".story-guide-card");
+    assert.equal(await cards.count(), 8);
+    assert.equal(await cards.locator("h2 + p + p time").count(), 8);
+    for (const [width, columns] of [
+      [1200, 3],
+      [768, 2],
+      [390, 1],
+      [320, 1],
+    ]) {
+      await page.setViewportSize({ width, height: 900 });
+      const grid = await page.locator(".story-guide-grid").evaluate((el) => ({
+        columns: getComputedStyle(el).gridTemplateColumns.split(" ").length,
+        overflow: document.documentElement.scrollWidth > innerWidth,
+      }));
+      assert.deepEqual(grid, { columns, overflow: false });
+    }
+    await page.setViewportSize({ width: 1200, height: 900 });
+    const links = await cards.locator("a").evaluateAll((anchors) => anchors.map((a) => a.href));
+    for (const target of hotLinks)
+      assert.ok(links.some((href) => new URL(href).pathname === target));
+    for (const href of new Set(links)) assert.ok((await page.request.get(href)).ok());
+    for (const cover of await page.locator(".story-guide-grid img").all()) {
+      await cover.scrollIntoViewIfNeeded();
+      await cover.evaluate((img) => img.decode());
+    }
+    await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
+    await page.screenshot({
+      path: path.join(evidence, `tutu-guides-${locale}.png`),
+      fullPage: true,
+    });
   }
   await page.goto(preview.origins.tutu + "/#%", { waitUntil: "networkidle" });
   await page.goto(preview.origins.dailyapod + "/", { waitUntil: "networkidle" });
@@ -172,7 +337,9 @@ try {
       overflow.width <= overflow.viewport,
       `${site}: no-JS overflow ${JSON.stringify(overflow)}`,
     );
-    assert.ok((await fallback.locator(".language-fallback a").count()) > 1);
+    const languageSelector =
+      site === "ajigu" ? ".language-fallback a" : ".story-footer-languages a";
+    assert.ok((await fallback.locator(languageSelector).count()) > 1);
   }
   await plain.close();
   assert.deepEqual(errors, []);
@@ -186,6 +353,10 @@ try {
         repeatedHash: true,
         malformedHash: true,
         realGalleryAnchor: true,
+        tutuFeatureSwitching: true,
+        tutuLocalizedAppPreviews: true,
+        tutuStoreQr: true,
+        tutuGuideDirectories: true,
         offscreenPause: true,
         visibilityEventSimulation: true,
         noJS320: true,

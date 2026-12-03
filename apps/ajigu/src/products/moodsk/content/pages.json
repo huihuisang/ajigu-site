@@ -3,7 +3,7 @@
     "route": "/",
     "locale": "en-GB",
     "metadata": {
-      "title": "Moodsk — Folder Icon Maker & Changer for Mac",
+      "title": "Moodsk — Mac Desktop Themes & Folder Icons",
       "meta": [
         {
           "name": "theme-color",
@@ -11,15 +11,15 @@
         },
         {
           "name": "description",
-          "content": "Create custom file and folder icons on Mac with images, text, emoji or SF Symbols. Use Moodsk to change icons in batches and restore defaults from Finder."
+          "content": "Customize your Mac desktop with matching wallpapers and folder icons, add widgets, and try cursor effects. Start with free folder colors and Soap Bubbles."
         },
         {
           "property": "og:title",
-          "content": "Moodsk — Folder Icon Maker & Changer for Mac"
+          "content": "Moodsk — Mac Desktop Themes & Folder Icons"
         },
         {
           "property": "og:description",
-          "content": "Create custom file and folder icons on Mac with images, text, emoji or SF Symbols. Use Moodsk to change icons in batches and restore defaults from Finder."
+          "content": "Customize your Mac desktop with matching wallpapers and folder icons, add widgets, and try cursor effects. Start with free folder colors and Soap Bubbles."
         },
         {
           "property": "og:image",
@@ -47,11 +47,11 @@
         },
         {
           "name": "twitter:title",
-          "content": "Moodsk — Folder Icon Maker & Changer for Mac"
+          "content": "Moodsk — Mac Desktop Themes & Folder Icons"
         },
         {
           "name": "twitter:description",
-          "content": "Create custom file and folder icons on Mac with images, text, emoji or SF Symbols. Use Moodsk to change icons in batches and restore defaults from Finder."
+          "content": "Customize your Mac desktop with matching wallpapers and folder icons, add widgets, and try cursor effects. Start with free folder colors and Soap Bubbles."
         }
       ],
       "links": [
@@ -104,7 +104,7 @@
               "name": "Moodsk",
               "operatingSystem": "macOS",
               "applicationCategory": "UtilitiesApplication",
-              "description": "Create custom file and folder icons on Mac with images, text, emoji or SF Symbols. Use Moodsk to change icons in batches and restore defaults from Finder.",
+              "description": "Customize your Mac desktop with matching wallpapers and folder icons, add widgets, and try cursor effects. Start with free folder colors and Soap Bubbles.",
               "offers": {
                 "@type": "Offer",
                 "price": "0",
@@ -130,10 +130,10 @@
             {
               "@type": "WebPage",
               "@id": "https://moodsk.ajigu.com/#webpage",
-              "name": "Moodsk — Folder Icon Maker & Changer for Mac",
+              "name": "Moodsk — Mac Desktop Themes & Folder Icons",
               "url": "https://moodsk.ajigu.com/",
               "inLanguage": "en-GB",
-              "dateModified": "2026-10-31",
+              "dateModified": "2026-11-07",
               "isPartOf": {
                 "@id": "https://moodsk.ajigu.com/#website"
               },
@@ -217,18 +217,18 @@
         "label": "한국어"
       }
     ],
-    "heading": "Custom Mac\nfolder icons.",
+    "heading": "Make your Mac\ndesktop yours.",
     "claim": "",
-    "intro": "Create file and folder icons from images, text, emoji or SF Symbols.\n        Change icons one by one or in batches, and restore defaults from Finder\n        whenever you like.",
+    "intro": "Start with a wallpaper and matching folder icons. Add a desktop widget or a trail of bubbles. Try free folder colors and Soap Bubbles first.",
     "actions": [
       {
-        "href": "https://apps.apple.com/gb/app/moodsk-folder-icon-maker/id6752535811?mt=12",
-        "label": "Download on the App Store",
+        "href": "https://apps.apple.com/app/id6752535811?mt=12",
+        "label": "Download on the Mac App Store",
         "external": false
       },
       {
-        "href": "#features",
-        "label": "See what it can do",
+        "href": "/tutorials/customize-mac-desktop/",
+        "label": "See the desktop makeover guide",
         "external": false
       },
       {
@@ -242,7 +242,7 @@
       {
         "id": "overview",
         "title": "What is Moodsk?",
-        "body": "<p><strong>Moodsk is a macOS app for creating and changing file and folder icons.</strong> It works with your images, SF Symbols, text and emoji, and supports macOS 14 or later. Use it to give project folders a clear visual identity or make a set of icons with matching labels and colours.</p><p>Choose a built-in icon when you want a quick change. Use the layer editor when you need to combine an image, a symbol and a text label. Preview the design before applying it to your selected files or folders; batch actions let you reuse one design across multiple items.</p><p>Built-in free colour icons can be applied directly. Editor output requires Editor Pro, and paid icon packs are separate purchases. Changing an icon changes its appearance, without moving or renaming the item. You can restore the default icon later through Moodsk or its Finder extension.</p><p>Icon rendering and application happen on your Mac without uploading your files or designs. Apple services handle purchases. For the built-in Finder workflow and practical examples, follow the guides below.</p>",
+        "body": "<p><strong>Moodsk is a desktop customization app for macOS 14 or later.</strong> Match a wallpaper with folder icons, add desktop widgets, or turn on a cursor effect.</p><p>Use built-in colors to distinguish projects, or design your own icons with images, SF Symbols, text and emoji.</p>",
         "items": [],
         "links": []
       },
@@ -403,7 +403,7 @@
       {
         "id": "about",
         "title": "Who makes Moodsk?",
-        "body": "<p>Moodsk is made by ajigu, an independent studio building focused apps for Mac and iPhone. Icon rendering and application run on your Mac; Apple services handle purchases.</p><p>Moodsk is free to download. Editor Pro and paid icon packs are separate in-app purchases.</p><p>Last updated: 31 October 2026</p>",
+        "body": "<p>Moodsk is made by ajigu, an independent studio building focused apps for Mac and iPhone. Icon rendering and application run on your Mac; Apple services handle purchases.</p><p>Moodsk is free to download. Built-in color icons and Soap Bubbles are free to use. All Access unlocks editor output and the full catalog. Some icon packs can also be bought individually.</p><p>Last updated: 31 October 2026</p>",
         "items": [],
         "links": [
           {
@@ -422,13 +422,13 @@
       },
       {
         "id": "download",
-        "title": "Make your desktop stand out, today",
-        "body": "<p>Download Moodsk for free and give every folder a little personality.</p><p>macOS 14+ · Apple Silicon supported</p>",
+        "title": "Download Moodsk",
+        "body": "<p>Moodsk is free to download. Built-in color icons and Soap Bubbles are free to use. All Access unlocks editor output and the full catalog. Some icon packs can also be bought individually.</p><p>macOS 14+ · Apple Silicon supported</p>",
         "items": [],
         "links": [
           {
-            "label": "Download on the App Store",
-            "href": "https://apps.apple.com/gb/app/moodsk-folder-icon-maker/id6752535811?mt=12"
+            "label": "Download on the Mac App Store",
+            "href": "https://apps.apple.com/app/id6752535811?mt=12"
           }
         ]
       }
@@ -472,7 +472,7 @@
     "route": "/zh-hans/",
     "locale": "zh-Hans",
     "metadata": {
-      "title": "Moodsk — Mac 文件夹图标制作与更换工具",
+      "title": "Moodsk — Mac 桌面美化、主题与文件夹图标",
       "meta": [
         {
           "name": "theme-color",
@@ -480,15 +480,15 @@
         },
         {
           "name": "description",
-          "content": "用 Moodsk 自定义 Mac 文件与文件夹图标。通过图片、文字、Emoji 和 SF Symbols 制作图标，支持批量更换，并可在访达中随时还原默认图标。"
+          "content": "用配套壁纸和文件夹图标美化 Mac 桌面，再搭配小组件和光标特效。可以先免费试用文件夹改色和泡泡光标。"
         },
         {
           "property": "og:title",
-          "content": "Moodsk — Mac 文件夹图标制作与更换工具"
+          "content": "Moodsk — Mac 桌面美化、主题与文件夹图标"
         },
         {
           "property": "og:description",
-          "content": "用 Moodsk 自定义 Mac 文件与文件夹图标。通过图片、文字、Emoji 和 SF Symbols 制作图标，支持批量更换，并可在访达中随时还原默认图标。"
+          "content": "用配套壁纸和文件夹图标美化 Mac 桌面，再搭配小组件和光标特效。可以先免费试用文件夹改色和泡泡光标。"
         },
         {
           "property": "og:image",
@@ -516,11 +516,11 @@
         },
         {
           "name": "twitter:title",
-          "content": "Moodsk — Mac 文件夹图标制作与更换工具"
+          "content": "Moodsk — Mac 桌面美化、主题与文件夹图标"
         },
         {
           "name": "twitter:description",
-          "content": "用 Moodsk 自定义 Mac 文件与文件夹图标。通过图片、文字、Emoji 和 SF Symbols 制作图标，支持批量更换，并可在访达中随时还原默认图标。"
+          "content": "用配套壁纸和文件夹图标美化 Mac 桌面，再搭配小组件和光标特效。可以先免费试用文件夹改色和泡泡光标。"
         }
       ],
       "links": [
@@ -573,7 +573,7 @@
               "name": "Moodsk",
               "operatingSystem": "macOS",
               "applicationCategory": "UtilitiesApplication",
-              "description": "用 Moodsk 自定义 Mac 文件与文件夹图标。通过图片、文字、Emoji 和 SF Symbols 制作图标，支持批量更换，并可在访达中随时还原默认图标。",
+              "description": "用配套壁纸和文件夹图标美化 Mac 桌面，再搭配小组件和光标特效。可以先免费试用文件夹改色和泡泡光标。",
               "offers": {
                 "@type": "Offer",
                 "price": "0",
@@ -599,10 +599,10 @@
             {
               "@type": "WebPage",
               "@id": "https://moodsk.ajigu.com/zh-hans/#webpage",
-              "name": "Moodsk — Mac 文件夹图标制作与更换工具",
+              "name": "Moodsk — Mac 桌面美化、主题与文件夹图标",
               "url": "https://moodsk.ajigu.com/zh-hans/",
               "inLanguage": "zh-Hans",
-              "dateModified": "2026-10-31",
+              "dateModified": "2026-11-07",
               "isPartOf": {
                 "@id": "https://moodsk.ajigu.com/#website"
               },
@@ -686,18 +686,18 @@
         "label": "한국어"
       }
     ],
-    "heading": "自定义 Mac\n文件夹图标。",
+    "heading": "搭出你的\nMac 桌面",
     "claim": "",
-    "intro": "用图片、文字、Emoji 和 SF Symbols 制作文件与文件夹图标，支持逐个或批量更换，并可在访达中随时还原默认图标。",
+    "intro": "从一张壁纸和一组文件夹图标开始，再搭配小组件和光标特效。先试试免费的文件夹改色和泡泡光标。",
     "actions": [
       {
-        "href": "https://apps.apple.com/cn/app/moodsk-%E6%96%87%E4%BB%B6%E5%A4%B9%E5%9B%BE%E6%A0%87%E5%88%B6%E4%BD%9C/id6752535811?mt=12",
-        "label": "App Store 下载",
+        "href": "https://apps.apple.com/cn/app/id6752535811?mt=12",
+        "label": "从 Mac App Store 下载",
         "external": false
       },
       {
-        "href": "#features",
-        "label": "看看它能做什么",
+        "href": "/zh-hans/tutorials/customize-mac-desktop/",
+        "label": "看桌面美化教程",
         "external": false
       },
       {
@@ -711,7 +711,7 @@
       {
         "id": "overview",
         "title": "Moodsk 是什么？",
-        "body": "<p><strong>Moodsk 是一款用于制作和更换文件与文件夹图标的 macOS 应用。</strong> 它支持图片、SF Symbols、文字和 Emoji，适用于 macOS 14 及以上版本。你可以为项目文件夹制作易于辨认的图标，也可以制作文字与配色一致的整套图标。</p><p>想快速更换时，可以选择内置图标。需要组合图片、符号和文字标签时，可以使用图层编辑器。先预览设计，再应用到选中的文件或文件夹；批量操作可以让多个项目使用同一套设计。</p><p>内置的免费颜色图标可以直接应用。编辑器输出需要 Editor Pro，付费图标包则需另行购买。更换图标只改变外观，不会移动文件或更改名称。你可以通过 Moodsk 或其访达扩展恢复默认图标。</p><p>图标渲染与应用在你的 Mac 本地完成，不会上传文件或设计。购买由 Apple 服务处理。下方指南介绍了访达自带的操作方法和实际使用示例。</p>",
+        "body": "<p><strong>Moodsk 是一款适用于 macOS 14 及以上版本的桌面美化应用。</strong> 你可以搭配壁纸和文件夹图标，添加桌面小组件，或启用光标特效。</p><p>用内置颜色图标就能给项目文件夹做标记。也可以用图片、SF Symbols、文字和 Emoji 制作自己的图标。</p>",
         "items": [],
         "links": []
       },
@@ -872,7 +872,7 @@
       {
         "id": "about",
         "title": "谁在开发 Moodsk？",
-        "body": "<p>Moodsk 由独立工作室 ajigu 开发，专注于为 Mac 和 iPhone 制作实用应用。图标渲染与应用在你的 Mac 本地完成，购买由 Apple 服务处理。</p><p>Moodsk 可免费下载。Editor Pro 与付费图标包需要分别通过 App 内购买解锁。</p><p>最近更新： 2026 年 10 月 31 日</p>",
+        "body": "<p>Moodsk 由独立工作室 ajigu 开发，专注于为 Mac 和 iPhone 制作实用应用。图标渲染与应用在你的 Mac 本地完成，购买由 Apple 服务处理。</p><p>Moodsk 可免费下载。内置颜色图标和泡泡光标可以免费使用。All Access 解锁编辑器输出和完整素材库，部分图标包也可单独购买。</p><p>最近更新： 2026 年 10 月 31 日</p>",
         "items": [],
         "links": [
           {
@@ -891,13 +891,13 @@
       },
       {
         "id": "download",
-        "title": "现在，就让桌面与众不同",
-        "body": "<p>免费下载 Moodsk，给每个文件夹一点个性。</p><p>macOS 14+ · 支持 Apple Silicon</p>",
+        "title": "下载 Moodsk",
+        "body": "<p>Moodsk 可免费下载。内置颜色图标和泡泡光标可以免费使用。All Access 解锁编辑器输出和完整素材库，部分图标包也可单独购买。</p><p>macOS 14+ · 支持 Apple Silicon</p>",
         "items": [],
         "links": [
           {
-            "label": "App Store 下载",
-            "href": "https://apps.apple.com/cn/app/moodsk-%E6%96%87%E4%BB%B6%E5%A4%B9%E5%9B%BE%E6%A0%87%E5%88%B6%E4%BD%9C/id6752535811?mt=12"
+            "label": "从 Mac App Store 下载",
+            "href": "https://apps.apple.com/cn/app/id6752535811?mt=12"
           }
         ]
       }
@@ -1180,7 +1180,7 @@
       {
         "id": "overview",
         "title": "Moodsk とは？",
-        "body": "<p><strong>Moodsk は、ファイルやフォルダのアイコンを作成・変更する macOS アプリです。</strong> 画像、SF Symbols、文字、絵文字を使え、macOS 14 以降に対応しています。プロジェクトのフォルダを見分けやすくしたり、文字と配色がそろったアイコンを作成したりできます。</p><p>すぐに変更したい場合は、内蔵アイコンを選びます。画像、記号、文字ラベルを組み合わせる場合は、レイヤーエディタを使います。デザインを確認してから選択した項目に適用でき、一括操作で複数の項目に同じデザインを使えます。</p><p>内蔵の無料カラーアイコンは直接適用できます。エディタからの出力には Editor Pro が必要で、有料アイコンパックは別途購入します。アイコンの変更は外観のみを変え、項目の移動や名前の変更は行いません。Moodsk または Finder 拡張で元のアイコンに戻せます。</p><p>アイコンの描画と適用は Mac 上で行い、ファイルやデザインをアップロードしません。購入は Apple のサービスが処理します。Finder 標準の手順や実用例は、以下のガイドをご覧ください。</p>",
+        "body": "<p><strong>Moodsk は、ファイルやフォルダのアイコンを作成・変更する macOS アプリです。</strong> 画像、SF Symbols、文字、絵文字を使え、macOS 14 以降に対応しています。プロジェクトのフォルダを見分けやすくしたり、文字と配色がそろったアイコンを作成したりできます。</p><p>すぐに変更したい場合は、内蔵アイコンを選びます。画像、記号、文字ラベルを組み合わせる場合は、レイヤーエディタを使います。デザインを確認してから選択した項目に適用でき、一括操作で複数の項目に同じデザインを使えます。</p><p>内蔵の無料カラーアイコンは直接適用できます。エディターの出力には All Access が必要です。一部のアイコンパックは個別に購入できます。アイコンの変更は外観のみを変え、項目の移動や名前の変更は行いません。Moodsk または Finder 拡張で元のアイコンに戻せます。</p><p>アイコンの描画と適用は Mac 上で行い、ファイルやデザインをアップロードしません。購入は Apple のサービスが処理します。Finder 標準の手順や実用例は、以下のガイドをご覧ください。</p>",
         "items": [],
         "links": []
       },
@@ -1341,7 +1341,7 @@
       {
         "id": "about",
         "title": "Moodsk は誰が開発していますか？",
-        "body": "<p>Moodsk は、Mac と iPhone 向けの使いやすいアプリを作る独立スタジオ ajigu が開発しています。アイコンの描画と適用は Mac 上で行い、購入は Apple のサービスが処理します。</p><p>Moodsk は無料でダウンロードできます。Editor Pro と有料アイコンパックは、それぞれアプリ内購入で利用できます。</p><p>最終更新： 2026年10月31日</p>",
+        "body": "<p>Moodsk は、Mac と iPhone 向けの使いやすいアプリを作る独立スタジオ ajigu が開発しています。アイコンの描画と適用は Mac 上で行い、購入は Apple のサービスが処理します。</p><p>Moodsk は無料でダウンロードできます。エディターの出力と全カタログは All Access で利用できます。一部のアイコンパックは個別に購入できます。</p><p>最終更新： 2026年10月31日</p>",
         "items": [],
         "links": [
           {
@@ -1649,7 +1649,7 @@
       {
         "id": "overview",
         "title": "Moodsk란 무엇인가요?",
-        "body": "<p><strong>Moodsk는 파일과 폴더 아이콘을 만들고 변경하는 macOS 앱입니다.</strong> 이미지, SF Symbols, 텍스트, 이모지를 사용할 수 있으며 macOS 14 이상을 지원합니다. 프로젝트 폴더를 쉽게 구별하거나 라벨과 색상이 통일된 아이콘 세트를 만들 수 있습니다.</p><p>빠르게 변경하려면 내장 아이콘을 선택하세요. 이미지, 기호, 텍스트 라벨을 조합하려면 레이어 편집기를 사용하세요. 디자인을 미리 본 뒤 선택한 파일이나 폴더에 적용할 수 있고, 일괄 작업으로 여러 항목에 같은 디자인을 적용할 수 있습니다.</p><p>내장 무료 색상 아이콘은 바로 적용할 수 있습니다. 편집기 출력에는 Editor Pro가 필요하며 유료 아이콘 팩은 별도로 구매합니다. 아이콘을 변경해도 항목의 위치나 이름은 바뀌지 않습니다. 나중에 Moodsk나 Finder 확장으로 기본 아이콘을 복원할 수 있습니다.</p><p>아이콘 렌더링과 적용은 Mac에서 처리되며 파일이나 디자인을 업로드하지 않습니다. 구매는 Apple 서비스가 처리합니다. Finder의 기본 방법과 실제 사용 예시는 아래 가이드를 확인하세요.</p>",
+        "body": "<p><strong>Moodsk는 파일과 폴더 아이콘을 만들고 변경하는 macOS 앱입니다.</strong> 이미지, SF Symbols, 텍스트, 이모지를 사용할 수 있으며 macOS 14 이상을 지원합니다. 프로젝트 폴더를 쉽게 구별하거나 라벨과 색상이 통일된 아이콘 세트를 만들 수 있습니다.</p><p>빠르게 변경하려면 내장 아이콘을 선택하세요. 이미지, 기호, 텍스트 라벨을 조합하려면 레이어 편집기를 사용하세요. 디자인을 미리 본 뒤 선택한 파일이나 폴더에 적용할 수 있고, 일괄 작업으로 여러 항목에 같은 디자인을 적용할 수 있습니다.</p><p>내장 무료 색상 아이콘은 바로 적용할 수 있습니다. 편집기 내보내기에는 All Access가 필요하며, 일부 아이콘 팩은 개별 구매할 수 있습니다. 아이콘을 변경해도 항목의 위치나 이름은 바뀌지 않습니다. 나중에 Moodsk나 Finder 확장으로 기본 아이콘을 복원할 수 있습니다.</p><p>아이콘 렌더링과 적용은 Mac에서 처리되며 파일이나 디자인을 업로드하지 않습니다. 구매는 Apple 서비스가 처리합니다. Finder의 기본 방법과 실제 사용 예시는 아래 가이드를 확인하세요.</p>",
         "items": [],
         "links": []
       },
@@ -1810,7 +1810,7 @@
       {
         "id": "about",
         "title": "Moodsk는 누가 만드나요?",
-        "body": "<p>Moodsk는 Mac과 iPhone용 앱을 만드는 독립 스튜디오 ajigu가 개발합니다. 아이콘 렌더링과 적용은 Mac에서 처리하고, 구매는 Apple 서비스가 처리합니다.</p><p>Moodsk는 무료로 다운로드할 수 있습니다. Editor Pro와 유료 아이콘 팩은 각각 별도의 앱 내 구매로 이용할 수 있습니다.</p><p>최근 업데이트: 2026년 10월 31일</p>",
+        "body": "<p>Moodsk는 Mac과 iPhone용 앱을 만드는 독립 스튜디오 ajigu가 개발합니다. 아이콘 렌더링과 적용은 Mac에서 처리하고, 구매는 Apple 서비스가 처리합니다.</p><p>Moodsk는 무료로 다운로드할 수 있습니다. All Access로 편집기 내보내기와 전체 카탈로그를 이용할 수 있으며, 일부 아이콘 팩은 개별 구매할 수 있습니다.</p><p>최근 업데이트: 2026년 10월 31일</p>",
         "items": [],
         "links": [
           {

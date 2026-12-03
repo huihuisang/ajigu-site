@@ -6,16 +6,22 @@ import { Faq } from "./Faq";
 import type { EditorialSection as Section } from "../models";
 export function EditorialSection({
   section,
+  closing = false,
   ordered = false,
-  itemHeadings = false,
 }: {
   section: Section;
+  closing?: boolean;
   ordered?: boolean;
-  itemHeadings?: boolean;
 }) {
   if (section.questions) return <Faq title={section.title} questions={section.questions} />;
+  const ItemTitle = section.title ? "h3" : "div";
   return (
-    <section className="content-section studio-shell" id={section.id}>
+    <section
+      className={
+        closing ? "content-section studio-shell product-closing" : "content-section studio-shell"
+      }
+      id={section.id}
+    >
       {section.title && <h2>{formatShortText(section.title)}</h2>}
       {section.body && (
         <div className="section-body prose" dangerouslySetInnerHTML={{ __html: section.body }} />
@@ -35,13 +41,9 @@ export function EditorialSection({
           {section.items.map((item, i) => (
             <Card key={i}>
               <CardHeader>
-                {itemHeadings ? (
-                  <CardTitle asChild>
-                    <h3>{formatShortText(item.title)}</h3>
-                  </CardTitle>
-                ) : (
-                  <CardTitle>{formatShortText(item.title)}</CardTitle>
-                )}
+                <CardTitle asChild>
+                  <ItemTitle>{formatShortText(item.title)}</ItemTitle>
+                </CardTitle>
               </CardHeader>
               <CardContent>
                 <div className="prose" dangerouslySetInnerHTML={{ __html: item.body }} />
@@ -62,11 +64,7 @@ export function EditorialSection({
       {!!section.links?.length && (
         <div className="editorial-links">
           {section.links.map((link, i) => (
-            <LinkButton
-              key={i}
-              {...link}
-              variant={section.id === "download" ? "default" : "outline"}
-            />
+            <LinkButton key={i} {...link} variant={closing ? "default" : "outline"} />
           ))}
         </div>
       )}

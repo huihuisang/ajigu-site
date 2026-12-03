@@ -1,5 +1,6 @@
 import { formatShortText } from "@ajigu/site-kit/copy";
 import { Card, CardHeader, CardTitle, CardContent } from "@ajigu/ui/components/card";
+import type { ReactNode } from "react";
 import type translations from "../content/translations.json";
 import { Button } from "@ajigu/ui/components/button";
 import { Download, GitHubIcon } from "@ajigu/ui/icons";
@@ -9,7 +10,7 @@ import { release, repository } from "../content/product";
 type Copy = typeof translations.en;
 const rules = ["notes", "rest", "up", "down", "extend", "half", "sharp"] as const;
 
-export function Features({ text }: { text: Copy; screenshots: string }) {
+export function Features({ text, children }: { text: Copy; children?: ReactNode }) {
   const features = [
     { title: text.feat.focal_h3, body: text.feat.focal_p },
     { title: text.feat.formats_h3, body: text.feat.formats_p },
@@ -17,8 +18,10 @@ export function Features({ text }: { text: Copy; screenshots: string }) {
     { title: text.feat.menubar_h3, body: text.feat.menubar_p },
   ];
   return (
-    <section className="content-section studio-shell" id="features">
-      <h2>{formatShortText(text.feat.heading)}</h2>
+    <section className="studio-shell story-section" id="features">
+      <header className="story-section-heading">
+        <h2>{formatShortText(text.feat.heading)}</h2>
+      </header>
       <div className="editorial-grid">
         {features.map((item) => (
           <Card key={item.title}>
@@ -31,6 +34,7 @@ export function Features({ text }: { text: Copy; screenshots: string }) {
           </Card>
         ))}
       </div>
+      {children}
     </section>
   );
 }
@@ -79,7 +83,7 @@ export function Privacy({ text }: { text: Copy }) {
 
 export function DownloadSection({ text }: { text: Copy }) {
   return (
-    <section className="content-section studio-shell" id="download">
+    <section className="studio-shell story-section story-download" id="download">
       <h2 className="cta-title">
         <Lines text={text.cta.title} />
       </h2>

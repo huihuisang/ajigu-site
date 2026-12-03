@@ -1,0 +1,61 @@
+---
+import { Faq } from "@ajigu/site-kit/components/Faq";
+import TutuSite from "../../../products/tutu/components/TutuSite.astro";
+import StoreDownload from "../../../products/tutu/components/StoreDownload.astro";
+import { resourceMetadata } from "../../../content/resource-meta";
+import pages from "../../../products/tutu/content/pages.json";
+import story from "../../../products/tutu/content/story.json";
+import editor from "../../../products/tutu/content/editor.json";
+
+export function getStaticPaths() {
+  return pages.map((page) => ({
+    params: { locale: page.locale === "en" ? undefined : page.locale.toLowerCase() },
+    props: { page },
+  }));
+}
+const { page } = Astro.props;
+const locale = page.locale as keyof typeof story;
+const copy = story[locale];
+const suffix = locale === "en" ? "" : `${locale.toLowerCase()}/`;
+const route = `/tutu/help/${suffix}`;
+const guides = locale.startsWith("zh-") ? "/tutu/guides/zh-hans/" : "/tutu/guides/";
+const faq = page.sections.find(({ id }) => id === "faq")!;
+const languages = page.languages.map((link) => ({
+  ...link,
+  href: `/tutu/help/${link.code === "en" ? "" : `${link.code.toLowerCase()}/`}`,
+}));
+const metadata = resourceMetadata({
+  route,
+  title: `${copy.help} | TUTU`,
+  description: copy.guideIntro,
+  languages,
+});
+---
+
+<TutuSite {route} {locale} {languages} {metadata}>
+  <main class="studio-shell story-library story-help" id="main">
+    <nav class="story-breadcrumb" aria-label={copy.help}>
+      <a href={`/tutu/${suffix}`}>TUTU</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{copy.help}</span>
+    </nav>
+    <header class="story-library-heading">
+      <h1>{copy.help}</h1>
+      <p>{copy.guideIntro}</p>
+    </header>
+    <div class="story-topic-panel">
+      <h2>{editor[locale].heading}</h2>
+      <p>
+        <a href={guides}>{copy.allGuides} →</a>
+      </p>
+    </div>
+    <Faq client:load title={editor[locale].faqHeading} questions={faq.questions || []} />
+    <section class="story-download story-library-download" id="download">
+      <header class="story-section-heading">
+        <h2>{editor[locale].downloadHeading}</h2>
+        <p>{copy.downloadBenefits}</p>
+      </header>
+      <StoreDownload id="help-store" label={page.actions[0].label} {copy} />
+    </section>
+  </main>
+</TutuSite>

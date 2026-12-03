@@ -1,4 +1,6 @@
 ---
+import { productGuides } from "../../content/product-guides";
+import { storyProducts } from "../../content/story-products";
 import ProductLanding from "@ajigu/site-kit/layouts/ProductLanding.astro";
 import pages from "./content/pages.json";
 import product from "./content/product.json";
@@ -9,7 +11,12 @@ interface Props {
 const { page } = Astro.props;
 ---
 
-<ProductLanding page={page} product={product}>
+<ProductLanding
+  page={page}
+  catalog={productGuides("loglift", page.locale)}
+  platforms={storyProducts.loglift[1]}
+  product={product}
+>
   <div slot="demo" class="loglift-core">
     <figure class="loglift-preview">
       <video

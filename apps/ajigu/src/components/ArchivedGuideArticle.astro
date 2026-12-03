@@ -1,0 +1,104 @@
+---
+import { load } from "cheerio";
+import { guideArchiveContent } from "@ajigu/site-kit/guide-indexes";
+import { migrateContent, migrateText, migrateURL, origin } from "@ajigu/site-kit/urls";
+import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
+import {
+  archivedGuideHTML,
+  productGuides,
+  type archivedGuideRoutes,
+} from "../content/product-guides";
+import { productSource, storyProduct } from "../content/story-products";
+import { resourceMetadata } from "../content/resource-meta";
+import GuideArticleLayout from "./GuideArticleLayout.astro";
+
+interface Props {
+  archive: (typeof archivedGuideRoutes)[number];
+}
+const { id, locale: catalogLocale, entry } = Astro.props.archive;
+const $ = load(archivedGuideHTML(entry.href));
+const archive = guideArchiveContent($);
+const locale = $("html").attr("lang") || catalogLocale;
+const guide = { ...entry, title: archive.title };
+const product = storyProduct(id);
+const catalog = productGuides(id, catalogLocale);
+const source = productSource(id, locale);
+const languages = $('link[rel="alternate"][hreflang]:not([hreflang="x-default"])')
+  .map((_, link) => {
+    const code = $(link).attr("hreflang")!;
+    return {
+      code,
+      label: new Intl.DisplayNames([code], { type: "language" }).of(code) || code,
+      href: new URL(migrateURL($(link).attr("href")!, id), origin).pathname,
+    };
+  })
+  .get();
+if (languages.length === 0) languages.push({ code: locale, label: locale, href: guide.href });
+const metadata = resourceMetadata({
+  route: guide.href,
+  title: $("title").first().text() || guide.title,
+  description: $('meta[name="description"]').attr("content") || guide.description,
+  languages,
+  product: id,
+  structuredData: $('script[type="application/ld+json"]')
+    .map((_, data) => migrateContent(JSON.parse($(data).text()), id))
+    .get(),
+});
+const originalMeta = $("meta[name][content],meta[property][content]")
+  .filter((_, element) =>
+    /^(?:og:|twitter:|article:|robots$|description$)/.test(
+      $(element).attr("name") || $(element).attr("property") || "",
+    ),
+  )
+  .map((_, element) => ({
+    name: $(element).attr("name"),
+    property: $(element).attr("property"),
+    content: migrateContent($(element).attr("content")!, id),
+  }))
+  .get();
+const keys = new Set(originalMeta.map((tag) => tag.name || tag.property));
+metadata.meta = [
+  ...metadata.meta.filter((tag) => !keys.has(tag.name || tag.property)),
+  ...originalMeta,
+];
+const body = migrateText(archive.body, id);
+const related = archive.related.map((href) => new URL(migrateURL(href, id), origin).pathname);
+const helpHref = id === "tutu" ? `/tutu/help/${locale === "zh-Hans" ? "zh-hans/" : ""}` : undefined;
+const cover = /^\s*<figure\b/i.test(body) || body.includes(guide.cover) ? undefined : guide.cover;
+---
+
+<ProductStoryLayout
+  {product}
+  route={guide.href}
+  productRoute={source.route}
+  intro={source.intro}
+  {locale}
+  {languages}
+  {metadata}
+  guideHref={catalog.href}
+  {helpHref}
+  faqHref={helpHref ? `${helpHref}#faq` : `${source.route}#faq`}
+  hasReviews={["tutu", "dailyapod", "gosleep"].includes(id)}
+  links={migrateContent(archive.footerLinks, id)}
+>
+  <GuideArticleLayout
+    {product}
+    productRoute={source.route}
+    {locale}
+    {catalog}
+    {guide}
+    contents={archive.contents}
+    {related}
+    {cover}
+    byline={archive.byline}
+    updated={archive.updated}
+    closingNote={archive.closingNote}
+    action={source.action}
+  >
+    <Fragment
+      slot="intro"
+      set:html={`${archive.intro ? `<p>${migrateText(archive.intro, id)}</p>` : ""}${archive.version ? `<p class="story-meta">${migrateText(archive.version, id)}</p>` : ""}`}
+    />
+    <Fragment set:html={body} />
+  </GuideArticleLayout>
+</ProductStoryLayout>
