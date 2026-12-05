@@ -2,23 +2,190 @@
 import { productGuides } from "../../content/product-guides";
 import { storyProducts } from "../../content/story-products";
 import { migrateContent } from "@ajigu/site-kit/urls";
-import pages from "./content/pages.json";
+import { ProductHero } from "@ajigu/site-kit/components/ProductHero";
+import { ProductFeatureTour } from "@ajigu/site-kit/components/ProductFeatureTour";
+import { ProductSections } from "@ajigu/site-kit/components/ProductSections";
+import {
+  ProductStory,
+  ProductPlatforms,
+  ProductGuidePreview,
+} from "@ajigu/site-kit/components/ProductStory";
+import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
+import { LinkButton } from "@ajigu/ui/components/link-button";
+import type pages from "./content/pages.json";
 import product from "./content/product.json";
+import story from "./content/story.json";
+import { desktopArtwork, moodskFeaturePreviews } from "./content/preview";
 import Onboarding from "./components/Onboarding";
-import ProductLanding from "@ajigu/site-kit/layouts/ProductLanding.astro";
 
 interface Props {
   page: (typeof pages)[number];
 }
 const page = migrateContent(Astro.props.page, "moodsk");
 const identity = migrateContent(product, "moodsk");
+const locale = page.locale as keyof typeof story;
+const copy = story[locale];
+const catalog = productGuides("moodsk", locale);
+const desktopGuide = catalog.entries.find(({ href }) => href.endsWith("/customize-mac-desktop/"));
+if (desktopGuide) catalog.featured = [desktopGuide, ...catalog.featured.slice(0, 2)];
+const storeAction = page.actions[0];
+const download = page.sections.find(({ id }) => id === "download")!;
+const previews = moodskFeaturePreviews(locale);
+const features = (Object.keys(copy.features) as (keyof typeof previews)[]).map((key) => ({
+  ...copy.features[key],
+  image: previews[key],
+}));
+const details = page.sections
+  .filter(({ id }) => id !== "download")
+  .map((section) => {
+    if (section.id === "features") return { ...section, id: "folder-icon-features" };
+    if (section.id === "section-6") return { ...section, items: section.items?.slice(0, 2) };
+    return section;
+  });
+
+const title = `${copy.heading} | Moodsk`;
+const metadata = {
+  ...page.metadata,
+  title,
+  meta: page.metadata.meta.map((tag) => {
+    if (tag.property === "og:title" || tag.name === "twitter:title") {
+      return { ...tag, content: title };
+    }
+    if (
+      tag.name === "description" ||
+      tag.property === "og:description" ||
+      tag.name === "twitter:description"
+    ) {
+      return { ...tag, content: copy.intro };
+    }
+    return tag;
+  }),
+  structuredData: page.metadata.structuredData.map((entry) => ({
+    ...entry,
+    ...("@graph" in entry && {
+      "@graph": entry["@graph"]?.map((node) => {
+        if (node["@type"] === "SoftwareApplication") return { ...node, description: copy.intro };
+        if (node["@type"] === "WebPage") return { ...node, name: title };
+        return node;
+      }),
+    }),
+  })),
+};
 ---
 
-<ProductLanding
-  page={page}
-  catalog={productGuides("moodsk", page.locale)}
-  platforms={storyProducts.moodsk[1]}
+<ProductStoryLayout
   product={identity}
+  {metadata}
+  {locale}
+  route={page.route}
+  productRoute={page.route}
+  languages={page.languages}
+  intro={copy.intro}
+  guideHref={catalog.href}
+  mainId={page.mainId}
+  faqHref="#faq"
+  links={page.footerLinks}
+  landing
 >
-  <Onboarding slot="demo" locale={page.locale} client:load />
-</ProductLanding>
+  <ProductStory id={page.mainId}>
+    <ProductHero
+      slot="hero"
+      id={identity.id}
+      name={identity.name}
+      heading={copy.heading}
+      intro={copy.intro}
+      hasGallery
+    >
+      <Fragment slot="actions">
+        <LinkButton {...storeAction} />
+        <LinkButton href="#desktop-demo" label={copy.preview} variant="outline" />
+      </Fragment>
+      <div slot="art" class="moodsk-hero-art">
+        <img {...desktopArtwork} alt={copy.art} decoding="async" fetchpriority="high" />
+      </div>
+    </ProductHero>
+
+    <ProductPlatforms slot="platforms" {locale} platforms={storyProducts.moodsk[1]} />
+
+    <section slot="workflow" class="studio-shell story-section" id="showcase">
+      <header class="story-section-heading" id="how">
+        <h2>{copy.workflowHeading}</h2>
+        <p>{copy.workflowIntro}</p>
+      </header>
+      <ol class="workflow-steps">
+        {copy.steps.map(({ title, body }) => (
+          <li>
+            <h3>{title}</h3>
+            <p>{body}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section slot="features" class="studio-shell story-section moodsk-features" id="features">
+      <header class="story-section-heading">
+        <h2>{copy.featuresHeading}</h2>
+        <p>{copy.featuresIntro}</p>
+      </header>
+      <ProductFeatureTour items={features} client:load>
+        <img
+          {...previews.themes}
+          alt={copy.features.themes.title}
+          loading="lazy"
+          decoding="async"
+        />
+      </ProductFeatureTour>
+      <section class="moodsk-demo" id="desktop-demo" aria-labelledby="desktop-demo-title">
+        <header class="story-section-heading">
+          <h2 id="desktop-demo-title">{copy.preview}</h2>
+          <p>{copy.demoIntro}</p>
+        </header>
+        <Onboarding {locale} client:load />
+      </section>
+    </section>
+
+    <ProductGuidePreview slot="guides" {locale} {catalog} intro={copy.guideIntro}>
+      <div class="story-guide-resources">
+        <ProductSections sections={details} client:load />
+      </div>
+    </ProductGuidePreview>
+
+    <section slot="closing" class="studio-shell story-section story-download" id="download">
+      <header class="story-section-heading">
+        <h2>{download.title}</h2>
+      </header>
+      <LinkButton {...storeAction} />
+      <div class="story-download-note prose" set:html={download.body} />
+    </section>
+  </ProductStory>
+</ProductStoryLayout>
+
+<style>
+  .moodsk-hero-art {
+    display: grid;
+    justify-items: center;
+    padding: var(--space-2) var(--space-4) var(--space-6);
+  }
+
+  .moodsk-hero-art img {
+    width: min(100%, 490px);
+    height: auto;
+  }
+
+  .moodsk-features :global(.story-tour-frame) {
+    min-height: 0;
+  }
+
+  .moodsk-features :global(.story-tour-frame img) {
+    width: 100%;
+    height: clamp(205px, 34vw, 350px);
+    object-fit: contain;
+    border-radius: var(--radius-control);
+  }
+
+  .moodsk-demo {
+    display: grid;
+    gap: var(--section-content-gap);
+    margin-top: var(--space-8);
+  }
+</style>

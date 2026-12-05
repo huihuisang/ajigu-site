@@ -84,6 +84,11 @@
   height: 90%;
   border-radius: clamp(4px, 1vw, 10px);
 }
+.work-tile--moodsk .gallery-screenshots img {
+  height: 85%;
+  max-width: 100%;
+  object-fit: contain;
+}
 .gallery-caption {
   container-type: normal;
   display: block;

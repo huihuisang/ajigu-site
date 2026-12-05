@@ -1,0 +1,214 @@
+{
+  "en-GB": {
+    "heading": "Make your Mac desktop yours",
+    "intro": "Pair wallpapers with matching folder icons, add desktop widgets and try cursor effects. Change one folder icon or give the whole desktop a new look.",
+    "summary": "Mac desktop themes, folder icons, widgets and cursor effects.",
+    "preview": "Try the desktop demo",
+    "art": "Moodsk’s Pearl Picnic desktop artwork with a matching wallpaper, folder icons and widgets",
+    "workflowHeading": "Set up your desktop in three steps",
+    "workflowIntro": "Start with a theme, then decide which details to make your own.",
+    "steps": [
+      {
+        "title": "Choose a theme",
+        "body": "Browse the theme gallery and preview the wallpaper and matching icons."
+      },
+      {
+        "title": "Set the wallpaper and icons",
+        "body": "Set the wallpaper, then apply an icon to one folder or update a group of folders together."
+      },
+      {
+        "title": "Add the finishing touches",
+        "body": "Pick a widget for the things you glance at often, or preview a cursor effect before turning it on."
+      }
+    ],
+    "featuresHeading": "What you can do with Moodsk",
+    "featuresIntro": "Select a feature to see an example from the Mac app.",
+    "features": {
+      "themes": {
+        "title": "Desktop themes",
+        "body": "Explore coordinated wallpapers and folder icons, from quiet rooms to miniature worlds."
+      },
+      "icons": {
+        "title": "Custom folder icons",
+        "body": "Build icons in layers with images, text, emoji and SF Symbols. Apply them in batches or restore the defaults."
+      },
+      "widgets": {
+        "title": "Desktop widgets",
+        "body": "Choose designs for clocks, calendars, photos, music and more."
+      },
+      "cursor": {
+        "title": "Cursor effects",
+        "body": "Preview bubbles, koi and sparkles. Adjust movement and click effects separately."
+      },
+      "wallpapers": {
+        "title": "Wallpapers",
+        "body": "Browse the wallpaper library or import your own photos."
+      },
+      "tools": {
+        "title": "File organisation",
+        "body": "Set rules for sorting files and hide selected desktop icons."
+      }
+    },
+    "demoIntro": "Step through six scenes to explore icons, wallpapers, widgets and cursor effects.",
+    "guideIntro": "See how to customise your desktop, change folder icons and organise them by colour."
+  },
+  "zh-Hans": {
+    "heading": "给 Mac 桌面换个样子",
+    "intro": "壁纸和文件夹图标可以成套更换，再按需要添加小组件和光标特效。",
+    "summary": "Mac 桌面主题、文件夹图标、小组件和光标特效。",
+    "preview": "体验桌面演示",
+    "art": "Moodsk 的珍珠野餐桌面设计，包含配套壁纸、文件夹图标和小组件",
+    "workflowHeading": "三步布置你的 Mac 桌面",
+    "workflowIntro": "从一套主题开始，再按你的习惯调整每个细节。",
+    "steps": [
+      {
+        "title": "挑一套喜欢的主题",
+        "body": "在主题库里预览壁纸和配套的文件夹图标。"
+      },
+      {
+        "title": "换上壁纸和图标",
+        "body": "设置壁纸，再给一个文件夹换图标，或一次更换多个文件夹的图标。"
+      },
+      {
+        "title": "加上常用小组件",
+        "body": "把时钟、照片或待办放到桌面，也可以先预览光标特效再开启。"
+      }
+    ],
+    "featuresHeading": "Moodsk 可以做什么",
+    "featuresIntro": "选择一项功能，查看它在 Mac App 里的效果。",
+    "features": {
+      "themes": {
+        "title": "桌面主题",
+        "body": "从房间场景到微缩世界，挑选已经搭配好的壁纸和文件夹图标。"
+      },
+      "icons": {
+        "title": "自定义文件夹图标",
+        "body": "用图片、文字、表情和 SF Symbols 分层制作图标，支持批量应用和恢复默认。"
+      },
+      "widgets": {
+        "title": "桌面小组件",
+        "body": "为时钟、日历、照片和音乐等小组件挑选喜欢的样式。"
+      },
+      "cursor": {
+        "title": "光标特效",
+        "body": "预览泡泡、锦鲤和星光，分别调整移动与点击效果。"
+      },
+      "wallpapers": {
+        "title": "壁纸",
+        "body": "浏览壁纸库，或导入自己的照片作为壁纸。"
+      },
+      "tools": {
+        "title": "文件整理",
+        "body": "设置规则归类文件，也可以隐藏选中的桌面图标。"
+      }
+    },
+    "demoIntro": "在六个互动场景里体验图标、壁纸、小组件和光标特效。",
+    "guideIntro": "跟着教程布置桌面、更换文件夹图标，再用颜色区分常用文件夹。"
+  },
+  "ja": {
+    "heading": "Mac のデスクトップを、自分らしく",
+    "intro": "壁紙とおそろいのフォルダアイコンに、ウィジェットやカーソルエフェクトをプラス。Moodsk なら、フォルダ一つからデスクトップ全体までカスタマイズできます。",
+    "summary": "Mac のデスクトップテーマ、フォルダアイコン、ウィジェット、カーソルエフェクト。",
+    "preview": "デスクトップデモを試す",
+    "art": "Moodsk の Pearl Picnic。おそろいの壁紙、フォルダアイコン、ウィジェットを配置したデスクトップ",
+    "workflowHeading": "3 ステップでデスクトップをアレンジ",
+    "workflowIntro": "テーマを選んでから、好みに合わせて細部を調整します。",
+    "steps": [
+      {
+        "title": "テーマを選ぶ",
+        "body": "ギャラリーで壁紙とおそろいのフォルダアイコンをプレビューします。"
+      },
+      {
+        "title": "壁紙とアイコンを変更する",
+        "body": "壁紙を設定し、一つのフォルダにアイコンを適用するか、複数のフォルダを一括で変更します。"
+      },
+      {
+        "title": "ウィジェットを加える",
+        "body": "時計や写真、タスクをデスクトップに配置。カーソルエフェクトは有効にする前に試せます。"
+      }
+    ],
+    "featuresHeading": "Moodsk でできること",
+    "featuresIntro": "機能を選ぶと、Mac アプリでの使い方が画像でわかります。",
+    "features": {
+      "themes": {
+        "title": "デスクトップテーマ",
+        "body": "部屋の風景やミニチュアの世界など、壁紙とフォルダアイコンのテーマを選べます。"
+      },
+      "icons": {
+        "title": "カスタムフォルダアイコン",
+        "body": "画像、文字、絵文字、SF Symbols をレイヤーで組み合わせます。一括適用や元のアイコンへの復元もできます。"
+      },
+      "widgets": {
+        "title": "デスクトップウィジェット",
+        "body": "時計、カレンダー、写真、音楽などのウィジェットを好きなデザインに。"
+      },
+      "cursor": {
+        "title": "カーソルエフェクト",
+        "body": "泡、鯉、きらめきなどを試して、移動時とクリック時のエフェクトを個別に調整できます。"
+      },
+      "wallpapers": {
+        "title": "壁紙",
+        "body": "ライブラリから探すか、自分の写真を壁紙として読み込めます。"
+      },
+      "tools": {
+        "title": "ファイル整理",
+        "body": "ルールを指定してファイルを分類し、選択したデスクトップアイコンを非表示にできます。"
+      }
+    },
+    "demoIntro": "6 つのシーンでアイコン、壁紙、ウィジェット、カーソルエフェクトを体験できます。",
+    "guideIntro": "デスクトップのアレンジ、フォルダアイコンの変更と色分けを英語のガイドで紹介します。"
+  },
+  "ko": {
+    "heading": "Mac 데스크탑을 내 취향대로",
+    "intro": "배경화면과 어울리는 폴더 아이콘을 고르고 위젯과 커서 효과를 더하세요. Moodsk로 폴더 하나부터 데스크탑 전체까지 꾸밀 수 있어요.",
+    "summary": "Mac 데스크탑 테마, 폴더 아이콘, 위젯과 커서 효과.",
+    "preview": "데스크탑 데모 체험하기",
+    "art": "배경화면, 폴더 아이콘, 위젯을 함께 배치한 Moodsk의 Pearl Picnic 데스크탑",
+    "workflowHeading": "세 단계로 데스크탑 꾸미기",
+    "workflowIntro": "테마를 고른 다음 원하는 부분을 취향에 맞게 조정하세요.",
+    "steps": [
+      {
+        "title": "테마 고르기",
+        "body": "갤러리에서 배경화면과 어울리는 폴더 아이콘을 미리 보세요."
+      },
+      {
+        "title": "배경화면과 아이콘 바꾸기",
+        "body": "배경화면을 설정하고 폴더 하나에 아이콘을 적용하거나 여러 폴더를 한꺼번에 바꾸세요."
+      },
+      {
+        "title": "위젯으로 마무리하기",
+        "body": "시계, 사진, 할 일을 데스크탑에 두세요. 커서 효과는 켜기 전에 미리 볼 수 있어요."
+      }
+    ],
+    "featuresHeading": "Moodsk로 할 수 있는 일",
+    "featuresIntro": "기능을 선택해 Mac 앱에 표시되는 예시를 살펴보세요.",
+    "features": {
+      "themes": {
+        "title": "데스크탑 테마",
+        "body": "방 안 풍경부터 미니어처 세상까지, 배경화면과 폴더 아이콘이 어울리는 테마를 골라보세요."
+      },
+      "icons": {
+        "title": "나만의 폴더 아이콘",
+        "body": "이미지, 텍스트, 이모지, SF Symbols를 레이어로 조합하세요. 여러 폴더에 적용하거나 기본 아이콘으로 복원할 수 있어요."
+      },
+      "widgets": {
+        "title": "데스크탑 위젯",
+        "body": "시계, 캘린더, 사진, 음악 위젯을 원하는 스타일로 꾸며보세요."
+      },
+      "cursor": {
+        "title": "커서 효과",
+        "body": "비눗방울, 비단잉어, 반짝임을 미리 보고 이동과 클릭 효과를 따로 조정하세요."
+      },
+      "wallpapers": {
+        "title": "배경화면",
+        "body": "배경화면 보관함에서 고르거나 내 사진을 가져오세요."
+      },
+      "tools": {
+        "title": "파일 정리",
+        "body": "규칙을 만들어 파일을 분류하고 선택한 데스크탑 아이콘을 숨길 수 있어요."
+      }
+    },
+    "demoIntro": "여섯 가지 장면에서 아이콘, 배경화면, 위젯, 커서 효과를 체험해 보세요.",
+    "guideIntro": "데스크탑 꾸미기, 폴더 아이콘 변경과 색상 구분을 영어 가이드에서 알아보세요."
+  }
+}
