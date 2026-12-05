@@ -1,8 +1,10 @@
 import { load } from "cheerio";
 import { getStoryCopy } from "@ajigu/site-kit/story-copy";
+import type { GuideEntry } from "@ajigu/site-kit/models";
 import {
   tutuEditorial,
   tutuEditorialDate,
+  tutuEditorialRoutes,
   tutuGuideDirectoryPath,
   tutuGuideLocale,
 } from "./editorials";
@@ -59,23 +61,27 @@ export function tutuGuides(locale: string) {
     timeZone: "UTC",
   }).format(new Date(published));
 
+  const editorialEntry = (
+    editorial: NonNullable<ReturnType<typeof tutuEditorial>>,
+    i: number,
+  ): GuideEntry => ({
+    href: editorial.href,
+    cover: editorial.cover,
+    index: String(i + 1).padStart(2, "0"),
+    title: editorial.title,
+    description: editorial.description,
+    category: getStoryCopy(language).category,
+    time: editorial.time,
+    updated: editorial.updated,
+  });
+
   const entries = $("main article")
-    .map((i, item) => {
+    .map((i, item): GuideEntry => {
       const anchor = $(item).find("h2 a");
       const route = anchor.attr("href")!;
       const slug = route.split("/")[2];
       const editorial = tutuEditorial(slug, language);
-      if (editorial) {
-        return {
-          href: editorial.href,
-          cover: editorial.cover,
-          index: String(i + 1).padStart(2, "0"),
-          title: editorial.title,
-          description: editorial.description,
-          category: getStoryCopy(language).category,
-          time: editorial.time,
-        };
-      }
+      if (editorial) return editorialEntry(editorial, i);
       if (localized) throw new Error(`Missing ${language} TUTU guide: ${slug}`);
       const article = load(source(route));
       const body = article("main article").text().trim() || article("main").text().trim();
@@ -92,6 +98,12 @@ export function tutuGuides(locale: string) {
       };
     })
     .get();
+  const listed = new Set(entries.map(({ href }) => href));
+  for (const route of tutuEditorialRoutes) {
+    if (route.locale !== language || listed.has(route.href)) continue;
+    const editorial = tutuEditorial(route.slug, language);
+    if (editorial) entries.push(editorialEntry(editorial, entries.length));
+  }
 
   return {
     language,

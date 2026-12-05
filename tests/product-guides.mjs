@@ -42,6 +42,17 @@ const destinations = new Set(),
   matrix = [],
   editorials = [];
 const tutuLocales = { en: "", "zh-Hans": "zh-hans/", ja: "ja/", ko: "ko/" };
+const tutuGuideContent = "../apps/ajigu/src/products/tutu/content";
+const topics = await read(`${tutuGuideContent}/editorial-media.json`);
+const tutuCopies = Object.fromEntries(
+  await Promise.all(
+    Object.keys(tutuLocales).map(async (locale) => [
+      locale,
+      await read(`${tutuGuideContent}/editorial-${locale.toLowerCase()}.json`),
+    ]),
+  ),
+);
+const bugReportSlug = "annotate-iphone-screenshots-for-bug-reports";
 const tutuAlternates = (slug = "") => {
   const base = "/tutu/guides/" + (slug ? `${slug}/` : "");
   return Object.fromEntries(
@@ -116,10 +127,6 @@ try {
       await checkTutuSEO(page, expected, guideLocale, sitemap);
       if (["ja", "ko"].includes(guideLocale)) {
         await checkTutuStore(page, guideLocale);
-        const dates = await page
-          .locator(".story-guide-card time")
-          .evaluateAll((nodes) => nodes.map(({ dateTime }) => dateTime));
-        assert.deepEqual(dates, Array(8).fill("2026-12-03"));
         const help = await page.request.get(origin + `/tutu/help/${guideLocale}/`);
         assert.ok(help.ok());
         const helpPage = load(await help.text());
@@ -134,7 +141,27 @@ try {
       featured.every((href) => links.includes(href)),
       entry.route,
     );
-    if (entry.id === "tutu") assert.equal(links.length, 8, target);
+    if (entry.id === "tutu") {
+      const guideLocale = entry.locale === "zh-Hant" ? "zh-Hans" : entry.locale;
+      const newGuide = tutuAlternates(bugReportSlug)[guideLocale];
+      assert.equal(links.length, 9, target);
+      assert.ok(links.includes(new URL(new URL(newGuide).pathname, origin).href), target);
+      const dates = await page
+        .locator(".story-guide-card")
+        .evaluateAll((cards) =>
+          cards.map((card) => [
+            new URL(card.querySelector("h2 a").href).pathname.split("/")[3],
+            card.querySelector("time")?.dateTime,
+          ]),
+        );
+      for (const [slug, date] of dates) {
+        const fallback =
+          guideLocale === "ja" || guideLocale === "ko" || tutuCopies[guideLocale][slug]
+            ? "2026-12-03"
+            : "2026-11-19";
+        assert.equal(date, topics[slug]?.updated ?? fallback, slug);
+      }
+    }
     for (const href of links.filter((link) => !articles.has(link))) {
       const response = await page.request.get(href);
       assert.ok(response.ok(), href);
@@ -211,20 +238,39 @@ try {
       });
     }
   }
-  const topics = await read("../apps/ajigu/src/products/tutu/content/editorial-media.json");
   for (const [slug, topic] of Object.entries(topics)) {
     for (const [locale, suffix] of Object.entries(tutuLocales)) {
       const route = `/tutu/guides/${slug}/${suffix}`;
       await page.setViewportSize({ width: 320, height: 840 });
       await page.goto(origin + route, { waitUntil: "domcontentloaded" });
       await checkTutuSEO(page, tutuAlternates(slug), locale, sitemap);
-      if (!topic.shot && (locale === "en" || locale === "zh-Hans")) continue;
+      const copy = tutuCopies[locale][slug];
+      if (!copy) continue;
       const article = page.locator("article.guide-article-reading");
       const title = (await article.locator("h1").textContent()).trim();
       assert.equal(await page.title(), `${title} | TUTU`, route);
       assert.ok(await page.locator('meta[name="description"]').getAttribute("content"), route);
-      assert.equal(await article.locator("#steps li").count(), 4);
+      assert.equal(await article.locator("#steps li").count(), copy.steps.length);
       assert.ok((await article.locator("#questions h3").count()) >= 2, route);
+      for (const { id, title, paragraphs } of copy.sections) {
+        const section = article.locator(`#${id}`);
+        assert.equal(await section.locator("h2").innerText(), title, route);
+        assert.deepEqual(await section.locator("p").allTextContents(), paragraphs, route);
+      }
+      const relatedGuideSlug =
+        slug === "annotate-screenshot-iphone"
+          ? bugReportSlug
+          : slug === bugReportSlug
+            ? "annotate-screenshot-iphone"
+            : undefined;
+      if (relatedGuideSlug)
+        assert.equal(
+          await page
+            .locator(`#related a[href="/tutu/guides/${relatedGuideSlug}/${suffix}"]`)
+            .count(),
+          1,
+          route,
+        );
       if (["ja", "ko"].includes(locale)) {
         await checkTutuStore(page, locale);
         assert.match(
@@ -243,8 +289,8 @@ try {
         .locator("nav a[href^='#']")
         .evaluateAll((links) => links.map((link) => document.querySelectorAll(link.hash).length));
       assert.ok(
-        anchors.length >= (["ja", "ko"].includes(locale) ? 5 : 7) &&
-          anchors.every((count) => count === 1),
+        anchors.length === copy.sections.length + 4 && anchors.every((count) => count === 1),
+        route,
       );
       await article.locator('nav a[href="#demo"]').click();
       const screenshot = article.locator("#demo img");

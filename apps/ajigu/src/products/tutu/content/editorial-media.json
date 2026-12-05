@@ -1,6 +1,6 @@
 {
   "remove-objects-from-photos-iphone": {
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "shot": "erase",
     "video": true,
     "related": ["remove-text-from-picture-iphone", "blur-part-of-picture-iphone"]
@@ -12,11 +12,13 @@
     "related": ["remove-objects-from-photos-iphone", "blur-part-of-picture-iphone"]
   },
   "blur-part-of-picture-iphone": {
+    "updated": "2026-12-06",
     "shot": "mosaic",
     "video": true,
     "related": ["remove-text-from-picture-iphone", "annotate-screenshot-iphone"]
   },
   "watermark-photos-iphone": {
+    "updated": "2026-12-06",
     "shot": "watermark",
     "video": true,
     "related": ["annotate-screenshot-iphone", "blur-part-of-picture-iphone"]
@@ -24,7 +26,11 @@
   "annotate-screenshot-iphone": {
     "shot": "annotation",
     "video": true,
-    "related": ["blur-part-of-picture-iphone", "watermark-photos-iphone"]
+    "related": [
+      "annotate-iphone-screenshots-for-bug-reports",
+      "blur-part-of-picture-iphone",
+      "watermark-photos-iphone"
+    ]
   },
   "getting-started": {
     "cover": "/tutu/assets/feature-previews/startup-mode-cover.webp",
@@ -44,6 +50,7 @@
     ]
   },
   "extract-subject-from-photo-iphone": {
+    "updated": "2026-12-06",
     "cover": "/tutu/assets/feature-previews/subject-cutout-cover.webp",
     "screenshot": "/tutu/assets/feature-previews/subject-cutout.webp",
     "video": false,
@@ -58,5 +65,11 @@
     "width": 900,
     "height": 1000,
     "related": ["extract-subject-from-photo-iphone", "annotate-screenshot-iphone"]
+  },
+  "annotate-iphone-screenshots-for-bug-reports": {
+    "updated": "2026-12-06",
+    "shot": "annotation",
+    "video": true,
+    "related": ["annotate-screenshot-iphone", "blur-part-of-picture-iphone"]
   }
 }

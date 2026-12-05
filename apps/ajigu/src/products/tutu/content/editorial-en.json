@@ -45,10 +45,19 @@
       },
       {
         "id": "repair-awkward-areas",
-        "title": "How to remove people and cables without bending the background",
+        "title": "How to remove a person without bending the background",
         "paragraphs": [
-          "A small person against a distant wall can usually be marked as one object. If the person overlaps a railing, work in smaller areas so the repair has visible rail sections nearby. On a beach photo, include feet and the shadow on the sand. Remove other people one at a time so you can undo only the pass that distorted the image.",
-          "For a cable crossing the sky, brush along the cable in sections. Change the brush size near rooflines and branches. Finish the sky segment before the edge segment, then compare the repaired edge at full zoom. If the wire crosses fine lettering or a face, try cropping or keep that part of the image unchanged."
+          "A small person against a distant wall can usually be marked as one object. If the person overlaps a railing, work in smaller areas so the repair has visible rail sections nearby. On a beach photo, include feet and the shadow on the sand. Remove other people one at a time so you can undo only the pass that distorted the image."
+        ]
+      },
+      {
+        "id": "remove-power-lines",
+        "title": "How to remove power lines from an iPhone photo",
+        "paragraphs": [
+          "If a power line crosses an open sky, brush over it in short sections. Where the same wire crosses a roof or tree, zoom in and edit that part separately. A smaller patch makes it easier to spot and undo a bad repair.",
+          "Open the original in TUTU and choose the brush in Remove. Zoom until you can see both edges of the wire. Use a brush just wide enough to cover the wire and its dark fringe. Trace one short length of one wire at a time. If a dark thread remains, undo and include a little more of the edge. If the sky has a pale stripe, try a shorter pass.",
+          "Imagine a wire that runs through pale sky, touches the peak of a red roof, and disappears into leaves. Clear the sky first, stopping before the roof. Use a smaller brush at the crossing and check the roofline from one side to the other. If it dips or doubles, undo and keep both sides of the roofline visible around a smaller selection. Work on the wire across the leaves in its own pass.",
+          "If the same edge still looks distorted, keep that detail or crop out the distraction when the composition allows. Check up close and at the size your recipient will see. Saving to Photos requires TUTU Premium. For a wire entirely against a simple sky, Apple Photos Clean Up is another option on supported iPhones."
         ]
       },
       {
@@ -223,6 +232,17 @@
         ]
       },
       {
+        "id": "redact-email-address",
+        "title": "How to redact an email address in an iPhone screenshot",
+        "paragraphs": [
+          "Crop parts of the screenshot your recipient can do without. Cover each remaining email address with a fully opaque rectangle and review the image you plan to attach.",
+          "For a screenshot of a checkout error, keep the message and enough of the page title to identify the screen. Look for the address in the account menu, the suggestion above the keyboard, and any notification banner. Use a separate cover for each instance. Leave a little space around the entire address, including characters that hang below the line.",
+          "Open a copy in Photos and choose Markup. Add a rectangle with a solid fill and full opacity. Resize it to cover the address from the first character through the domain. A translucent highlighter can leave letters visible. If you can still read part of the address, adjust the fill or replace the shape.",
+          "Open the saved copy, zoom in on the edges of each cover, and check the notification area and keyboard suggestions again. Choose that copy when attaching it. If you share it with AirDrop, leave All Photos Data off in the Photos share options. That setting can send the original and edit history.",
+          "If your TUTU editor includes Mosaic, use a manual selection with Solid Cover for each address and inspect the saved image the same way."
+        ]
+      },
+      {
         "id": "review-next",
         "title": "What to do when automatic face detection misses someone",
         "paragraphs": [
@@ -249,6 +269,10 @@
       {
         "title": "Apple Support: add filled shapes, text and more with Markup",
         "href": "https://support.apple.com/guide/iphone/iphcdb1d0bc7/ios"
+      },
+      {
+        "title": "Apple Support: photo sharing options",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iphf28f17237/ios"
       }
     ]
   },
@@ -294,6 +318,16 @@
         "paragraphs": [
           "There is no single correct opacity. Test the result at the sharing size and at full size. Over light sand, choose a readable placement or opacity. Over a dark jacket or sea, make sure the mark does not pull more attention than the subject.",
           "Change one setting at a time. If two lines read as one dense pattern, widen the spacing before reducing opacity. If the texture is busy, try a quieter corner or a simpler word. A value such as 47% is an example for one photo. Start with what looks readable on your own image."
+        ]
+      },
+      {
+        "id": "repeated-proof-watermark",
+        "title": "How to add a repeated proof watermark to photos on iPhone",
+        "paragraphs": [
+          "If a client is choosing photos on a phone, use a short label such as PROOF · 07. Repeat it so a tight crop is more likely to keep the proof number visible. Leave enough space for the client to judge faces, expressions, and framing. Keep clean originals for delivery.",
+          "If your TUTU editor includes Watermark, open one photo and enter the label. Set Size first, then adjust Horizontal Spacing and Vertical Spacing to leave open areas over details. Try a slight angle if a straight row blends into the horizon. Ask the client to reply with the number of the photo they want.",
+          "Set Opacity after the layout looks right. For a portrait with a light wall and a dark coat, check both areas. If the labels are too dense, widen the spacing first. If they disappear over the wall, try a darker color or raise the opacity. Open the saved proof at chat-preview size and see whether you can read the number and judge the photo. Saving to Photos from TUTU requires Premium.",
+          "If Watermark is unavailable, add one high-contrast text label in Apple Markup and place it within the main crop. For the next photo, keep the format and give it its own number. A visible watermark can be edited or cropped, so keep the original and proof as separate copies."
         ]
       },
       {
@@ -397,6 +431,128 @@
       {
         "title": "Apple Support: add arrows, shapes and text with Markup",
         "href": "https://support.apple.com/guide/iphone/iphcdb1d0bc7/ios"
+      }
+    ]
+  },
+  "extract-subject-from-photo-iphone": {
+    "title": "How to cut out a subject from a photo on iPhone",
+    "description": "Extract a person, pet, or object from an iPhone photo. Check the cutout edges and save a transparent PNG for use on another image.",
+    "intro": [
+      "Choose a photo where the subject stands out from the background. If your TUTU version has Extract Subject in Remove, use its preview to check hair, hands, and other fine edges before saving or reusing the result."
+    ],
+    "steps": [
+      {
+        "title": "Choose a clear subject",
+        "text": "Open a photo with a clear foreground. Look for contrast around hair, tails, or hands, and leave a little space around the edges you want to keep."
+      },
+      {
+        "title": "Find the cutout preview",
+        "text": "In a TUTU version with Extract Subject, open Remove and choose that tool. Let the scan finish, then zoom in on narrow gaps and fine edges."
+      },
+      {
+        "title": "Inspect the edge",
+        "text": "Compare the subject on a light and a dark background when you can. Add a white outline if you want the cutout to read as a sticker on another photo."
+      },
+      {
+        "title": "Save or reuse the subject",
+        "text": "Use a file path that preserves transparency when taking the result to another editor. To make a composition within TUTU, open the destination image and use the sticker workflow."
+      }
+    ],
+    "imageAlt": "The original beach portrait beside the person isolated from the background",
+    "mediaNote": "Compare the outline of the arm and hair with the original. The empty area around the subject can be checked against a second background after export.",
+    "sections": [
+      {
+        "id": "save-transparent-png",
+        "title": "How to save a photo cutout as a transparent PNG on iPhone",
+        "paragraphs": [
+          "If you need to place a cutout over another image, export it as a PNG and import that file into the destination app. Put the cutout over a bright color to check the transparency. The color should show around the subject. A PNG can still contain a solid background.",
+          "On an iPhone with Preview, open a copy and tap More → Remove Background. This option appears when Preview detects a subject. After the background is removed, open the actions menu next to the filename, tap Export, choose PNG, and save the file where you can find it in Files.",
+          "If Preview misses the subject, try a photo with a clearer outline or crop out another object first. On a supported iPhone with iOS 16 or later, you can also hold the subject in Photos and choose Share. Inspect the cutout in the destination app.",
+          "Imagine placing a coffee mug on a blue menu. Import the PNG from Files and check whether the blue shows through the handle and around the rim. If a white rectangle appears after pasting, import the file directly. If the exported file itself has a white rectangle, remove the background again and re-export. Converting an image with a solid background to PNG keeps that background.",
+          "If your TUTU editor includes Extract Subject, use its preview to inspect edges and small gaps. To place the subject on another photo in TUTU, open the destination photo and use the sticker workflow in the related guide."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "What if the subject blends into the background?",
+        "text": "Try a photo with clearer lighting at the edges, or crop away other objects before asking the editor to find the subject."
+      },
+      {
+        "title": "Can I use the cutout on another photo?",
+        "text": "Yes. Follow the related sticker guide to place it in a TUTU composition, or import the transparent image in another editor."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple Support: create and share photo cutouts",
+        "href": "https://support.apple.com/en-ug/102460"
+      },
+      {
+        "title": "Apple Support: remove a background in Preview",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iphf1900dea2/ios"
+      },
+      {
+        "title": "Apple Support: export PNG in Preview",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph61c20afe1/ios"
+      }
+    ]
+  },
+  "annotate-iphone-screenshots-for-bug-reports": {
+    "title": "How to annotate iPhone screenshots for a bug report",
+    "description": "Make an iPhone bug report easier to reproduce with numbered screenshots, clear tap targets, and a short example of expected and actual results.",
+    "intro": [
+      "Capture the screen just before the problem and another showing the result. Give each screenshot the same number as the written step it illustrates. This lets the reader follow your taps and see where the result changed."
+    ],
+    "steps": [
+      {
+        "title": "Capture the starting screen, last action, and result",
+        "text": "Reproduce the issue. Capture the last screen where things work, the control you tap, and the screen that shows the problem. If two actions happen on the same screen, one image can cover both."
+      },
+      {
+        "title": "Crop the screenshot and cover private details",
+        "text": "Keep the screen title and the relevant control. Crop unrelated areas, and use opaque covers on names, email addresses, and notifications before you add instructions."
+      },
+      {
+        "title": "Add step numbers and point to the control",
+        "text": "Open Markup and add the step number using a text box. Use an arrow if the tap target is unclear. Place the tip by the edge of the control so the reader can still read its label. If your TUTU editor has Annotate, its number and arrow tools work for the same layout."
+      },
+      {
+        "title": "Send the numbered images with the written steps",
+        "text": "Match every number to the written action. Include your iPhone model, iOS version, app version, and whether you can repeat the issue. Reopen the images you plan to attach and check that the numbers and labels are readable."
+      }
+    ],
+    "imageAlt": "TUTU App Store screenshot showing a circle and arrow highlighting a blue door handle",
+    "mediaNote": "This is a tool demonstration for arrows and circles. The notes app sequence below is a separate written example. The recording shows the arrow pointing toward the circle on the door handle and a magnifier frame adjusted on a lighthouse postcard. The recorded interface is in Simplified Chinese.",
+    "sections": [
+      {
+        "id": "bug-report-example",
+        "title": "Example of a bug report with three screenshots",
+        "paragraphs": [
+          "Here is an example for a notes app that shows a blank screen after you archive a note.",
+          "1. Open the note in screenshot 1. 2. Open the three-dot menu and tap Archive as shown in screenshot 2. 3. Wait for the next screen. Screenshot 3 shows a blank page.",
+          "Write Expected and Actual on separate lines. You expected to return to the notes list. You got a blank screen. If the blank screen flashes and disappears, add a short recording that shows its timing."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "How many screenshots should I attach?",
+        "text": "Attach enough to show the last action and its result. If the control and the result appear on the same screen, label both on one image and explain the order in the written steps."
+      },
+      {
+        "title": "What if the problem disappears before I can capture it?",
+        "text": "Record the short sequence leading up to the issue and attach the recording with the steps and app version."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple Support: take a screenshot on iPhone",
+        "href": "https://support.apple.com/en-us/102616"
+      },
+      {
+        "title": "Apple Developer: report reproducible bugs",
+        "href": "https://developer.apple.com/feedback-assistant/"
       }
     ]
   }

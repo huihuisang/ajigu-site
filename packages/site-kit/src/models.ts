@@ -74,6 +74,7 @@ export interface GuideEntry {
   description: string;
   category: string;
   time?: string;
+  updated?: string;
 }
 
 export interface GuideCatalog {

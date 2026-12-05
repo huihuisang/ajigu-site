@@ -21,13 +21,17 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
   const generated = (await Promise.all(["loglift", "walkbox"].map(async (product) =>
     JSON.parse(await readFile(new URL(`apps/ajigu/src/products/${product}/content/pages.json`, root), "utf8"))
   ))).flat();
-  const tutuGuides = await Promise.all(["ja", "ko"].map(async (locale) => {
+  const tutuLegacySitemap = await readFile(new URL("apps/ajigu/public/tutu/sitemap.xml", root), "utf8");
+  const tutuLegacyPaths = new Set(
+    [...tutuLegacySitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => new URL(url).pathname),
+  );
+  const tutuGuides = await Promise.all(["en", "zh-hans", "ja", "ko"].map(async (locale) => {
     const path = `apps/ajigu/src/products/tutu/content/editorial-${locale}.json`;
     const guides = JSON.parse(await readFile(new URL(path, root), "utf8"));
-    return [
-      `/tutu/guides/${locale}/`,
-      ...Object.keys(guides).map((slug) => `/tutu/guides/${slug}/${locale}/`),
-    ];
+    const suffix = locale === "en" ? "" : `${locale}/`;
+    return [`/guides/${suffix}`, ...Object.keys(guides).map((slug) => `/guides/${slug}/${suffix}`)]
+      .filter((route) => !tutuLegacyPaths.has(route))
+      .map((route) => `/tutu${route}`);
   }));
   assert.deepEqual(urls.sort(), [...routes, ...generated.map((page) => page.route), "/walkbox/privacy/", ...tutuGuides.flat()].map((route) => domain + route).sort());
   for (const page of generated) {

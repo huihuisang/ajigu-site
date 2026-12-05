@@ -177,17 +177,27 @@ export async function checkBuild() {
           const expected = guideIndexContent(original, site);
           assert.equal(transformed("main h1").text(), expected.title);
           assert.equal(transformed(".story-library-heading p").text(), expected.description);
+          const archivedSlugs = new Set(expected.entries.map(({ href }) => href.split("/")[2]));
+          const archivedEntries = expected.entries.map((entry) => {
+            const slug = entry.href.split("/")[2];
+            const editorial = Object.hasOwn(editorials, slug) ? editorials[slug] : undefined;
+            return {
+              title: editorial?.title ?? entry.title,
+              href: migrateURL(entry.href, site),
+              description: editorial?.description ?? entry.description,
+            };
+          });
+          const localizedSuffix = file.includes("/zh-hans/") ? "zh-hans/" : "";
+          const editorialEntries = Object.entries(editorials)
+            .filter(([slug]) => !archivedSlugs.has(slug))
+            .map(([slug, { title, description }]) => ({
+              title,
+              href: `/tutu/guides/${slug}/${localizedSuffix}`,
+              description,
+            }));
           assert.deepEqual(
             guideEntries(transformed),
-            expected.entries.map((entry) => {
-              const slug = entry.href.split("/")[2];
-              const editorial = Object.hasOwn(editorials, slug) ? editorials[slug] : undefined;
-              return {
-                title: editorial?.title ?? entry.title,
-                href: migrateURL(entry.href, site),
-                description: editorial?.description ?? entry.description,
-              };
-            }),
+            [...archivedEntries, ...editorialEntries],
             file,
           );
         } else if (isArchivedGuide(site, file)) {
