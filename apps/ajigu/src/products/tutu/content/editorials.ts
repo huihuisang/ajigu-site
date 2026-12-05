@@ -8,6 +8,7 @@ interface GuideSection {
   id: string;
   title: string;
   paragraphs: string[];
+  image?: { src: string; alt: string; caption: string; width: number; height: number };
 }
 
 interface EditorialCopy {
@@ -63,6 +64,7 @@ export const tutuGuideDirectoryPath = (locale: string) =>
 function guideMedia(config: (typeof media)[Slug], locale: EditorialLocale) {
   if (!("shot" in config)) {
     return {
+      illustration: "illustration" in config && config.illustration,
       cover: config.cover,
       screenshot: { src: config.screenshot, width: config.width, height: config.height },
       video: typeof config.video === "object" ? config.video : undefined,
@@ -72,6 +74,7 @@ function guideMedia(config: (typeof media)[Slug], locale: EditorialLocale) {
   const videoLocale = locale === "zh-Hans" ? locale : "en-US";
   const storeAssets = "/tutu/assets/app-store-1.1";
   return {
+    illustration: false,
     cover:
       config.shot === "erase"
         ? `${storeAssets}/erase-after.webp`

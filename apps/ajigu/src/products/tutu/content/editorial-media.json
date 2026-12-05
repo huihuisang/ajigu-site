@@ -15,7 +15,11 @@
     "updated": "2026-12-06",
     "shot": "mosaic",
     "video": true,
-    "related": ["remove-text-from-picture-iphone", "annotate-screenshot-iphone"]
+    "related": [
+      "remove-location-from-iphone-photos-before-sharing",
+      "remove-text-from-picture-iphone",
+      "annotate-screenshot-iphone"
+    ]
   },
   "watermark-photos-iphone": {
     "updated": "2026-12-06",
@@ -30,7 +34,8 @@
       "annotate-iphone-screenshots-for-bug-reports",
       "blur-part-of-picture-iphone",
       "watermark-photos-iphone"
-    ]
+    ],
+    "updated": "2026-12-06"
   },
   "getting-started": {
     "cover": "/tutu/assets/feature-previews/startup-mode-cover.webp",
@@ -47,7 +52,8 @@
       "remove-objects-from-photos-iphone",
       "blur-part-of-picture-iphone",
       "annotate-screenshot-iphone"
-    ]
+    ],
+    "updated": "2026-12-06"
   },
   "extract-subject-from-photo-iphone": {
     "updated": "2026-12-06",
@@ -64,12 +70,23 @@
     "video": false,
     "width": 900,
     "height": 1000,
-    "related": ["extract-subject-from-photo-iphone", "annotate-screenshot-iphone"]
+    "related": ["extract-subject-from-photo-iphone", "annotate-screenshot-iphone"],
+    "updated": "2026-12-06"
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "updated": "2026-12-06",
     "shot": "annotation",
     "video": true,
     "related": ["annotate-screenshot-iphone", "blur-part-of-picture-iphone"]
+  },
+  "remove-location-from-iphone-photos-before-sharing": {
+    "updated": "2026-12-06",
+    "cover": "/tutu/assets/guide-editorial/2026-12-06/02-share-without-location.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-06/02-share-without-location.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": ["blur-part-of-picture-iphone"]
   }
 }

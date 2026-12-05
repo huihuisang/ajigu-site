@@ -44,6 +44,22 @@
         ]
       },
       {
+        "id": "clean-up-pixelates-face",
+        "title": "Why iPhone Clean Up pixelates a face",
+        "paragraphs": [
+          "If a face turns into a patch of pixels after you brush over it in Apple Photos, undo the edit and decide what you want the final image to show. Apple says brushing over a face in Clean Up can produce a pixelated blur.",
+          "If the person is near the edge, preview a crop that leaves them outside the frame. Check whether the crop also cuts off a building, a hand, or a sign you want to keep. If the wider composition matters, keep it and clean up the small distraction by itself. For example, brush over a litter bag in TUTU’s Remove mode and stop short of the person beside it. Check the detail at normal viewing size. Saving to Photos from TUTU requires Premium.",
+          "To protect someone’s identity, look for name badges, reflections, and distinctive clothing. Use a fully opaque shape or crop away identifying areas. Open the copy you plan to send and zoom in before sharing. If the face overlaps a detail your reader needs to see, try a different frame."
+        ],
+        "image": {
+          "src": "/tutu/assets/guide-editorial/2026-12-06/01-clean-up-face.webp",
+          "alt": "Two views of a café entrance, with a pixelated face on the left and the passerby cropped out on the right.",
+          "caption": "Cropping away the left edge keeps the café entrance in view.",
+          "width": 1536,
+          "height": 1024
+        }
+      },
+      {
         "id": "repair-awkward-areas",
         "title": "How to remove a person without bending the background",
         "paragraphs": [
@@ -91,6 +107,14 @@
       {
         "title": "Apple Support: how to get Apple Intelligence",
         "href": "https://support.apple.com/en-us/121115"
+      },
+      {
+        "title": "Apple Photos Clean Up guide",
+        "href": "https://support.apple.com/guide/iphone/iphf7de217f0/ios"
+      },
+      {
+        "title": "TUTU on the App Store",
+        "href": "https://apps.apple.com/app/id6480340301"
       }
     ]
   },
@@ -411,6 +435,22 @@
           "Magnify only the small area that matters, such as a part number or a toggle label. Place the magnified circle where it does not cover another step. On versions that offer the magnifier's style handle, choose a border with enough contrast against the background.",
           "Share a screenshot with someone who has not seen the workflow when possible. If they point to the wrong control, adjust the arrow tip. If they cannot read the label at normal size, simplify the crop or use a magnifier before adding more annotation."
         ]
+      },
+      {
+        "id": "markup-magnifier-missing",
+        "title": "iPhone screenshot Markup magnifier missing? How to show a close-up",
+        "paragraphs": [
+          "If the Add menu in Markup has no magnifier, keep the full screenshot for context and make a cropped copy for the detail. In Photos, duplicate the image and choose Edit → Crop. Keep the label and its value together. Put a small arrow on the full-frame copy and leave the cropped detail unobstructed.",
+          "Open both images at chat-preview size. If the close-up is still hard to read, capture the screen again with larger text or type the exact label in your message. Enlarging a blurry crop cannot recreate missing letters.",
+          "For a single image, use Annotate → Loupe when available in TUTU. Place the loupe over the detail and adjust its size so it includes the label and current value. Leave nearby controls visible, then reopen the saved copy and check that the reader can find the source of the enlargement. Apple’s separate Magnifier app uses the camera to enlarge things nearby."
+        ],
+        "image": {
+          "src": "/tutu/assets/guide-editorial/2026-12-06/03-screenshot-loupe.webp",
+          "alt": "A sample screen marks a row on the left and enlarges the same row in a circle on the right.",
+          "caption": "A circular close-up keeps the detail visible in the context of the whole screen.",
+          "width": 1536,
+          "height": 1024
+        }
       }
     ],
     "questions": [
@@ -431,6 +471,14 @@
       {
         "title": "Apple Support: add arrows, shapes and text with Markup",
         "href": "https://support.apple.com/guide/iphone/iphcdb1d0bc7/ios"
+      },
+      {
+        "title": "Apple guide to cropping photos",
+        "href": "https://support.apple.com/guide/iphone/iph0f3ebb1dd/ios"
+      },
+      {
+        "title": "Apple Magnifier guide",
+        "href": "https://support.apple.com/guide/iphone/iphe867dc99c/ios"
       }
     ]
   },
@@ -553,6 +601,211 @@
       {
         "title": "Apple Developer: report reproducible bugs",
         "href": "https://developer.apple.com/feedback-assistant/"
+      }
+    ]
+  },
+  "getting-started": {
+    "title": "Get started with TUTU",
+    "description": "Find the editing modes, choose what opens next time, and replay TUTU’s onboarding and mode guides.",
+    "intro": [
+      "Find the editing modes, choose what opens next time, and replay TUTU’s onboarding and mode guides."
+    ],
+    "steps": [
+      {
+        "title": "Try the sample edits",
+        "text": "Open TUTU and step through the sample edits: removing an object, erasing text, hiding private details, adding a watermark, and annotating a photo."
+      },
+      {
+        "title": "Choose a startup mode",
+        "text": "Choose your startup mode. Remember last mode resumes your previous mode. Choose Remove or Mosaic if you usually start with cleanup or redaction."
+      },
+      {
+        "title": "Open a photo",
+        "text": "Tap Start editing and open a photo. Use the mode menu in the editor toolbar to switch tasks."
+      },
+      {
+        "title": "Replay a guide",
+        "text": "To revisit the introduction, open Settings → View Introduction. For a focused lesson, switch modes and open the editor options menu → the guide for that mode."
+      }
+    ],
+    "imageAlt": "Choose whether TUTU should remember the last mode or start in Remove or Mosaic.",
+    "mediaNote": "Choose whether TUTU should remember the last mode or start in Remove or Mosaic.",
+    "sections": [
+      {
+        "id": "choose-mode",
+        "title": "Pick a mode for your next edit",
+        "paragraphs": [
+          "Use Remove to repair the image behind an object or word. Use Mosaic when the area needs to stay covered in the shared copy. Use Watermark to mark the photo with repeated text, or Annotate to point out a detail. Save or share any edits you want to keep before switching if TUTU asks you to discard the current draft."
+        ]
+      },
+      {
+        "id": "find-saved-edit",
+        "title": "Where to find an edited photo saved from TUTU on iPhone",
+        "paragraphs": [
+          "If TUTU finished saving, open Photos → Library and choose Recently Added in the sort and filter menu. If your version offers Recently Saved in Collections, check there too. Capture-date sorting can put a photo taken last year among last year’s pictures, even if you saved the edit today.",
+          "Open the likely copy and compare a detail with your editor preview. If you removed a traffic cone, zoom in where the cone used to be. If you shared to Files or another app, open that destination and check the folder you chose.",
+          "If TUTU did not confirm the save, keep the edit open and check the message you saw. The App Store listing says saving to Photos requires TUTU Premium. If iOS showed an access prompt or error, follow the prompt or review Settings → Privacy & Security → Photos. Try saving once the issue is resolved and check Recently Added. If it still fails, record the iOS and TUTU versions, the destination, and the exact error."
+        ],
+        "image": {
+          "src": "/tutu/assets/guide-editorial/2026-12-06/05-find-recently-saved-edit.webp",
+          "alt": "The original photo shows an orange traffic cone. A recently added copy on the right shows the same curb with the cone removed.",
+          "caption": "Open the new library copy and check the spot where the cone used to be.",
+          "width": 1536,
+          "height": 1024
+        }
+      }
+    ],
+    "questions": [
+      {
+        "title": "Where do I change the startup mode?",
+        "text": "Open Settings in TUTU and look for Startup Mode."
+      },
+      {
+        "title": "Will my current edit survive a mode switch?",
+        "text": "If the editor asks to discard your draft, save or share a copy before switching."
+      }
+    ],
+    "sources": [
+      {
+        "title": "TUTU on the App Store",
+        "href": "https://apps.apple.com/app/id6480340301"
+      },
+      {
+        "title": "Apple guide to finding recently saved photos",
+        "href": "https://support.apple.com/guide/iphone/iph120bd1b3b/ios"
+      },
+      {
+        "title": "Apple guide to app privacy permissions",
+        "href": "https://support.apple.com/guide/iphone/iph251e92810/ios"
+      }
+    ]
+  },
+  "make-sticker-from-photo-iphone": {
+    "title": "How to make a photo sticker on iPhone",
+    "description": "Make a sticker for Messages with Apple Photos, or use the TUTU sticker workflow to place a source photo or cutout onto another image.",
+    "intro": [
+      "Make a sticker for Messages with Apple Photos, or use the TUTU sticker workflow to place a source photo or cutout onto another image."
+    ],
+    "steps": [
+      {
+        "title": "Make an Apple Photos sticker",
+        "text": "For a sticker you can use from the iPhone keyboard, open the picture in Photos, touch and hold the subject, then tap Add Sticker."
+      },
+      {
+        "title": "Open a destination image",
+        "text": "To decorate an image in TUTU, open the destination image first and choose Annotate → Sticker → Add."
+      },
+      {
+        "title": "Pick a photo or symbol",
+        "text": "Choose Photo to place the whole image, or Photo + Extract Subject to cut the foreground out first when your build offers that option. Use Symbols for a ready-made marker."
+      },
+      {
+        "title": "Adjust the placement",
+        "text": "Select the sticker to place, resize, and rotate it on the canvas. If extraction misses the subject, try a source with a simpler background."
+      }
+    ],
+    "imageAlt": "In TUTU, the extracted person is placed as a white-bordered sticker on another cove photo.",
+    "mediaNote": "In TUTU, the extracted person is placed as a white-bordered sticker on another cove photo.",
+    "sections": [
+      {
+        "id": "destination",
+        "title": "Where will you use the sticker?",
+        "paragraphs": [
+          "For chat and system Markup, use the Apple Photos sticker workflow. For a cutout that belongs on a specific image, use the TUTU canvas and save that composition. Check the result before sharing, especially around translucent edges."
+        ]
+      },
+      {
+        "id": "add-two-photo-stickers",
+        "title": "How to add two photo stickers to one photo on iPhone",
+        "paragraphs": [
+          "In Photos, open the first source photo, touch and hold a clear subject, and choose Add Sticker. Repeat with the second source photo. Duplicate the background photo so you have a clean copy.",
+          "On the background copy, open Edit → Markup, open the Add menu, and choose Add Sticker. Place the first cutout and repeat for the second. For a birthday photo, put the pet cutouts on either side of the caption so both faces are visible. If they become hard to select when they overlap, pull them apart to resize them and then put them back.",
+          "Save the copy and reopen it in Photos to check both stickers. If saving fails, retry on another copy with one sticker first and note which source or action triggers the failure. In TUTU builds with Annotate → Sticker, open the destination photo first and import each source separately. Turn on Extract Subject if the picker offers it and you want a cutout."
+        ],
+        "image": {
+          "src": "/tutu/assets/guide-editorial/2026-12-06/04-two-pet-cutout-stickers.webp",
+          "alt": "A cat photo and dog photo on the left, with cutouts of both pets placed by a birthday cake on the right.",
+          "caption": "Use two source photos to place a cat and a dog on opposite sides of one birthday image.",
+          "width": 1536,
+          "height": 1024
+        }
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can I place a whole image as a sticker?",
+        "text": "Choose Photo in the TUTU sticker picker. Leave Extract Subject off to preserve the background when that option is offered."
+      },
+      {
+        "title": "What if the cutout misses part of the subject?",
+        "text": "Try a source photo with clear edges against a simpler background."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple guide to making photo stickers",
+        "href": "https://support.apple.com/guide/iphone/iph9b4106303/ios"
+      },
+      {
+        "title": "Apple guide to Markup",
+        "href": "https://support.apple.com/guide/iphone/iphcdb1d0bc7/ios"
+      }
+    ]
+  },
+  "remove-location-from-iphone-photos-before-sharing": {
+    "title": "How to remove location from iPhone photos before sharing",
+    "description": "Share an iPhone photo without GPS data, remove its saved location, and check which location clues are still visible in the image.",
+    "intro": [
+      "To share a photo without sending its GPS location, open it in Photos, tap Share → Options, and turn Location off before choosing the recipient. This changes the data sent with that share. Change the saved location separately if you want the photo in your library to stop showing a map."
+    ],
+    "steps": [
+      {
+        "title": "Open the photo information",
+        "text": "In Photos, swipe up on the image or tap the information button to see whether it has a map."
+      },
+      {
+        "title": "Remove the saved location",
+        "text": "Open the location adjustment and choose No Location. Keep an original with the location attached if you use it to sort photos."
+      },
+      {
+        "title": "Check the edited copy",
+        "text": "Reopen the photo and check the information panel. If you exported to another app, check the exact file you plan to send."
+      },
+      {
+        "title": "Share with Location off",
+        "text": "From Photos, tap Share → Options and turn off Location before choosing AirDrop, Messages, or another destination."
+      }
+    ],
+    "imageAlt": "A crossed-out map pin beside a porch photo with an opaque block covering the house number.",
+    "mediaNote": "Location controls affect the data that travels with the photo. Cover visible house numbers separately.",
+    "sections": [
+      {
+        "id": "check-visible-location-clues",
+        "title": "Check the photo for visible clues",
+        "paragraphs": [
+          "If you are sharing a porch photo with a marketplace buyer, look for the house number, street sign, or a reflection of a nearby storefront. Crop out what the recipient does not need and cover any remaining address with a fully opaque shape. Zoom in on the edited copy before sending it.",
+          "When AirDrop shows All Photos Data in sharing options, leave it off to send the edited copy. Apple says enabling that option can send the original file and edit history."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Will turning off Location remove the map in my library?",
+        "text": "Turning it off in the share sheet affects that share. Choose No Location in the photo’s information panel to remove the location from the library item."
+      },
+      {
+        "title": "How can I check a file I already exported?",
+        "text": "Open the specific export or received copy and inspect its information. Check for a saved location and for addresses or signs visible in the picture."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple Personal Safety User Guide: location metadata",
+        "href": "https://support.apple.com/guide/personal-safety/ips0d7a5df82/web"
+      },
+      {
+        "title": "Apple Photos sharing options",
+        "href": "https://support.apple.com/guide/iphone/iphf28f17237/ios"
       }
     ]
   }

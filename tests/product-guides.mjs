@@ -52,6 +52,8 @@ const tutuCopies = Object.fromEntries(
     ]),
   ),
 );
+const locationSlug = "remove-location-from-iphone-photos-before-sharing";
+const privacySlug = "blur-part-of-picture-iphone";
 const bugReportSlug = "annotate-iphone-screenshots-for-bug-reports";
 const tutuAlternates = (slug = "") => {
   const base = "/tutu/guides/" + (slug ? `${slug}/` : "");
@@ -143,9 +145,11 @@ try {
     );
     if (entry.id === "tutu") {
       const guideLocale = entry.locale === "zh-Hant" ? "zh-Hans" : entry.locale;
-      const newGuide = tutuAlternates(bugReportSlug)[guideLocale];
-      assert.equal(links.length, 9, target);
-      assert.ok(links.includes(new URL(new URL(newGuide).pathname, origin).href), target);
+      assert.equal(links.length, 10, target);
+      for (const slug of [bugReportSlug, locationSlug]) {
+        const newGuide = tutuAlternates(slug)[guideLocale];
+        assert.ok(links.includes(new URL(new URL(newGuide).pathname, origin).href), target);
+      }
       const dates = await page
         .locator(".story-guide-card")
         .evaluateAll((cards) =>
@@ -252,17 +256,25 @@ try {
       assert.ok(await page.locator('meta[name="description"]').getAttribute("content"), route);
       assert.equal(await article.locator("#steps li").count(), copy.steps.length);
       assert.ok((await article.locator("#questions h3").count()) >= 2, route);
-      for (const { id, title, paragraphs } of copy.sections) {
+      for (const { id, title, paragraphs, image } of copy.sections) {
         const section = article.locator(`#${id}`);
         assert.equal(await section.locator("h2").innerText(), title, route);
         assert.deepEqual(await section.locator("p").allTextContents(), paragraphs, route);
+        if (image) {
+          const illustration = section.locator("figure img");
+          assert.equal(await illustration.getAttribute("alt"), image.alt, route);
+          assert.equal(await illustration.getAttribute("src"), image.src, route);
+          assert.ok((await section.locator("figcaption").innerText()).includes(image.caption));
+          await illustration.scrollIntoViewIfNeeded();
+          await illustration.evaluate((element) => element.decode());
+        }
       }
-      const relatedGuideSlug =
-        slug === "annotate-screenshot-iphone"
-          ? bugReportSlug
-          : slug === bugReportSlug
-            ? "annotate-screenshot-iphone"
-            : undefined;
+      const relatedGuideSlug = {
+        "annotate-screenshot-iphone": bugReportSlug,
+        [bugReportSlug]: "annotate-screenshot-iphone",
+        [privacySlug]: locationSlug,
+        [locationSlug]: privacySlug,
+      }[slug];
       if (relatedGuideSlug)
         assert.equal(
           await page
@@ -271,13 +283,18 @@ try {
           1,
           route,
         );
+      if (topic.illustration) {
+        assert.equal(await article.locator(".editorial-meta").count(), 0, route);
+        assert.equal(await article.locator("#demo img").getAttribute("alt"), copy.imageAlt, route);
+      }
       if (["ja", "ko"].includes(locale)) {
         await checkTutuStore(page, locale);
-        assert.match(
-          await article.locator(".editorial-meta").textContent(),
-          /1\.0\.5.*Premium/s,
-          route,
-        );
+        if (!topic.illustration)
+          assert.match(
+            await article.locator(".editorial-meta").textContent(),
+            /1\.0\.5.*Premium/s,
+            route,
+          );
         if (topic.shot)
           assert.match(
             await article.locator("#demo img").getAttribute("src"),

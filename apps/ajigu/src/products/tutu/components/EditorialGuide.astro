@@ -62,7 +62,14 @@ const labels = {
     download: "App Store에서 TUTU 다운로드",
   },
 }[locale];
-const mediaLabel = mediaLabels[locale];
+const illustrationLabels = {
+  en: "AI-generated illustration",
+  "zh-Hans": "AI 生成示意图",
+  ja: "AI 生成のイメージ図",
+  ko: "AI로 생성한 예시 이미지",
+};
+const illustrationLabel = illustrationLabels[locale];
+const mediaLabel = guide.illustration ? illustrationLabel : mediaLabels[locale];
 const contents = [
   { id: "steps", title: labels.steps },
   { id: "demo", title: mediaLabel },
@@ -130,7 +137,7 @@ metadata.meta = metadata.meta.map((tag) => {
       {guide.intro.map((paragraph) => (
         <p>{paragraph}</p>
       ))}
-      <p class="editorial-meta">{labels.version}</p>
+      {!guide.illustration && <p class="editorial-meta">{labels.version}</p>}
     </Fragment>
     <section id="steps" class="editorial-section">
       <h2>{labels.steps}</h2>
@@ -147,7 +154,7 @@ metadata.meta = metadata.meta.map((tag) => {
     <section id="demo" class="editorial-section">
       <h2>{mediaLabel}</h2>
       <figure class="editorial-demo">
-        <div class="editorial-art">
+        <div class:list={["editorial-art", { "editorial-art-wide": guide.illustration }]}>
           {guide.video && (
             <video
               src={guide.video.src}
@@ -177,12 +184,31 @@ metadata.meta = metadata.meta.map((tag) => {
       </figure>
     </section>
 
-    {guide.sections.map(({ id, title, paragraphs }) => (
+    {guide.sections.map(({ id, title, paragraphs, image }) => (
       <section id={id} class="editorial-section prose">
         <h2>{title}</h2>
         {paragraphs.map((paragraph) => (
           <p>{paragraph}</p>
         ))}
+        {image && (
+          <figure class="editorial-demo">
+            <div class="editorial-art editorial-art-wide">
+              <a href={image.src}>
+                <img
+                  src={image.src}
+                  alt={image.alt}
+                  width={image.width}
+                  height={image.height}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+            </div>
+            <figcaption>
+              {illustrationLabel} · {image.caption}
+            </figcaption>
+          </figure>
+        )}
       </section>
     ))}
 
@@ -266,10 +292,18 @@ metadata.meta = metadata.meta.map((tag) => {
     border-radius: var(--radius-control);
   }
 
+  .editorial-art-wide > * {
+    flex-basis: 100%;
+  }
+
   @media (max-width: 520px) {
     .editorial-art {
       display: grid;
       grid-template-columns: minmax(0, 222px);
+    }
+
+    .editorial-art-wide {
+      grid-template-columns: minmax(0, 1fr);
     }
   }
 </style>
