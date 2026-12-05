@@ -118,7 +118,7 @@ export function tutuEditorial(slug: string, locale: EditorialLocale) {
     ...article,
     ...guideMedia(config, locale),
     href: editorialPath(slug, locale),
-    updated: tutuEditorialDate,
+    updated: "updated" in config ? config.updated : tutuEditorialDate,
     time: time[locale],
     related: config.related.map((item) => ({ href: editorialPath(item, locale) })),
     languages: tutuGuideLanguages(slug),

@@ -1,10 +1,12 @@
 {
   "remove-objects-from-photos-iphone": {
+    "updated": "2026-12-05",
     "shot": "erase",
     "video": true,
     "related": ["remove-text-from-picture-iphone", "blur-part-of-picture-iphone"]
   },
   "remove-text-from-picture-iphone": {
+    "updated": "2026-12-05",
     "shot": "text-erase",
     "video": false,
     "related": ["remove-objects-from-photos-iphone", "blur-part-of-picture-iphone"]

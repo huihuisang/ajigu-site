@@ -1,7 +1,7 @@
 {
   "remove-objects-from-photos-iphone": {
     "title": "How to remove objects from photos on iPhone",
-    "description": "Remove a cone, person, or cable from an iPhone photo. See when to use Apple Clean Up, how to mark an object in TUTU, and how to fix visible patches.",
+    "description": "Remove people, cables, and other distractions from iPhone photos. Find out what to check if Clean Up is missing, and how to erase objects in TUTU.",
     "intro": [
       "For one small object against a simple background, try Clean Up in Apple Photos if your iPhone supports it. Open the photo, tap Edit, choose Clean Up, then tap, brush over, or circle the distraction. In TUTU, open the photo, choose Remove, mark the object and its shadow, and compare the result with the original before saving.",
       "The example below removes a traffic cone from a seaside street. The same sequence works for a stray bag or a small passerby. When an object covers a face, sign, or other detail you need to keep, try a tighter selection or crop the picture instead."
@@ -33,6 +33,14 @@
         "paragraphs": [
           "Apple Photos is the quickest place to start when Clean Up is available and the target is small. Apple lists the supported devices, software and region requirements on its support page. If the button is missing, check those requirements before looking for a hidden setting. TUTU's Remove mode is useful when you want to switch between selection tools or inspect each pass separately.",
           "Crop when the distraction sits near the edge and there is room to spare. Removing an object replaces part of the image with an estimated background. Cropping keeps the visible area intact, which matters for an image used as a record. Keep the unedited original in either case."
+        ]
+      },
+      {
+        "id": "clean-up-missing",
+        "title": "Why is Clean Up missing from my iPhone photos?",
+        "paragraphs": [
+          "In Photos, open a still photo and tap Edit. If Clean Up is missing there, check whether your iPhone model, iOS version, language, and region support Apple Intelligence and Clean Up. In Settings, open Apple Intelligence & Siri and confirm Apple Intelligence is enabled. The iPhone and Siri languages should match a supported language. If models are still downloading after an update or language change, connect to Wi-Fi and power and try again when the download finishes.",
+          "If your iPhone cannot use Clean Up, crop a person who is close to the edge in Photos. For someone farther inside the frame, open the image in TUTU, choose Remove, and mark the person and their shadow. Check the repaired background at the same zoom before saving."
         ]
       },
       {
@@ -70,12 +78,16 @@
       {
         "title": "Apple Support: requirements to use Clean Up in Photos",
         "href": "https://support.apple.com/en-us/121429"
+      },
+      {
+        "title": "Apple Support: how to get Apple Intelligence",
+        "href": "https://support.apple.com/en-us/121115"
       }
     ]
   },
   "remove-text-from-picture-iphone": {
     "title": "How to remove text from a picture on iPhone",
-    "description": "Remove a word from a photo on iPhone. Compare stroke removal and rectangle removal, fix faint lettering, and choose a safer approach for private text.",
+    "description": "Remove text or a printed date stamp from an iPhone photo. Crop a stamp at the edge, or use TUTU to erase the digits while keeping the full frame.",
     "intro": [
       "Open the image in TUTU, choose the Text tool in Remove, and select the word or line to erase. Use Strokes to target the letters closely. Choose Rectangle if a thick outline, sticker background, or shadow also needs to disappear.",
       "The example shows the word DRAFT on a pale wall. The goal is to keep the painted wall, blue trim, and shadows looking continuous. If the words contain a private number or name, a solid cover is a better fit for sharing a redacted copy."
@@ -101,6 +113,17 @@
     "imageAlt": "TUTU App Store screenshot comparing the word DRAFT on a wall with the wall after the word is removed",
     "mediaNote": "Compare the two crops near the top of the screenshot. The recognized word is marked in the original, and the edited result shows the wall without it. Check the wall and blue trim at the same zoom in your own photo.",
     "sections": [
+      {
+        "id": "remove-date-stamp",
+        "title": "How to remove a date stamp from a photo on iPhone",
+        "paragraphs": [
+          "Open the picture in Photos. If the date is visible on the image, crop or erase the printed digits. If you only see the date after swiping up, use Adjust Date & Time in Photos to change the recorded capture date.",
+          "For a stamp near the edge, open the photo in Photos and choose Edit → Crop. Drag the crop boundary just past the date. Check that the frame still includes everything you want to keep, then tap Done. This works well for the orange date in the corner of a scanned print.",
+          "To keep the full frame, open the photo in TUTU and choose Remove → Text. Zoom in and select the date. Use Strokes for thin digits when you can see the background between them. Use Rectangle for a solid date strip or a thick outline. If Text misses one or two digits, switch to the brush and mark the remaining digits and their shadows separately.",
+          "If a stamp runs across the pavement and the edge of a shoe, start with the digits on the pavement. Zoom in and use a smaller brush along the shoe. Undo and narrow the selection if its outline bends or fades. Check for faint digits or seams up close, then zoom out to see how the repair looks at normal size.",
+          "TUTU lets you try the edit for free. Saving to Photos requires TUTU Premium. Before sharing or printing, open the saved copy and check the repaired area once more. Keep the original if you need to preserve the exact details."
+        ]
+      },
       {
         "id": "strokes-or-rectangle",
         "title": "Strokes or rectangle: how to choose",
@@ -144,6 +167,14 @@
       {
         "title": "TUTU App Store listing and text removal release notes",
         "href": "https://apps.apple.com/us/app/id6480340301"
+      },
+      {
+        "title": "Apple Support: see photo and video information",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph0edb9c18f/ios"
+      },
+      {
+        "title": "Apple Support: crop photos on iPhone",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph0f3ebb1dd/ios"
       }
     ]
   },
