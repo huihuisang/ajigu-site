@@ -10,7 +10,7 @@
     "template": "apple-macbookpro14",
     "screenBackground": "#f7f2e9",
     "screens": [
-      "apps/ajigu/public/gallery/moodsk-current.webp"
+      "design/mockups/screens/moodsk-home.webp"
     ]
   },
   "gosleep": {

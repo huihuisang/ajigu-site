@@ -249,5 +249,25 @@
       },
       "originalSHA256": "a1a9a4e1598644d1ae0e4820f0e8eaab1322a8149c2665406935588033e44c10"
     }
+  },
+  "design/mockups/screens/moodsk-home.webp": {
+    "sha256": "6cdb159abc758e2261b7307e789d11604afa81443179b464bcbc6402af0068f3",
+    "size": [
+      1546,
+      1000
+    ],
+    "product": "moodsk",
+    "proof": {
+      "capture": "Native Themes home with All filters selected. The frame is cropped to the app window.",
+      "source": "Moodsk/marketing/aso/feature-demos-2026-11/clips/home.mp4",
+      "sourceSHA256": "1face7aa6d7f0e766b549f4c6357fdf173419409b26279774d897f76f3d5f80b",
+      "timestampSeconds": 9.35,
+      "crop": [
+        26,
+        0,
+        1546,
+        1000
+      ]
+    }
   }
 }

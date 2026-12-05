@@ -13,13 +13,13 @@
   },
   "moodsk": {
     "file": "apps/ajigu/public/gallery/moodsk-mockup.webp",
-    "sha256": "fc5c275d4fe1c767c985e74a92a3881ee2ac1da1c532021e505ede8e41b95f5f",
+    "sha256": "81928c52026501f95d0d947544f83af62f8aa83c1485db3ccf5d2d513993fbba",
     "background": "transparent",
     "template": "apple-macbookpro14",
     "screens": [
       {
-        "file": "apps/ajigu/public/gallery/moodsk-current.webp",
-        "sha256": "e7c64d5836edab9d7587f1aa6dd9a95492288dce3df20183fb3ca88263a76af9"
+        "file": "design/mockups/screens/moodsk-home.webp",
+        "sha256": "6cdb159abc758e2261b7307e789d11604afa81443179b464bcbc6402af0068f3"
       }
     ]
   },

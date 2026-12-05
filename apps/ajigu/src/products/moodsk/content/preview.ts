@@ -2,12 +2,6 @@ import story from "./story.json";
 
 type Locale = keyof typeof story;
 
-export const desktopArtwork = {
-  src: "/moodsk/assets/product-story/pearl-picnic.webp",
-  width: 1108,
-  height: 1076,
-};
-
 export function moodskGallerySummary(locale: string) {
   if (locale === "zh-Hant") return "Mac 桌面主題、檔案夾圖示、小工具和游標特效。";
   const key = locale === "en" ? "en-GB" : locale;

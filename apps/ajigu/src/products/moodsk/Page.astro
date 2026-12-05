@@ -1,6 +1,7 @@
 ---
 import { productGuides } from "../../content/product-guides";
 import { storyProducts } from "../../content/story-products";
+import gallery from "../../content/gallery.json";
 import { migrateContent } from "@ajigu/site-kit/urls";
 import { ProductHero } from "@ajigu/site-kit/components/ProductHero";
 import { ProductFeatureTour } from "@ajigu/site-kit/components/ProductFeatureTour";
@@ -15,7 +16,7 @@ import { LinkButton } from "@ajigu/ui/components/link-button";
 import type pages from "./content/pages.json";
 import product from "./content/product.json";
 import story from "./content/story.json";
-import { desktopArtwork, moodskFeaturePreviews } from "./content/preview";
+import { moodskFeaturePreviews } from "./content/preview";
 import Onboarding from "./components/Onboarding";
 
 interface Props {
@@ -25,6 +26,7 @@ const page = migrateContent(Astro.props.page, "moodsk");
 const identity = migrateContent(product, "moodsk");
 const locale = page.locale as keyof typeof story;
 const copy = story[locale];
+const { file, width, height } = gallery.moodsk;
 const catalog = productGuides("moodsk", locale);
 const desktopGuide = catalog.entries.find(({ href }) => href.endsWith("/customize-mac-desktop/"));
 if (desktopGuide) catalog.featured = [desktopGuide, ...catalog.featured.slice(0, 2)];
@@ -101,7 +103,14 @@ const metadata = {
         <LinkButton href="#desktop-demo" label={copy.preview} variant="outline" />
       </Fragment>
       <div slot="art" class="moodsk-hero-art">
-        <img {...desktopArtwork} alt={copy.art} decoding="async" fetchpriority="high" />
+        <img
+          src={`/studio/products/${file}`}
+          {width}
+          {height}
+          alt={copy.art}
+          decoding="async"
+          fetchpriority="high"
+        />
       </div>
     </ProductHero>
 
@@ -168,8 +177,10 @@ const metadata = {
   }
 
   .moodsk-hero-art img {
-    width: min(100%, 490px);
+    width: min(100%, 880px);
     height: auto;
+    aspect-ratio: 8 / 5;
+    object-fit: cover;
   }
 
   .moodsk-features :global(.story-tour-frame) {
