@@ -6,6 +6,7 @@ import { migrateContent } from "@ajigu/site-kit/urls";
 import pages from "./content/pages.json";
 import product from "./content/product.json";
 import ProductLanding from "@ajigu/site-kit/layouts/ProductLanding.astro";
+import { ProductFeatureTour } from "@ajigu/site-kit/components/ProductFeatureTour";
 import NightPreview from "./components/NightPreview";
 
 interface Props {
@@ -13,6 +14,17 @@ interface Props {
 }
 const page = migrateContent(Astro.props.page, "gosleep");
 const identity = migrateContent(product, "gosleep");
+const features = page.sections.find(({ id }) => id === "features")!;
+const screenshots = [
+  { src: "/gallery/gosleep-home.webp", width: 692, height: 1500 },
+  { src: "/gallery/gosleep-report.webp", width: 692, height: 1500 },
+  { src: "/gallery/gosleep-globe.webp", width: 690, height: 1500 },
+];
+const tour = features.items!.map(({ title, body }, index) => ({
+  title,
+  body: body.replace(/<[^>]*>/g, "").trim(),
+  image: screenshots[index],
+}));
 ---
 
 <ProductLanding
@@ -22,5 +34,48 @@ const identity = migrateContent(product, "gosleep");
   platforms={storyProducts.gosleep[1]}
   product={identity}
 >
-  <NightPreview slot="demo" locale={page.locale} client:load />
+  <div slot="hero-art" class="story-hero-art gosleep-hero-art">
+    {screenshots.map((image, index) => (
+      <img
+        {...image}
+        alt={tour[index].title}
+        decoding="async"
+        fetchpriority={index === 1 ? "high" : undefined}
+      />
+    ))}
+  </div>
+  <NightPreview slot="workflow-media" locale={page.locale} client:load />
+  <ProductFeatureTour slot="feature-tour" items={tour} client:load>
+    <img
+      class="gosleep-feature-screen"
+      {...screenshots[0]}
+      alt={tour[0].title}
+      loading="lazy"
+      decoding="async"
+    />
+  </ProductFeatureTour>
 </ProductLanding>
+
+<style>
+  .gosleep-hero-art img {
+    width: min(31%, 218px);
+  }
+
+  @media (max-width: 639px) {
+    .gosleep-hero-art {
+      left: auto;
+      width: 100%;
+      transform: none;
+    }
+  }
+
+  .gosleep-feature-screen {
+    display: block;
+    width: auto;
+    height: clamp(300px, 36vw, 440px);
+    max-width: 100%;
+    margin-inline: auto;
+    object-fit: contain;
+    border-radius: var(--radius-control);
+  }
+</style>

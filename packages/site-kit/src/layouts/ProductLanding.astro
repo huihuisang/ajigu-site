@@ -65,7 +65,9 @@ const workflowIntro =
       {heading}
       intro={page.intro}
       centered
+      hasGallery={Astro.slots.has("hero-art")}
     >
+      <slot name="hero-art" slot="art" />
       <Fragment slot="actions">
         {page.actions.map((link, index) => (
           <LinkButton
@@ -110,31 +112,35 @@ const workflowIntro =
           <h2>{formatShortText(features.title)}</h2>
           {features.body && <div class="prose" set:html={features.body} />}
         </header>
-        <div
-          class:list={[
-            "story-feature-content",
-            featuresMedia &&
-              ["dailyapod", "gosleep", "nameplate"].includes(product.id) &&
-              "story-tour",
-          ]}
-        >
-          <ul class="story-tour-options story-feature-options">
-            {features.items?.map(({ title, body }) => (
-              <li class="story-tour-option">
-                <h3>{formatShortText(title)}</h3>
-                <div class="prose" set:html={body} />
-              </li>
-            ))}
-          </ul>
-          {featuresMedia && (
-            <div
-              class="story-feature-preview"
-              id={product.id === "dailyapod" ? "gallery" : undefined}
-            >
-              <slot name="demo" />
-            </div>
-          )}
-        </div>
+        {Astro.slots.has("feature-tour") ? (
+          <slot name="feature-tour" />
+        ) : (
+          <div
+            class:list={[
+              "story-feature-content",
+              featuresMedia &&
+                ["dailyapod", "gosleep", "nameplate"].includes(product.id) &&
+                "story-tour",
+            ]}
+          >
+            <ul class="story-tour-options story-feature-options">
+              {features.items?.map(({ title, body }) => (
+                <li class="story-tour-option">
+                  <h3>{formatShortText(title)}</h3>
+                  <div class="prose" set:html={body} />
+                </li>
+              ))}
+            </ul>
+            {featuresMedia && (
+              <div
+                class="story-feature-preview"
+                id={product.id === "dailyapod" ? "gallery" : undefined}
+              >
+                <slot name="demo" />
+              </div>
+            )}
+          </div>
+        )}
       </section>
     )}
 
