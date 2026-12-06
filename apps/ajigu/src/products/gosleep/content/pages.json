@@ -3,7 +3,7 @@
     "route": "/",
     "locale": "en-US",
     "metadata": {
-      "title": "Go Sleep — Sleep Sound Tracker for iPhone: Snore · Sleep Talk · Cough",
+      "title": "Go Sleep — Snoring App & Sleep Talk Recorder for iPhone",
       "meta": [
         {
           "name": "theme-color",
@@ -11,15 +11,15 @@
         },
         {
           "name": "description",
-          "content": "Go Sleep is a private sleep sound tracker. It organizes likely snoring, possible sleep talking, and cough-like sounds into clear night reports and trends."
+          "content": "Start recording before bed. In the morning, replay clips of likely snoring, possible sleep talking and cough-like sounds, then view your night report and long-term trends."
         },
         {
           "property": "og:title",
-          "content": "Go Sleep — Record. Understand. Discover."
+          "content": "Go Sleep — Snoring App & Sleep Talk Recorder for iPhone"
         },
         {
           "property": "og:description",
-          "content": "Go Sleep is a private sleep sound tracker. It organizes likely snoring, possible sleep talking, and cough-like sounds into clear night reports and trends."
+          "content": "Start recording before bed. In the morning, replay clips of likely snoring, possible sleep talking and cough-like sounds, then view your night report and long-term trends."
         },
         {
           "property": "og:image",
@@ -110,7 +110,7 @@
           ],
           "operatingSystem": "iOS",
           "applicationCategory": "HealthApplication",
-          "description": "Go Sleep is a private sleep sound tracker. It organizes likely snoring, possible sleep talking, and cough-like sounds into clear night reports and trends.",
+          "description": "Start recording before bed. In the morning, replay clips of likely snoring, possible sleep talking and cough-like sounds, then view your night report and long-term trends.",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -209,8 +209,8 @@
       }
     ],
     "heading": "Go Sleep",
-    "claim": "Record. Understand. Discover.",
-    "intro": "Go Sleep listens while you rest and organizes likely snoring, possible sleep talking, and cough-like sounds into clear night reports, useful trends, and a playful place to hear memorable Sound Matches.",
+    "claim": "Snoring app for iPhone, with sleep talk recording",
+    "intro": "Start recording before bed. In the morning, replay clips of likely snoring, possible sleep talking and cough-like sounds, then view your night report and long-term trends.",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/go-sleep-snore-tracker/id6799618137?uo=4",
@@ -354,7 +354,7 @@
     "route": "/en-gb/",
     "locale": "en-GB",
     "metadata": {
-      "title": "Go Sleep — Sleep Sound Tracker App for iPhone",
+      "title": "Go Sleep — Snoring App & Sleep Talk Recorder for iPhone",
       "meta": [
         {
           "name": "theme-color",
@@ -362,15 +362,15 @@
         },
         {
           "name": "description",
-          "content": "Go Sleep is a private sleep sound tracker. It organises likely snoring, possible sleep talking, and cough-like sounds into clear night reports and trends."
+          "content": "Start recording before bed. In the morning, replay clips of likely snoring, possible sleep talking and cough-like sounds, then view your night report and long-term trends."
         },
         {
           "property": "og:title",
-          "content": "Go Sleep — Record. Understand. Discover."
+          "content": "Go Sleep — Snoring App & Sleep Talk Recorder for iPhone"
         },
         {
           "property": "og:description",
-          "content": "Go Sleep is a private sleep sound tracker. It organises likely snoring, possible sleep talking, and cough-like sounds into clear night reports and trends."
+          "content": "Start recording before bed. In the morning, replay clips of likely snoring, possible sleep talking and cough-like sounds, then view your night report and long-term trends."
         },
         {
           "property": "og:image",
@@ -456,7 +456,7 @@
           "alternateName": ["Snorz", "snore tracker app"],
           "operatingSystem": "iOS",
           "applicationCategory": "HealthApplication",
-          "description": "Go Sleep is a private sleep sound tracker. It organises likely snoring, possible sleep talking, and cough-like sounds into clear night reports and trends.",
+          "description": "Start recording before bed. In the morning, replay clips of likely snoring, possible sleep talking and cough-like sounds, then view your night report and long-term trends.",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -555,8 +555,8 @@
       }
     ],
     "heading": "Go Sleep",
-    "claim": "Record. Understand. Discover.",
-    "intro": "Go Sleep listens while you rest and organises likely snoring, possible sleep talking, and cough-like sounds into clear night reports, useful trends, and a playful place to hear memorable Sound Matches.",
+    "claim": "Snoring app for iPhone, with sleep talk recording",
+    "intro": "Start recording before bed. In the morning, replay clips of likely snoring, possible sleep talking and cough-like sounds, then view your night report and long-term trends.",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/go-sleep-snore-tracker/id6799618137?uo=4",
@@ -700,7 +700,7 @@
     "route": "/zh-hans/",
     "locale": "zh-Hans",
     "metadata": {
-      "title": "睡好 — iPhone 睡眠声音记录 app：鼾声 · 梦话 · 咳嗽",
+      "title": "睡好 Go Sleep — iPhone 鼾声与梦话录音 App",
       "meta": [
         {
           "name": "theme-color",
@@ -708,15 +708,15 @@
         },
         {
           "name": "description",
-          "content": "睡好是一款私密的睡眠声音记录 app，自动整理疑似鼾声、可能的梦话与类咳嗽声，生成清晰的夜间报告与趋势。"
+          "content": "睡前开启记录，醒来回放疑似鼾声、梦话和咳嗽片段，查看夜间报告与长期趋势。"
         },
         {
           "property": "og:title",
-          "content": "睡好 — 记录、读懂、发现"
+          "content": "睡好 Go Sleep — iPhone 鼾声与梦话录音 App"
         },
         {
           "property": "og:description",
-          "content": "睡好是一款私密的睡眠声音记录 app，自动整理疑似鼾声、可能的梦话与类咳嗽声，生成清晰的夜间报告与趋势。"
+          "content": "睡前开启记录，醒来回放疑似鼾声、梦话和咳嗽片段，查看夜间报告与长期趋势。"
         },
         {
           "property": "og:image",
@@ -802,7 +802,7 @@
           "alternateName": ["Snorz", "Go Sleep", "鼾声记录", "梦话记录", "睡眠监测 app"],
           "operatingSystem": "iOS",
           "applicationCategory": "HealthApplication",
-          "description": "睡好是一款私密的睡眠声音记录 app，自动整理疑似鼾声、可能的梦话与类咳嗽声，生成清晰的夜间报告与趋势。",
+          "description": "睡前开启记录，醒来回放疑似鼾声、梦话和咳嗽片段，查看夜间报告与长期趋势。",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -901,8 +901,8 @@
       }
     ],
     "heading": "Go Sleep",
-    "claim": "记录。 读懂。 发现。",
-    "intro": "睡好会在您休息时安静聆听，把疑似鼾声、可能的梦话和类咳嗽声整理成清晰的夜间报告、实用趋势，还有令人印象深刻的 Sound Match。",
+    "claim": "记录鼾声和梦话的 iPhone App",
+    "intro": "睡前开启记录，醒来回放疑似鼾声、梦话和咳嗽片段，查看夜间报告与长期趋势。",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/go-sleep-snore-tracker/id6799618137?uo=4",
@@ -1041,7 +1041,7 @@
     "route": "/zh-hant/",
     "locale": "zh-Hant",
     "metadata": {
-      "title": "睡好 — iPhone 睡眠聲音記錄 app：鼾聲 · 夢話 · 咳嗽",
+      "title": "睡好 Go Sleep — iPhone 鼾聲與夢話錄音 App",
       "meta": [
         {
           "name": "theme-color",
@@ -1049,15 +1049,15 @@
         },
         {
           "name": "description",
-          "content": "睡好是一款私密的睡眠聲音記錄 app，自動整理疑似鼾聲、可能的夢話與類咳嗽聲，產生清晰的夜間報告與趨勢。"
+          "content": "睡前開始記錄，醒來回聽疑似鼾聲、夢話和咳嗽片段，查看夜間報告與長期趨勢。"
         },
         {
           "property": "og:title",
-          "content": "睡好 — 記錄、讀懂、探索"
+          "content": "睡好 Go Sleep — iPhone 鼾聲與夢話錄音 App"
         },
         {
           "property": "og:description",
-          "content": "睡好是一款私密的睡眠聲音記錄 app，自動整理疑似鼾聲、可能的夢話與類咳嗽聲，產生清晰的夜間報告與趨勢。"
+          "content": "睡前開始記錄，醒來回聽疑似鼾聲、夢話和咳嗽片段，查看夜間報告與長期趨勢。"
         },
         {
           "property": "og:image",
@@ -1143,7 +1143,7 @@
           "alternateName": ["Snorz", "Go Sleep", "鼾聲記錄", "睡眠監測 app"],
           "operatingSystem": "iOS",
           "applicationCategory": "HealthApplication",
-          "description": "睡好是一款私密的睡眠聲音記錄 app，自動整理疑似鼾聲、可能的夢話與類咳嗽聲，產生清晰的夜間報告與趨勢。",
+          "description": "睡前開始記錄，醒來回聽疑似鼾聲、夢話和咳嗽片段，查看夜間報告與長期趨勢。",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -1242,8 +1242,8 @@
       }
     ],
     "heading": "Go Sleep",
-    "claim": "記錄。 讀懂。 探索。",
-    "intro": "睡好會在您休息時安靜聆聽，把疑似鼾聲、可能的夢話和類咳嗽聲整理成清晰的夜間報告、實用趨勢，還有令人印象深刻的 Sound Match。",
+    "claim": "記錄鼾聲與夢話的 iPhone App",
+    "intro": "睡前開始記錄，醒來回聽疑似鼾聲、夢話和咳嗽片段，查看夜間報告與長期趨勢。",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/go-sleep-snore-tracker/id6799618137?uo=4",
@@ -1382,7 +1382,7 @@
     "route": "/ja/",
     "locale": "ja",
     "metadata": {
-      "title": "ぐっすり — いびき・寝言・咳を記録する iPhone 睡眠サウンドアプリ",
+      "title": "Go Sleep — iPhoneでいびき・寝言を録音",
       "meta": [
         {
           "name": "theme-color",
@@ -1390,15 +1390,15 @@
         },
         {
           "name": "description",
-          "content": "ぐっすりはプライベートな睡眠サウンドトラッカー。いびき・寝言の可能性・咳のような音を整理し、分かりやすい夜のレポートと傾向をお届けします。"
+          "content": "寝る前に記録を開始。朝になったら、いびき・寝言・せきと思われる音のクリップを聞き返し、夜のレポートや長期的な変化を確認できます。"
         },
         {
           "property": "og:title",
-          "content": "ぐっすり — 記録・理解・発見"
+          "content": "Go Sleep — iPhoneでいびき・寝言を録音"
         },
         {
           "property": "og:description",
-          "content": "ぐっすりはプライベートな睡眠サウンドトラッカー。いびき・寝言の可能性・咳のような音を整理し、分かりやすい夜のレポートと傾向をお届けします。"
+          "content": "寝る前に記録を開始。朝になったら、いびき・寝言・せきと思われる音のクリップを聞き返し、夜のレポートや長期的な変化を確認できます。"
         },
         {
           "property": "og:image",
@@ -1484,7 +1484,7 @@
           "alternateName": ["Snorz", "Go Sleep", "いびき記録アプリ", "寝言録音"],
           "operatingSystem": "iOS",
           "applicationCategory": "HealthApplication",
-          "description": "ぐっすりはプライベートな睡眠サウンドトラッカー。いびき・寝言の可能性・咳のような音を整理し、分かりやすい夜のレポートと傾向をお届けします。",
+          "description": "寝る前に記録を開始。朝になったら、いびき・寝言・せきと思われる音のクリップを聞き返し、夜のレポートや長期的な変化を確認できます。",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -1583,8 +1583,8 @@
       }
     ],
     "heading": "Go Sleep",
-    "claim": "記録。 理解。 発見。",
-    "intro": "ぐっすりは眠っている間に静かに見守り、いびき・寝言の可能性・咳のような音を、分かりやすい夜のレポートと傾向に整理します。楽しい Sound Match も。",
+    "claim": "いびき・寝言を録音するiPhoneアプリ",
+    "intro": "寝る前に記録を開始。朝になったら、いびき・寝言・せきと思われる音のクリップを聞き返し、夜のレポートや長期的な変化を確認できます。",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/go-sleep-snore-tracker/id6799618137?uo=4",
@@ -1728,7 +1728,7 @@
     "route": "/ko/",
     "locale": "ko",
     "metadata": {
-      "title": "잘자 — 코골이 · 몸말 · 기침 기록 iPhone 수면 사운드 앱",
+      "title": "Go Sleep — iPhone 코골이·잠꼬대 녹음 앱",
       "meta": [
         {
           "name": "theme-color",
@@ -1736,15 +1736,15 @@
         },
         {
           "name": "description",
-          "content": "잘자는 프라이빗한 수면 사운드 트래커입니다. 코골이 가능성, 수면 중 발화 가능성, 기침 유사 소리를 정리해 명확한 밤 리포트와 추세를 제공합니다."
+          "content": "잠들기 전에 기록을 시작하세요. 아침에 코골이·잠꼬대·기침으로 추정되는 소리의 녹음 구간을 다시 듣고, 밤의 기록과 장기적인 변화를 확인할 수 있습니다."
         },
         {
           "property": "og:title",
-          "content": "잘자 — 기록하고, 이해하고, 발견하세요"
+          "content": "Go Sleep — iPhone 코골이·잠꼬대 녹음 앱"
         },
         {
           "property": "og:description",
-          "content": "잘자는 프라이빗한 수면 사운드 트래커입니다. 코골이 가능성, 수면 중 발화 가능성, 기침 유사 소리를 정리해 명확한 밤 리포트와 추세를 제공합니다."
+          "content": "잠들기 전에 기록을 시작하세요. 아침에 코골이·잠꼬대·기침으로 추정되는 소리의 녹음 구간을 다시 듣고, 밤의 기록과 장기적인 변화를 확인할 수 있습니다."
         },
         {
           "property": "og:image",
@@ -1830,7 +1830,7 @@
           "alternateName": ["Snorz", "Go Sleep", "코골이 기록 앱"],
           "operatingSystem": "iOS",
           "applicationCategory": "HealthApplication",
-          "description": "잘자는 프라이빗한 수면 사운드 트래커입니다. 코골이 가능성, 수면 중 발화 가능성, 기침 유사 소리를 정리해 명확한 밤 리포트와 추세를 제공합니다.",
+          "description": "잠들기 전에 기록을 시작하세요. 아침에 코골이·잠꼬대·기침으로 추정되는 소리의 녹음 구간을 다시 듣고, 밤의 기록과 장기적인 변화를 확인할 수 있습니다.",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -1929,8 +1929,8 @@
       }
     ],
     "heading": "Go Sleep",
-    "claim": "기록. 이해. 발견.",
-    "intro": "잘자는 주무시는 동안 조용히 듣고, 코골이 가능성·수면 중 발화 가능성·기침 유사 소리를 명확한 밤 리포트와 유용한 추세로 정리합니다. 재미있는 Sound Match도.",
+    "claim": "코골이·잠꼬대를 녹음하는 iPhone 앱",
+    "intro": "잠들기 전에 기록을 시작하세요. 아침에 코골이·잠꼬대·기침으로 추정되는 소리의 녹음 구간을 다시 듣고, 밤의 기록과 장기적인 변화를 확인할 수 있습니다.",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/go-sleep-snore-tracker/id6799618137?uo=4",
@@ -2069,7 +2069,7 @@
     "route": "/de/",
     "locale": "de",
     "metadata": {
-      "title": "Go Sleep — Schlafgeräusch-Tracker für iPhone: Schnarchen · Schlafgespräch · Husten",
+      "title": "Go Sleep — Schnarch-App und Schlafgeräusche für iPhone",
       "meta": [
         {
           "name": "theme-color",
@@ -2077,15 +2077,15 @@
         },
         {
           "name": "description",
-          "content": "Go Sleep ist ein privater Schlaf-Sound-Tracker. Er ordnet wahrscheinliches Schnarchen, mögliches Schlafgespräch und hustenähnliche Geräusche in klare Nachtberichte und Trends."
+          "content": "Starte die Aufnahme vor dem Schlafengehen. Höre morgens Clips mit möglichen Schnarch-, Sprech- und Hustengeräuschen an und sieh dir deinen Nachtbericht und langfristige Trends an."
         },
         {
           "property": "og:title",
-          "content": "Go Sleep — Aufnehmen. Verstehen. Entdecken."
+          "content": "Go Sleep — Schnarch-App und Schlafgeräusche für iPhone"
         },
         {
           "property": "og:description",
-          "content": "Go Sleep ist ein privater Schlaf-Sound-Tracker. Er ordnet wahrscheinliches Schnarchen, mögliches Schlafgespräch und hustenähnliche Geräusche in klare Nachtberichte und Trends."
+          "content": "Starte die Aufnahme vor dem Schlafengehen. Höre morgens Clips mit möglichen Schnarch-, Sprech- und Hustengeräuschen an und sieh dir deinen Nachtbericht und langfristige Trends an."
         },
         {
           "property": "og:image",
@@ -2171,7 +2171,7 @@
           "alternateName": ["Snorz", "Schnarch-Tracker App"],
           "operatingSystem": "iOS",
           "applicationCategory": "HealthApplication",
-          "description": "Go Sleep ist ein privater Schlaf-Sound-Tracker. Er ordnet wahrscheinliches Schnarchen, mögliches Schlafgespräch und hustenähnliche Geräusche in klare Nachtberichte und Trends.",
+          "description": "Starte die Aufnahme vor dem Schlafengehen. Höre morgens Clips mit möglichen Schnarch-, Sprech- und Hustengeräuschen an und sieh dir deinen Nachtbericht und langfristige Trends an.",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -2270,8 +2270,8 @@
       }
     ],
     "heading": "Go Sleep",
-    "claim": "Aufnehmen. Verstehen. Entdecken.",
-    "intro": "Go Sleep hört im Schlaf still zu und ordnet wahrscheinliches Schnarchen, mögliches Schlafgespräch und hustenähnliche Geräusche in klare Nachtberichte, nützliche Trends und ein verspieltes Zuhause für denkwürdige Sound Matches.",
+    "claim": "Die Schnarch-App für dein iPhone",
+    "intro": "Starte die Aufnahme vor dem Schlafengehen. Höre morgens Clips mit möglichen Schnarch-, Sprech- und Hustengeräuschen an und sieh dir deinen Nachtbericht und langfristige Trends an.",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/go-sleep-snore-tracker/id6799618137?uo=4",
@@ -2415,7 +2415,7 @@
     "route": "/fr/",
     "locale": "fr",
     "metadata": {
-      "title": "Go Sleep — Suivi des sons de sommeil sur iPhone : ronflements · Somniloquie · toux",
+      "title": "Go Sleep — App iPhone pour enregistrer les ronflements",
       "meta": [
         {
           "name": "theme-color",
@@ -2423,15 +2423,15 @@
         },
         {
           "name": "description",
-          "content": "Go Sleep est un suivi privé des sons de sommeil. Il organise ronflements probables, discours nocturnes possibles et sons semblables à la toux en rapports clairs et tendances."
+          "content": "Lancez l’enregistrement avant de dormir. Au réveil, réécoutez les extraits de ronflements, de paroles ou de toux détectés, puis consultez le rapport de la nuit et les tendances à long terme."
         },
         {
           "property": "og:title",
-          "content": "Go Sleep — Enregistrer. Comprendre. Découvrir."
+          "content": "Go Sleep — App iPhone pour enregistrer les ronflements"
         },
         {
           "property": "og:description",
-          "content": "Go Sleep est un suivi privé des sons de sommeil. Il organise ronflements probables, discours nocturnes possibles et sons semblables à la toux en rapports clairs et tendances."
+          "content": "Lancez l’enregistrement avant de dormir. Au réveil, réécoutez les extraits de ronflements, de paroles ou de toux détectés, puis consultez le rapport de la nuit et les tendances à long terme."
         },
         {
           "property": "og:image",
@@ -2517,7 +2517,7 @@
           "alternateName": ["Snorz", "application ronflements"],
           "operatingSystem": "iOS",
           "applicationCategory": "HealthApplication",
-          "description": "Go Sleep est un suivi privé des sons de sommeil. Il organise ronflements probables, discours nocturnes possibles et sons semblables à la toux en rapports clairs et tendances.",
+          "description": "Lancez l’enregistrement avant de dormir. Au réveil, réécoutez les extraits de ronflements, de paroles ou de toux détectés, puis consultez le rapport de la nuit et les tendances à long terme.",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -2616,8 +2616,8 @@
       }
     ],
     "heading": "Go Sleep",
-    "claim": "Enregistrer. Comprendre. Découvrir.",
-    "intro": "Go Sleep vous écoute dormir et organise ronflements probables, discours nocturnes possibles et sons semblables à la toux en rapports clairs, tendances utiles et un espace ludique pour des Sound Match mémorables.",
+    "claim": "Une app iPhone pour enregistrer vos ronflements",
+    "intro": "Lancez l’enregistrement avant de dormir. Au réveil, réécoutez les extraits de ronflements, de paroles ou de toux détectés, puis consultez le rapport de la nuit et les tendances à long terme.",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/go-sleep-snore-tracker/id6799618137?uo=4",

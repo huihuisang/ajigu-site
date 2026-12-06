@@ -37,7 +37,7 @@
         "art": "gosleep.png",
         "icon": "gosleep-icon.png",
         "platform": "iPhone",
-        "description": "A little more insight into your nights."
+        "description": "Record snoring and sleep talking on your iPhone."
       },
       {
         "id": "dailyapod",
@@ -289,7 +289,7 @@
         "art": "gosleep.png",
         "icon": "gosleep-icon.png",
         "platform": "iPhone",
-        "description": "听见夜晚，更了解自己的睡眠。"
+        "description": "用 iPhone 记录鼾声和梦话，醒来后回放。"
       },
       {
         "id": "dailyapod",
@@ -519,7 +519,7 @@
         "art": "gosleep.png",
         "icon": "gosleep-icon.png",
         "platform": "iPhone",
-        "description": "聽見夜晚，更了解自己的睡眠。"
+        "description": "用 iPhone 記錄鼾聲與夢話，醒來後回聽。"
       },
       {
         "id": "dailyapod",
@@ -749,7 +749,7 @@
         "art": "gosleep.png",
         "icon": "gosleep-icon.png",
         "platform": "iPhone",
-        "description": "夜の音から、眠りを知る。"
+        "description": "iPhoneでいびき・寝言を録音して、朝に聞き返す。"
       },
       {
         "id": "dailyapod",
@@ -979,7 +979,7 @@
         "art": "gosleep.png",
         "icon": "gosleep-icon.png",
         "platform": "iPhone",
-        "description": "밤의 소리로 알아보는 수면."
+        "description": "iPhone으로 코골이·잠꼬대를 녹음하고 다시 들어보세요."
       },
       {
         "id": "dailyapod",
