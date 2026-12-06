@@ -228,7 +228,7 @@ try {
       }
       if (!galleryPage) {
         const screenshots = page.locator(".product-art img");
-        assert.equal(await screenshots.count(), tutuPage ? 3 : 1);
+        assert.equal(await screenshots.count(), tutuPage || entry.site === "gosleep" ? 3 : 1);
         assert.ok(
           await screenshots.evaluateAll((images) => images.every((img) => img.naturalWidth > 0)),
         );
@@ -485,6 +485,16 @@ try {
   await page.locator('[data-event="2"]').focus();
   await page.keyboard.press("Enter");
   assert.equal(await page.locator('[data-event="2"]').getAttribute("aria-checked"), "true");
+  const sleepFeatures = page.locator("#features .story-tour-option button");
+  assert.equal(await sleepFeatures.count(), 3);
+  for (const [index, screen] of ["home", "report", "globe"].entries()) {
+    await sleepFeatures.nth(index).focus();
+    await page.keyboard.press("Enter");
+    assert.equal(await sleepFeatures.nth(index).getAttribute("aria-pressed"), "true");
+    const image = page.locator("#feature-preview img:visible");
+    assert.equal(await image.count(), 1);
+    assert.match(await image.getAttribute("src"), new RegExp(`gosleep-${screen}\\.webp$`));
+  }
   await page.goto(preview.origins.dailyapod + "/?lang=en", { waitUntil: "networkidle" });
   assert.match(
     await page.locator(".gallery-preview img").getAttribute("src"),
