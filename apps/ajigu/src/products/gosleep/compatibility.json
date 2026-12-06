@@ -1,6 +1,9 @@
 {
   "domain": "gosleep.ajigu.com",
-  "media": ["gosleep.webp", "ajigu.webp"],
+  "media": [
+    "gosleep.webp",
+    "ajigu.webp"
+  ],
   "routes": [
     {
       "route": "/",
@@ -187,7 +190,7 @@
     "en-gb/support/index.html": "ef070e535e40c600181bc55817302139279aa100c91c45e43a465afafc97ef80",
     "fr/privacy/index.html": "8345bb2516d6ea18c9b0dc81527411d45771d96fa95efee7a8ed54595866a855",
     "fr/support/index.html": "747f8dead9db4661c3ae00862f46c3a93b7e37c234f13d72e272c48837558802",
-    "guides/night-sounds/index.html": "e7420eba1beeecfe85d85804297a868f55106cf9dbb33cabeed2dcbfe8e08209",
+    "guides/night-sounds/index.html": "787d7bfc8a04659543c8731951036be1780c5e512b9453fcc5c271afba93f62d",
     "guides/night-sounds/ja/index.html": "4fc409f90adb3c6f5a8e9f0dfd79810b686dcb5fe54ac115d775c68d61f6b4dd",
     "guides/night-sounds/zh-hans/index.html": "8564ef7d11c0c181eb5b4cde5715b64115ffafe5fdef0c09beeae1601c33f687",
     "ja/privacy/index.html": "f04e8678a7081dbe5217303095385f6f13a05e0532a565975da880ede18e0465",
@@ -200,7 +203,7 @@
     "llms.txt": "5ad491564d3b0f08199a9d2ddf883e311da3d4c67c660af6b1e1e6b1442acfef",
     "privacy/index.html": "90570556ac831a3393f93203b14245d96f5533165004d07b58ff470cad70590f",
     "robots.txt": "53785a9008f762ed66f7026f0c9f176635c68b7f5715d5ebe90eb86d7e66ff4a",
-    "sitemap.xml": "9f10e839de03da1575551f2b544fd71fa4112825a5bd6c6393d3ad4a2c77896a",
+    "sitemap.xml": "b40afc8b3db65179fd604091a687d5d561dcb9dcae4918976cfe980b0d9f4cef",
     "styles.css": "7a8be211a8ffae6406e57dc05f27b50d4585f7dde4c283774bfa59134f3427ab",
     "support/index.html": "a0abb4318ac3128f106f378668a6b0648319d52fd4961d92e1db95bb1b3ecbdd",
     "zh-hans/privacy/index.html": "53bc09d0cdc305a2b6eff72e9015419eb5947bc9297de5f7b0e9efb9f546935f",

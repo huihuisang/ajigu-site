@@ -26,6 +26,20 @@ const metadata = resourceMetadata({
   description: guide.description,
   languages,
   product: id,
+  structuredData: guide.updated
+    ? [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          headline: guide.title,
+          description: guide.description,
+          inLanguage: locale,
+          mainEntityOfPage: `https://ajigu.com${guide.href}`,
+          dateModified: guide.updated,
+          author: { "@type": "Organization", name: "ajigu", url: "https://ajigu.com/" },
+        },
+      ]
+    : [],
 });
 ---
 
@@ -49,6 +63,7 @@ const metadata = resourceMetadata({
     {contents}
     cover={guide.cover}
     action={source.action}
+    updated={guide.updated}
   >
     <p slot="intro">{guide.description}</p>
     {guide.body && <div class="prose" set:html={guide.body} />}

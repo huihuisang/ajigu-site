@@ -7,6 +7,7 @@ import type { GuideCatalog, GuideEntry, LanguageLink } from "@ajigu/site-kit/mod
 import { productSource, storyProductIds, storyProducts, type StoryProduct } from "./story-products";
 import { tutuGuides } from "../products/tutu/content/guides";
 import { tutuEditorialRoutes, tutuGuideLocales } from "../products/tutu/content/editorials";
+import { gosleepGuides } from "../products/gosleep/content/guides";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
 import nameplate from "./nameplate.json";
@@ -106,6 +107,7 @@ export interface GeneratedGuide extends GuideEntry {
   steps: GuideStep[];
   body?: string;
   trustedHtml?: boolean;
+  updated?: string;
 }
 export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuide[] {
   const base = productSource(id, locale);
@@ -135,6 +137,21 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
       locale,
     ),
   });
+  if (id === "gosleep" && locale === "en") {
+    return gosleepGuides.map((guide, index) => ({
+      ...item(
+        guide.slug,
+        guide.title,
+        guide.description,
+        guide.steps,
+        "/studio/products/gosleep-report.webp",
+        undefined,
+        true,
+      ),
+      index: number(index + 1),
+      updated: "2026-12-07",
+    }));
+  }
   if (id === "loglift") {
     const page = loglift.find((p) => p.locale === locale) || loglift[0];
     const workflow = page.sections.find((s) => s.id === "workflow")!;
@@ -262,6 +279,7 @@ export function productGuides(id: StoryProduct, requestedLocale: string): GuideC
         index: "01",
         time: readingTime(mainText($), locale),
       },
+      ...entries,
     ];
   }
   return {
