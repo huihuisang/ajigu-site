@@ -28,9 +28,14 @@ const $ = load(archivedGuideHTML(entry.href));
 const birthdayRefresh = entry.href === birthdayGuidePath;
 if (birthdayRefresh) {
   $("h1").first().text(birthdayGuideTitle);
-  $("title").first().text(birthdayGuideTitle + " | DailyApod");
+  $("title")
+    .first()
+    .text(birthdayGuideTitle + " | DailyApod");
   $('meta[property="og:title"]').attr("content", birthdayGuideTitle);
-  $('meta[name="description"],meta[property="og:description"]').attr("content", birthdayGuideDescription);
+  $('meta[name="description"],meta[property="og:description"]').attr(
+    "content",
+    birthdayGuideDescription,
+  );
   $(".guide-lead").first().html(birthdayGuideIntro);
   $(".article-meta time").first().attr("datetime", "2026-12-07");
   $('script[type="application/ld+json"]').each((_, script) => {

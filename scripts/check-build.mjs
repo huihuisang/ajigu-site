@@ -190,12 +190,13 @@ export async function checkBuild() {
             const editorial = Object.hasOwn(editorials, slug) ? editorials[slug] : undefined;
             const href = migrateURL(entry.href, site);
             return {
-              title: href === birthdayGuidePath ? birthdayGuideTitle : editorial?.title ?? entry.title,
+              title:
+                href === birthdayGuidePath ? birthdayGuideTitle : (editorial?.title ?? entry.title),
               href,
               description:
                 href === birthdayGuidePath
                   ? birthdayGuideDescription
-                  : editorial?.description ?? entry.description,
+                  : (editorial?.description ?? entry.description),
             };
           });
           const localizedSuffix = file.includes("/zh-hans/") ? "zh-hans/" : "";
@@ -225,9 +226,13 @@ export async function checkBuild() {
             assert.equal(transformed(".guide-article-cover").length, 0, file);
           if (route === birthdayGuidePath) {
             assert.equal(transformed("title").text(), `${birthdayGuideTitle} | DailyApod`);
-            assert.equal(transformed('meta[name="description"]').attr("content"), birthdayGuideDescription);
             assert.equal(
-              transformed('.guide-article-intro a[href="https://science.nasa.gov/apod/archive/"]').length,
+              transformed('meta[name="description"]').attr("content"),
+              birthdayGuideDescription,
+            );
+            assert.equal(
+              transformed('.guide-article-intro a[href="https://science.nasa.gov/apod/archive/"]')
+                .length,
               1,
             );
             assert.equal(transformed('.guide-article-intro a[href="#section-2"]').length, 1);

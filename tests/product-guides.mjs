@@ -198,7 +198,9 @@ try {
       );
       assert.ok(archive.find("#download a[data-slot=button]").length > 0, href);
       if (
-        /^\/dailyapod\/guides\/(?:nasa-picture-on-my-birthday|find-apod-by-date|apod-widget-iphone)\//.test(pathname)
+        /^\/dailyapod\/guides\/(?:nasa-picture-on-my-birthday|find-apod-by-date|apod-widget-iphone)\//.test(
+          pathname,
+        )
       ) {
         assert.equal(archive.find(".guide-article-cover").length, 0, href);
       }
