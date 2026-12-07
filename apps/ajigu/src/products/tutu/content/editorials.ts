@@ -8,6 +8,7 @@ interface GuideSection {
   id: string;
   title: string;
   paragraphs: string[];
+  links?: { title: string; href: string }[];
   image?: { src: string; alt: string; caption: string; width: number; height: number };
 }
 

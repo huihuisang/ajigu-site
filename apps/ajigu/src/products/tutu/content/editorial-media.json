@@ -1,6 +1,6 @@
 {
   "remove-objects-from-photos-iphone": {
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "shot": "erase",
     "video": true,
     "related": ["remove-text-from-picture-iphone", "blur-part-of-picture-iphone"]
@@ -22,7 +22,7 @@
     ]
   },
   "watermark-photos-iphone": {
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "shot": "watermark",
     "video": true,
     "related": ["annotate-screenshot-iphone", "blur-part-of-picture-iphone"]
@@ -35,7 +35,7 @@
       "blur-part-of-picture-iphone",
       "watermark-photos-iphone"
     ],
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "getting-started": {
     "cover": "/tutu/assets/feature-previews/startup-mode-cover.webp",
@@ -49,11 +49,12 @@
     "width": 640,
     "height": 720,
     "related": [
+      "convert-heic-to-jpg-on-iphone",
       "remove-objects-from-photos-iphone",
       "blur-part-of-picture-iphone",
       "annotate-screenshot-iphone"
     ],
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "extract-subject-from-photo-iphone": {
     "updated": "2026-12-06",
@@ -87,6 +88,16 @@
     "illustration": true,
     "width": 1536,
     "height": 1024,
-    "related": ["blur-part-of-picture-iphone"]
+    "related": ["blur-part-of-picture-iphone", "convert-heic-to-jpg-on-iphone"]
+  },
+  "convert-heic-to-jpg-on-iphone": {
+    "updated": "2026-12-07",
+    "cover": "/tutu/assets/guide-editorial/2026-12-07/heic-to-jpg.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-07/heic-to-jpg.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": ["getting-started", "remove-location-from-iphone-photos-before-sharing"]
   }
 }

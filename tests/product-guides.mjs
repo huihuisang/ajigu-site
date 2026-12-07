@@ -52,6 +52,7 @@ const tutuCopies = Object.fromEntries(
     ]),
   ),
 );
+const convertSlug = "convert-heic-to-jpg-on-iphone";
 const locationSlug = "remove-location-from-iphone-photos-before-sharing";
 const privacySlug = "blur-part-of-picture-iphone";
 const bugReportSlug = "annotate-iphone-screenshots-for-bug-reports";
@@ -145,8 +146,8 @@ try {
     );
     if (entry.id === "tutu") {
       const guideLocale = entry.locale === "zh-Hant" ? "zh-Hans" : entry.locale;
-      assert.equal(links.length, 10, target);
-      for (const slug of [bugReportSlug, locationSlug]) {
+      assert.equal(links.length, 11, target);
+      for (const slug of [bugReportSlug, locationSlug, convertSlug]) {
         const newGuide = tutuAlternates(slug)[guideLocale];
         assert.ok(links.includes(new URL(new URL(newGuide).pathname, origin).href), target);
       }
@@ -256,10 +257,19 @@ try {
       assert.ok(await page.locator('meta[name="description"]').getAttribute("content"), route);
       assert.equal(await article.locator("#steps li").count(), copy.steps.length);
       assert.ok((await article.locator("#questions h3").count()) >= 2, route);
-      for (const { id, title, paragraphs, image } of copy.sections) {
+      for (const { id, title, paragraphs, image, links } of copy.sections) {
         const section = article.locator(`#${id}`);
         assert.equal(await section.locator("h2").innerText(), title, route);
         assert.deepEqual(await section.locator("p").allTextContents(), paragraphs, route);
+        for (const { href, title: linkTitle } of links ?? []) {
+          const link = section.locator(`a[href="${href}"]`);
+          assert.equal(await link.textContent(), linkTitle, route);
+          const url = new URL(href, origin);
+          assert.equal(url.origin, origin);
+          const related = await page.request.get(url.href);
+          assert.ok(related.ok(), href);
+          if (url.hash) assert.equal(load(await related.text())(url.hash).length, 1, href);
+        }
         if (image) {
           const illustration = section.locator("figure img");
           assert.equal(await illustration.getAttribute("alt"), image.alt, route);
@@ -269,20 +279,22 @@ try {
           await illustration.evaluate((element) => element.decode());
         }
       }
-      const relatedGuideSlug = {
-        "annotate-screenshot-iphone": bugReportSlug,
-        [bugReportSlug]: "annotate-screenshot-iphone",
-        [privacySlug]: locationSlug,
-        [locationSlug]: privacySlug,
-      }[slug];
-      if (relatedGuideSlug)
+      const relatedGuideSlugs =
+        {
+          "annotate-screenshot-iphone": [bugReportSlug],
+          [bugReportSlug]: ["annotate-screenshot-iphone"],
+          [privacySlug]: [locationSlug],
+          [locationSlug]: [privacySlug, convertSlug],
+          [convertSlug]: ["getting-started", locationSlug],
+          "getting-started": [convertSlug],
+        }[slug] ?? [];
+      for (const related of relatedGuideSlugs) {
         assert.equal(
-          await page
-            .locator(`#related a[href="/tutu/guides/${relatedGuideSlug}/${suffix}"]`)
-            .count(),
+          await page.locator(`#related a[href="/tutu/guides/${related}/${suffix}"]`).count(),
           1,
           route,
         );
+      }
       if (topic.illustration) {
         assert.equal(await article.locator(".editorial-meta").count(), 0, route);
         assert.equal(await article.locator("#demo img").getAttribute("alt"), copy.imageAlt, route);

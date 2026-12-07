@@ -1,7 +1,7 @@
 {
   "remove-objects-from-photos-iphone": {
     "title": "iPhone 照片怎么消除路人和杂物？",
-    "description": "在 iPhone 上消除照片里的路人、电线和杂物。排查苹果「照片」里没有「消除」按钮的原因，并用 TUTU 处理画面中的干扰物。",
+    "description": "用 iPhone 消除照片里的杂物，检查修复效果，并对比保存前后的像素宽高。",
     "intro": [
       "如果你的 iPhone 支持苹果相册的「消除」，打开照片，点编辑，选择「消除」，再点选、涂抹或圈出杂物。在 TUTU 里，打开照片后选「消除」，标记物体和它的阴影，处理完成后按同样的比例对比原图。",
       "下面用一张海边街景演示去掉橙色路锥。小件杂物、背景里的人和简单的电线都可以按这个流程试。路人如果挡住了主角的脸，或者电线跨过一块看得清的招牌，先缩小处理范围，必要时裁剪。消除会估算新背景，原图请单独留一份。"
@@ -83,6 +83,22 @@
           "常见痕迹包括歪掉的地砖接缝、重复出现的叶片、像抹开的阴影和背景亮度突然断开。把视线从画面一端沿线移过去，比只看照片缩略图更容易发现接缝。发现问题后重画小范围，或把目标和投影分两次处理。",
           "最后把照片缩到真正要发出的尺寸，问自己是不是仍然第一眼就看到补丁。如果是，可以退一步用裁剪，或者留下一个不重要的小杂物。保住主角的脸、画面的水平线和现场信息更有价值。"
         ]
+      },
+      {
+        "id": "check-saved-photo-dimensions",
+        "title": "iPhone 消除照片里的杂物后，怎么按原尺寸保存？",
+        "paragraphs": [
+          "在「照片」中打开原图和保存的副本，分别向上轻扫，查看像素宽高。两张图的数字相同，就保留了原尺寸。TUTU 1.1.1 的更新说明列出了原尺寸保存。可以先试用消除工具，保存至「照片」需要 TUTU Premium。",
+          "先记下原图的像素宽高，例如 4032 × 3024。若想保留同样的取景范围，编辑时保持原来的裁剪范围。在 TUTU 的「消除」里用画笔处理杂物。例如去掉自行车旁的细线时，按相同缩放比例核对墙面的接缝，再保存到「照片」。",
+          "重新打开保存的副本，看细线消除的地方，确认选对了图，再检查像素宽高。一时找不到图时，按「最近添加」排序。如果收件方要求最小尺寸，也检查对方实际收到的文件。2016 × 1512 的宽、高都只有 4032 × 3024 的一半。",
+          "如果图库副本变小了，核对导入的是不是原图，确认中间没有裁剪或调整尺寸，再试一次保存。如果图库里的宽高正常，只有收到的文件变小，可以改用文件附件发送，再回读一次。宽高相同只能说明像素数量相同，压缩和细节变软还要另外查看。"
+        ],
+        "links": [
+          {
+            "title": "查找 TUTU 保存的编辑照片",
+            "href": "/tutu/guides/getting-started/zh-hans/#find-saved-edit"
+          }
+        ]
       }
     ],
     "questions": [
@@ -115,6 +131,10 @@
       {
         "title": "App Store 上的 TUTU",
         "href": "https://apps.apple.com/app/id6480340301"
+      },
+      {
+        "title": "Apple「照片」信息面板指南",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
       }
     ]
   },
@@ -302,7 +322,7 @@
   },
   "watermark-photos-iphone": {
     "title": "iPhone 怎么给照片加文字水印？",
-    "description": "给 iPhone 照片加角落署名或全图平铺文字水印。用样片演示怎么调字号、间距、角度与透明度。",
+    "description": "给 iPhone 照片添加单枚署名或重复水印，并检查横图和方图裁切后是否完整。",
     "intro": [
       "想在 iPhone 照片角落加一个署名，可以用苹果自带「标记」加文字框。要给样片加平铺文字水印，在 TUTU 打开照片，切到「水印」，输入文字，依次调字号、间距、角度和透明度，导出一张带水印的副本。",
       "示例把一行短字铺在海湾照片上。调透明度时同时看海水和岩石：水印在两个区域都读得清，也应该让人能看出照片在拍什么。"
@@ -361,6 +381,22 @@
           "在「照片」打开图，进入编辑后打开「标记」，添加文本框，输入署名，拖到合适的位置。选择不会挡住人脸或产品细节的角落，从手机正常观看大小复核。需要留原版时，先复制一份再编辑。",
           "一组样片统一短标签，比固定每张图的透明度更有意义。远景和近景对字的覆盖量要求不同。按发送顺序预览一遍，尤其留意缩略图里水印是否完全消失。"
         ]
+      },
+      {
+        "id": "watermark-for-square-crops",
+        "title": "裁成方图时，水印放在哪儿才不会被裁掉？",
+        "paragraphs": [
+          "先把照片副本裁成要发布的比例，再在裁好的图里放水印。如果要发横版和方版，分别做副本，按各自的构图摆署名。把完整署名放在相对干净的区域，和画面边缘留一点空隙。",
+          "在「照片」中复制两份，一份保留横向，另一份用「编辑 → 裁剪」选方形，再移动裁剪框保留主体。打开横图的「编辑 → 标记」，从添加菜单插入文字，输入短署名，例如「Photo by Ava」，放在留白处。",
+          "例如首饰摆台的横图可以在左下方署名，但转成方图后，左下边缘可能被切掉。重新在方图的空白台面摆署名，选清楚的颜色。两张图各自保存后看实际上传预览。如果署名被裁，往内挪再检查。如果缩小后字看不清，缩短文字或换位置。",
+          "裁剪由别人控制时，把署名放在靠近主体且预计会保留的区域。可能反复裁切的样片可以用重复水印。把无水印原图留给日后的不同版式。"
+        ],
+        "links": [
+          {
+            "title": "添加重复样片水印",
+            "href": "/tutu/guides/watermark-photos-iphone/zh-hans/#repeated-proof-watermark"
+          }
+        ]
       }
     ],
     "questions": [
@@ -381,12 +417,24 @@
       {
         "title": "Apple 支持：通过「标记」添加文本",
         "href": "https://support.apple.com/zh-cn/guide/iphone/iphcdb1d0bc7/ios"
+      },
+      {
+        "title": "Apple 照片裁剪指南",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph0f3ebb1dd/ios"
+      },
+      {
+        "title": "Apple「标记」指南",
+        "href": "https://support.apple.com/en-is/119875"
+      },
+      {
+        "title": "Apple 复制照片指南",
+        "href": "https://support.apple.com/en-lamr/guide/iphone/iph1d6b0a5cf/27/ios/27"
       }
     ]
   },
   "annotate-screenshot-iphone": {
     "title": "iPhone 截图怎么加箭头、画圈和编号？",
-    "description": "用苹果「标记」或 TUTU 给 iPhone 截图加箭头、画圈、放编号和局部放大镜，让读者看清要点哪一个控件。",
+    "description": "给 iPhone 截图加箭头、圈画、直线或局部放大，用清楚的标记说明要看的地方。",
     "intro": [
       "一张 iPhone 截图只要指一个按钮，用箭头最清楚。要强调一块区域，用圆圈。需要按顺序操作，就给每一步加编号。苹果「标记」可加箭头和形状，TUTU 的「标注」还可以用序号和放大镜。",
       "现在用蓝门上的把手演示箭头和圆圈，再看怎么放大一张明信片上的灯塔。这套做法也适合解释很小的设置开关：把控件文字留出来，让箭头真正指向它，而不是挡住它。"
@@ -451,6 +499,21 @@
           "width": 1536,
           "height": 1024
         }
+      },
+      {
+        "id": "draw-a-straight-line-in-markup",
+        "title": "iPhone 怎么给截图画一条笔直的线？",
+        "paragraphs": [
+          "在「照片」打开截图，点「编辑」进入「标记」。选标尺，把它移到要画线的文字旁，沿一侧画过去。选细一点的笔，并给文字留出空间。也可徒手画一下，保持手指接触，停在笔画末尾，让「标记」尝试识别成直线。",
+          "选择在背景上看得清楚的笔，再拖动标尺，用两根手指旋转它。画水平下划线时，让标尺边缘和文字基线对齐。截图有两行相似设置时，只给目标名称画短线，和下一行隔开。再次点标尺控件把它收起来。",
+          "保存后重新打开截图，按聊天或工单预览的大小检查。如果线看起来指的是下一行，缩短并贴近真正的目标。标尺摆放困难时，可以用停笔识别，随后检查两端有没有遮住要读的文字。空间太紧就从附近的空白处画一支箭头指向名称。"
+        ],
+        "links": [
+          {
+            "title": "给报错截图添加标注",
+            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/zh-hans/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -479,6 +542,14 @@
       {
         "title": "Apple「放大器」指南",
         "href": "https://support.apple.com/guide/iphone/iphe867dc99c/ios"
+      },
+      {
+        "title": "Apple 标尺和绘图工具指南",
+        "href": "https://support.apple.com/en-euro/guide/iphone/iph893c6f8bf/27/ios/27"
+      },
+      {
+        "title": "Apple 标记形状识别指南",
+        "href": "https://support.apple.com/guide/iphone/add-text-shapes-stickers-and-more-iphcdb1d0bc7/27/ios/27"
       }
     ]
   },
@@ -606,7 +677,7 @@
   },
   "getting-started": {
     "title": "TUTU 入门：首次启动与默认编辑模式",
-    "description": "了解 TUTU 的五段新手演示、默认编辑模式，以及如何重看引导和各模式教程。",
+    "description": "从 TUTU 的编辑模式开始，找到保存的照片，并在恢复原图前保留编辑版。",
     "intro": ["了解 TUTU 的五段新手演示、默认编辑模式，以及如何重看引导和各模式教程。"],
     "steps": [
       {
@@ -651,6 +722,22 @@
           "width": 1536,
           "height": 1024
         }
+      },
+      {
+        "id": "revert-photo-keep-both-versions",
+        "title": "iPhone 怎么恢复照片原图，同时保留编辑后的版本？",
+        "paragraphs": [
+          "先保存一份保留编辑效果的副本。在「照片」打开已编辑的项目，点「更多」，选择「复原到原始状态」。有些旧版本把复原入口放在「编辑」里面。操作会把当前图库项目恢复成编辑前的样子。",
+          "例如一张桥景，裁过的版本只看到两盏灯中的一盏。先把这个版本分享存到「文件」，使用 bridge-cropped 这类便于识别的名字。通过隔空投送保留编辑外观时，如果看到「所有照片数据」，保持关闭。打开存下来的文件，核对它确实只显示一盏灯。",
+          "回到「照片」里的已编辑项目，选择复原并确认。再次打开两份，图库原图应显示两盏灯，「文件」里的裁切副本仍显示一盏。如果启用了 iCloud 照片，图库编辑可能会同步到其他设备。",
+          "找不到复原选项时，核对你打开的是哪一份。TUTU 保存的新照片可能在图库里单独成项。到「照片」或源文件夹找原图。复原只针对「照片」为当前项目保留的编辑。如果手头只有已经裁切导出的文件，从原始文件或备份找回被裁掉的区域。下次也可以在「更多」菜单里先复制一份再编辑。"
+        ],
+        "links": [
+          {
+            "title": "查找 TUTU 保存的编辑照片",
+            "href": "/tutu/guides/getting-started/zh-hans/#find-saved-edit"
+          }
+        ]
       }
     ],
     "questions": [
@@ -675,6 +762,22 @@
       {
         "title": "Apple App 隐私权限指南",
         "href": "https://support.apple.com/guide/iphone/iph251e92810/ios"
+      },
+      {
+        "title": "Apple 撤销照片编辑指南",
+        "href": "https://support.apple.com/en-mt/guide/iphone/iph2413db0ab/ios"
+      },
+      {
+        "title": "Apple iCloud 照片指南",
+        "href": "https://support.apple.com/en-us/108782"
+      },
+      {
+        "title": "Apple 复制照片指南",
+        "href": "https://support.apple.com/en-lamr/guide/iphone/iph1d6b0a5cf/27/ios/27"
+      },
+      {
+        "title": "Apple 照片共享选项",
+        "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios"
       }
     ]
   },
@@ -804,6 +907,81 @@
       {
         "title": "Apple「照片」共享选项",
         "href": "https://support.apple.com/guide/iphone/iphf28f17237/ios"
+      }
+    ]
+  },
+  "convert-heic-to-jpg-on-iphone": {
+    "title": "iPhone 怎么在上传前把 HEIC 照片转成 JPG？",
+    "description": "用 iPhone「预览」把现有的 HEIC 照片导出为 JPEG，再核对文件后上传。",
+    "intro": [
+      "上传表单只收 JPG 时，用 iPhone「预览」把编辑后的副本导出为 JPEG，再上传导出的文件。JPG 和 JPEG 指同一种图片格式。iOS 26 或更新版本的 iPhone 可以使用「预览」。"
+    ],
+    "steps": [
+      {
+        "title": "把编辑后的图存到「文件」",
+        "text": "在「照片」打开编辑稿，点「分享 → 存储到文件」，选容易找到的文件夹。打开存下来的图片，核对准备上传的改动。"
+      },
+      {
+        "title": "在「预览」导出 JPEG",
+        "text": "从「文件」打开图片，在「预览」里点文件名旁的操作菜单，选择「导出」，选 JPEG。如果看到画质或文件大小的选项，按表单要求调整。"
+      },
+      {
+        "title": "核对新导出的文件",
+        "text": "保存时用容易区分的名字，例如 listing-mug-jpeg。在「文件」里看简介或显示扩展名，确认是 JPEG，再打开核对裁剪和编辑效果。"
+      },
+      {
+        "title": "从「文件」选择核对过的图片",
+        "text": "在表单里选刚导出的版本。如果是在二手平台上发布杯子照片，看上传预览里的干净背景和完整杯柄是否都保留。"
+      }
+    ],
+    "imageAlt": "两份文件都显示绿色马克杯，左侧标着 HEIC，箭头指向右侧的 JPG。",
+    "mediaNote": "转换后，打开 JPEG 检查杯柄和你准备上传的编辑效果。",
+    "sections": [
+      {
+        "id": "jpeg-upload-troubleshooting",
+        "title": "没有「预览」或上传还是失败怎么办？",
+        "paragraphs": [
+          "在「照片」中选择「分享 → 选项 → 兼容性最佳」，系统分享时可能转换文件。使用你打算采用的分享方式，收到后再核对是否是 JPEG。有 Mac 时，也可以在「预览」打开文件，选择「文件 → 导出 → JPEG」。",
+          "如果核对过的 JPEG 仍被拒绝，检查表单要求的文件大小上限和最小像素宽高。按需要调整画质后重新打开文件。如果你用 TUTU 修改过照片，以保存下来的编辑版为转换来源。公开上传前，检查画面中可见的隐私信息，并按需移除定位。"
+        ],
+        "links": [
+          {
+            "title": "查找 TUTU 保存的编辑照片",
+            "href": "/tutu/guides/getting-started/zh-hans/#find-saved-edit"
+          },
+          {
+            "title": "分享照片前移除定位",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/zh-hans/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "把 .heic 后缀改成 .jpg 就能上传吗？",
+        "text": "改名只改变文件名。请导出 JPEG，上传前核对文件类型。"
+      },
+      {
+        "title": "修改相机格式会转换已经拍好的照片吗？",
+        "text": "相机设置对之后拍的照片生效。图库里已有的照片需要另外导出 JPEG。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple「预览」导出指南",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph61c20afe1/27/ios/27"
+      },
+      {
+        "title": "Apple iOS 26 指南",
+        "href": "https://support.apple.com/en-mide/guide/iphone/iphfed2c4091/26/ios/26"
+      },
+      {
+        "title": "Apple 照片共享选项",
+        "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios"
+      },
+      {
+        "title": "Apple Mac「预览」格式转换指南",
+        "href": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
       }
     ]
   }

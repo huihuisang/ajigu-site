@@ -184,12 +184,21 @@ metadata.meta = metadata.meta.map((tag) => {
       </figure>
     </section>
 
-    {guide.sections.map(({ id, title, paragraphs, image }) => (
+    {guide.sections.map(({ id, title, paragraphs, image, links }) => (
       <section id={id} class="editorial-section prose">
         <h2>{title}</h2>
         {paragraphs.map((paragraph) => (
           <p>{paragraph}</p>
         ))}
+        {links && (
+          <ul>
+            {links.map(({ title, href }) => (
+              <li>
+                <a href={href}>{title}</a>
+              </li>
+            ))}
+          </ul>
+        )}
         {image && (
           <figure class="editorial-demo">
             <div class="editorial-art editorial-art-wide">

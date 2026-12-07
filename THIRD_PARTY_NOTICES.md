@@ -17,8 +17,8 @@ Moodsk, Go Sleep, DailyApod and TUTU content and assets came from their existing
 websites. Their public files retain the original content and attribution. Shared
 product artwork remains in packages/site-kit/media; the local Moodsk renderer
 and its artwork remain in apps/moodsk/public.
-The TUTU guide illustrations under `guide-editorial/2026-12-06/` are AI-generated
-examples. Captions identify them as illustrations on the site.
+The TUTU guide illustrations under `guide-editorial/2026-12-06/` and
+`guide-editorial/2026-12-07/` are AI-generated examples. Captions identify them as illustrations on the site.
 The GitHub icon path is retained from that website. Existing Nameplate resources
 remain unchanged. No third-party web font is introduced.
 

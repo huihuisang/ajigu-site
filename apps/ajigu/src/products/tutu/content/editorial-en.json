@@ -1,7 +1,7 @@
 {
   "remove-objects-from-photos-iphone": {
     "title": "How to remove objects from photos on iPhone",
-    "description": "Remove people, cables, and other distractions from iPhone photos. Find out what to check if Clean Up is missing, and how to erase objects in TUTU.",
+    "description": "Remove objects on iPhone, check the AI repair, and compare the original and saved photo’s pixel dimensions.",
     "intro": [
       "For one small object against a simple background, try Clean Up in Apple Photos if your iPhone supports it. Open the photo, tap Edit, choose Clean Up, then tap, brush over, or circle the distraction. In TUTU, open the photo, choose Remove, mark the object and its shadow, and compare the result with the original before saving.",
       "The example below removes a traffic cone from a seaside street. The same sequence works for a stray bag or a small passerby. When an object covers a face, sign, or other detail you need to keep, try a tighter selection or crop the picture instead."
@@ -83,6 +83,24 @@
           "Look for doubled stones, repeating leaves, smudged shadows and straight lines that suddenly change angle. Turn the comparison on and off at the same magnification. At the size your recipient will see, the crop and brightness of the picture should explain where to look without the repaired area becoming the focus.",
           "A successful visual repair does not recover what was hidden behind the object. If the photo documents a condition, identity, location, or event, keep the original and make clear that anything you share as a cleaned-up version was edited."
         ]
+      },
+      {
+        "id": "check-saved-photo-dimensions",
+        "title": "How to save an object-removal edit at full size on iPhone",
+        "paragraphs": [
+          "Open the original and the saved edit in Apple Photos. Swipe up on each photo to check its pixel width and height. If they match, your edit kept the same pixel dimensions. TUTU 1.1.1 lists original-dimension saving in its release notes. You can try the removal first. Saving the edited image to Photos requires TUTU Premium.",
+          "In Photos, open the original and tap Info or swipe up. Note the width and height, for example 4032 × 3024. If you want to keep that frame, open the original in your editor and leave the crop as it is.",
+          "In TUTU, choose Remove, brush over the distraction, and review the result. For a photo of a bicycle against a wall, remove a stray cable and follow the line of the wall at the same zoom in both views. Save the edit to Photos.",
+          "Open the saved copy and check its dimensions again. Look for the repaired detail to make sure you opened the edited image. If the copy is hard to spot, sort your library by Recently Added.",
+          "When a recipient needs a minimum size, open the exact file they received and inspect its dimensions as well. For example, 2016 × 1512 has half the width and half the height of 4032 × 3024. If the library copy has the larger dimensions, the smaller file was introduced later in your sharing workflow.",
+          "If the edited library copy is smaller, check that you selected the original photo and skipped any resize or crop. Try once more with a new save and compare those two items. If only the delivered file is smaller, try sending the saved image as a file. Check the new delivery, since services can still process attachments. Matching dimensions tell you how many pixels are in the image. Inspect the result for compression or softened detail as a separate check."
+        ],
+        "links": [
+          {
+            "title": "Find an edited photo saved from TUTU",
+            "href": "/tutu/guides/getting-started/#find-saved-edit"
+          }
+        ]
       }
     ],
     "questions": [
@@ -115,6 +133,10 @@
       {
         "title": "TUTU on the App Store",
         "href": "https://apps.apple.com/app/id6480340301"
+      },
+      {
+        "title": "Apple photo information guide",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
       }
     ]
   },
@@ -302,7 +324,7 @@
   },
   "watermark-photos-iphone": {
     "title": "How to watermark photos on iPhone",
-    "description": "Add a text watermark to an iPhone photo. Choose a corner label or repeated proof watermark, then set opacity, spacing, and angle for readability.",
+    "description": "Add a single credit or repeated proof watermark on iPhone, then check the mark on wide and square crops.",
     "intro": [
       "For one visible credit in a corner, add a text box with Apple Markup. For a repeated text watermark across a proof photo, open the image in TUTU, choose Watermark, enter your text and adjust spacing, angle and opacity. Save a separate copy for sharing.",
       "A watermark helps people identify who made an image or understand that it is a proof. The example uses one short line repeated over a coastline photo, with the opacity reduced until both the text and the bright shoreline can be read."
@@ -361,6 +383,24 @@
           "Open the photo in Photos, enter editing and open Markup. Add a text box, type your credit, and move it away from the subject. Use a copy of the image if you also want an untouched version handy.",
           "For proof sets, repeat the same short wording and judge each image individually. A landscape and a close-up can need different spacing even with the same label. Zoom out before sending to catch a watermark that is hard to read in a message thumbnail."
         ]
+      },
+      {
+        "id": "watermark-for-square-crops",
+        "title": "Where to put a watermark so it survives a photo crop",
+        "paragraphs": [
+          "Crop a copy to the shape you plan to share, then place the watermark inside that final frame. If you need both a wide image and a square image, prepare two copies and place the credit separately on each. Put the entire credit over a quiet area with space between the letters and the edge.",
+          "Duplicate the original twice in Photos. Keep one version wide. In the other version, enter Edit → Crop and choose a square aspect ratio. Adjust the crop to keep the subject in view.",
+          "On the wide version, open Edit → Markup and use the Add button to insert text. Type a short credit, such as Photo by Ava. Drag the credit to a calm area and leave a visible gap along the two nearest edges.",
+          "Open the square version and judge the placement again. For a wide view of a jewelry display, the credit might sit low on the left in the wide version. A tighter crop can remove that area entirely. Put the square copy’s credit on an open part of the counter and choose a color that stays readable over it.",
+          "Save both photos. Check the actual share or upload preview for each copy. If the preview trims the signature, move it inward and reopen the preview. If the letters become hard to read when the photo is small, use a shorter credit or choose another position.",
+          "When someone else controls the crop, keep the credit closer to the subject in a clear area you expect them to retain. A proof that may be cut into several different crops can use a. Keep the clean original for future layouts."
+        ],
+        "links": [
+          {
+            "title": "Add a repeated proof watermark",
+            "href": "/tutu/guides/watermark-photos-iphone/#repeated-proof-watermark"
+          }
+        ]
       }
     ],
     "questions": [
@@ -381,12 +421,24 @@
       {
         "title": "Apple Support: add a text box in Markup",
         "href": "https://support.apple.com/guide/iphone/iphcdb1d0bc7/ios"
+      },
+      {
+        "title": "Apple crop guide",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph0f3ebb1dd/ios"
+      },
+      {
+        "title": "Apple Markup guide",
+        "href": "https://support.apple.com/en-is/119875"
+      },
+      {
+        "title": "Apple guide to duplicating photos",
+        "href": "https://support.apple.com/en-lamr/guide/iphone/iph1d6b0a5cf/27/ios/27"
       }
     ]
   },
   "annotate-screenshot-iphone": {
     "title": "How to annotate a screenshot on iPhone",
-    "description": "Add an arrow, circle, number, or magnifier to an iPhone screenshot. See how to choose a mark and make an instructional screenshot easy to read.",
+    "description": "Add arrows, circles, and straight lines to iPhone screenshots, or show a small detail in a close-up.",
     "intro": [
       "Use an arrow for one action, a circle around an area, and numbers when the reader must follow a sequence. On iPhone, Apple Markup can add an arrow, shape, or text label. In TUTU, open the screenshot and choose Annotate for arrows, shapes, numbering and a magnifier.",
       "The recording shows a circle and arrow on a blue door, then a magnifier on a lighthouse postcard. The same placement works for a tiny setting or button in a screenshot: keep the original label visible, and point to the exact control."
@@ -451,6 +503,24 @@
           "width": 1536,
           "height": 1024
         }
+      },
+      {
+        "id": "draw-a-straight-line-in-markup",
+        "title": "How to draw a straight line on an iPhone screenshot",
+        "paragraphs": [
+          "Open the screenshot in Photos, tap Edit, and open Markup. Select the ruler, position it beside what you want to underline, then draw along one edge. Use a narrow line that leaves room around the text. Apple Markup can also straighten compatible strokes when you pause at the end while still touching the screen.",
+          "Open the screenshot in Photos and enter Markup. Pick a pen with enough contrast to show against the background, then select the ruler.",
+          "Drag the ruler into place. To change its angle, rotate it with two fingers. For a horizontal underline, check that its edge follows the text baseline.",
+          "Draw a short line against the ruler. If your screenshot shows two nearly identical settings, underline only the name of the setting that matters. Leave space above the row below. Tap the ruler control to dismiss it so you can inspect the mark.",
+          "Save the screenshot and reopen it. View it at the size a recipient will see in chat or a ticket. If the underline looks like it belongs to the next row, shorten it and bring it closer to the correct label.",
+          "If the ruler is hard to place, draw the line freehand and pause at the end before lifting your finger. When Markup snaps the stroke into shape, check the ends and undo if they cover useful detail. If the line still cannot identify a tight control, put an arrow in adjacent empty space and point it at the label."
+        ],
+        "links": [
+          {
+            "title": "Annotate screenshots for bug reports",
+            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -479,6 +549,14 @@
       {
         "title": "Apple Magnifier guide",
         "href": "https://support.apple.com/guide/iphone/iphe867dc99c/ios"
+      },
+      {
+        "title": "Apple drawing and ruler guide",
+        "href": "https://support.apple.com/en-euro/guide/iphone/iph893c6f8bf/27/ios/27"
+      },
+      {
+        "title": "Apple shape recognition guide",
+        "href": "https://support.apple.com/guide/iphone/add-text-shapes-stickers-and-more-iphcdb1d0bc7/27/ios/27"
       }
     ]
   },
@@ -606,7 +684,7 @@
   },
   "getting-started": {
     "title": "Get started with TUTU",
-    "description": "Find the editing modes, choose what opens next time, and replay TUTU’s onboarding and mode guides.",
+    "description": "Get started with TUTU, choose an editing mode, find a saved edit, and keep a copy before reverting a photo.",
     "intro": [
       "Find the editing modes, choose what opens next time, and replay TUTU’s onboarding and mode guides."
     ],
@@ -653,6 +731,23 @@
           "width": 1536,
           "height": 1024
         }
+      },
+      {
+        "id": "revert-photo-keep-both-versions",
+        "title": "How to revert an edited iPhone photo and keep both versions",
+        "paragraphs": [
+          "If you want both versions, save a second copy of the edited look first. In Photos, open the edited item, tap More, and choose Revert to Original when available. On some older versions, the Revert button appears inside Edit. This restores that library item to its pre-edit appearance.",
+          "In Photos, look at the edited image and pick a detail to check later. For example, a bridge photo you cropped might show only one of its two lamps.",
+          "Share the edited photo to Files and give it a clear name, such as bridge-cropped. If AirDrop shows All Photos Data, leave that setting off for a simple copy of the edited look. Open the file in Files to confirm it shows the crop you intend to keep.",
+          "Return to the edited library item. Choose Revert to Original and confirm. Open both versions again. The library item should show both lamps and the file should still show the one-lamp crop. If you use iCloud Photos, the library edit can sync to your other devices.",
+          "Check which copy you opened. A new edited image saved by TUTU may exist as a separate library item. Look for the source photo as another item in Photos or in your original folder. Revert can only restore edits tracked for the selected item inside Photos. If the crop is part of an already exported image, find the original file or a backup to retrieve the missing portion. For an edit you have yet to start, duplicate the photo from its More menu and work on one of the two copies."
+        ],
+        "links": [
+          {
+            "title": "Find an edited photo saved from TUTU",
+            "href": "/tutu/guides/getting-started/#find-saved-edit"
+          }
+        ]
       }
     ],
     "questions": [
@@ -677,6 +772,22 @@
       {
         "title": "Apple guide to app privacy permissions",
         "href": "https://support.apple.com/guide/iphone/iph251e92810/ios"
+      },
+      {
+        "title": "Apple guide to undoing photo edits",
+        "href": "https://support.apple.com/en-mt/guide/iphone/iph2413db0ab/ios"
+      },
+      {
+        "title": "Apple guide to iCloud Photos",
+        "href": "https://support.apple.com/en-us/108782"
+      },
+      {
+        "title": "Apple guide to duplicating photos",
+        "href": "https://support.apple.com/en-lamr/guide/iphone/iph1d6b0a5cf/27/ios/27"
+      },
+      {
+        "title": "Apple photo sharing options",
+        "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios"
       }
     ]
   },
@@ -806,6 +917,81 @@
       {
         "title": "Apple Photos sharing options",
         "href": "https://support.apple.com/guide/iphone/iphf28f17237/ios"
+      }
+    ]
+  },
+  "convert-heic-to-jpg-on-iphone": {
+    "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+    "description": "Export an existing iPhone HEIC photo as JPEG in Preview, then verify the file before uploading it to a site that requires JPG.",
+    "intro": [
+      "If an upload form asks for JPG, export your edited copy as JPEG in the iPhone Preview app and upload the resulting file. JPG and JPEG refer to the same image format. Preview is available on iPhones running iOS 26 or later. This workflow starts with your existing edited photo and leaves a JPEG you can find again in Files."
+    ],
+    "steps": [
+      {
+        "title": "Save the edited copy to Files",
+        "text": "Open the edited photo in Photos and tap Share → Save to Files. Choose a folder you can find again. Open the file and confirm that it shows the edit you intend to upload."
+      },
+      {
+        "title": "Export as JPEG in Preview",
+        "text": "In Preview, open that image from Files. Tap the actions menu beside its filename, choose Export, and select JPEG. If you see a quality or file size control, use the form’s limit to guide that choice."
+      },
+      {
+        "title": "Check the new file",
+        "text": "Save the export with a distinctive name, such as listing-mug-jpeg. In Files, inspect that file using Get Info or the filename with extensions visible. Confirm it is JPEG and open it to check the crop or edits are still present."
+      },
+      {
+        "title": "Upload the verified export",
+        "text": "In the upload form, choose the exported version from Files. For a marketplace mug photo, reopen the upload preview and check that the cleaned background and the full handle are still visible."
+      }
+    ],
+    "imageAlt": "A green mug photo labeled HEIC is shown beside a second file labeled JPG, with an arrow indicating a format conversion.",
+    "mediaNote": "After exporting, check that the JPEG still shows the entire mug handle and the edit you plan to upload.",
+    "sections": [
+      {
+        "id": "jpeg-upload-troubleshooting",
+        "title": "If Preview is unavailable or the upload still fails",
+        "paragraphs": [
+          "In Photos, Share → Options → Most Compatible may convert an image when you share it. Try it for your destination and check that the actual received file is JPEG before uploading. If you have a Mac, you can open the existing image in Mac Preview and use File → Export → JPEG for a definite format choice.",
+          "If a verified JPEG is still rejected, check the form for a maximum file size and a minimum pixel width or height. Change quality only as much as needed and reopen the new copy. If the photo was edited in TUTU, use the saved edited version as your input. Before uploading a photo publicly, check it for visible private details and."
+        ],
+        "links": [
+          {
+            "title": "Find an edited photo saved from TUTU",
+            "href": "/tutu/guides/getting-started/#find-saved-edit"
+          },
+          {
+            "title": "Remove a photo’s location before sharing",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can I rename a .heic file to .jpg?",
+        "text": "Changing the filename leaves the original encoding in place. Export a JPEG and check its file type before uploading."
+      },
+      {
+        "title": "Does changing the iPhone camera format convert an existing photo?",
+        "text": "The camera setting applies to new captures. Export a JPEG copy to convert a photo that is already in your library."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple Preview export guide",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph61c20afe1/27/ios/27"
+      },
+      {
+        "title": "Apple’s iOS 26 guide",
+        "href": "https://support.apple.com/en-mide/guide/iphone/iphfed2c4091/26/ios/26"
+      },
+      {
+        "title": "Apple photo sharing options",
+        "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios"
+      },
+      {
+        "title": "Apple Mac Preview export guide",
+        "href": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
       }
     ]
   }
