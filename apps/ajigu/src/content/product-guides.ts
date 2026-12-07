@@ -11,6 +11,11 @@ import { gosleepGuides } from "../products/gosleep/content/guides";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
 import nameplate from "./nameplate.json";
+import {
+  birthdayGuideDescription,
+  birthdayGuidePath,
+  birthdayGuideTitle,
+} from "./dailyapod-guide-presentation";
 
 const docs = import.meta.glob<string>(
   "../../public/{dailyapod/guides,moodsk/tutorials,moodsk/zh-hans/tutorials,gosleep/guides,typenote/guides,tutu/guides}/**/index.html",
@@ -252,6 +257,9 @@ export function productGuides(id: StoryProduct, requestedLocale: string): GuideC
       return {
         ...entry,
         href: target,
+        ...(target === birthdayGuidePath
+          ? { title: birthdayGuideTitle, description: birthdayGuideDescription }
+          : {}),
         category: copy.category,
         index: number(index),
         cover: archiveCovers[id][index],

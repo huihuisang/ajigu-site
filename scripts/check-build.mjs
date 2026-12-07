@@ -23,6 +23,13 @@ import { migrateText } from "../packages/site-kit/config/urls.mjs";
 import tutuEn from "../apps/ajigu/src/products/tutu/content/editorial-en.json" with { type: "json" };
 import tutuZh from "../apps/ajigu/src/products/tutu/content/editorial-zh-hans.json" with { type: "json" };
 
+import {
+  birthdayGuideDescription,
+  birthdayGuidePath,
+  birthdayGuideTitle,
+  omitUnrelatedGuideCover,
+} from "../apps/ajigu/src/content/dailyapod-guide-presentation.ts";
+
 const digest = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const json = async (file) => JSON.parse(await readFile(file, "utf8"));
 const guideEntries = ($) =>
@@ -181,10 +188,14 @@ export async function checkBuild() {
           const archivedEntries = expected.entries.map((entry) => {
             const slug = entry.href.split("/")[2];
             const editorial = Object.hasOwn(editorials, slug) ? editorials[slug] : undefined;
+            const href = migrateURL(entry.href, site);
             return {
-              title: editorial?.title ?? entry.title,
-              href: migrateURL(entry.href, site),
-              description: editorial?.description ?? entry.description,
+              title: href === birthdayGuidePath ? birthdayGuideTitle : editorial?.title ?? entry.title,
+              href,
+              description:
+                href === birthdayGuidePath
+                  ? birthdayGuideDescription
+                  : editorial?.description ?? entry.description,
             };
           });
           const localizedSuffix = file.includes("/zh-hans/") ? "zh-hans/" : "";
@@ -204,7 +215,23 @@ export async function checkBuild() {
           const expected = guideArchiveContent(original);
           const normalize = (text) => text.replace(/\s+/g, "");
           const body = transformed(".guide-article-body");
-          assert.equal(transformed(".guide-article-reading h1").text(), expected.title, file);
+          const route = `/${site}/${file.replace(/index\.html$/, "")}`;
+          assert.equal(
+            transformed(".guide-article-reading h1").text(),
+            route === birthdayGuidePath ? birthdayGuideTitle : expected.title,
+            file,
+          );
+          if (omitUnrelatedGuideCover(route))
+            assert.equal(transformed(".guide-article-cover").length, 0, file);
+          if (route === birthdayGuidePath) {
+            assert.equal(transformed("title").text(), `${birthdayGuideTitle} | DailyApod`);
+            assert.equal(transformed('meta[name="description"]').attr("content"), birthdayGuideDescription);
+            assert.equal(
+              transformed('.guide-article-intro a[href="https://science.nasa.gov/apod/archive/"]').length,
+              1,
+            );
+            assert.equal(transformed('.guide-article-intro a[href="#section-2"]').length, 1);
+          }
           assert.equal(
             normalize(body.text()),
             normalize(migrateText(expected.bodyText, site)),

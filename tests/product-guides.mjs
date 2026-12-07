@@ -197,6 +197,23 @@ try {
         href,
       );
       assert.ok(archive.find("#download a[data-slot=button]").length > 0, href);
+      if (
+        /^\/dailyapod\/guides\/(?:nasa-picture-on-my-birthday|find-apod-by-date|apod-widget-iphone)\//.test(pathname)
+      ) {
+        assert.equal(archive.find(".guide-article-cover").length, 0, href);
+      }
+      if (pathname === "/dailyapod/guides/nasa-picture-on-my-birthday/") {
+        const title = "NASA APOD on Your Birthday: Find the Picture by Date";
+        assert.equal($("h1").text(), title);
+        assert.equal($("title").text(), title + " | DailyApod");
+        assert.equal($('meta[property="og:title"]').attr("content"), title);
+        assert.equal(
+          $('.guide-article-intro a[href="https://science.nasa.gov/apod/archive/"]').length,
+          1,
+        );
+        assert.equal($('.guide-article-intro a[href="#section-2"]').length, 1);
+        assert.equal($("#section-2").length, 1);
+      }
       const navigation = archive.find(".guide-article-contents a");
       assert.ok(
         navigation.toArray().every((link) => $($(link).attr("href")).length === 1),

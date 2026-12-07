@@ -12,12 +12,39 @@ import { productSource, storyProduct } from "../content/story-products";
 import { resourceMetadata } from "../content/resource-meta";
 import { tutuGuideLanguages } from "../products/tutu/content/editorials";
 import GuideArticleLayout from "./GuideArticleLayout.astro";
+import {
+  birthdayGuideDescription,
+  birthdayGuideIntro,
+  birthdayGuidePath,
+  birthdayGuideTitle,
+  omitUnrelatedGuideCover,
+} from "../content/dailyapod-guide-presentation";
 
 interface Props {
   archive: (typeof archivedGuideRoutes)[number];
 }
 const { id, locale: catalogLocale, entry } = Astro.props.archive;
 const $ = load(archivedGuideHTML(entry.href));
+const birthdayRefresh = entry.href === birthdayGuidePath;
+if (birthdayRefresh) {
+  $("h1").first().text(birthdayGuideTitle);
+  $("title").first().text(birthdayGuideTitle + " | DailyApod");
+  $('meta[property="og:title"]').attr("content", birthdayGuideTitle);
+  $('meta[name="description"],meta[property="og:description"]').attr("content", birthdayGuideDescription);
+  $(".guide-lead").first().html(birthdayGuideIntro);
+  $(".article-meta time").first().attr("datetime", "2026-12-07");
+  $('script[type="application/ld+json"]').each((_, script) => {
+    const data = JSON.parse($(script).text());
+    if (data["@type"] === "Article") {
+      data.headline = birthdayGuideTitle;
+      data.description = birthdayGuideDescription;
+      data.dateModified = "2026-12-07";
+    } else if (data["@type"] === "BreadcrumbList") {
+      data.itemListElement.at(-1).name = birthdayGuideTitle;
+    }
+    $(script).text(JSON.stringify(data));
+  });
+}
 const archive = guideArchiveContent($);
 const locale = $("html").attr("lang") || catalogLocale;
 const guide = { ...entry, title: archive.title };
@@ -68,7 +95,10 @@ metadata.meta = [
 const body = migrateText(archive.body, id);
 const related = archive.related.map((href) => new URL(migrateURL(href, id), origin).pathname);
 const helpHref = id === "tutu" ? `/tutu/help/${locale === "zh-Hans" ? "zh-hans/" : ""}` : undefined;
-const cover = /^\s*<figure\b/i.test(body) || body.includes(guide.cover) ? undefined : guide.cover;
+const cover =
+  omitUnrelatedGuideCover(guide.href) || /^\s*<figure\b/i.test(body) || body.includes(guide.cover)
+    ? undefined
+    : guide.cover;
 ---
 
 <ProductStoryLayout
