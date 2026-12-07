@@ -1,9 +1,6 @@
 {
   "domain": "gosleep.ajigu.com",
-  "media": [
-    "gosleep.webp",
-    "ajigu.webp"
-  ],
+  "media": ["gosleep.webp", "ajigu.webp"],
   "routes": [
     {
       "route": "/",
