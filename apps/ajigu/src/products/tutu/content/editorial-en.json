@@ -1,7 +1,7 @@
 {
   "remove-objects-from-photos-iphone": {
     "title": "How to remove objects from photos on iPhone",
-    "description": "Remove objects on iPhone, check the AI repair, and compare the original and saved photo’s pixel dimensions.",
+    "description": "Remove objects and leftover shadows from iPhone photos, check the repair, and compare the original and saved pixel dimensions.",
     "intro": [
       "For one small object against a simple background, try Clean Up in Apple Photos if your iPhone supports it. Open the photo, tap Edit, choose Clean Up, then tap, brush over, or circle the distraction. In TUTU, open the photo, choose Remove, mark the object and its shadow, and compare the result with the original before saving.",
       "The example below removes a traffic cone from a seaside street. The same sequence works for a stray bag or a small passerby. When an object covers a face, sign, or other detail you need to keep, try a tighter selection or crop the picture instead."
@@ -99,6 +99,21 @@
           {
             "title": "Find an edited photo saved from TUTU",
             "href": "/tutu/guides/getting-started/#find-saved-edit"
+          }
+        ]
+      },
+      {
+        "id": "remove-a-leftover-object-shadow",
+        "title": "How to remove the shadow left behind after removing an object",
+        "paragraphs": [
+          "Treat a leftover cast shadow as its own edit. Open the image in TUTU, choose Remove, and brush over the remaining shadow in short sections. Keep real edges and textures around the brush as reference. On a compatible iPhone, try a separate brush pass in Apple Photos Clean Up.",
+          "For example, a bag on a patio can leave a dark shape that crosses a grout line. Zoom in, start with the part of the shadow entirely inside one tile, and brush just beyond its visible edge. Work on the other tile separately. Check the grout line before touching the small area where the shadow crosses it.",
+          "Undo if the join bends or a bright patch appears. Shorten the next brush pass and compare it with the original at the same zoom. Leave subtle shading if another pass would damage the surface. Check the saved copy at normal viewing size. Saving a TUTU edit to Photos requires Premium."
+        ],
+        "links": [
+          {
+            "title": "Check the saved photo’s pixel dimensions",
+            "href": "/tutu/guides/remove-objects-from-photos-iphone/#check-saved-photo-dimensions"
           }
         ]
       }
@@ -235,7 +250,7 @@
   },
   "blur-part-of-picture-iphone": {
     "title": "How to blur part of a picture on iPhone",
-    "description": "Blur a face, pixelate a license plate, or cover private text in an iPhone screenshot. Learn when to use each effect and how to check the exported image.",
+    "description": "Hide faces, plates, email addresses, and ticket QR codes on iPhone. Use opaque covers for sensitive details and check your sharing copy.",
     "intro": [
       "To blur only part of an iPhone photo, open the image in TUTU, choose Mosaic, mark the area, then choose Blur or Pixelate. Use a solid cover for readable identifiers such as a name, tracking number or QR code. The edit only protects what you cover.",
       "The examples use a fictional license plate and sample ID card. For a one-off solid cover on an iPhone, you can also use a filled shape in Apple Markup and inspect the exported image. A soft blur is better suited to an incidental detail where reconstruction or recognition is not a concern."
@@ -295,6 +310,21 @@
           "Detection may miss faces in profile, far away, or partly hidden by another person. Zoom in and add a manual area. Resize it to include the edges of the face and check it after exporting.",
           "If you are making a tutorial screenshot, hide private details first. Then place arrows, circles or numbers in a separate pass so you can read the instructions without needing to reveal the original information."
         ]
+      },
+      {
+        "id": "hide-a-ticket-qr-code",
+        "title": "How to cover a ticket’s QR code or barcode before sharing a screenshot",
+        "paragraphs": [
+          "For a public post, crop the code out of a copy or cover the entire code with a fully opaque shape, including the edges and surrounding blank border. In Photos, open Markup, add a filled rectangle, and size it with a margin. Do the same for each QR code or barcode on the page.",
+          "Check the rest of the ticket before saving. In a concert confirmation, the event name may be all you want to show. Crop or cover the order number, the letters or digits printed below a barcode, and the ticket holder’s details wherever they repeat.",
+          "Open the exact file you intend to post and zoom in. If any pattern or characters are still visible, expand the cover or crop the entire ticket panel out and use the event graphic instead. The share copy is for showing the event. To send a valid ticket to someone else, use the issuer’s official transfer option where available."
+        ],
+        "links": [
+          {
+            "title": "Cover private text in a screenshot",
+            "href": "/tutu/guides/blur-part-of-picture-iphone/#redact-email-address"
+          }
+        ]
       }
     ],
     "questions": [
@@ -319,6 +349,14 @@
       {
         "title": "Apple Support: photo sharing options",
         "href": "https://support.apple.com/en-gb/guide/iphone/iphf28f17237/ios"
+      },
+      {
+        "title": "Apple Markup guide",
+        "href": "https://support.apple.com/en-is/119875"
+      },
+      {
+        "title": "Ticketmaster guide to sharing ticket photos",
+        "href": "https://blog.ticketmaster.com/sharing-tickets-pics-online-safely/"
       }
     ]
   },
@@ -438,7 +476,7 @@
   },
   "annotate-screenshot-iphone": {
     "title": "How to annotate a screenshot on iPhone",
-    "description": "Add arrows, circles, and straight lines to iPhone screenshots, or show a small detail in a close-up.",
+    "description": "Use arrows, circles, straight lines, and close-ups to annotate iPhone screenshots. Fix faint marks and check the result at chat-preview size.",
     "intro": [
       "Use an arrow for one action, a circle around an area, and numbers when the reader must follow a sequence. On iPhone, Apple Markup can add an arrow, shape, or text label. In TUTU, open the screenshot and choose Annotate for arrows, shapes, numbering and a magnifier.",
       "The recording shows a circle and arrow on a blue door, then a magnifier on a lighthouse postcard. The same placement works for a tiny setting or button in a screenshot: keep the original label visible, and point to the exact control."
@@ -519,6 +557,21 @@
           {
             "title": "Annotate screenshots for bug reports",
             "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/"
+          }
+        ]
+      },
+      {
+        "id": "make-markup-lines-easier-to-see",
+        "title": "Why iPhone Markup lines look faded and how to make them easier to see",
+        "paragraphs": [
+          "If your Markup stroke looks washed out, tap the active drawing tool to check its width and opacity. Try a pen at full opacity for an outline the reader needs to see. Choose a dark stroke on a light area or a light stroke on a dark area. A marker is useful when you want the content beneath it to stay visible.",
+          "For a screen with a light settings list and a dark toolbar, put a small dark arrow beside the label in the light area. If the mark needs to sit on the toolbar, try a light color there. Leave the label legible and use one consistent width for related marks.",
+          "Save and open the actual copy at chat-preview size. If the mark fades after shrinking, move it to a quieter patch or increase the stroke width slightly. If a line crowds the original text, move it to adjacent space and point at the target. Use a filled opaque shape when your goal is to cover private content."
+        ],
+        "links": [
+          {
+            "title": "Draw a straight line with the Markup ruler",
+            "href": "/tutu/guides/annotate-screenshot-iphone/#draw-a-straight-line-in-markup"
           }
         ]
       }
@@ -793,7 +846,7 @@
   },
   "make-sticker-from-photo-iphone": {
     "title": "How to make a photo sticker on iPhone",
-    "description": "Make a sticker for Messages with Apple Photos, or use the TUTU sticker workflow to place a source photo or cutout onto another image.",
+    "description": "Create stickers from iPhone photos, troubleshoot a Live Photo sticker that stays still, and place cutouts on a separate photo.",
     "intro": [
       "Make a sticker for Messages with Apple Photos, or use the TUTU sticker workflow to place a source photo or cutout onto another image."
     ],
@@ -840,6 +893,21 @@
           "width": 1536,
           "height": 1024
         }
+      },
+      {
+        "id": "live-photo-sticker-not-moving",
+        "title": "Why an iPhone Live Photo sticker may not move",
+        "paragraphs": [
+          "Start with a Live Photo that still plays in Photos. Touch and hold the photo to check the motion, then make a fresh sticker from that library item. A screenshot, JPEG export, or other still copy has no frames for the sticker to use.",
+          "Open a test conversation in Messages. Tap Add, choose Stickers, open the Live Stickers collection, and use its Add button to select the original Live Photo. Tap Add Sticker, try it in Messages, and reopen the conversation to check the playback. A short clip of a dog turning its head is easier to judge than a nearly still frame.",
+          "If the original plays but this sticker stays still in Messages, try a different Live Photo with a clear moving subject. If it only stays still in another app, check that app’s sticker support. A sticker placed in a saved still JPEG or PNG will appear as part of the still picture."
+        ],
+        "links": [
+          {
+            "title": "Check a still cutout before exporting",
+            "href": "/tutu/guides/extract-subject-from-photo-iphone/#save-transparent-png"
+          }
+        ]
       }
     ],
     "questions": [
@@ -860,12 +928,16 @@
       {
         "title": "Apple guide to Markup",
         "href": "https://support.apple.com/guide/iphone/iphcdb1d0bc7/ios"
+      },
+      {
+        "title": "Apple guide to sending Live Stickers in Messages",
+        "href": "https://support.apple.com/guide/iphone/send-stickers-iph37b0bfe7b/27/ios/27"
       }
     ]
   },
   "remove-location-from-iphone-photos-before-sharing": {
     "title": "How to remove location from iPhone photos before sharing",
-    "description": "Share an iPhone photo without GPS data, remove its saved location, and check which location clues are still visible in the image.",
+    "description": "Turn off photo location for a single share, remove a saved location, or stop the iPhone Camera from tagging new photos.",
     "intro": [
       "To share a photo without sending its GPS location, open it in Photos, tap Share → Options, and turn Location off before choosing the recipient. This changes the data sent with that share. Change the saved location separately if you want the photo in your library to stop showing a map."
     ],
@@ -897,6 +969,21 @@
           "If you are sharing a porch photo with a marketplace buyer, look for the house number, street sign, or a reflection of a nearby storefront. Crop out what the recipient does not need and cover any remaining address with a fully opaque shape. Zoom in on the edited copy before sending it.",
           "When AirDrop shows All Photos Data in sharing options, leave it off to send the edited copy. Apple says enabling that option can send the original file and edit history."
         ]
+      },
+      {
+        "id": "stop-camera-saving-photo-location",
+        "title": "How to stop the iPhone Camera from saving location on new photos",
+        "paragraphs": [
+          "Open Settings → Privacy & Security → Location Services → Camera and choose Never. This applies to new captures made with Apple’s Camera app. It leaves the location on older photos as it was.",
+          "Take a new test photo with Camera. In Photos, open that new image and swipe up or tap Info. Look for a map or a recorded place. For example, before taking listing photos, try an ordinary shot of a mug and check that new item before photographing the rest.",
+          "If the image has a location, confirm that you opened the new item and that Apple’s Camera took it. Other camera apps have their own permission in Location Services. To remove the location from an older image, use its saved location controls. If you want to keep geotags in your library and withhold them from one share, switch off Location in the sharing options for that copy."
+        ],
+        "links": [
+          {
+            "title": "Remove a saved location or turn it off for a share",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/#steps"
+          }
+        ]
       }
     ],
     "questions": [
@@ -917,6 +1004,10 @@
       {
         "title": "Apple Photos sharing options",
         "href": "https://support.apple.com/guide/iphone/iphf28f17237/ios"
+      },
+      {
+        "title": "Apple Photos information panel",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
       }
     ]
   },

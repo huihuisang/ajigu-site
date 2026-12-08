@@ -1,7 +1,7 @@
 {
   "remove-objects-from-photos-iphone": {
     "title": "iPhone 照片怎么消除路人和杂物？",
-    "description": "用 iPhone 消除照片里的杂物，检查修复效果，并对比保存前后的像素宽高。",
+    "description": "用 iPhone 消除照片里的物体和残留阴影，检查修复效果，并比较保存前后的像素尺寸。",
     "intro": [
       "如果你的 iPhone 支持苹果相册的「消除」，打开照片，点编辑，选择「消除」，再点选、涂抹或圈出杂物。在 TUTU 里，打开照片后选「消除」，标记物体和它的阴影，处理完成后按同样的比例对比原图。",
       "下面用一张海边街景演示去掉橙色路锥。小件杂物、背景里的人和简单的电线都可以按这个流程试。路人如果挡住了主角的脸，或者电线跨过一块看得清的招牌，先缩小处理范围，必要时裁剪。消除会估算新背景，原图请单独留一份。"
@@ -97,6 +97,21 @@
           {
             "title": "查找 TUTU 保存的编辑照片",
             "href": "/tutu/guides/getting-started/zh-hans/#find-saved-edit"
+          }
+        ]
+      },
+      {
+        "id": "remove-a-leftover-object-shadow",
+        "title": "消除照片里的物体后，留下的影子怎么去掉？",
+        "paragraphs": [
+          "把残留的投影分成一次独立编辑。在 TUTU 里打开照片，进「消除」，分段刷过阴影。让画笔旁边留一些真实边缘和纹理供修复参考。支持「消除」的 iPhone 也可以在系统「照片」里单独刷一遍阴影。",
+          "比如露台上的包被移走后，投影横跨一条地砖缝。放大，先从完全位于同一块砖上的阴影开始，画笔略盖过可见的边缘。另一块砖单独处理。下笔处理横跨砖缝的一小段之前，先检查砖缝有没有变形。",
+          "出现弯缝或一块亮斑时，撤销并缩短下一笔，用相同的缩放比例和原图比较。如果继续修会破坏地面纹理，可以保留少量自然明暗。按正常大小检查保存的副本。TUTU 保存到「照片」需要 Premium。"
+        ],
+        "links": [
+          {
+            "title": "核对保存前后的像素尺寸",
+            "href": "/tutu/guides/remove-objects-from-photos-iphone/zh-hans/#check-saved-photo-dimensions"
           }
         ]
       }
@@ -233,7 +248,7 @@
   },
   "blur-part-of-picture-iphone": {
     "title": "iPhone 怎么给照片局部模糊、给截图打码？",
-    "description": "给 iPhone 照片里的人脸或车牌打马赛克，遮住截图上的姓名和数字。分清模糊、马赛克和纯色遮盖，学会验证导出图。",
+    "description": "在 iPhone 上遮盖人脸、车牌、邮箱和门票二维码。用不透明遮挡保护敏感信息，再检查实际分享文件。",
     "intro": [
       "只模糊 iPhone 照片的一块区域时，可以在 TUTU 打开图片，切到「打码」，圈出目标，再选择模糊或马赛克。号码、姓名、二维码等必须读不到的内容，用不透明的纯色遮盖，然后打开导出的副本检查。",
       "示例用的是虚构车牌和样例证件。只想在苹果手机上快速遮住一行字，也可以用系统「标记」里的填充形状。需要调整模糊强度、对不同位置用不同效果，或尝试自动识别时，再进专门的打码工具。"
@@ -293,6 +308,21 @@
           "侧脸、距离很远的人和被帽檐挡住的脸可能不在识别结果里。放大定位后手动画一块，盖到脸的外缘。手动区域不要挡住照片说明中需要对方看清的部位。",
           "如果这张图还要加箭头或序号，先打码，确认隐私没漏，再做标注。有必要时保留一份已打码的中间稿，后面改颜色或换箭头也可以直接从安全版本继续。"
         ]
+      },
+      {
+        "id": "hide-a-ticket-qr-code",
+        "title": "分享门票截图前，怎么盖住二维码或条形码？",
+        "paragraphs": [
+          "公开发图前，裁掉副本里的码，或用完全不透明的形状盖住整枚码，包括四周的空白边。在「照片」的「标记」里添加填充矩形，给边缘留一点余量。页面有多个二维码或条形码时逐个检查。",
+          "保存前再看票面其他位置。比如演出票只想让人看见节目名，就把订单号、条形码下面的字母或数字，以及持票人信息裁掉或盖住。重复出现的号码也一起处理。",
+          "打开发出去的那一份并放大看。如果仍能看到码的图案或字符，加大遮挡，或裁掉整个票面，改用活动宣传图。要把可用门票交给别人时，使用票务方提供的正式转赠功能。"
+        ],
+        "links": [
+          {
+            "title": "给截图里的私人文字打码",
+            "href": "/tutu/guides/blur-part-of-picture-iphone/zh-hans/#redact-email-address"
+          }
+        ]
       }
     ],
     "questions": [
@@ -317,6 +347,14 @@
       {
         "title": "Apple 支持：在 iPhone 上分享照片和视频",
         "href": "https://support.apple.com/zh-cn/guide/iphone/iphf28f17237/ios"
+      },
+      {
+        "title": "Apple「标记」指南",
+        "href": "https://support.apple.com/en-is/119875"
+      },
+      {
+        "title": "Ticketmaster 分享票面照片说明",
+        "href": "https://blog.ticketmaster.com/sharing-tickets-pics-online-safely/"
       }
     ]
   },
@@ -434,7 +472,7 @@
   },
   "annotate-screenshot-iphone": {
     "title": "iPhone 截图怎么加箭头、画圈和编号？",
-    "description": "给 iPhone 截图加箭头、圈画、直线或局部放大，用清楚的标记说明要看的地方。",
+    "description": "用箭头、圈画、直线和局部放大标注 iPhone 截图，并检查在聊天预览里能否看清。",
     "intro": [
       "一张 iPhone 截图只要指一个按钮，用箭头最清楚。要强调一块区域，用圆圈。需要按顺序操作，就给每一步加编号。苹果「标记」可加箭头和形状，TUTU 的「标注」还可以用序号和放大镜。",
       "现在用蓝门上的把手演示箭头和圆圈，再看怎么放大一张明信片上的灯塔。这套做法也适合解释很小的设置开关：把控件文字留出来，让箭头真正指向它，而不是挡住它。"
@@ -512,6 +550,21 @@
           {
             "title": "给报错截图添加标注",
             "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/zh-hans/"
+          }
+        ]
+      },
+      {
+        "id": "make-markup-lines-easier-to-see",
+        "title": "iPhone「标记」画出来颜色太淡怎么办？",
+        "paragraphs": [
+          "如果笔画发淡，点一下正在用的画笔，检查线宽和不透明度。需要清楚的轮廓时，可以试全不透明的笔。浅色区域用深色线，深色区域用浅色线。想让下面的原文仍然可见时，可以用记号笔。",
+          "例如同一张截图里有浅色设置列表和深色工具栏。要指向列表里的设置名称，就在浅色区放一个小的深色箭头。若要标工具栏，则在深色区选浅色。相关标记尽量用相同线宽，别挡住需要读的名称。",
+          "保存后打开实际副本，缩到聊天预览的大小。线条缩小后看不清，可以挪到更干净的区域或加粗一点。线压住文字时，把它移到旁边，用箭头指向目标。如果要保护隐私信息，则用完全不透明的填充形状遮住。"
+        ],
+        "links": [
+          {
+            "title": "用标尺画直线",
+            "href": "/tutu/guides/annotate-screenshot-iphone/zh-hans/#draw-a-straight-line-in-markup"
           }
         ]
       }
@@ -783,7 +836,7 @@
   },
   "make-sticker-from-photo-iphone": {
     "title": "iPhone 怎么把照片做成贴纸",
-    "description": "想贴进信息聊天，用系统相册；想把另一张照片的主体贴到底图上，可以用 TUTU 的标注贴图。",
+    "description": "用 iPhone 照片做贴纸，排查实况贴纸不动的问题，也可以把抠图贴到底图上。",
     "intro": [
       "想贴进信息聊天，用系统相册；想把另一张照片的主体贴到底图上，可以用 TUTU 的标注贴图。"
     ],
@@ -830,6 +883,21 @@
           "width": 1536,
           "height": 1024
         }
+      },
+      {
+        "id": "live-photo-sticker-not-moving",
+        "title": "为什么 iPhone 实况照片做成的贴纸不会动？",
+        "paragraphs": [
+          "先在「照片」里确认实况照片本身会动。长按检查回放，再从这张图库原图制作新贴纸。截图、导出的 JPEG 和其他静态副本没有可以播放的画面。",
+          "打开「信息」里的一个测试对话，点添加按钮，选择「贴纸」，打开实况贴纸分类，从分类中的添加按钮选择原始实况照片。点「添加贴纸」，在信息里试发并重新打开对话检查回放。狗狗转头这样的画面比几乎静止的照片更容易判断。",
+          "如果原图能播放，新贴纸在「信息」里还是不动，换一张主体动作清楚的实况照片试试。只有在其他 App 里不动时，查看那个 App 的贴纸支持。贴到照片后保存为普通 JPEG 或 PNG，贴纸会作为静态画面的一部分。"
+        ],
+        "links": [
+          {
+            "title": "导出静态抠图并检查透明区",
+            "href": "/tutu/guides/extract-subject-from-photo-iphone/zh-hans/#save-transparent-png"
+          }
+        ]
       }
     ],
     "questions": [
@@ -850,12 +918,16 @@
       {
         "title": "Apple「标记」指南",
         "href": "https://support.apple.com/guide/iphone/iphcdb1d0bc7/ios"
+      },
+      {
+        "title": "Apple「信息」发送实况贴纸指南",
+        "href": "https://support.apple.com/guide/iphone/send-stickers-iph37b0bfe7b/27/ios/27"
       }
     ]
   },
   "remove-location-from-iphone-photos-before-sharing": {
     "title": "iPhone 分享照片前怎么去掉定位信息？",
-    "description": "关闭随 iPhone 照片分享的 GPS 位置，按需移除图库中的定位，并检查画面里仍能看见的地址线索。",
+    "description": "关闭某次 iPhone 照片分享的定位，移除已存储的位置，或让相机拍新照片时不再记录地点。",
     "intro": [
       "在「照片」打开图片，点「分享 → 选项」，关闭「位置」，再选收件人。这会关闭本次分享附带的定位信息。如果想让图库里的这张照片不再显示地图，需要另外修改照片的位置。"
     ],
@@ -887,6 +959,21 @@
           "如果把门廊照片发给二手买家，先看看画面里有没有门牌、路牌或反光里倒映的店铺招牌。裁掉对方不需要的部分，用完全不透明的色块盖住剩下的地址，再放大检查要发送的副本。",
           "通过隔空投送分享时，如果「选项」里有「所有照片数据」，分享编辑后的版本时保持关闭。Apple 说明，开启此项可能同时发送原始文件和编辑历史。"
         ]
+      },
+      {
+        "id": "stop-camera-saving-photo-location",
+        "title": "怎么让 iPhone 相机以后拍的照片不带定位？",
+        "paragraphs": [
+          "打开「设置 → 隐私与安全性 → 定位服务 → 相机」，选择「永不」。这会影响系统「相机」之后拍的照片，旧照片的定位保持原样。",
+          "用「相机」重新拍一张测试照。到「照片」打开这张新图，向上轻扫或点信息按钮，看有没有地图或地点。例如准备拍二手商品时，可以先拍一张杯子，核对这张新图，再继续拍其他照片。",
+          "如果还有定位，核对打开的是新照片，并确认它由系统「相机」拍摄。其他拍照 App 在定位服务里有各自的权限。要删掉旧照片的地点，改这张图的已存储位置。如果想让图库继续带定位，只在发送某些照片时取消，则在该次分享的「选项」里关掉位置。"
+        ],
+        "links": [
+          {
+            "title": "移除已保存的位置或关闭单次分享的定位",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/zh-hans/#steps"
+          }
+        ]
       }
     ],
     "questions": [
@@ -907,6 +994,10 @@
       {
         "title": "Apple「照片」共享选项",
         "href": "https://support.apple.com/guide/iphone/iphf28f17237/ios"
+      },
+      {
+        "title": "Apple 照片信息面板指南",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
       }
     ]
   },
