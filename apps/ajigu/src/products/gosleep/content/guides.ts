@@ -9,7 +9,7 @@ export const gosleepGuides = [
     slug: "record-sleep-talking-iphone",
     title: "How to Record Sleep Talking on Your iPhone",
     description:
-      "Record possible sleep talking on your iPhone, check your setup before bed, and review short clips without mistaking every voice for your own.",
+      "Record possible sleep talking on iPhone, check a locked-screen session before bed, and review short clips without confusing speakers.",
     steps: [
       {
         title: "Choose continuous audio or selected event clips",
@@ -23,13 +23,17 @@ export const gosleepGuides = [
         title: "Review what the recording actually captured",
         body: `<p>Let everyone sharing the room know you intend to record. Replay each clip before drawing a conclusion: a voice at 3:10 a.m. could be yours, your partner’s, or a television. Do not treat an uncertain voice as a reliable transcript or identification of the speaker.</p><p>If nothing appears, check microphone permission and confirm that you started a session. Test microphone audibility separately with Voice Memos. An event recorder may not keep an ordinary test sentence, so that test does not establish event-detection accuracy.</p><p>Continue with <a href="${root}no-sleep-recordings/">the missing-recordings checklist</a> or <a href="${root}partner-snoring-recordings/">the shared-bedroom guide</a>.</p>${overview}`,
       },
+      {
+        title: "Check a locked-screen session before relying on it overnight",
+        body: `<p>Test your actual recording setup before an overnight session. A dark display alone does not tell you whether recording is continuing, and another app’s background-recording promise does not establish how Go Sleep behaves on your phone.</p><ol><li>While awake, check microphone permission, start a Go Sleep session, and note the clock time.</li><li>Lock the screen and leave the phone in its intended bedside position for a few minutes.</li><li>Unlock it and check whether the session is still active. End the test normally, then compare its saved start and end times with your notes.</li><li>If it ended early, repeat once with optional music and other audio apps stopped. Note the interruption time and any message shown, then use the <a href="${root}no-sleep-recordings/">recording checklist</a>.</li></ol><p>For example, a test intended to run from 9:00 to 9:05 p.m. that ends at 9:01 needs investigation before bedtime. A successful short test only checks that short session; it cannot guarantee an uninterrupted night.</p><p>Do not expect an ordinary spoken test sentence to become a saved event clip. Use <a href="https://support.apple.com/en-us/101600">Apple’s Voice Memos microphone test</a> separately if you need to check audibility. Keep the distinction between an active session, its recorded time range, and the particular clips the detector retained.</p>`,
+      },
     ],
   },
   {
     slug: "no-sleep-recordings",
     title: "No Sleep Recordings in the Morning? Check These Things First",
     description:
-      "No clips after an overnight recording? Separate a missing session, a microphone problem, and a session with no detected events before trying again.",
+      "Missing sleep clips? Check sessions, microphone permission, and retained audio, including old clips that will not play despite a visible report.",
     steps: [
       {
         title: "Check whether a session exists",
@@ -47,13 +51,17 @@ export const gosleepGuides = [
         title: "Make the next attempt easier to interpret",
         body: `<p>Keep the microphone uncovered. Note calls, audio playback, or other interruptions around the time recording stopped. Change one setup detail at a time so you can identify what helped.</p><p>If the problem repeats, contact ${support} with your app version, iOS version, expected recording period, and what the saved session shows. Start with a written description rather than private bedroom audio.</p><p>For your next session, use the <a href="${root}record-sleep-talking-iphone/">before-bed recording guide</a>.</p>${overview}`,
       },
+      {
+        title: "A report is still visible, but its old clip will not play",
+        body: `<p>A saved report and a retained audio clip are different things. If a past night still appears but a clip cannot be played, check retention and storage context before treating the problem as a failed microphone.</p><ol><li>Write down the night and event time. Check whether another recent clip plays, so you can separate one unavailable file from a wider playback problem.</li><li>Review the retention option currently selected in Go Sleep. Its <a href="/gosleep/privacy/">privacy policy</a> describes session summaries and playable clips separately; do not assume that keeping a summary keeps its original audio indefinitely.</li><li>If you already enabled private iCloud Sync, check the app’s current sync state and the device you recorded on. Do not assume that enabling sync now proves an older missing clip has a cloud copy.</li><li>Keep any working copy intact and contact <a href="/gosleep/support/">support</a> if the cause is unclear. Include the event date, app version, selected retention option, and whether other clips play.</li></ol><p>For example, an old report with an unavailable clip may be consistent with a retention setting, but that observation alone does not identify the cause. Avoid reinstalling or deleting sleep data while investigating.</p><p>Changing a retention setting or purchase plan should not be treated as a promise to recover audio that has already been removed. For an important clip that is still playable, review the <a href="${root}night-sounds/#export-a-clip-without-publishing">private export checklist</a> before relying on an in-app report as your only copy.</p>`,
+      },
     ],
   },
   {
     slug: "partner-snoring-recordings",
     title: "Can a Snore Recorder Tell Whether It Was You or Your Partner?",
     description:
-      "A bedside recording can capture both sleepers. Review uncertain clips and improve your setup without treating loudness as proof of identity.",
+      "A bedside recorder can hear both sleepers, fans, and white noise. Review uncertain clips without treating labels or loudness as proof of identity.",
     steps: [
       {
         title: "Treat an uncertain clip as a room sound",
@@ -71,13 +79,17 @@ export const gosleepGuides = [
         title: "Use symptoms rather than attribution to seek help",
         body: `<p>If your concern is breathing pauses, gasping, or persistent daytime sleepiness, discuss those symptoms with a healthcare professional rather than waiting for perfect sound attribution. The <a href="https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms">NHLBI describes symptoms associated with sleep apnea</a>.</p><p>Read <a href="${root}snoring-score-sleep-apnea/">what a snoring score can and cannot tell you</a>, and review the <a href="/gosleep/privacy/">privacy policy</a> before sharing recordings.</p>${overview}`,
       },
+      {
+        title: "Check whether a fan or white-noise source is confusing the recording",
+        body: `<p>A snoring label does not establish that the sound came from either sleeper. Room noise is another possible source, and a microphone recording cannot automatically prove that a particular noise was excluded.</p><ol><li>List the sounds present: a fan, air conditioner, television, speaker, or a phone playing white noise. Note their positions relative to the recording phone.</li><li>While awake, make a brief Voice Memos sample with the room arranged as usual. Listen for the continuous hum, airflow, or repeated audio pattern. This helps you recognize the room sound; it does not measure Go Sleep’s detection accuracy.</li><li>Keep the recording phone’s position and the noise source’s setting consistent across the nights you intend to compare. Avoid directing a fan’s airflow into the microphone.</li><li>Replay uncertain night clips against that room context. If you cannot identify the source, record “uncertain room sound” in your own notes rather than assigning it to a person.</li></ol><p>If white noise and recording use the same iPhone, test that combination before bedtime. Do not transfer audio-playback rules from another recorder to Go Sleep without checking your setup.</p><p>For example, the same steady mechanical hum in an awake sample and a night clip is a reason to investigate room noise. It is not proof that every other clip is genuine snoring. Consult the <a href="${root}no-sleep-recordings/">recording checklist</a> for interruptions and the <a href="${root}snoring-score-sleep-apnea/">score guide</a> before interpreting a changed result.</p>`,
+      },
     ],
   },
   {
     slug: "snoring-score-sleep-apnea",
     title: "Does a High Snoring Score Mean Sleep Apnea?",
     description:
-      "A snoring score cannot diagnose or rule out sleep apnea. Learn what audio trends can show, what they miss, and what to discuss with a clinician.",
+      "Compare snoring recordings with a consistent setup and understand score limits. An audio trend cannot diagnose or rule out sleep apnea.",
     steps: [
       {
         title: "Keep sound trends separate from diagnosis",
@@ -94,6 +106,10 @@ export const gosleepGuides = [
       {
         title: "Prepare useful observations",
         body: `<p>Write down dates, symptoms, observations from your partner, and whether a recording was incomplete. If a clip seems relevant, ask the clinician whether it would be useful to review.</p><p>Do not start, stop, or adjust prescribed treatment based on a snoring score. You do not need to wait for a higher score before discussing persistent symptoms. Use your report as context for a conversation, rather than a diagnosis.</p>${overview}`,
+      },
+      {
+        title: "Compare nights with a consistent setup and a simple log",
+        body: `<p>Compare recordings made under similar conditions before interpreting a changed number. Different recording lengths, microphone positions, or room sounds can make two nights difficult to compare, even when both have a visible report.</p><ol><li>Use the same phone and bedside position, with the microphone uncovered. Note a different room or a second sleeper instead of silently treating that night as equivalent.</li><li>Check the recorded start and end times and any available data-quality context. Recording duration is not the same as a clinically measured time asleep.</li><li>Keep a separate note of the date, recorded period, room noise, phone position, and how you felt during the day. Use the values the report actually supplies; leave unavailable values blank.</li><li>When trying a non-medical setup adjustment, change one detail at a time and look across several comparable nights. Keep partial or unusually noisy sessions visibly separate in your notes.</li></ol><p>For example, a seven-hour bedside session and a two-hour session recorded near the floor should not be treated as a clean before-and-after comparison. A lower value may reflect the changed recording conditions rather than a change in your night sounds.</p><p>An observational log cannot establish that an adjustment caused an improvement, and it does not diagnose sleep apnea. The <a href="https://www.nhlbi.nih.gov/health/sleep-apnea/diagnosis">NHLBI explains the role of clinical evaluation and sleep studies</a>. Do not change prescribed treatment to run an app experiment; bring persistent symptoms and relevant notes to your healthcare professional.</p>`,
       },
     ],
   },
