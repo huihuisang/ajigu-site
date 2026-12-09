@@ -1,6 +1,6 @@
 # Moodsk 官网指南选题核对
 
-2026-12-09。对照 Moodsk 的 68 个选题编号，逐项记录读者能在哪一页找到答案。选题来自 [Mac+ 公开指南目录](https://macplus.pro/blog.html)，正文为 Moodsk 原创。共有 37 组双语指南，其中 32 组为本次新增，5 组沿用现有地址；D09 对应产品介绍。照片小组件、文字图标、自然场景等独立文章与同类总览相互链接。
+2026-12-09。对照 Moodsk 的 68 个选题编号，逐项记录读者能在哪一页找到答案。选题来自 [Mac+ 公开指南目录](https://macplus.pro/blog.html)，正文为 Moodsk 原创。共有 39 组双语指南，其中 34 组为新增，5 组沿用现有地址；D09 对应产品介绍。照片小组件、文字图标、自然场景等独立文章与同类总览相互链接。
 
 新稿在 `apps/ajigu/src/products/moodsk/content/guides/{en,zh-hans}/`。一组双语稿使用相同文件名，分别由 `/moodsk/tutorials/` 和 `/moodsk/zh-hans/tutorials/` 下的页面读取。已上线的 5 组从现有官网归档正文读取。下表是发布后的目标地址。
 
@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | W01 | 桌面怎样搭配出不同风格？ | 五套主题与文件、组件摆位 | [mac-desktop-scene-ideas](https://ajigu.com/moodsk/tutorials/mac-desktop-scene-ideas/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-desktop-scene-ideas/) |
 | W02 | 装动态壁纸 App 会给它哪些访问权限？ | 视频读取、窗口元数据和系统权限 | [mac-live-wallpaper-permissions](https://ajigu.com/moodsk/tutorials/mac-live-wallpaper-permissions/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-live-wallpaper-permissions/) |
-| W03 | 如何在 Mac 桌面上看到极光？ | 极光的取景与配色 | [mac-live-wallpaper-nature-scenes](https://ajigu.com/moodsk/tutorials/mac-live-wallpaper-nature-scenes/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-live-wallpaper-nature-scenes/) |
+| W03 | 如何在 Mac 桌面上看到极光？ | 系统北美极光航拍、屏保、实拍循环与配色 | [aurora-wallpaper-on-mac](https://ajigu.com/moodsk/tutorials/aurora-wallpaper-on-mac/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/aurora-wallpaper-on-mac/) |
 | W04 | 我的 Mac 屏幕需要多大的图片？ | 屏幕实际像素和裁切 | [mac-wallpaper-resolution](https://ajigu.com/moodsk/tutorials/mac-wallpaper-resolution/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-wallpaper-resolution/) |
 | W05 | 怎样让桌面出现节日动画？ | 节日与飘雪搭配 | [mac-live-wallpaper-nature-scenes](https://ajigu.com/moodsk/tutorials/mac-live-wallpaper-nature-scenes/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-live-wallpaper-nature-scenes/) |
 | W06 | 播放动画会增加多少耗电？ | 静态与动态的同机能耗对照 | [mac-live-wallpaper-battery](https://ajigu.com/moodsk/tutorials/mac-live-wallpaper-battery/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-live-wallpaper-battery/) |
@@ -26,7 +26,7 @@
 | W16 | 照片、照片文件夹和视频各能做出什么效果？ | 比较静态照片、照片目录和视频循环 | [video-wallpaper-on-mac](https://ajigu.com/moodsk/tutorials/video-wallpaper-on-mac/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/video-wallpaper-on-mac/) |
 | W17 | 怎样做一个会动的海边桌面？ | 海岸取景与循环接点 | [mac-live-wallpaper-nature-scenes](https://ajigu.com/moodsk/tutorials/mac-live-wallpaper-nature-scenes/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-live-wallpaper-nature-scenes/) |
 | W18 | 只需要用自己视频时，有哪些开源选择？ | Aerial 与 Phosphene 的能力和系统依赖 | [mac-live-wallpaper-native-and-open-source](https://ajigu.com/moodsk/tutorials/mac-live-wallpaper-native-and-open-source/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-live-wallpaper-native-and-open-source/) |
-| W19 | 怎样在桌面上做持续下雨的效果？ | 雨滴、反光和小组件的摆位 | [mac-live-wallpaper-nature-scenes](https://ajigu.com/moodsk/tutorials/mac-live-wallpaper-nature-scenes/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-live-wallpaper-nature-scenes/) |
+| W19 | 怎样在桌面上做持续下雨的效果？ | 窗雨场景、实拍循环和播放排查 | [rain-wallpaper-on-mac](https://ajigu.com/moodsk/tutorials/rain-wallpaper-on-mac/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/rain-wallpaper-on-mac/) |
 | W20 | 怎样在桌面上做下雪的效果？ | 雪景速度与强调色 | [mac-live-wallpaper-nature-scenes](https://ajigu.com/moodsk/tutorials/mac-live-wallpaper-nature-scenes/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-live-wallpaper-nature-scenes/) |
 | W21 | 怎样把一张壁纸分到多块屏上？ | 跨屏画布尺寸与接缝 | [mac-wallpaper-across-two-monitors](https://ajigu.com/moodsk/tutorials/mac-wallpaper-across-two-monitors/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-wallpaper-across-two-monitors/) |
 | W22 | 哪些方式能免费获得动态背景？ | 系统自带与开源选项 | [mac-live-wallpaper-native-and-open-source](https://ajigu.com/moodsk/tutorials/mac-live-wallpaper-native-and-open-source/) · [中文](https://ajigu.com/moodsk/zh-hans/tutorials/mac-live-wallpaper-native-and-open-source/) |
