@@ -13,8 +13,18 @@ const { id, locale } = guide;
 const product = storyProduct(id);
 const source = productSource(id, locale);
 const catalog = productGuides(id, locale);
-const contents = guide.steps.map(({ title }, index) => ({ id: `step-${index + 1}`, title }));
-const translated = guideArticles.filter((item) => item.id === id && item.index === guide.index);
+const markdown = guide.markdown;
+const Content = markdown?.Content;
+const contents = markdown
+  ? markdown
+      .getHeadings()
+      .filter(({ depth }) => depth === 2)
+      .map(({ slug, text }) => ({ id: slug, title: text }))
+  : guide.steps.map(({ title }, index) => ({ id: `step-${index + 1}`, title }));
+const translated = guideArticles.filter(
+  (item) => item.id === id && (guide.slug ? item.slug === guide.slug : item.index === guide.index),
+);
+const entry = catalog.entries.find(({ href }) => href === guide.href) ?? guide;
 const languages = translated.map((item) => ({
   code: item.locale,
   label: new Intl.DisplayNames([item.locale], { type: "language" }).of(item.locale) || item.locale,
@@ -59,13 +69,15 @@ const metadata = resourceMetadata({
     productRoute={source.route}
     {locale}
     {catalog}
-    {guide}
+    guide={entry}
     {contents}
-    cover={guide.cover}
+    related={markdown?.frontmatter.related?.map((slug) => `${catalog.href}${slug}/`)}
+    cover={markdown ? undefined : guide.cover}
     action={source.action}
     updated={guide.updated}
   >
     <p slot="intro">{guide.description}</p>
+    {Content && <Content />}
     {guide.body && <div class="prose" set:html={guide.body} />}
     {guide.steps.length > 0 && (
       <ol class="workflow-steps">

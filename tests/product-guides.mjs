@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { chromium } from "@playwright/test";
 import { load } from "cheerio";
@@ -52,6 +52,25 @@ const tutuCopies = Object.fromEntries(
     ]),
   ),
 );
+const moodskCatalog = { en: "/moodsk/tutorials/", "zh-Hans": "/moodsk/zh-hans/tutorials/" };
+const moodskArchive = [
+  "change-folder-icons-on-mac",
+  "customize-mac-desktop",
+  "folder-color-system-on-mac",
+  "folder-icons-with-text",
+  "photo-widget-on-mac",
+];
+const moodskFiles = await Promise.all(
+  ["en", "zh-hans"].map((locale) =>
+    readdir(
+      new URL(`../apps/ajigu/src/products/moodsk/content/guides/${locale}/`, import.meta.url),
+    ),
+  ),
+);
+assert.deepEqual(moodskFiles[0].sort(), moodskFiles[1].sort(), "Moodsk translation pairs");
+const moodskSlugs = moodskFiles[0]
+  .filter((file) => file.endsWith(".md"))
+  .map((file) => file.slice(0, -3));
 const convertSlug = "convert-heic-to-jpg-on-iphone";
 const locationSlug = "remove-location-from-iphone-photos-before-sharing";
 const privacySlug = "blur-part-of-picture-iphone";
@@ -144,6 +163,13 @@ try {
       featured.every((href) => links.includes(href)),
       entry.route,
     );
+    if (entry.id === "moodsk") {
+      const root = moodskCatalog[entry.locale === "zh-Hans" ? "zh-Hans" : "en"];
+      assert.deepEqual(
+        links.map((link) => new URL(link).pathname).sort(),
+        [...moodskArchive, ...moodskSlugs].map((slug) => `${root}${slug}/`).sort(),
+      );
+    }
     if (entry.id === "tutu") {
       const guideLocale = entry.locale === "zh-Hant" ? "zh-Hans" : entry.locale;
       assert.equal(links.length, 11, target);
@@ -175,6 +201,38 @@ try {
       const pathname = new URL(href).pathname;
       const archive = $("main.guide-article-page");
       assert.equal(archive.length, 1, href);
+      if (entry.id === "moodsk") {
+        const slug = pathname.split("/").at(-2);
+        const canonical = `https://ajigu.com${pathname}`;
+        assert.equal($('link[rel="canonical"]').attr("href"), canonical);
+        assert.ok(sitemap.has(canonical), canonical);
+        assert.doesNotMatch($('meta[name="robots"]').attr("content") || "", /noindex/i);
+        if (moodskSlugs.includes(slug)) {
+          const expected = Object.fromEntries(
+            Object.entries({ ...moodskCatalog, "x-default": moodskCatalog.en }).map(
+              ([lang, root]) => [lang, `https://ajigu.com${root}${slug}/`],
+            ),
+          );
+          const alternates = $('link[rel="alternate"][hreflang]')
+            .map((_, tag) => [[$(tag).attr("hreflang"), $(tag).attr("href")]])
+            .get();
+          assert.deepEqual(Object.fromEntries(alternates), expected, pathname);
+          assert.equal(
+            $("html").attr("lang"),
+            pathname.startsWith(moodskCatalog.en) ? "en" : "zh-Hans",
+          );
+          const headings = archive.find(".guide-article-body h2[id]");
+          assert.ok(headings.length >= 2, pathname);
+          assert.deepEqual(
+            archive
+              .find(".guide-article-contents a")
+              .map((_, a) => $(a).attr("href"))
+              .get(),
+            headings.map((_, h) => `#${$(h).attr("id")}`).get(),
+            pathname,
+          );
+        }
+      }
       assert.deepEqual(
         archive
           .children()

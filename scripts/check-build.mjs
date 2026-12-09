@@ -207,11 +207,13 @@ export async function checkBuild() {
               href: `/tutu/guides/${slug}/${localizedSuffix}`,
               description,
             }));
-          assert.deepEqual(
-            guideEntries(transformed),
-            [...archivedEntries, ...editorialEntries],
-            file,
-          );
+          const publishedEntries = guideEntries(transformed);
+          // Moodsk keeps the archived entries first and appends its Markdown guides.
+          const retainedEntries =
+            site === "moodsk"
+              ? publishedEntries.slice(0, archivedEntries.length)
+              : publishedEntries;
+          assert.deepEqual(retainedEntries, [...archivedEntries, ...editorialEntries], file);
         } else if (isArchivedGuide(site, file)) {
           const expected = guideArchiveContent(original);
           const normalize = (text) => text.replace(/\s+/g, "");

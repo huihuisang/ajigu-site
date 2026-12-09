@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFile, access } from "node:fs/promises";
+import { readFile, readdir, access } from "node:fs/promises";
 import { spawnSync } from "node:child_process";
 import test from "node:test";
 import vm from "node:vm";
@@ -33,7 +33,21 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
       .filter((route) => !tutuLegacyPaths.has(route))
       .map((route) => `/tutu${route}`);
   }));
-  assert.deepEqual(urls.sort(), [...routes, ...generated.map((page) => page.route), "/walkbox/privacy/", ...tutuGuides.flat()].map((route) => domain + route).sort());
+  const moodskGuides = await Promise.all(["en", "zh-hans"].map(async (locale) => {
+    const folder = new URL(`apps/ajigu/src/products/moodsk/content/guides/${locale}/`, root);
+    const prefix = locale === "en" ? "" : `${locale}/`;
+    return (await readdir(folder))
+      .filter((file) => file.endsWith(".md"))
+      .map((file) => `/moodsk/${prefix}tutorials/${file.slice(0, -3)}/`);
+  }));
+  const expectedRoutes = [
+    ...routes,
+    ...generated.map((page) => page.route),
+    "/walkbox/privacy/",
+    ...tutuGuides.flat(),
+    ...moodskGuides.flat(),
+  ];
+  assert.deepEqual(urls.sort(), expectedRoutes.map((route) => domain + route).sort());
   for (const page of generated) {
     assert.equal(page.metadata.links.find((link) => link.rel === "canonical").href, domain + page.route);
     assert.equal(page.metadata.meta.find((tag) => tag.property === "og:url").content, domain + page.route);
