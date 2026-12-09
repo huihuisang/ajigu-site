@@ -5,3 +5,7 @@
 现有教程使用 `/moodsk/tutorials/` 与 `/moodsk/zh-hans/tutorials/`，不是 `/guides/`。同意图优先补现有页面；未完成关键操作核验的稿件保留待审，不为凑数量发布。
 
 源码与部署遵循网站 README：jj 推送到 main，GitHub Actions 验证后发布。发布后确认线上内容，再提交 GSC sitemap 与 Bing IndexNow，分别记录回执；受理不等于收录。
+
+## 2026-12-09 内容分工
+
+新增独立照片小组件指南 `photo-widget-on-mac`（英中），解释选图、保存配置与桌面选择；自用照片壁纸、桌面替身补入 `customize-mac-desktop`；透明 PNG 和 Tahoe 表情文件夹补入 `change-folder-icons-on-mac`。不要为近义表达重复建页。使用独立发布目录避免与其他 SEO 定时任务切换共享工作区。

@@ -68,6 +68,7 @@ const archiveCovers = {
     "/moodsk/assets/tutorials/finder-colours-detail.svg",
     "/moodsk/assets/tutorials/finder-after-detail.svg",
     "/studio/products/moodsk-mockup.webp",
+    "/studio/products/moodsk-mockup.webp",
   ],
   dailyapod: [
     "/studio/screens/dailyapod-home.webp",
