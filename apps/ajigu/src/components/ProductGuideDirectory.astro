@@ -92,6 +92,20 @@ const metadata = resourceMetadata({
       <h1>{catalog.title}</h1>
       <p>{catalog.description}</p>
     </header>
+    {id === "moodsk" && (
+      <nav class="guide-languages" aria-label={copy.language}>
+        {languages.map(({ code, label, href }) => (
+          <a
+            href={href}
+            lang={code}
+            hreflang={code}
+            aria-current={code === locale ? "page" : undefined}
+          >
+            {label}
+          </a>
+        ))}
+      </nav>
+    )}
     <nav class="story-topic-panel" aria-labelledby="start-heading">
       <h2 id="start-heading">{copy.start}</h2>
       <ul>
@@ -126,3 +140,26 @@ const metadata = resourceMetadata({
     </section>
   </main>
 </ProductStoryLayout>
+
+<style>
+  .guide-languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-block: 0 1.5rem;
+  }
+
+  .guide-languages a {
+    padding: 0.375rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--muted-foreground);
+    font-size: 0.875rem;
+  }
+
+  .guide-languages a:hover,
+  .guide-languages [aria-current="page"] {
+    background: var(--muted);
+    color: var(--foreground);
+  }
+</style>

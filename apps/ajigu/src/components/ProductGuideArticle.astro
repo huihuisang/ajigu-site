@@ -1,6 +1,11 @@
 ---
 import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
-import { productGuides, guideArticles, type GeneratedGuide } from "../content/product-guides";
+import {
+  productGuides,
+  guideArticles,
+  moodskArticleLanguages,
+  type GeneratedGuide,
+} from "../content/product-guides";
 import { productSource, storyProduct } from "../content/story-products";
 import { resourceMetadata } from "../content/resource-meta";
 import GuideArticleLayout from "./GuideArticleLayout.astro";
@@ -25,17 +30,22 @@ const translated = guideArticles.filter(
   (item) => item.id === id && (guide.slug ? item.slug === guide.slug : item.index === guide.index),
 );
 const entry = catalog.entries.find(({ href }) => href === guide.href) ?? guide;
-const languages = translated.map((item) => ({
-  code: item.locale,
-  label: new Intl.DisplayNames([item.locale], { type: "language" }).of(item.locale) || item.locale,
-  href: item.href,
-}));
+const languages =
+  id === "moodsk" && guide.slug
+    ? moodskArticleLanguages(guide.slug)
+    : translated.map((item) => ({
+        code: item.locale,
+        label:
+          new Intl.DisplayNames([item.locale], { type: "language" }).of(item.locale) || item.locale,
+        href: item.href,
+      }));
 const metadata = resourceMetadata({
   route: guide.href,
   title: `${guide.title} | ${product.name}`,
   description: guide.description,
   languages,
   product: id,
+  image: id === "moodsk" ? guide.cover : undefined,
   structuredData: guide.updated
     ? [
         {

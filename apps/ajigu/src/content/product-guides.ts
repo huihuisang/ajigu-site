@@ -29,7 +29,7 @@ const docs = import.meta.glob<string>(
 export const archivedGuideHTML = (path: string) => docs[`../../public${path}index.html`];
 const languagesById: Record<StoryProduct, string[]> = {
   tutu: Object.keys(tutuGuideLocales),
-  moodsk: ["en", "zh-Hans"],
+  moodsk: ["en", "zh-Hans", "ja", "ko"],
   dailyapod: ["en", "zh-Hans", "zh-Hant", "ja", "ko"],
   gosleep: ["en", "zh-Hans", "ja"],
   typenote: ["en", "zh-Hans", "ja"],
@@ -64,13 +64,6 @@ export const guideDirectories = storyProductIds.flatMap((id) =>
 );
 
 const archiveCovers = {
-  moodsk: [
-    "/moodsk/assets/tutorials/finder-after-detail.svg",
-    "/moodsk/assets/tutorials/finder-colours-detail.svg",
-    "/moodsk/assets/tutorials/finder-after-detail.svg",
-    "/studio/products/moodsk-mockup.webp",
-    "/studio/products/moodsk-mockup.webp",
-  ],
   dailyapod: [
     "/studio/screens/dailyapod-home.webp",
     "/studio/screens/dailyapod-discover.webp",
@@ -117,21 +110,46 @@ interface MoodskFrontmatter {
   related?: string[];
 }
 const moodskMarkdown = import.meta.glob<MarkdownInstance<MoodskFrontmatter>>(
-  "../products/moodsk/content/guides/{en,zh-hans}/*.md",
+  "../products/moodsk/content/guides/{en,zh-hans,ja,ko}/*.md",
   { eager: true },
 );
 const moodskTopics = {
-  wallpaper: ["Wallpaper", "壁纸"],
-  icons: ["Folder icons", "文件夹图标"],
-  widgets: ["Desktop widgets", "桌面小组件"],
-  desktop: ["Desktop setup", "桌面布置"],
+  wallpaper: { en: "Wallpaper", "zh-Hans": "壁纸", ja: "壁紙", ko: "배경화면" },
+  icons: { en: "Folder icons", "zh-Hans": "文件夹图标", ja: "フォルダアイコン", ko: "폴더 아이콘" },
+  widgets: {
+    en: "Desktop widgets",
+    "zh-Hans": "桌面小组件",
+    ja: "デスクトップウィジェット",
+    ko: "데스크탑 위젯",
+  },
+  desktop: {
+    en: "Desktop setup",
+    "zh-Hans": "桌面布置",
+    ja: "デスクトップ設定",
+    ko: "데스크탑 설정",
+  },
 };
-const moodskCovers = {
-  wallpaper: "/studio/products/moodsk-mockup.webp",
-  icons: "/moodsk/assets/tutorials/finder-after-detail.svg",
-  widgets: "/studio/products/moodsk-mockup.webp",
-  desktop: "/studio/products/moodsk-mockup.webp",
+const moodskDirectoryCopy = {
+  ja: {
+    title: "Macのデスクトップをカスタマイズするガイド",
+    description:
+      "壁紙、フォルダアイコン、デスクトップウィジェットの設定方法と、表示や動作のトラブル対処を紹介します。",
+  },
+  ko: {
+    title: "Mac 데스크탑 꾸미기 가이드",
+    description:
+      "배경화면, 폴더 아이콘, 데스크탑 위젯을 설정하고 표시나 재생 문제를 해결하는 방법을 알아보세요.",
+  },
 };
+const moodskLegacySlugs = [
+  "change-folder-icons-on-mac",
+  "folder-color-system-on-mac",
+  "folder-icons-with-text",
+  "customize-mac-desktop",
+  "photo-widget-on-mac",
+];
+const moodskCover = (slug: string) => `/moodsk/assets/tutorials/covers/${slug}.webp`;
+const articleSlug = (href: string) => href.split("/").at(-2)!;
 
 export interface GeneratedGuide extends GuideEntry {
   locale: string;
@@ -173,11 +191,16 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
   });
   if (id === "moodsk") {
     const directory = `/${locale.toLowerCase()}/`;
+    const archiveOrder = (file: string) => {
+      const index = moodskLegacySlugs.indexOf(file.split("/").at(-1)!.replace(/\.md$/, ""));
+      return index < 0 ? moodskLegacySlugs.length : index;
+    };
     return Object.entries(moodskMarkdown)
       .filter(([file]) => file.includes(directory))
       .sort(([left], [right]) => {
         const topicOrder = Object.keys(moodskTopics);
         return (
+          archiveOrder(left) - archiveOrder(right) ||
           topicOrder.indexOf(moodskMarkdown[left].frontmatter.topic) -
             topicOrder.indexOf(moodskMarkdown[right].frontmatter.topic) ||
           left.localeCompare(right, "en")
@@ -194,8 +217,8 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
           title,
           description,
           index: number(index),
-          category: moodskTopics[topic][locale === "en" ? 0 : 1],
-          cover: moodskCovers[topic],
+          category: moodskTopics[topic][locale as keyof typeof moodskTopics.wallpaper],
+          cover: moodskCover(slug),
           time: readingTime(markdown.rawContent(), locale),
           updated,
           steps: [],
@@ -291,6 +314,17 @@ export const guideArticles = guideDirectories.flatMap(({ id, locale }) =>
   generatedGuides(id, locale),
 );
 
+export function moodskArticleLanguages(slug: string): LanguageLink[] {
+  return guideLanguages("moodsk").flatMap(({ code, label, href }) => {
+    const route = `${href}${slug}/`;
+    if (archivedGuideHTML(route))
+      return [{ code: code === "en" ? "en-GB" : code, label, href: route }];
+    return guideArticles.some((guide) => guide.href === route)
+      ? [{ code, label, href: route }]
+      : [];
+  });
+}
+
 export function productGuides(id: StoryProduct, requestedLocale: string): GuideCatalog {
   const requested = normalizeLocale(requestedLocale);
   const available = languagesById[id];
@@ -308,7 +342,10 @@ export function productGuides(id: StoryProduct, requestedLocale: string): GuideC
   let version: string | undefined;
   let entries: GuideEntry[] = generatedGuides(id, locale);
 
-  if (id === "dailyapod" || id === "moodsk") {
+  if (id === "moodsk" && (locale === "ja" || locale === "ko")) {
+    ({ title, description } = moodskDirectoryCopy[locale]);
+  }
+  if (id === "dailyapod" || (id === "moodsk" && archivedGuideHTML(href))) {
     const archive = guideIndexContent(load(archivedGuideHTML(href)), id);
     title = archive.title;
     description = archive.description;
@@ -323,7 +360,7 @@ export function productGuides(id: StoryProduct, requestedLocale: string): GuideC
           : {}),
         category: copy.category,
         index: number(index),
-        cover: archiveCovers[id][index],
+        cover: id === "moodsk" ? moodskCover(articleSlug(target)) : archiveCovers.dailyapod[index],
         time: readingTime(mainText(load(archivedGuideHTML(target))), locale),
       };
     });

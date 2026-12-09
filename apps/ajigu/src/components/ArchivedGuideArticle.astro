@@ -5,6 +5,7 @@ import { migrateContent, migrateText, migrateURL, origin } from "@ajigu/site-kit
 import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
 import {
   archivedGuideHTML,
+  moodskArticleLanguages,
   productGuides,
   type archivedGuideRoutes,
 } from "../content/product-guides";
@@ -59,16 +60,18 @@ const source = productSource(id, locale);
 const languages =
   id === "tutu"
     ? tutuGuideLanguages(guide.href.split("/")[3])
-    : $('link[rel="alternate"][hreflang]:not([hreflang="x-default"])')
-        .map((_, link) => {
-          const code = $(link).attr("hreflang")!;
-          return {
-            code,
-            label: new Intl.DisplayNames([code], { type: "language" }).of(code) || code,
-            href: new URL(migrateURL($(link).attr("href")!, id), origin).pathname,
-          };
-        })
-        .get();
+    : id === "moodsk"
+      ? moodskArticleLanguages(guide.href.split("/").at(-2)!)
+      : $('link[rel="alternate"][hreflang]:not([hreflang="x-default"])')
+          .map((_, link) => {
+            const code = $(link).attr("hreflang")!;
+            return {
+              code,
+              label: new Intl.DisplayNames([code], { type: "language" }).of(code) || code,
+              href: new URL(migrateURL($(link).attr("href")!, id), origin).pathname,
+            };
+          })
+          .get();
 if (languages.length === 0) languages.push({ code: locale, label: locale, href: guide.href });
 const metadata = resourceMetadata({
   route: guide.href,
@@ -76,6 +79,7 @@ const metadata = resourceMetadata({
   description: $('meta[name="description"]').attr("content") || guide.description,
   languages,
   product: id,
+  image: id === "moodsk" ? guide.cover : undefined,
   structuredData: $('script[type="application/ld+json"]')
     .map((_, data) => migrateContent(JSON.parse($(data).text()), id))
     .get(),
@@ -85,6 +89,13 @@ const originalMeta = $("meta[name][content],meta[property][content]")
     /^(?:og:|twitter:|article:|robots$|description$)/.test(
       $(element).attr("name") || $(element).attr("property") || "",
     ),
+  )
+  .filter(
+    (_, element) =>
+      id !== "moodsk" ||
+      !/^(?:og:image|twitter:image)$/.test(
+        $(element).attr("property") || $(element).attr("name") || "",
+      ),
   )
   .map((_, element) => ({
     name: $(element).attr("name"),

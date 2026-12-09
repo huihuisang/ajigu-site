@@ -7,12 +7,14 @@ export function resourceMetadata({
   languages,
   structuredData = [],
   product = "tutu",
+  image,
 }: {
   route: string;
   title: string;
   description: string;
   languages: LanguageLink[];
   product?: string;
+  image?: string;
   structuredData?: Metadata["structuredData"];
 }): Metadata {
   const base = "https://ajigu.com";
@@ -25,7 +27,7 @@ export function resourceMetadata({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:url", content: canonical },
-      { property: "og:image", content: base + `/studio/icons/${product}.webp` },
+      { property: "og:image", content: base + (image ?? `/studio/icons/${product}.webp`) },
       { name: "twitter:card", content: "summary" },
     ],
     links: [

@@ -33,12 +33,13 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
       .filter((route) => !tutuLegacyPaths.has(route))
       .map((route) => `/tutu${route}`);
   }));
-  const moodskGuides = await Promise.all(["en", "zh-hans"].map(async (locale) => {
+  const moodskGuides = await Promise.all(["en", "zh-hans", "ja", "ko"].map(async (locale) => {
     const folder = new URL(`apps/ajigu/src/products/moodsk/content/guides/${locale}/`, root);
     const prefix = locale === "en" ? "" : `${locale}/`;
-    return (await readdir(folder))
+    const routes = (await readdir(folder))
       .filter((file) => file.endsWith(".md"))
       .map((file) => `/moodsk/${prefix}tutorials/${file.slice(0, -3)}/`);
+    return ["ja", "ko"].includes(locale) ? [`/moodsk/${prefix}tutorials/`, ...routes] : routes;
   }));
   const expectedRoutes = [
     ...routes,

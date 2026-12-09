@@ -59,8 +59,8 @@
           "external": false
         },
         {
-          "href": "/tutorials/",
-          "label": "使い方を読む（英語）",
+          "href": "/ja/tutorials/",
+          "label": "使い方を読む",
           "external": false
         }
       ]
@@ -80,8 +80,8 @@
           "external": false
         },
         {
-          "href": "/tutorials/",
-          "label": "사용 가이드 읽기 (영어)",
+          "href": "/ko/tutorials/",
+          "label": "사용 가이드 읽기",
           "external": false
         }
       ]

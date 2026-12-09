@@ -1,8 +1,8 @@
 # Moodsk 官网指南选题核对
 
-2026-12-09。对照 Moodsk 的 68 个选题编号，逐项记录读者能在哪一页找到答案。选题来自 [Mac+ 公开指南目录](https://macplus.pro/blog.html)，正文为 Moodsk 原创。共有 39 组双语指南，其中 34 组为新增，5 组沿用现有地址；D09 对应产品介绍。照片小组件、文字图标、自然场景等独立文章与同类总览相互链接。
+2026-12-09。对照 Moodsk 的 68 个选题编号，逐项记录读者能在哪一页找到答案。选题来自 [Mac+ 公开指南目录](https://macplus.pro/blog.html)，正文为 Moodsk 原创。共有 39 篇指南，每篇提供英语、简体中文、日语与韩语，其中 5 篇英语与简体中文沿用原有正文及地址；D09 对应产品介绍。照片小组件、文字图标、自然场景等独立文章与同类总览相互链接。
 
-新稿在 `apps/ajigu/src/products/moodsk/content/guides/{en,zh-hans}/`。一组双语稿使用相同文件名，分别由 `/moodsk/tutorials/` 和 `/moodsk/zh-hans/tutorials/` 下的页面读取。已上线的 5 组从现有官网归档正文读取。下表是发布后的目标地址。
+新稿在 `apps/ajigu/src/products/moodsk/content/guides/{en,zh-hans,ja,ko}/`。四种语言沿用相同的文章 slug。日语和韩语分别进入 `/moodsk/ja/tutorials/` 与 `/moodsk/ko/tutorials/`，与英文、简体中文页面互设语言对应链接。下表保留英文与简体中文的参考地址。每篇文章使用按 slug 匹配的 WebP 封面，四种语言共用同一图稿。
 
 查阅美国区 App Store 的公开版本为 1.3.6。指南中的视频壁纸、实时场景、自由桌面组件和桌面图标批量恢复使用相应入口是否可见来界定适用版本。第三方工具价格用 2026-12-09 的厂商页面，跨设备和耗电实验提供可复现的排查方法。
 
