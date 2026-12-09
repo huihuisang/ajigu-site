@@ -1,6 +1,6 @@
 {
   "remove-objects-from-photos-iphone": {
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "shot": "erase",
     "video": true,
     "related": ["remove-text-from-picture-iphone", "blur-part-of-picture-iphone"]
@@ -54,7 +54,7 @@
       "blur-part-of-picture-iphone",
       "annotate-screenshot-iphone"
     ],
-    "updated": "2026-12-07"
+    "updated": "2026-12-09"
   },
   "extract-subject-from-photo-iphone": {
     "updated": "2026-12-06",
@@ -72,10 +72,10 @@
     "width": 900,
     "height": 1000,
     "related": ["extract-subject-from-photo-iphone", "annotate-screenshot-iphone"],
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "annotate-iphone-screenshots-for-bug-reports": {
-    "updated": "2026-12-06",
+    "updated": "2026-12-09",
     "shot": "annotation",
     "video": true,
     "related": ["annotate-screenshot-iphone", "blur-part-of-picture-iphone"]
@@ -91,7 +91,7 @@
     "related": ["blur-part-of-picture-iphone", "convert-heic-to-jpg-on-iphone"]
   },
   "convert-heic-to-jpg-on-iphone": {
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "cover": "/tutu/assets/guide-editorial/2026-12-07/heic-to-jpg.webp",
     "screenshot": "/tutu/assets/guide-editorial/2026-12-07/heic-to-jpg.webp",
     "video": false,

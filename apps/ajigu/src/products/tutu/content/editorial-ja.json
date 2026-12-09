@@ -1,7 +1,7 @@
 {
   "getting-started": {
     "title": "TUTUの使い方｜iPhoneの写真編集モードと初期設定",
-    "description": "TUTUの編集モードを選び、保存した写真を探し、元に戻す前に編集版を別に保管します。",
+    "description": "TUTUの編集モードと保存先を確認し、Appleの写真アプリで色や明るさの調整をほかの写真にコピーします。",
     "intro": [
       "TUTUを入れて最初に迷いやすいのは、どの道具で編集を始めるかです。まずはサンプル写真で練習し、よく使うモードを起動時に開くよう設定しておくと、次に編集するときに探す手間が省けます。"
     ],
@@ -64,6 +64,21 @@
             "href": "/tutu/guides/getting-started/ja/#find-saved-edit"
           }
         ]
+      },
+      {
+        "id": "copy-apple-photos-edits-to-other-photos",
+        "title": "iPhoneで1枚の写真の編集をほかの写真へコピーする方法",
+        "paragraphs": [
+          "写真アプリで1枚の編集を終え、その他のメニューから編集内容をコピーします。対象を選べる場合は使いたい調整だけを指定します。ライブラリに戻り、関連する写真を数枚選んで、その他のメニューから編集内容をペーストします。",
+          "まず同じ部屋で撮った3枚で試します。最初の露出や色調整を適用すると、3枚目が明るすぎることがあります。同じ白い壁など、共通する箇所で確認します。Appleによると、写真アプリは仕上がりを近づけるため露出やホワイトバランスを調整することがあります。",
+          "コピーの項目が見当たらなければ、調整したライブラリ項目を開き、明るさや色の簡単な編集から確認します。TUTUから別に保存した編集済みの写真は、この操作では新しい画像として扱います。仕上がりが合わなければ調整を取り消し、オリジナルに戻す前には編集版のコピーを残します。"
+        ],
+        "links": [
+          {
+            "title": "戻す前に編集版のコピーを残す",
+            "href": "/tutu/guides/getting-started/ja/#revert-photo-keep-both-versions"
+          }
+        ]
       }
     ],
     "questions": [
@@ -108,12 +123,16 @@
       {
         "title": "Apple 写真の共有オプション",
         "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27",
+        "title": "Apple 写真の編集内容のコピーとペースト"
       }
     ]
   },
   "remove-objects-from-photos-iphone": {
     "title": "iPhoneの写真から人や不要なものを消す方法",
-    "description": "iPhoneで写真の不要な物と残った影を消し、補修箇所と保存前後のピクセル寸法を確認します。",
+    "description": "iPhone写真の不要な物を消す方法と、マークアップの消しゴム、クリーンアップ、TUTUの使い分けを紹介します。",
     "intro": [
       "旅行写真に写り込んだ人や、風景を横切る電線を消したいときは、消したい物の周囲まで見ておきましょう。影やガラスへの映り込みが残ると、物だけ消えても違和感が出ます。"
     ],
@@ -216,6 +235,21 @@
             "href": "/tutu/guides/remove-objects-from-photos-iphone/ja/#check-saved-photo-dimensions"
           }
         ]
+      },
+      {
+        "id": "markup-eraser-cannot-remove-photo-objects",
+        "title": "マークアップの消しゴムでiPhone写真の物を消せない理由",
+        "paragraphs": [
+          "マークアップでテーブルの瓶などが消えないときは、写真の物体を消す機能を使います。マークアップの消しゴムは、追加した線に使います。消しゴムをもう一度タップし、線の一部にはピクセル消しゴム、線全体やまとめた線にはオブジェクト消しゴムを選びます。",
+          "例えば瓶を囲んだ線を取り除くには、編集中にオブジェクト消しゴムで線に触れます。瓶そのものを消したいときは、対応するiPhoneの写真アプリでクリーンアップを開き、瓶をなぞったあとテーブルの縁を確認します。TUTUでは消去モードで瓶を指定できます。TUTUから写真アプリに保存するにはPremiumが必要です。",
+          "受け取った画像に既に線が写り込んでいる場合は、画像の一部になっていることがあります。元の細部が必要なら印のない原本を送ってもらいます。不要な物が端にあるなら、まずコピーを切り取ってみます。"
+        ],
+        "links": [
+          {
+            "title": "マークアップの線を見やすくする",
+            "href": "/tutu/guides/annotate-screenshot-iphone/ja/#make-markup-lines-easier-to-see"
+          }
+        ]
       }
     ],
     "questions": [
@@ -248,6 +282,10 @@
       {
         "title": "Apple 写真情報の確認方法",
         "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph893c6f8bf/ios",
+        "title": "Apple マークアップの消しゴム"
       }
     ]
   },
@@ -711,7 +749,7 @@
   },
   "make-sticker-from-photo-iphone": {
     "title": "iPhoneの写真でステッカーを作る方法｜別の写真に貼る手順も",
-    "description": "iPhoneで写真からステッカーを作り、動かないLiveステッカーを確認し、切り抜きを別の写真に貼ります。",
+    "description": "iPhoneの写真からステッカーを作って縁取りを付け、使う背景で被写体が見やすいか確認します。",
     "intro": [
       "メッセージで使うステッカーはiPhoneの写真アプリから作れます。自分の写真の上に切り抜きを重ねたいなら、貼り付け先の写真を先に開き、画面上で大きさや向きを調整します。"
     ],
@@ -773,6 +811,21 @@
             "href": "/tutu/guides/extract-subject-from-photo-iphone/ja/#save-transparent-png"
           }
         ]
+      },
+      {
+        "id": "add-an-outline-to-a-photo-sticker",
+        "title": "iPhoneで写真から作ったステッカーに縁取りを付ける",
+        "paragraphs": [
+          "写真アプリで元画像を開き、輪郭がはっきりした被写体を長押ししてステッカーを追加します。新しいステッカーが一覧に出たら、エフェクトを追加し、縁取りを選びます。メッセージのテスト用会話で、送信時の大きさを確認します。",
+          "例えば黒っぽい犬は、暗い吹き出しの上で背景に溶け込みます。縁取りを付けたら耳や足先が見分けられるか確認します。元の切り抜きに毛先が入っていなければ、明るく背景との境目がはっきりした写真から作り直してください。",
+          "作ったステッカーはiPhoneのキーボードからステッカー一覧で選べます。別の編集アプリで繰り返し使う透明画像が必要なら、そのアプリの機能で切り抜きをPNGに書き出し、透明部分を確認します。"
+        ],
+        "links": [
+          {
+            "title": "切り抜きを透明なPNGとして保存する",
+            "href": "/tutu/guides/extract-subject-from-photo-iphone/ja/#save-transparent-png"
+          }
+        ]
       }
     ],
     "questions": [
@@ -806,7 +859,7 @@
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "title": "iPhoneのスクショに番号を付けてアプリの不具合を報告する方法",
-    "description": "iPhoneのスクリーンショットに番号と矢印を付け、再現手順、期待した結果、実際の結果が伝わる不具合報告を作ります。",
+    "description": "iPhoneの不具合報告用のスクリーンショットに印を付け、相手が受け取った画像で小さな文字を読めるか確認します。",
     "intro": [
       "問題が起きる直前の画面と、結果が分かる画面を撮ります。スクリーンショットには文章の手順と同じ番号を付けます。読む人が操作順を追い、どこで問題が起きたかを確認できます。"
     ],
@@ -839,6 +892,21 @@
           "1. スクショ1のメモを開きます。2. 三点メニューを押し、スクショ2に示した「アーカイブ」を選びます。3. 次の画面を待ちます。スクショ3では何も表示されません。",
           "期待した結果と実際の結果は別々に書きます。期待した操作はメモ一覧に戻ることです。実際は何も表示されませんでした。一瞬で画面が切り替わる場合は、短い画面収録も添えます。"
         ]
+      },
+      {
+        "id": "screenshot-blurry-after-sending",
+        "title": "不具合報告のスクリーンショットが送信後にぼやけるとき",
+        "paragraphs": [
+          "写真アプリで保存した画像を開き、項目名を拡大します。受信側の添付画像も同じ拡大率で確認してください。保存版は鮮明で相手に届いた画像だけがぼやけるなら、画像をファイルとして送り直します。相手が近くにいるならAirDropも使えます。",
+          "メッセージでは添付を開いて原寸の細部を確認します。設定に低解像度の画像を送る項目がある場合は、オンかどうかを確認します。オフにして同じ保存画像を送り、結果を見比べます。通信事業者やアプリの制限で結果が変わることがあります。",
+          "保存時点で読みにくいなら撮り直し、全体画像に加えて必要な箇所の拡大用コピーを添付します。例えば設定画面全体とは別に、同期の項目と現在値が見える部分を添えます。項目名とエラーの文言も報告に書きます。"
+        ],
+        "links": [
+          {
+            "title": "スクリーンショットに読みやすい拡大画像を添える",
+            "href": "/tutu/guides/annotate-screenshot-iphone/ja/#markup-magnifier-missing"
+          }
+        ]
       }
     ],
     "questions": [
@@ -859,6 +927,14 @@
       {
         "title": "Apple Developer：再現できる不具合を報告する",
         "href": "https://developer.apple.com/feedback-assistant/"
+      },
+      {
+        "href": "https://support.apple.com/en-us/118433",
+        "title": "Apple メッセージの画像品質設定"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios",
+        "title": "Apple 写真の共有オプション"
       }
     ]
   },
@@ -940,7 +1016,7 @@
   },
   "convert-heic-to-jpg-on-iphone": {
     "title": "iPhoneのHEIC写真をアップロード前にJPGに変換する方法",
-    "description": "iPhoneのプレビューで既存のHEIC写真をJPEGに書き出し、ファイルを確認してからアップロードします。",
+    "description": "iPhoneのプレビューでHEICをJPEGに変換し、画像全体を残したままピクセル幅を変更します。",
     "intro": [
       "アップロード先でJPGが必要な場合は、iPhoneの「プレビュー」で編集済みの写真をJPEGに書き出し、そのファイルをアップロードします。JPGとJPEGは同じ画像形式です。「プレビュー」はiOS 26以降で利用できます。"
     ],
@@ -982,6 +1058,21 @@
             "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/ja/"
           }
         ]
+      },
+      {
+        "id": "resize-jpeg-without-cropping",
+        "title": "iPhoneで写真を切り取らずに縮小してアップロードする",
+        "paragraphs": [
+          "最大ピクセル幅が指定されている場合は、iOS 26以降のプレビューでコピーを縮小します。「ファイル」に保存した画像をプレビューで開き、その他のメニューからサイズを調整します。縦横比を固定できる場合はオンにし、幅をピクセル単位で指定して高さを確認します。",
+          "例えば4032 × 3024の画像を幅1600ピクセルにすると、1600 × 1200になります。画面内の被写体はすべて残ります。JPEGの指定があればJPEGで書き出し、アップロード前に書き出した画像の寸法とファイルサイズを確認します。",
+          "正方形など別の形が必須の場合は、比率を保つだけでは幅と高さの両方を合わせられません。別のコピーを正方形に切り取るか、全体を残すためにレイアウトツールで余白を追加します。プレビューがないiOSでは、Macのプレビューなど別の端末のツールを使えます。"
+        ],
+        "links": [
+          {
+            "title": "保存した写真のピクセル寸法を調べる",
+            "href": "/tutu/guides/remove-objects-from-photos-iphone/ja/#check-saved-photo-dimensions"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1010,6 +1101,10 @@
       {
         "title": "Apple Macのプレビューで画像形式を変換する方法",
         "href": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/edit-an-image-iphf1900dea2/ios",
+        "title": "Apple プレビューの画像編集ガイド"
       }
     ]
   }

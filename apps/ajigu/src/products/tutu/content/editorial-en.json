@@ -1,7 +1,7 @@
 {
   "remove-objects-from-photos-iphone": {
     "title": "How to remove objects from photos on iPhone",
-    "description": "Remove objects and leftover shadows from iPhone photos, check the repair, and compare the original and saved pixel dimensions.",
+    "description": "Remove unwanted objects from iPhone photos. Learn what the Markup eraser can delete and when to use Clean Up or TUTU.",
     "intro": [
       "For one small object against a simple background, try Clean Up in Apple Photos if your iPhone supports it. Open the photo, tap Edit, choose Clean Up, then tap, brush over, or circle the distraction. In TUTU, open the photo, choose Remove, mark the object and its shadow, and compare the result with the original before saving.",
       "The example below removes a traffic cone from a seaside street. The same sequence works for a stray bag or a small passerby. When an object covers a face, sign, or other detail you need to keep, try a tighter selection or crop the picture instead."
@@ -116,6 +116,21 @@
             "href": "/tutu/guides/remove-objects-from-photos-iphone/#check-saved-photo-dimensions"
           }
         ]
+      },
+      {
+        "id": "markup-eraser-cannot-remove-photo-objects",
+        "title": "Why the Markup eraser won’t remove an object from your iPhone photo",
+        "paragraphs": [
+          "If the Markup eraser leaves a bottle or other object untouched, switch to an object-removal editor. Markup’s erasers act on marks you added in that session. In Markup, tap the eraser again to choose Pixel Eraser for part of a drawn stroke or Object Eraser for a whole stroke or group.",
+          "For example, if you drew a circle around a bottle on a table, the Object Eraser can remove the circle while you are editing it. To remove the bottle itself, go back to Photos and choose Clean Up if your iPhone supports it. Brush over the bottle and check the edge of the table. In TUTU, open the photo and mark the bottle in Remove. Saving a TUTU edit to Photos requires Premium.",
+          "If a mark is visible in a picture somebody sent you, it may already be part of the saved pixels. Ask for the clean photo if you need the original detail. If your goal is simply to remove a distraction near the edge, try cropping a copy first."
+        ],
+        "links": [
+          {
+            "title": "Make Markup lines easier to see",
+            "href": "/tutu/guides/annotate-screenshot-iphone/#make-markup-lines-easier-to-see"
+          }
+        ]
       }
     ],
     "questions": [
@@ -152,6 +167,10 @@
       {
         "title": "Apple photo information guide",
         "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph893c6f8bf/ios",
+        "title": "Apple guide to the Markup erasers"
       }
     ]
   },
@@ -679,7 +698,7 @@
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "title": "How to annotate iPhone screenshots for a bug report",
-    "description": "Make an iPhone bug report easier to reproduce with numbered screenshots, clear tap targets, and a short example of expected and actual results.",
+    "description": "Prepare an iPhone bug-report screenshot, annotate the control, and check that fine labels are readable in the attachment the recipient receives.",
     "intro": [
       "Capture the screen just before the problem and another showing the result. Give each screenshot the same number as the written step it illustrates. This lets the reader follow your taps and see where the result changed."
     ],
@@ -712,6 +731,21 @@
           "1. Open the note in screenshot 1. 2. Open the three-dot menu and tap Archive as shown in screenshot 2. 3. Wait for the next screen. Screenshot 3 shows a blank page.",
           "Write Expected and Actual on separate lines. You expected to return to the notes list. You got a blank screen. If the blank screen flashes and disappears, add a short recording that shows its timing."
         ]
+      },
+      {
+        "id": "screenshot-blurry-after-sending",
+        "title": "What to do when a bug-report screenshot looks blurry after sending",
+        "paragraphs": [
+          "Open the saved screenshot in Photos and zoom in on a label. Then open the received attachment at the same zoom. If the saved copy is sharp and the received one is blurry, try sending the saved copy as a file. For people nearby, AirDrop is another option.",
+          "In Messages, open the full attachment so you can assess its detail at full size. On iOS versions with Low Quality Image Mode in Messages settings, check whether it is enabled. For a comparison, turn it off and send the same saved screenshot again. Carrier and app limits can still affect the result.",
+          "If the saved screenshot is already hard to read, capture a fresh one and include a separate close-up. For example, attach the full settings screen and a crop that shows the “Sync” label and its current value. Include the exact label and error text in the report so the reader can search for them."
+        ],
+        "links": [
+          {
+            "title": "Show a readable close-up in a screenshot",
+            "href": "/tutu/guides/annotate-screenshot-iphone/#markup-magnifier-missing"
+          }
+        ]
       }
     ],
     "questions": [
@@ -732,12 +766,20 @@
       {
         "title": "Apple Developer: report reproducible bugs",
         "href": "https://developer.apple.com/feedback-assistant/"
+      },
+      {
+        "href": "https://support.apple.com/en-us/118433",
+        "title": "Apple Messages photo quality settings"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios",
+        "title": "Apple Photos sharing options"
       }
     ]
   },
   "getting-started": {
     "title": "Get started with TUTU",
-    "description": "Get started with TUTU, choose an editing mode, find a saved edit, and keep a copy before reverting a photo.",
+    "description": "Choose a starting mode in TUTU, find saved copies, and use Apple Photos to copy selected color and lighting adjustments across a set.",
     "intro": [
       "Find the editing modes, choose what opens next time, and replay TUTU’s onboarding and mode guides."
     ],
@@ -801,6 +843,21 @@
             "href": "/tutu/guides/getting-started/#find-saved-edit"
           }
         ]
+      },
+      {
+        "id": "copy-apple-photos-edits-to-other-photos",
+        "title": "How to copy edits from one iPhone photo to other photos",
+        "paragraphs": [
+          "Finish editing one photo in Apple Photos, then open its More menu and tap Copy Edits. Choose the adjustments to carry over if Photos offers a selection. Back in the library, select a small set of related photos, open More, and choose Paste Edits.",
+          "Try it on three photos taken in the same room. An exposure or color adjustment that worked on the first shot may look too bright on the third. Open each photo and inspect a shared detail, such as the same white wall. Apple says Photos can adapt exposure and white balance to help the set match.",
+          "If Copy Edits is unavailable, open the library item where you made the adjustments and check that it has edits Photos can copy. Start with a straightforward light or color adjustment. Treat a separately saved TUTU export as a new image when preparing a matching set. Undo an unwanted adjustment in Photos or keep a copy before reverting the item."
+        ],
+        "links": [
+          {
+            "title": "Keep an edited copy before reverting",
+            "href": "/tutu/guides/getting-started/#revert-photo-keep-both-versions"
+          }
+        ]
       }
     ],
     "questions": [
@@ -841,12 +898,16 @@
       {
         "title": "Apple photo sharing options",
         "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27",
+        "title": "Apple Photos Copy Edits and Paste Edits"
       }
     ]
   },
   "make-sticker-from-photo-iphone": {
     "title": "How to make a photo sticker on iPhone",
-    "description": "Create stickers from iPhone photos, troubleshoot a Live Photo sticker that stays still, and place cutouts on a separate photo.",
+    "description": "Make a sticker in iPhone Photos, add an outline for contrast, and check how it looks against the background you plan to use.",
     "intro": [
       "Make a sticker for Messages with Apple Photos, or use the TUTU sticker workflow to place a source photo or cutout onto another image."
     ],
@@ -905,6 +966,21 @@
         "links": [
           {
             "title": "Check a still cutout before exporting",
+            "href": "/tutu/guides/extract-subject-from-photo-iphone/#save-transparent-png"
+          }
+        ]
+      },
+      {
+        "id": "add-an-outline-to-a-photo-sticker",
+        "title": "How to add an outline to a photo sticker on iPhone",
+        "paragraphs": [
+          "In Photos, open the source image and touch and hold a subject with a clear edge. Choose Add Sticker. When the new sticker appears in the collection, tap Add Effect and choose Outline. Use a test conversation in Messages to check the sticker at the size someone will actually see.",
+          "For example, a dark dog can blend into a dark message bubble. Try the outline and check that the ears and paws remain distinct. If fine fur was missing before you added the effect, start from a brighter photo with more separation around the dog and create a new sticker.",
+          "Look for the finished sticker in the sticker collection from the iPhone keyboard. If you need a reusable transparent image to place in a different editor, export and verify a PNG cutout using that editor’s export controls."
+        ],
+        "links": [
+          {
+            "title": "Save a cutout as a transparent PNG",
             "href": "/tutu/guides/extract-subject-from-photo-iphone/#save-transparent-png"
           }
         ]
@@ -1013,7 +1089,7 @@
   },
   "convert-heic-to-jpg-on-iphone": {
     "title": "How to convert an iPhone HEIC photo to JPG before uploading",
-    "description": "Export an existing iPhone HEIC photo as JPEG in Preview, then verify the file before uploading it to a site that requires JPG.",
+    "description": "Export HEIC as JPEG in iPhone Preview and resize a copy by pixel width while keeping the whole photo in the frame.",
     "intro": [
       "If an upload form asks for JPG, export your edited copy as JPEG in the iPhone Preview app and upload the resulting file. JPG and JPEG refer to the same image format. Preview is available on iPhones running iOS 26 or later. This workflow starts with your existing edited photo and leaves a JPEG you can find again in Files."
     ],
@@ -1055,6 +1131,21 @@
             "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/"
           }
         ]
+      },
+      {
+        "id": "resize-jpeg-without-cropping",
+        "title": "How to resize an iPhone photo for upload without cropping it",
+        "paragraphs": [
+          "If an upload form gives a maximum pixel width, resize a copy in Preview on iOS 26 or later. Save the photo to Files, open that image in Preview, and choose More → Adjust Size. Keep the aspect ratio locked if the control is shown, set the width in pixels, and check the resulting height before confirming.",
+          "For an example, a 4032 × 3024 photo resized to 1600 pixels wide should be 1600 × 1200. The frame still includes the whole subject. Export as JPEG if the form requires it, then check the actual exported copy’s dimensions and file size before choosing it in the uploader.",
+          "If the form insists on a different shape, such as an exact square, proportional resizing alone cannot meet both numbers. Choose a separate square crop or add margins in a layout editor to keep every edge. If your version of iOS has no Preview app, use a tool you trust on another device. On a Mac, Preview offers Adjust Size."
+        ],
+        "links": [
+          {
+            "title": "Check the pixel dimensions of a saved photo",
+            "href": "/tutu/guides/remove-objects-from-photos-iphone/#check-saved-photo-dimensions"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1083,6 +1174,10 @@
       {
         "title": "Apple Mac Preview export guide",
         "href": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/edit-an-image-iphf1900dea2/ios",
+        "title": "Apple guide to editing an image in Preview"
       }
     ]
   }

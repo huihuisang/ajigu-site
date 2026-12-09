@@ -1,7 +1,7 @@
 {
   "remove-objects-from-photos-iphone": {
     "title": "iPhone 照片怎么消除路人和杂物？",
-    "description": "用 iPhone 消除照片里的物体和残留阴影，检查修复效果，并比较保存前后的像素尺寸。",
+    "description": "消除 iPhone 照片里的杂物，了解「标记」橡皮擦的用途，以及何时使用系统「消除」或 TUTU。",
     "intro": [
       "如果你的 iPhone 支持苹果相册的「消除」，打开照片，点编辑，选择「消除」，再点选、涂抹或圈出杂物。在 TUTU 里，打开照片后选「消除」，标记物体和它的阴影，处理完成后按同样的比例对比原图。",
       "下面用一张海边街景演示去掉橙色路锥。小件杂物、背景里的人和简单的电线都可以按这个流程试。路人如果挡住了主角的脸，或者电线跨过一块看得清的招牌，先缩小处理范围，必要时裁剪。消除会估算新背景，原图请单独留一份。"
@@ -114,6 +114,21 @@
             "href": "/tutu/guides/remove-objects-from-photos-iphone/zh-hans/#check-saved-photo-dimensions"
           }
         ]
+      },
+      {
+        "id": "markup-eraser-cannot-remove-photo-objects",
+        "title": "为什么 iPhone「标记」的橡皮擦擦不掉照片里的物体？",
+        "paragraphs": [
+          "如果「标记」的橡皮擦擦不掉瓶子之类的物体，换成照片消除工具。「标记」橡皮擦作用于这次添加的标记。再点一下橡皮擦，可以选「像素橡皮擦」擦掉部分笔画，或用「对象橡皮擦」删除整笔或成组笔画。",
+          "比如在桌上的瓶子外画了一个圈，编辑时可以用对象橡皮擦删除这个圈。要去掉瓶子本身，回到「照片」，在支持的 iPhone 上打开「消除」，刷过瓶子后检查桌边。也可以在 TUTU 的「消除」里标出瓶子。TUTU 保存到「照片」需要 Premium。",
+          "如果别人发来的图片上带着标记，那些线条可能已经成为图片像素的一部分。需要看清原本的细节时，向对方要一份干净的原图。如果杂物挨着画面边缘，可以先试着裁剪副本。"
+        ],
+        "links": [
+          {
+            "title": "让标记线更清楚",
+            "href": "/tutu/guides/annotate-screenshot-iphone/zh-hans/#make-markup-lines-easier-to-see"
+          }
+        ]
       }
     ],
     "questions": [
@@ -150,6 +165,10 @@
       {
         "title": "Apple「照片」信息面板指南",
         "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph893c6f8bf/ios",
+        "title": "Apple 橡皮擦使用指南"
       }
     ]
   },
@@ -672,7 +691,7 @@
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "title": "用 iPhone 编号截图写一份能复现的 App 问题报告",
-    "description": "给 iPhone 截图加步骤编号和箭头，配上预期结果与实际结果，让对方能照着复现 App 问题。",
+    "description": "准备 iPhone 报错截图，标出控件，并核对对方实际收到的附件能否看清小字。",
     "intro": [
       "先截一张问题出现前的画面，再截一张显示结果的画面。截图上的数字和复现步骤用同一套编号，对方就能顺着你的操作找到哪一步出了问题。"
     ],
@@ -705,6 +724,21 @@
           "1. 打开截图 1 里的笔记。2. 点三点菜单，选择截图 2 标出的「归档」。3. 等待下一个画面，截图 3 显示空白页。",
           "另起两行写预期结果和实际结果。预期回到笔记列表，实际看到的是空白页。如果白屏一闪而过，附上一小段录屏，让对方看清它出现的时机。"
         ]
+      },
+      {
+        "id": "screenshot-blurry-after-sending",
+        "title": "发出去的报错截图变模糊怎么办？",
+        "paragraphs": [
+          "先在「照片」打开保存的截图并放大看一处标签，再用相同大小检查收到的附件。如果原文件清楚，只有收到的图模糊，可以改用文件附件发送。对方就在附近，也可以用隔空投送。",
+          "在「信息」中打开完整附件查看细节。当前 iOS 的信息设置里若有「低质量图像模式」，检查它有没有打开。可以暂时关闭后重发同一张已保存的截图，对比收到的版本。运营商和发送应用的限制仍可能影响结果。",
+          "如果截图保存时就看不清，重新截一张，并附一张局部图。例如全图用来交代设置页面，局部图保留「同步」及其当前状态。把控件原名和报错文字也填进反馈，方便对方搜索。"
+        ],
+        "links": [
+          {
+            "title": "给截图补一张可读的局部图",
+            "href": "/tutu/guides/annotate-screenshot-iphone/zh-hans/#markup-magnifier-missing"
+          }
+        ]
       }
     ],
     "questions": [
@@ -725,12 +759,20 @@
       {
         "title": "Apple Developer：提交可复现的问题报告",
         "href": "https://developer.apple.com/feedback-assistant/"
+      },
+      {
+        "href": "https://support.apple.com/en-us/118433",
+        "title": "Apple「信息」照片质量设置"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios",
+        "title": "Apple 照片共享选项"
       }
     ]
   },
   "getting-started": {
     "title": "TUTU 入门：首次启动与默认编辑模式",
-    "description": "从 TUTU 的编辑模式开始，找到保存的照片，并在恢复原图前保留编辑版。",
+    "description": "了解 TUTU 的编辑模式和保存副本，并用 Apple「照片」把选定的色彩或光线调整用到多张图。",
     "intro": ["了解 TUTU 的五段新手演示、默认编辑模式，以及如何重看引导和各模式教程。"],
     "steps": [
       {
@@ -791,6 +833,21 @@
             "href": "/tutu/guides/getting-started/zh-hans/#find-saved-edit"
           }
         ]
+      },
+      {
+        "id": "copy-apple-photos-edits-to-other-photos",
+        "title": "iPhone 怎么把一张照片的编辑复制给其他照片？",
+        "paragraphs": [
+          "先在 Apple「照片」里编辑好一张图，点「更多 → 拷贝编辑」。如果可以选择要拷贝的项目，只选要沿用的调整。回到图库，选少量相关照片，从「更多」里点「粘贴编辑」。",
+          "可以先试同一间屋子拍的三张图。第一张的曝光或颜色在第三张上可能太亮。逐张打开，找同一处细节确认，比如同一面白墙。Apple 说明，「照片」可以调整曝光和白平衡，让这组图更接近。",
+          "找不到「拷贝编辑」时，回到实际进行过调整的图库项目，先用简单的光线或色彩调整确认入口。TUTU 另存出来的已编辑图，在这一流程里当作一张新图使用。调整不合适时可在「照片」撤销，整张复原前先留下编辑版。"
+        ],
+        "links": [
+          {
+            "title": "复原前保留编辑过的副本",
+            "href": "/tutu/guides/getting-started/zh-hans/#revert-photo-keep-both-versions"
+          }
+        ]
       }
     ],
     "questions": [
@@ -831,12 +888,16 @@
       {
         "title": "Apple 照片共享选项",
         "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27",
+        "title": "Apple 照片拷贝与粘贴编辑指南"
       }
     ]
   },
   "make-sticker-from-photo-iphone": {
     "title": "iPhone 怎么把照片做成贴纸",
-    "description": "用 iPhone 照片做贴纸，排查实况贴纸不动的问题，也可以把抠图贴到底图上。",
+    "description": "在 iPhone「照片」中制作贴纸，添加描边，并检查贴纸在实际背景上是否清楚。",
     "intro": [
       "想贴进信息聊天，用系统相册；想把另一张照片的主体贴到底图上，可以用 TUTU 的标注贴图。"
     ],
@@ -895,6 +956,21 @@
         "links": [
           {
             "title": "导出静态抠图并检查透明区",
+            "href": "/tutu/guides/extract-subject-from-photo-iphone/zh-hans/#save-transparent-png"
+          }
+        ]
+      },
+      {
+        "id": "add-an-outline-to-a-photo-sticker",
+        "title": "iPhone 怎么给照片贴纸加描边？",
+        "paragraphs": [
+          "在「照片」打开原图，长按边缘清楚的主体，选择「添加贴纸」。新贴纸出现在贴纸列表里后，点「添加效果」并选「轮廓」。可以在「信息」的测试对话里按实际发送尺寸看一下。",
+          "比如深色小狗容易和深色聊天背景混在一起。加上描边后看耳朵和爪子的轮廓是否清楚。如果添加效果前就少了细碎毛发，换一张更亮、背景和主体更容易区分的图，再做一枚新贴纸。",
+          "从 iPhone 键盘的贴纸列表可以找到做好的贴纸。如果要在其他编辑器中反复使用一张透明图片，就按对应编辑器的导出流程保存 PNG 抠图，并核对透明区域。"
+        ],
+        "links": [
+          {
+            "title": "把抠图存为透明 PNG",
             "href": "/tutu/guides/extract-subject-from-photo-iphone/zh-hans/#save-transparent-png"
           }
         ]
@@ -1003,7 +1079,7 @@
   },
   "convert-heic-to-jpg-on-iphone": {
     "title": "iPhone 怎么在上传前把 HEIC 照片转成 JPG？",
-    "description": "用 iPhone「预览」把现有的 HEIC 照片导出为 JPEG，再核对文件后上传。",
+    "description": "在 iPhone「预览」把 HEIC 导出为 JPEG，按像素宽度缩小副本并保留完整画面。",
     "intro": [
       "上传表单只收 JPG 时，用 iPhone「预览」把编辑后的副本导出为 JPEG，再上传导出的文件。JPG 和 JPEG 指同一种图片格式。iOS 26 或更新版本的 iPhone 可以使用「预览」。"
     ],
@@ -1045,6 +1121,21 @@
             "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/zh-hans/"
           }
         ]
+      },
+      {
+        "id": "resize-jpeg-without-cropping",
+        "title": "上传前怎么缩小 iPhone 照片像素，又不裁掉画面？",
+        "paragraphs": [
+          "如果上传表单规定最大像素宽度，在 iOS 26 或更新版本的「预览」里缩小图片副本。先把图存到「文件」，用「预览」打开后点「更多 → 调整大小」。如有锁定宽高比的选项，就保持锁定，输入像素宽度，确认得出的高度再保存。",
+          "例如 4032 × 3024 的照片缩到 1600 像素宽，会得到 1600 × 1200。画面的取景范围保持完整。表单要求 JPEG 时，选 JPEG 导出。再查看实际导出的副本，核对像素和文件大小后上传。",
+          "如果表单要求不同的比例，例如必须是正方形，等比缩小无法同时满足两个边长。可以裁出一张独立的方图，或者在排版工具里加留白以保留原画面。当前 iOS 没有「预览」时，可以在其他设备用可信工具调整，例如 Mac「预览」的调整大小。"
+        ],
+        "links": [
+          {
+            "title": "核对保存后照片的像素尺寸",
+            "href": "/tutu/guides/remove-objects-from-photos-iphone/zh-hans/#check-saved-photo-dimensions"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1073,6 +1164,10 @@
       {
         "title": "Apple Mac「预览」格式转换指南",
         "href": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/edit-an-image-iphf1900dea2/ios",
+        "title": "Apple「预览」编辑图片指南"
       }
     ]
   }

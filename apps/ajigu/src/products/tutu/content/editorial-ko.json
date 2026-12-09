@@ -1,7 +1,7 @@
 {
   "getting-started": {
     "title": "TUTU 사용법｜아이폰 사진 편집 모드와 시작 설정",
-    "description": "TUTU 편집 모드를 사용하고 저장한 사진을 찾은 뒤 원본으로 되돌리기 전에 편집본을 따로 보관하세요.",
+    "description": "TUTU 편집 모드와 저장본을 확인하고 Apple 사진 앱으로 여러 사진에 색상과 밝기 조정을 복사하세요.",
     "intro": [
       "TUTU를 처음 열었다면 예시 사진으로 도구부터 살펴보세요. 어떤 작업을 자주 하는지 알면 시작 모드를 정하기 쉽고, 다음 편집 때 필요한 도구를 바로 열 수 있습니다."
     ],
@@ -64,6 +64,21 @@
             "href": "/tutu/guides/getting-started/ko/#find-saved-edit"
           }
         ]
+      },
+      {
+        "id": "copy-apple-photos-edits-to-other-photos",
+        "title": "iPhone 사진 한 장의 편집 내용을 다른 사진에 복사하는 방법",
+        "paragraphs": [
+          "Apple 사진 앱에서 사진 한 장을 편집한 다음 더 보기 메뉴에서 편집 내용 복사를 선택하세요. 원하는 조정을 선택할 수 있으면 필요한 항목만 고릅니다. 보관함에서 관련 사진 몇 장을 선택한 뒤 더 보기에서 편집 내용을 붙여넣습니다.",
+          "같은 실내에서 찍은 사진 세 장으로 먼저 시험하세요. 첫 장의 노출이나 색이 세 번째 사진에서는 너무 밝을 수 있습니다. 같은 흰 벽처럼 공통 요소를 한 장씩 비교합니다. Apple에 따르면 사진 앱은 결과가 비슷하게 보이도록 노출과 화이트 밸런스를 조정할 수 있습니다.",
+          "복사 메뉴가 보이지 않으면 조정했던 보관함 항목을 열고 간단한 밝기나 색상 편집으로 먼저 확인하세요. TUTU에서 별도로 저장한 편집본은 이 과정에서 새 이미지로 사용합니다. 달라진 결과가 마음에 들지 않으면 조정을 되돌리고 원본으로 복귀하기 전에 편집본도 보관하세요."
+        ],
+        "links": [
+          {
+            "title": "원본으로 복귀하기 전에 편집본 보관하기",
+            "href": "/tutu/guides/getting-started/ko/#revert-photo-keep-both-versions"
+          }
+        ]
       }
     ],
     "questions": [
@@ -108,12 +123,16 @@
       {
         "title": "Apple 사진 공유 옵션",
         "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27",
+        "title": "Apple 사진 편집 복사와 붙여넣기 안내"
       }
     ]
   },
   "remove-objects-from-photos-iphone": {
     "title": "아이폰 사진에서 사람이나 물체를 지우는 방법",
-    "description": "iPhone 사진의 물체와 남은 그림자를 지운 뒤 보정 결과와 저장 전후의 픽셀 크기를 확인하세요.",
+    "description": "iPhone 사진의 물체를 제거하고 마크업 지우개, 사진 앱의 정리 도구, TUTU의 용도를 확인하세요.",
     "intro": [
       "여행 사진의 행인이나 풍경 속 전선을 지울 때는 물체 주변부터 살펴보세요. 바닥에 드리운 그림자나 창문에 비친 모습이 남으면 물체를 지운 자리만 더 눈에 띌 수 있습니다."
     ],
@@ -216,6 +235,21 @@
             "href": "/tutu/guides/remove-objects-from-photos-iphone/ko/#check-saved-photo-dimensions"
           }
         ]
+      },
+      {
+        "id": "markup-eraser-cannot-remove-photo-objects",
+        "title": "iPhone 마크업 지우개로 사진 속 물체를 지울 수 없는 이유",
+        "paragraphs": [
+          "마크업 지우개로 병과 같은 물체가 지워지지 않으면 사진 속 물체를 제거하는 편집 기능을 사용하세요. 마크업 지우개는 추가한 표시를 지웁니다. 지우개 버튼을 다시 누르고 선의 일부에는 픽셀 지우개, 선 하나나 묶음 전체에는 대상체 지우개를 선택합니다.",
+          "예를 들어 탁자 위 병에 표시한 원을 지우려면 편집 화면에서 대상체 지우개로 원을 누릅니다. 병 자체를 없애려면 지원되는 iPhone의 사진 앱에서 정리 도구로 병을 쓸어 지운 뒤 탁자 가장자리를 확인합니다. TUTU에서도 제거 모드로 병을 표시할 수 있습니다. TUTU에서 사진 앱에 저장하려면 Premium이 필요합니다.",
+          "전달받은 이미지에 선이 보인다면 이미지 픽셀에 포함된 상태일 수 있습니다. 원래의 디테일이 필요하면 표시하기 전 사진을 요청하세요. 화면 가장자리에 있는 물체라면 사본을 잘라 내는 방법도 먼저 시도할 수 있습니다."
+        ],
+        "links": [
+          {
+            "title": "마크업 선이 더 잘 보이게 만들기",
+            "href": "/tutu/guides/annotate-screenshot-iphone/ko/#make-markup-lines-easier-to-see"
+          }
+        ]
       }
     ],
     "questions": [
@@ -248,6 +282,10 @@
       {
         "title": "Apple 사진 정보 확인 안내",
         "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph893c6f8bf/ios",
+        "title": "Apple 마크업 지우개 사용 안내"
       }
     ]
   },
@@ -711,7 +749,7 @@
   },
   "make-sticker-from-photo-iphone": {
     "title": "아이폰 사진 스티커 만들기｜다른 사진에 붙이는 방법",
-    "description": "iPhone 사진으로 스티커를 만들고, Live 스티커가 움직이지 않을 때 확인하고, 잘라낸 피사체를 다른 사진에 붙이세요.",
+    "description": "iPhone 사진으로 스티커를 만들고 테두리를 추가해 실제 사용할 배경에서도 윤곽이 뚜렷한지 확인하세요.",
     "intro": [
       "메시지에서 사용할 스티커는 아이폰 사진 앱에서 만들 수 있습니다. 배경 사진 위에 다른 사진이나 인물 누끼를 올려 한 장의 이미지로 만들려면, 붙일 바탕 사진부터 엽니다."
     ],
@@ -773,6 +811,21 @@
             "href": "/tutu/guides/extract-subject-from-photo-iphone/ko/#save-transparent-png"
           }
         ]
+      },
+      {
+        "id": "add-an-outline-to-a-photo-sticker",
+        "title": "iPhone에서 사진 스티커에 테두리 넣기",
+        "paragraphs": [
+          "사진 앱에서 원본을 열고 윤곽이 뚜렷한 피사체를 길게 누른 뒤 스티커를 추가합니다. 새 스티커가 목록에 나타나면 효과 추가에서 윤곽선 효과를 선택하세요. 메시지의 테스트 대화에서 실제 사용할 크기로 봅니다.",
+          "어두운 강아지는 어두운 대화 배경과 섞여 보일 수 있습니다. 테두리를 추가한 후 귀와 발이 보이는지 확인하세요. 효과를 넣기 전에 털 부분이 잘려 있다면 조명이 더 밝고 배경과 피사체가 잘 구분되는 사진으로 다시 만듭니다.",
+          "완성된 스티커는 iPhone 키보드에서 스티커 목록을 열어 사용할 수 있습니다. 다른 편집기에서도 사용할 투명 이미지가 필요하면 해당 편집기의 내보내기 기능으로 PNG를 만들고 투명 부분을 점검하세요."
+        ],
+        "links": [
+          {
+            "title": "잘라낸 피사체를 투명 PNG로 저장하기",
+            "href": "/tutu/guides/extract-subject-from-photo-iphone/ko/#save-transparent-png"
+          }
+        ]
       }
     ],
     "questions": [
@@ -806,7 +859,7 @@
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "title": "아이폰 스크린샷에 번호를 붙여 앱 오류를 보고하는 법",
-    "description": "아이폰 스크린샷에 번호와 화살표를 넣고 재현 단계, 예상 결과, 실제 결과를 적어 앱 오류를 알기 쉽게 보고하세요.",
+    "description": "iPhone 오류 신고 스크린샷에 표시하고, 상대가 받은 실제 첨부 파일에서 작은 글자가 읽히는지 확인하세요.",
     "intro": [
       "문제가 생기기 직전의 화면과 결과가 보이는 화면을 캡처합니다. 스크린샷에는 글로 쓴 재현 단계와 같은 번호를 붙이세요. 받는 사람이 순서대로 따라가면서 어느 화면에서 오류가 났는지 알 수 있습니다."
     ],
@@ -839,6 +892,21 @@
           "1. 스크린샷 1의 메모를 엽니다. 2. 점 세 개 메뉴를 열고 스크린샷 2에 표시된 보관을 누릅니다. 3. 다음 화면을 기다립니다. 스크린샷 3처럼 빈 화면이 나타납니다.",
           "예상 결과와 실제 결과는 줄을 나눠 씁니다. 예상은 메모 목록으로 돌아가는 것이고, 실제로는 빈 화면이 나타났습니다. 화면이 잠깐 나타났다 사라지면 짧은 화면 녹화를 첨부해 발생 시점을 보여 주세요."
         ]
+      },
+      {
+        "id": "screenshot-blurry-after-sending",
+        "title": "오류 신고용 iPhone 스크린샷이 전송 후 흐려졌을 때",
+        "paragraphs": [
+          "사진 앱에서 저장한 스크린샷의 항목 이름을 확대합니다. 받은 첨부 파일에서도 같은 배율로 확인하세요. 저장본은 선명하고 받은 쪽만 흐리다면 저장본을 파일로 첨부해 보냅니다. 상대가 근처에 있다면 AirDrop도 사용할 수 있습니다.",
+          "메시지에서는 첨부를 끝까지 열어 세부를 확인합니다. 현재 iOS의 메시지 설정에 저품질 이미지 모드가 있다면 켜져 있는지 확인하세요. 끈 다음 같은 저장본을 다시 보내 비교합니다. 통신사나 공유에 사용한 앱의 제한에 따라 결과는 달라질 수 있습니다.",
+          "저장본 자체가 읽기 어렵다면 다시 캡처하고 세부만 따로 잘라 함께 첨부하세요. 예를 들어 설정 화면 전체와 동기화 항목 및 현재 상태가 보이는 이미지를 따로 첨부합니다. 문의 본문에도 항목 이름과 오류 문구를 적으세요."
+        ],
+        "links": [
+          {
+            "title": "읽을 수 있는 스크린샷 확대 이미지 추가하기",
+            "href": "/tutu/guides/annotate-screenshot-iphone/ko/#markup-magnifier-missing"
+          }
+        ]
       }
     ],
     "questions": [
@@ -859,6 +927,14 @@
       {
         "title": "Apple Developer: 재현 가능한 오류 보고하기",
         "href": "https://developer.apple.com/feedback-assistant/"
+      },
+      {
+        "href": "https://support.apple.com/en-us/118433",
+        "title": "Apple 메시지의 사진 품질 설정"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios",
+        "title": "Apple 사진 공유 옵션"
       }
     ]
   },
@@ -940,7 +1016,7 @@
   },
   "convert-heic-to-jpg-on-iphone": {
     "title": "iPhone의 HEIC 사진을 업로드하기 전에 JPG로 변환하는 방법",
-    "description": "iPhone 미리보기에서 기존 HEIC 사진을 JPEG로 내보내 파일을 확인한 뒤 업로드하세요.",
+    "description": "iPhone 미리보기에서 HEIC를 JPEG로 내보내고 전체 구도를 유지하면서 픽셀 너비를 줄이세요.",
     "intro": [
       "업로드 양식이 JPG를 요구하면 iPhone의 미리보기에서 편집본을 JPEG로 내보낸 뒤 해당 파일을 업로드하세요. JPG와 JPEG는 같은 이미지 형식입니다. 미리보기 앱은 iOS 26 이상에서 사용할 수 있습니다."
     ],
@@ -982,6 +1058,21 @@
             "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/ko/"
           }
         ]
+      },
+      {
+        "id": "resize-jpeg-without-cropping",
+        "title": "업로드 전에 iPhone 사진을 자르지 않고 픽셀 크기 줄이기",
+        "paragraphs": [
+          "업로드 양식에 최대 픽셀 너비가 있다면 iOS 26 이상에서 미리보기로 사본 크기를 줄이세요. 파일 앱에 저장한 이미지를 미리보기로 열고 더 보기에서 크기를 조절합니다. 가로세로 비율 고정 옵션이 있으면 켠 채로 픽셀 너비를 입력하고 계산된 높이를 확인합니다.",
+          "예를 들어 4032 × 3024 사진을 너비 1600픽셀로 줄이면 1600 × 1200이 됩니다. 화면 안의 피사체 전체가 유지됩니다. JPEG가 필요하면 그 형식으로 내보내고, 크기와 용량을 실제 내보낸 파일에서 확인한 뒤 업로드하세요.",
+          "정사각형처럼 원본과 다른 모양이 필수라면 비율을 유지한 크기 조절만으로 두 변의 수치를 모두 맞출 수 없습니다. 별도 사본을 정사각형으로 자르거나 레이아웃 도구로 여백을 추가해 원본 영역을 모두 담습니다. iPhone에 미리보기 앱이 없다면 Mac의 미리보기 같은 다른 기기의 도구를 사용할 수 있습니다."
+        ],
+        "links": [
+          {
+            "title": "저장한 사진의 픽셀 크기 점검하기",
+            "href": "/tutu/guides/remove-objects-from-photos-iphone/ko/#check-saved-photo-dimensions"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1010,6 +1101,10 @@
       {
         "title": "Apple Mac 미리보기에서 형식 변환하기",
         "href": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
+      },
+      {
+        "href": "https://support.apple.com/guide/iphone/edit-an-image-iphf1900dea2/ios",
+        "title": "Apple 미리보기 이미지 편집 안내"
       }
     ]
   }
