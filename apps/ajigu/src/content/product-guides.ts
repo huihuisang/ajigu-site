@@ -155,7 +155,7 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
         true,
       ),
       index: number(index + 1),
-      updated: "2026-12-08",
+      updated: guide.updated ?? "2026-12-08",
     }));
   }
   if (id === "loglift") {
