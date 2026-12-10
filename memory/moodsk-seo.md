@@ -9,3 +9,7 @@
 ## 2026-12-09 内容分工
 
 新增独立照片小组件指南 `photo-widget-on-mac`（英中），解释选图、保存配置与桌面选择；自用照片壁纸、桌面替身补入 `customize-mac-desktop`；透明 PNG 和 Tahoe 表情文件夹补入 `change-folder-icons-on-mac`。不要为近义表达重复建页。使用独立发布目录避免与其他 SEO 定时任务切换共享工作区。
+
+## 2026-12-10 内容分工
+
+五个不同任务补入既有指南，英中同步：照片组件保留彩色 → photo-widget-on-mac；临时隐藏组件、关闭壁纸点按让窗、多屏与 Spaces 共用壁纸 → customize-mac-desktop；恢复原始文件夹图标 → change-folder-icons-on-mac。同义词不新建页面，不与选图、换图标主流程重复建页。Google 已发现昨天新照片指南的英中 URL，但当前尚未收录，不能把 sitemap 成功回执当作收录。
