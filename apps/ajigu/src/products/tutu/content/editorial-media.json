@@ -31,6 +31,7 @@
     "shot": "annotation",
     "video": true,
     "related": [
+      "iphone-markup-text-moves-after-saving",
       "annotate-iphone-screenshots-for-bug-reports",
       "blur-part-of-picture-iphone",
       "watermark-photos-iphone"
@@ -63,7 +64,11 @@
     "video": false,
     "width": 900,
     "height": 1000,
-    "related": ["make-sticker-from-photo-iphone", "remove-objects-from-photos-iphone"]
+    "related": [
+      "iphone-copy-subject-not-working",
+      "make-sticker-from-photo-iphone",
+      "remove-objects-from-photos-iphone"
+    ]
   },
   "make-sticker-from-photo-iphone": {
     "cover": "/tutu/assets/feature-previews/photo-sticker.webp",
@@ -99,5 +104,25 @@
     "width": 1536,
     "height": 1024,
     "related": ["getting-started", "remove-location-from-iphone-photos-before-sharing"]
+  },
+  "iphone-copy-subject-not-working": {
+    "updated": "2026-12-10",
+    "cover": "/tutu/assets/guide-editorial/2026-12-10/copy-subject-selection.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-10/copy-subject-selection.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": ["extract-subject-from-photo-iphone", "make-sticker-from-photo-iphone"]
+  },
+  "iphone-markup-text-moves-after-saving": {
+    "updated": "2026-12-10",
+    "cover": "/tutu/assets/guide-editorial/2026-12-10/markup-text-placement.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-10/markup-text-placement.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": ["annotate-screenshot-iphone", "annotate-iphone-screenshots-for-bug-reports"]
   }
 }

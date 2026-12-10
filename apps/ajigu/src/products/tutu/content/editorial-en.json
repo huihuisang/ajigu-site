@@ -548,7 +548,7 @@
   },
   "annotate-screenshot-iphone": {
     "title": "How to annotate a screenshot on iPhone",
-    "description": "Add readable labels to iPhone screenshots, reposition a text label that moves after saving, and verify the finished copy.",
+    "description": "Annotate iPhone screenshots with arrows, circles, numbers, and close-ups. Check the final image so the reader can find the right control.",
     "intro": [
       "Use an arrow for one action, a circle around an area, and numbers when the reader must follow a sequence. On iPhone, Apple Markup can add an arrow, shape, or text label. In TUTU, open the screenshot and choose Annotate for arrows, shapes, numbering and a magnifier.",
       "The recording shows a circle and arrow on a blue door, then a magnifier on a lighthouse postcard. The same placement works for a tiny setting or button in a screenshot: keep the original label visible, and point to the exact control."
@@ -651,14 +651,12 @@
         "id": "markup-text-moves-after-saving",
         "title": "What to do when a Markup text label moves after saving",
         "paragraphs": [
-          "Save the screenshot, open the actual copy and check whether the label still points to the intended control. If a rotated text box shifted, replace it with a short upright label in clear space and use an arrow to point to the target. Check the new export before sending.",
-          "For example, place “Retry” in the open space beside a settings list, with the arrow tip just outside the relevant row. Keep the label away from the photo edge. Save, reopen and compare the placement at the size the recipient will see in chat or a ticket.",
-          "If the label still moves, send the image with an arrow or a simple shape and put the exact instruction in the message. If you need to keep the original annotation set, work on a duplicate so you can recover the version you started from."
+          "If a text box shifts after saving in Markup, open the saved image and try a short upright label beside the target. The troubleshooting guide shows how to compare the edited and saved placement and what to send if the label still moves."
         ],
         "links": [
           {
-            "title": "Prepare screenshots for a bug report",
-            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/#bug-report-example"
+            "title": "What to do when iPhone Markup text moves after saving",
+            "href": "/tutu/guides/iphone-markup-text-moves-after-saving/"
           }
         ]
       }
@@ -702,7 +700,7 @@
   },
   "extract-subject-from-photo-iphone": {
     "title": "How to cut out a subject from a photo on iPhone",
-    "description": "Lift a subject from an iPhone photo, troubleshoot missing Copy or Share options, and inspect a cutout before using it on another image.",
+    "description": "Lift a person, pet, or object from an iPhone photo, inspect the edges, and save a transparent cutout you can reuse.",
     "intro": [
       "Choose a photo where the subject stands out from the background. If your TUTU version has Extract Subject in Remove, use its preview to check hair, hands, and other fine edges before saving or reusing the result."
     ],
@@ -742,14 +740,12 @@
         "id": "copy-subject-not-appearing",
         "title": "What to do when Copy Subject does not appear in iPhone Photos",
         "paragraphs": [
-          "Open the original in Photos and press and hold the main subject itself. Release after the outline appears, then look for Copy or Share. Apple lists iOS 16 or later on iPhone XS, iPhone XR, and newer models.",
-          "Test with a normal photo of a mug against a plain wall. If that works but the image you wanted does not, try a clearer source. For two overlapping subjects, use a shot in which the one you want has a distinct edge. If you were browsing a web thumbnail, save a photo you are allowed to reuse and try the full copy in Photos.",
-          "If you can lift a subject but do not see a menu immediately, release your finger after the outline appears, or drag the lifted subject into an app that accepts images. For a file you can reuse, export the cutout as a transparent PNG and test it over a solid background."
+          "If pressing a subject does not show Copy or Share, test a clear photo in Photos and check your iPhone and iOS version. The troubleshooting guide covers device support, image sources, and what to do when the outline appears without a menu."
         ],
         "links": [
           {
-            "title": "Save a cutout as a transparent PNG",
-            "href": "/tutu/guides/extract-subject-from-photo-iphone/#save-transparent-png"
+            "title": "iPhone Copy Subject not working? How to get a cutout",
+            "href": "/tutu/guides/iphone-copy-subject-not-working/"
           }
         ]
       }
@@ -1265,6 +1261,132 @@
       {
         "href": "https://support.apple.com/guide/iphone/edit-an-image-iphf1900dea2/ios",
         "title": "Apple guide to editing an image in Preview"
+      }
+    ]
+  },
+  "iphone-copy-subject-not-working": {
+    "title": "iPhone Copy Subject not working? How to get a cutout",
+    "description": "Fix missing Copy or Share options when you press a photo subject on iPhone. Check device support, try a clear source, and export the cutout.",
+    "intro": [
+      "Open the photo in Apple Photos, touch and hold the subject itself, and take your finger off when the outline appears. If you still see no Copy or Share option, try a simple photo with a distinct subject. That quick test helps you separate a compatibility or gesture problem from a difficult image."
+    ],
+    "steps": [
+      {
+        "title": "Check model and iOS support",
+        "text": "Apple supports photo cutouts on iPhone XS, iPhone XR, and later models using iOS 16 or later. Check Settings → General → About if you are unsure which iPhone and software version you have."
+      },
+      {
+        "title": "Test one photo in Apple Photos",
+        "text": "Open a normal photo with an obvious subject, such as a mug against a plain wall. Press the body of the mug, wait for the outline, then lift your finger. Look for Copy or Share."
+      },
+      {
+        "title": "Try the original photo",
+        "text": "If you started with a web thumbnail or an image in a chat, open an original you have permission to use in Photos. Try a version with sharper edges or more room between subjects that overlap."
+      },
+      {
+        "title": "Check the cutout in its destination",
+        "text": "Paste or share it into an app that accepts images. If the outline appears without a menu, try dragging the lifted subject into a compatible app. Look at the rim, the handle, and any gaps before you use it."
+      }
+    ],
+    "imageAlt": "The same dark green mug appears against a similar dark wall and a light wall with a selection outline.",
+    "mediaNote": "A clear boundary between the mug and the wall gives you an easier image to test.",
+    "sections": [
+      {
+        "id": "check-the-source-image",
+        "title": "Why one photo works and another does not",
+        "paragraphs": [
+          "If the test mug works but your original does not, check the part you are pressing. A pale handle on a pale wall, a faraway subject, or two overlapping people can make the intended outline ambiguous. Try a clearer frame and inspect the result around the edges.",
+          "If the test photo also fails, check the installed iOS version and confirm you are in Photos. On an unsupported device, use another photo editor or crop the image if a rectangular crop meets your needs."
+        ],
+        "links": [
+          {
+            "title": "Save a reusable transparent PNG",
+            "href": "/tutu/guides/extract-subject-from-photo-iphone/#save-transparent-png"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Is Copy Subject a separate button in Photos?",
+        "text": "Touch and hold the subject to start lifting it. When the outline appears, use the Copy or Share options that your version shows."
+      },
+      {
+        "title": "How can I reuse the cutout as a file?",
+        "text": "Export a transparent PNG with a tool that supports it. Open the exported file over a different background so you can see whether the area around the subject is transparent."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple photo cutout requirements",
+        "href": "https://support.apple.com/en-us/102460"
+      },
+      {
+        "title": "Apple guide to lifting a subject",
+        "href": "https://support.apple.com/en-ie/guide/iphone/iphfe4809658/ios"
+      }
+    ]
+  },
+  "iphone-markup-text-moves-after-saving": {
+    "title": "What to do when iPhone Markup text moves after saving",
+    "description": "Fix a Markup text label that shifts after tapping Done. Check the saved image, try an upright label, and use an arrow when placement stays unreliable.",
+    "intro": [
+      "Open the saved image and compare the text position with the intended target. If a rotated label has moved, put a short upright label beside the control and use an arrow to point to it. Save again and check the actual copy before sharing."
+    ],
+    "steps": [
+      {
+        "title": "Start with a duplicate",
+        "text": "Duplicate the source image if you need to keep the existing annotation. Open the duplicate in Photos and enter Markup from the edit screen."
+      },
+      {
+        "title": "Use a nearby empty area",
+        "text": "If the old label is editable, reposition it or replace it. If it is already part of the image, start again from a clean copy when available. Put a short upright text box in the nearest blank area and leave a margin around it."
+      },
+      {
+        "title": "Point to the exact control",
+        "text": "Add an arrow and end its tip just outside the control. For a settings example, place “Retry” beside the list and keep the similar labels above and below the target readable."
+      },
+      {
+        "title": "Save and reopen the result",
+        "text": "Tap Done in Markup, finish saving the photo edit, and reopen the image from Photos. Check at the size the recipient will see. In a chat or a bug report, open the attached copy as well."
+      }
+    ],
+    "imageAlt": "A diagram compares an angled mark over settings rows with an upright label and an arrow to one row.",
+    "mediaNote": "Keep the label horizontal in an empty area and point to the control with an arrow.",
+    "sections": [
+      {
+        "id": "if-the-label-still-moves",
+        "title": "If the label still moves",
+        "paragraphs": [
+          "Try replacing the text box with a shorter line and keep a wider margin at the edge. Some users report that rotation was involved. Treat this as a troubleshooting step and compare screenshots before and after saving.",
+          "If placement still changes, keep an arrow or a simple shape on the image and put the exact instruction in the message. For a bug report, recording which iOS version and app you used can help someone reproduce it."
+        ],
+        "links": [
+          {
+            "title": "Prepare a screenshot for a bug report",
+            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/#bug-report-example"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Will zooming in on the editor prevent the text from moving?",
+        "text": "Use zoom to place the mark precisely, then judge the saved image. The reopened copy shows which control the recipient will see the label beside."
+      },
+      {
+        "title": "How do I avoid pointing to the wrong row?",
+        "text": "Use a small arrow whose tip lands next to the row. Repeat the exact control name in your message when two rows look alike."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple Markup text and shapes guide",
+        "href": "https://support.apple.com/guide/iphone/add-text-shapes-stickers-and-more-iphcdb1d0bc7/27/ios/27"
+      },
+      {
+        "title": "User report about text shifting after saving",
+        "href": "https://www.reddit.com/r/applehelp/comments/1aciyg5/"
       }
     ]
   }

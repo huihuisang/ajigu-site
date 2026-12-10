@@ -19,8 +19,9 @@ product artwork remains in packages/site-kit/media; the local Moodsk renderer
 and its artwork remain in apps/moodsk/public.
 Moodsk guide cover illustrations combine original artwork with Lucide icons
 already covered by the project’s runtime notices.
-The TUTU guide illustrations under `guide-editorial/2026-12-06/` and
-`guide-editorial/2026-12-07/` are AI-generated examples. Captions identify them as illustrations on the site.
+The TUTU guide artwork under `guide-editorial/2026-12-06/`,
+`guide-editorial/2026-12-07/`, and `guide-editorial/2026-12-10/` is AI-generated.
+The site identifies these images as illustrations.
 The GitHub icon path is retained from that website. Existing Nameplate resources
 remain unchanged. No third-party web font is introduced.
 

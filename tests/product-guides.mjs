@@ -95,6 +95,8 @@ const moodskAlternates = (slug = "") =>
     ]),
   );
 const convertSlug = "convert-heic-to-jpg-on-iphone";
+const cutoutTroubleshootingSlug = "iphone-copy-subject-not-working";
+const markupTroubleshootingSlug = "iphone-markup-text-moves-after-saving";
 const locationSlug = "remove-location-from-iphone-photos-before-sharing";
 const privacySlug = "blur-part-of-picture-iphone";
 const bugReportSlug = "annotate-iphone-screenshots-for-bug-reports";
@@ -213,8 +215,14 @@ try {
     }
     if (entry.id === "tutu") {
       const guideLocale = entry.locale === "zh-Hant" ? "zh-Hans" : entry.locale;
-      assert.equal(links.length, 11, target);
-      for (const slug of [bugReportSlug, locationSlug, convertSlug]) {
+      assert.equal(links.length, 13, target);
+      for (const slug of [
+        bugReportSlug,
+        locationSlug,
+        convertSlug,
+        cutoutTroubleshootingSlug,
+        markupTroubleshootingSlug,
+      ]) {
         const newGuide = tutuAlternates(slug)[guideLocale];
         assert.ok(links.includes(new URL(new URL(newGuide).pathname, origin).href), target);
       }
@@ -401,7 +409,13 @@ try {
       }
       const relatedGuideSlugs =
         {
-          "annotate-screenshot-iphone": [bugReportSlug],
+          "annotate-screenshot-iphone": [bugReportSlug, markupTroubleshootingSlug],
+          [markupTroubleshootingSlug]: ["annotate-screenshot-iphone", bugReportSlug],
+          "extract-subject-from-photo-iphone": [cutoutTroubleshootingSlug],
+          [cutoutTroubleshootingSlug]: [
+            "extract-subject-from-photo-iphone",
+            "make-sticker-from-photo-iphone",
+          ],
           [bugReportSlug]: ["annotate-screenshot-iphone"],
           [privacySlug]: [locationSlug],
           [locationSlug]: [privacySlug, convertSlug],
