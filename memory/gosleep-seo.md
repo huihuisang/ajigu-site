@@ -1,5 +1,11 @@
 # Go Sleep SEO 自动发布约定
 
+## 后续选题与文章结构
+
+2026-12-10，灰桑要求借鉴 App Store 高下载量睡眠 App 的官网长尾内容。后续执行先读 [竞品内容借鉴规范](../docs-ai/018-gosleep-product-story/010-competitor-content-playbook.md)：学习 ShutEye 的问题簇、BetterSleep 的场景/比较页、Headspace 的开头要点与段内演示；扩大到声音记录实际可承接的发现、理解和工具选择问题，避免每天只写设置/排障。选题仍须真实需求及当前功能证据，同任务优先旧 URL，不同意图才独立页面。每次说明参考竞品页面与本站具体帮助，正文原创，比较页披露利益关系，不移用医学能力或虚构审阅。每日五项及已授权发布/提交流程不变。下载估计不是 SEO 成效证明。
+
+## 发布授权
+
 2026-12-07，灰桑在 Go Sleep SEO 聊天明确要求：“发布，以后直接push 发布 然后提交 gsc 和 bing 收录”。
 
 持续授权仅用于 Go Sleep 网站 SEO 内容：研究与实施 → 必要验证 → 只提交本次文件 → jj git fetch 同步 main → jj git push 推送发布 → 等待部署成功 → 回读线上正文、canonical、内链和 sitemap → GSC sitemap/重要变更页请求编入索引 → Bing Webmaster Tools 或 IndexNow 提交变更 URL。
