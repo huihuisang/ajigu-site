@@ -6,6 +6,8 @@
 
 ## 发布授权
 
+首批竞品方法已于 2026-12-10 实施上线：新增独睡观察指南与 Voice Memos/睡眠录音工具比较指南，另扩写鼾声听感、语音样声音区分和就诊沟通三个完整章节，目录现有八篇。研究/正文安排见 [011](../docs-ai/018-gosleep-product-story/011-first-content-cluster.md)，发布与索引回执见 [012](../docs-ai/018-gosleep-product-story/012-first-content-cluster-release.md)。后续不要重复这些任务，也不要把比较页写成独立实测排名。
+
 2026-12-07，灰桑在 Go Sleep SEO 聊天明确要求：“发布，以后直接push 发布 然后提交 gsc 和 bing 收录”。
 
 持续授权仅用于 Go Sleep 网站 SEO 内容：研究与实施 → 必要验证 → 只提交本次文件 → jj git fetch 同步 main → jj git push 推送发布 → 等待部署成功 → 回读线上正文、canonical、内链和 sitemap → GSC sitemap/重要变更页请求编入索引 → Bing Webmaster Tools 或 IndexNow 提交变更 URL。
