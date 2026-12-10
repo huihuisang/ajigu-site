@@ -6,7 +6,7 @@ import { ProductFeatureTour } from "@ajigu/site-kit/components/ProductFeatureTou
 import type pages from "./content/pages.json";
 import editor from "./content/editor.json";
 import story from "./content/story.json";
-import { storeReviews } from "./content/store";
+import { storeReviews, tutuStorePricingLink } from "./content/store";
 import { tutuStorePreview } from "./content/store-preview";
 import { tutuFeaturePreviews, tutuGuides } from "./content/guides";
 import ComparisonPreview from "./components/ComparisonPreview";
@@ -161,7 +161,14 @@ const features = featureItems.map(([title, image], i) => ({
       <StoreDownload id="closing-store" label={storeAction.label} copy={labels} />
       <div class="story-download-note">
         <p class="story-meta">{labels.downloadBenefits}</p>
-        <div class="prose" set:html={download.body} />
+        <div class="prose">
+          <Fragment set:html={download.body} />
+          <p>
+            <a href={tutuStorePricingLink(locale)}>{labels.viewPrices}</a>
+            <br />
+            {labels.pricingHint}
+          </p>
+        </div>
       </div>
     </section>
   </ProductStory>

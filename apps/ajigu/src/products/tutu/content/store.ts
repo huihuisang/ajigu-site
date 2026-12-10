@@ -8,6 +8,12 @@ export function tutuGuideStoreLink(locale: string) {
   return storeLink;
 }
 
+const pricingStorefronts = { en: "us", "zh-Hans": "cn", "zh-Hant": "tw", ja: "jp", ko: "kr" };
+
+export function tutuStorePricingLink(locale: keyof typeof pricingStorefronts) {
+  return `https://apps.apple.com/${pricingStorefronts[locale]}/app/id6480340301#information`;
+}
+
 import type { ProductReviewData } from "@ajigu/site-kit/models";
 
 export const storeReviews: ProductReviewData = {
