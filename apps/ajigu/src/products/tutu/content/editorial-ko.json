@@ -132,7 +132,7 @@
   },
   "remove-objects-from-photos-iphone": {
     "title": "아이폰 사진에서 사람이나 물체를 지우는 방법",
-    "description": "iPhone 사진의 물체를 제거하고 마크업 지우개, 사진 앱의 정리 도구, TUTU의 용도를 확인하세요.",
+    "description": "iPhone 사진의 물체를 제거하고 TUTU에서 마지막 작업을 되돌린 뒤 보정 결과를 저장 전에 확인하세요.",
     "intro": [
       "여행 사진의 행인이나 풍경 속 전선을 지울 때는 물체 주변부터 살펴보세요. 바닥에 드리운 그림자나 창문에 비친 모습이 남으면 물체를 지운 자리만 더 눈에 띌 수 있습니다."
     ],
@@ -250,6 +250,21 @@
             "href": "/tutu/guides/annotate-screenshot-iphone/ko/#make-markup-lines-easier-to-see"
           }
         ]
+      },
+      {
+        "id": "undo-one-removal-pass",
+        "title": "TUTU에서 마지막 물체 제거만 실행 취소하는 방법",
+        "paragraphs": [
+          "TUTU 편집 화면을 열어 둔 상태에서 실행 취소를 한 번 누르고 방금 바뀐 부분을 살펴봅니다. 마지막 보정 때문에 남겨야 할 부분이 어색해졌을 때 사용할 수 있습니다. 이전 결과가 더 나았다고 판단되면 다시 실행할 수 있습니다.",
+          "예를 들어 작은 교통 표지용 콘과 벤치 옆 병을 차례로 지웠다고 가정합니다. 병을 지운 뒤 벤치 다리가 휘었다면 한 번 실행 취소하고 콘은 여전히 사라진 상태인지 확인하세요. 확대하여 병만 더 좁게 선택하고, 같은 배율로 벤치 다리의 경계를 확인한 뒤 저장합니다.",
+          "편집을 닫아 실행 취소 기록을 사용할 수 없다면 원본을 열고 저장한 사진을 참고해 필요한 부분을 다시 지웁니다. 원본을 따로 보관하세요. TUTU에서 사진 앱에 편집한 사본을 저장하려면 Premium이 필요합니다. 사진 앱 자체에도 선택한 항목의 편집을 되돌리는 기능이 있습니다."
+        ],
+        "links": [
+          {
+            "title": "사진 앱에서 원본으로 복귀하기 전에 편집본 보관하기",
+            "href": "/tutu/guides/getting-started/ko/#revert-photo-keep-both-versions"
+          }
+        ]
       }
     ],
     "questions": [
@@ -286,6 +301,10 @@
       {
         "href": "https://support.apple.com/en-gb/guide/iphone/iph893c6f8bf/ios",
         "title": "Apple 마크업 지우개 사용 안내"
+      },
+      {
+        "title": "Apple 사진 편집 되돌리기 안내",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph2413db0ab/27/ios/27"
       }
     ]
   },
@@ -369,7 +388,7 @@
   },
   "blur-part-of-picture-iphone": {
     "title": "아이폰 사진 모자이크 하는 법｜얼굴과 스크린샷 일부 가리기",
-    "description": "iPhone에서 얼굴, 번호판, 이메일 주소, 티켓 QR 코드를 가리고 실제로 공유할 사본을 점검하세요.",
+    "description": "iPhone 스크린샷의 개인정보를 가린 뒤 공유용 사본을 만들고 실제로 보낼 파일을 확인하세요.",
     "intro": [
       "공유할 사진에서 얼굴이나 번호판이 보이면 필요한 부분만 가립니다. 스크린샷에 이름과 번호가 함께 있다면 화면 위쪽 알림이나 대화의 인용 부분에도 같은 정보가 있는지 확인하세요."
     ],
@@ -433,6 +452,21 @@
             "href": "/tutu/guides/blur-part-of-picture-iphone/ko/#redact-email-address"
           }
         ]
+      },
+      {
+        "id": "check-a-redacted-sharing-copy",
+        "title": "개인정보를 가린 스크린샷을 공유하기 전에 확인하는 방법",
+        "paragraphs": [
+          "사본에서 민감한 부분을 잘라내거나 불투명한 도형으로 완전히 덮습니다. 사진 앱에서 공유할 때 ‘모든 사진 데이터’가 표시되면 꺼 둡니다. Apple에 따르면 이 설정을 켜면 원본 파일과 편집 기록이 함께 전송될 수 있습니다.",
+          "예를 들어 배송 상태를 알려야 한다면 날짜와 상태만 남기고 주소와 운송장 번호를 전부 가립니다. 채팅에 보낼 간단한 이미지가 필요하다면 가린 결과만 화면에 띄우고 새 스크린샷을 만듭니다. 뷰어 버튼을 잘라내고 필요한 글자가 읽히는지 확인하세요.",
+          "실제로 전송할 파일을 원래 크기로 열어 모서리, 반복된 번호, 알림 배너를 점검합니다. 스크린샷이 너무 작다면 가림이 포함된 전체 크기 이미지로 내보낼 수 있는 편집기로 내보낸 뒤 다시 엽니다. 민감한 정보가 남았거나 파일 내용을 확인할 수 없다면 상태 영역만 잘라 보내거나 메시지에 상태를 적습니다."
+        ],
+        "links": [
+          {
+            "title": "공유 전에 사진 속 장소 단서 확인하기",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/ko/#check-visible-location-clues"
+          }
+        ]
       }
     ],
     "questions": [
@@ -466,7 +500,7 @@
   },
   "watermark-photos-iphone": {
     "title": "아이폰 사진에 워터마크 넣는 법｜이름과 반복 문구",
-    "description": "iPhone 사진에 출처 표시나 반복 워터마크를 넣고 가로 사진과 정사각형 사진에서 각각 확인하세요.",
+    "description": "iPhone 사진에 단일 또는 반복 워터마크를 넣고 여러 내보내기 파일에 같은 출처 표시가 남았는지 확인하세요.",
     "intro": [
       "공개 사진에 출처를 남기려면 모서리에 짧은 이름을 넣을 수 있습니다. 여러 부분으로 자를 수 있는 작업 확인용 사진이라면 문구를 전체에 반복해 일부만 보더라도 확인용 이미지임을 알 수 있게 합니다."
     ],
@@ -523,6 +557,21 @@
             "href": "/tutu/guides/watermark-photos-iphone/ko/#repeated-proof-watermark"
           }
         ]
+      },
+      {
+        "id": "copy-edits-missing-watermark",
+        "title": "사진 편집을 붙여넣어도 텍스트 워터마크가 따라오지 않을 때",
+        "paragraphs": [
+          "사진 앱의 편집 복사에서 마크업 워터마크가 따라오지 않는다면 공유할 사진마다 마크업에서 텍스트를 넣습니다. 공통 밝기와 색상 편집을 먼저 적용하고, 사진을 자른 뒤 출처를 배치하세요. 짧은 문구를 메모에 두고 각 텍스트 상자에 붙여넣을 수 있습니다.",
+          "먼저 두 장으로 시험합니다. 흰 테이블 위 상품 사진에는 어두운 색, 검은 배경의 접사에는 밝은 색을 사용해 보세요. 두 이미지에서 잘릴 영역을 피하고 내보낸 뒤 썸네일 크기로 비교합니다.",
+          "일괄 편집 앱을 사용할 예정이라면 두 파일을 먼저 확인하고 나머지를 내보냅니다. 각 파일에 출처 표시가 들어 있고 구도나 크기가 예상대로인지 살펴보세요. 다른 구도에 다시 사용할 수 있도록 워터마크 없는 원본은 따로 보관합니다."
+        ],
+        "links": [
+          {
+            "title": "다른 사진에 밝기와 색상 편집 복사하기",
+            "href": "/tutu/guides/getting-started/ko/#copy-apple-photos-edits-to-other-photos"
+          }
+        ]
       }
     ],
     "questions": [
@@ -551,12 +600,16 @@
       {
         "title": "Apple 사진 복제 안내",
         "href": "https://support.apple.com/en-lamr/guide/iphone/iph1d6b0a5cf/27/ios/27"
+      },
+      {
+        "title": "Apple 사진 편집 복사 안내",
+        "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27"
       }
     ]
   },
   "annotate-screenshot-iphone": {
     "title": "아이폰 스크린샷에 화살표·동그라미 넣는 법",
-    "description": "iPhone 스크린샷에 화살표, 원, 직선과 확대 영역을 넣고 채팅 미리보기에서도 표시가 잘 보이는지 확인하세요.",
+    "description": "iPhone 스크린샷에 읽기 쉬운 텍스트를 넣고, 이동하는 표시를 바로잡은 뒤 최종 사본을 확인하세요.",
     "intro": [
       "보낼 스크린샷에 조작 위치가 하나라면 화살표나 동그라미면 충분합니다. 여러 곳을 순서대로 눌러야 한다면 번호를 붙이고, 원래 화면의 글자를 가리지 않도록 표시를 조금 옆에 둡니다."
     ],
@@ -633,6 +686,21 @@
             "href": "/tutu/guides/annotate-screenshot-iphone/ko/#draw-a-straight-line-in-markup"
           }
         ]
+      },
+      {
+        "id": "markup-text-moves-after-saving",
+        "title": "iPhone 마크업 텍스트가 저장 후 이동할 때",
+        "paragraphs": [
+          "저장한 이미지에서 텍스트가 원하는 버튼이나 항목을 여전히 가리키는지 확인합니다. 회전한 텍스트가 이동한다면 빈 공간에 짧은 가로 텍스트를 넣고 화살표로 가리키세요. 보내기 전에 새로 내보낸 이미지에서 위치를 확인합니다.",
+          "예를 들어 설정 목록 옆 빈 공간에 ‘다시 시도’를 놓고 화살표 끝을 해당 항목 바로 바깥에 둡니다. 화면 가장자리와 여백을 남깁니다. 저장한 뒤 다시 열어 채팅이나 문의에 표시될 크기로 확인하세요.",
+          "텍스트가 계속 이동한다면 이미지에는 화살표나 단순한 도형을 넣고 정확한 안내는 메시지에 작성하세요. 이전 표시도 보관하려면 사본에서 변경해 두 버전을 확인할 수 있게 합니다."
+        ],
+        "links": [
+          {
+            "title": "오류 신고 스크린샷 준비하기",
+            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/ko/#bug-report-example"
+          }
+        ]
       }
     ],
     "questions": [
@@ -674,7 +742,7 @@
   },
   "extract-subject-from-photo-iphone": {
     "title": "아이폰 사진 누끼 따는 법｜배경을 투명하게 저장하기",
-    "description": "아이폰 사진에서 사람이나 반려동물의 누끼를 따는 순서입니다. TUTU에서 경계를 살펴보고 배경의 투명도를 유지한 상태로 다른 편집에 활용하세요.",
+    "description": "iPhone 사진에서 피사체를 떼어 내고 복사나 공유 메뉴가 보이지 않을 때 확인한 뒤 잘라낸 이미지를 점검하세요.",
     "intro": [
       "사진 속 사람만 따로 쓰고 싶을 때는 배경을 분리해 누끼를 땁니다. 머리카락이나 손가락이 배경색과 비슷하면 일부가 빠지기 쉬우므로, 경계가 선명한 사진부터 고릅니다."
     ],
@@ -716,6 +784,21 @@
         "paragraphs": [
           "피사체만 담긴 파일이 필요하면 분리 결과를 저장합니다. 다른 사진에 곧바로 붙이려면 바탕이 될 사진을 먼저 연 뒤 스티커로 추가하는 편이 편리합니다."
         ]
+      },
+      {
+        "id": "copy-subject-not-appearing",
+        "title": "iPhone 사진에서 피사체를 길게 눌러도 복사가 나오지 않을 때",
+        "paragraphs": [
+          "사진 앱에서 원본을 열고 떼어 낼 피사체를 길게 누릅니다. 테두리가 나타나면 손을 떼고 복사나 공유 메뉴가 있는지 확인하세요. Apple은 iOS 16 이상이 설치된 iPhone XS, iPhone XR 및 이후 모델을 지원한다고 안내합니다.",
+          "먼저 단색 벽 앞의 머그컵처럼 윤곽이 또렷한 일반 사진으로 시험합니다. 그 사진이 된다면 원래 사진보다 피사체가 선명한 사진을 써 보세요. 피사체가 겹쳐 있다면 떨어져 있는 사진을 고릅니다. 웹 썸네일에서 안 된다면 사용할 수 있는 원본을 저장해 사진 앱에서 다시 시도합니다.",
+          "테두리는 보이는데 메뉴가 없다면 테두리가 나타난 뒤 손을 떼 보세요. 이미지를 받을 수 있는 앱으로 피사체를 드래그할 수도 있습니다. 재사용할 파일이라면 투명 PNG로 내보내고 단색 배경에서 윤곽을 확인합니다."
+        ],
+        "links": [
+          {
+            "title": "잘라낸 피사체를 투명 PNG로 저장하기",
+            "href": "/tutu/guides/extract-subject-from-photo-iphone/ko/#save-transparent-png"
+          }
+        ]
       }
     ],
     "questions": [
@@ -744,6 +827,10 @@
       {
         "title": "Apple 지원: 아이폰 미리보기에서 이미지 내보내기",
         "href": "https://support.apple.com/ko-kr/guide/iphone/iph61c20afe1/ios"
+      },
+      {
+        "title": "Apple 피사체 분리 안내",
+        "href": "https://support.apple.com/en-ie/guide/iphone/iphfe4809658/ios"
       }
     ]
   },

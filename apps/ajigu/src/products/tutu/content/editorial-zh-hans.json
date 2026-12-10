@@ -1,7 +1,7 @@
 {
   "remove-objects-from-photos-iphone": {
     "title": "iPhone 照片怎么消除路人和杂物？",
-    "description": "消除 iPhone 照片里的杂物，了解「标记」橡皮擦的用途，以及何时使用系统「消除」或 TUTU。",
+    "description": "消除 iPhone 照片里的杂物，在 TUTU 单独撤销一次消除，并在保存前检查修复位置。",
     "intro": [
       "如果你的 iPhone 支持苹果相册的「消除」，打开照片，点编辑，选择「消除」，再点选、涂抹或圈出杂物。在 TUTU 里，打开照片后选「消除」，标记物体和它的阴影，处理完成后按同样的比例对比原图。",
       "下面用一张海边街景演示去掉橙色路锥。小件杂物、背景里的人和简单的电线都可以按这个流程试。路人如果挡住了主角的脸，或者电线跨过一块看得清的招牌，先缩小处理范围，必要时裁剪。消除会估算新背景，原图请单独留一份。"
@@ -129,6 +129,21 @@
             "href": "/tutu/guides/annotate-screenshot-iphone/zh-hans/#make-markup-lines-easier-to-see"
           }
         ]
+      },
+      {
+        "id": "undo-one-removal-pass",
+        "title": "TUTU 怎么只撤销最后一次物体消除？",
+        "paragraphs": [
+          "编辑页还开着时，点一次「撤销」，查看刚处理的地方。如果最后一次修复破坏了想留下的细节，这样可以只回退那一步。要比较之前的效果，也可以用编辑器中的「重做」。",
+          "例如先移走一个小路锥，再移走长椅旁的瓶子。如果第二次修复把椅腿变弯了，撤销一次，确认路锥仍然不在。放大并缩小瓶子选区，再用同一缩放比例检查椅腿边缘后保存。",
+          "如果已经退出编辑且没有可用的撤销记录，从原图重新做需要保留的消除，用已保存的版本作参照。TUTU 保存编辑图到「照片」需要 Premium。「照片」也有自己的复原功能，用于它能够追踪的当前图库项目编辑。"
+        ],
+        "links": [
+          {
+            "title": "在 Apple「照片」复原前留一份编辑版",
+            "href": "/tutu/guides/getting-started/zh-hans/#revert-photo-keep-both-versions"
+          }
+        ]
       }
     ],
     "questions": [
@@ -169,6 +184,10 @@
       {
         "href": "https://support.apple.com/en-gb/guide/iphone/iph893c6f8bf/ios",
         "title": "Apple 橡皮擦使用指南"
+      },
+      {
+        "title": "Apple 撤销照片编辑指南",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph2413db0ab/27/ios/27"
       }
     ]
   },
@@ -267,7 +286,7 @@
   },
   "blur-part-of-picture-iphone": {
     "title": "iPhone 怎么给照片局部模糊、给截图打码？",
-    "description": "在 iPhone 上遮盖人脸、车牌、邮箱和门票二维码。用不透明遮挡保护敏感信息，再检查实际分享文件。",
+    "description": "在 iPhone 截图上遮住私人信息，准备单独的分享副本，并在发出前打开实际文件检查。",
     "intro": [
       "只模糊 iPhone 照片的一块区域时，可以在 TUTU 打开图片，切到「打码」，圈出目标，再选择模糊或马赛克。号码、姓名、二维码等必须读不到的内容，用不透明的纯色遮盖，然后打开导出的副本检查。",
       "示例用的是虚构车牌和样例证件。只想在苹果手机上快速遮住一行字，也可以用系统「标记」里的填充形状。需要调整模糊强度、对不同位置用不同效果，或尝试自动识别时，再进专门的打码工具。"
@@ -342,6 +361,21 @@
             "href": "/tutu/guides/blur-part-of-picture-iphone/zh-hans/#redact-email-address"
           }
         ]
+      },
+      {
+        "id": "check-a-redacted-sharing-copy",
+        "title": "怎么确认发出去的是真正打码过的截图？",
+        "paragraphs": [
+          "先复制一份，裁掉敏感区域或用完全不透明的形状遮盖。若从「照片」分享时看见「所有照片数据」，让它保持关闭。Apple 说明，打开后可能连原始文件和编辑历史一起发送。",
+          "例如只想分享物流状态，可以留下状态与日期，完整遮住地址和运单号。聊天只需一张普通图片时，可以打开打码版本，再对可见结果截一张单独的图。裁掉查看器控件后，确认留下的标签可读。",
+          "按原大小打开实际要发送的文件，检查四角、重复出现的号码和通知横幅。如果截图副本太小，可在能保留原尺寸并把遮挡写入图片的编辑器里导出，再重新打开核对。还有敏感内容可见，或无法确认副本内容时，只截取状态区域，或者把状态直接写进消息。"
+        ],
+        "links": [
+          {
+            "title": "分享前检查画面中可见的位置线索",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/zh-hans/#check-visible-location-clues"
+          }
+        ]
       }
     ],
     "questions": [
@@ -379,7 +413,7 @@
   },
   "watermark-photos-iphone": {
     "title": "iPhone 怎么给照片加文字水印？",
-    "description": "给 iPhone 照片添加单枚署名或重复水印，并检查横图和方图裁切后是否完整。",
+    "description": "在 iPhone 照片上添加单枚或重复水印，并检查多张导出图是否都保留了同样的署名。",
     "intro": [
       "想在 iPhone 照片角落加一个署名，可以用苹果自带「标记」加文字框。要给样片加平铺文字水印，在 TUTU 打开照片，切到「水印」，输入文字，依次调字号、间距、角度和透明度，导出一张带水印的副本。",
       "示例把一行短字铺在海湾照片上。调透明度时同时看海水和岩石：水印在两个区域都读得清，也应该让人能看出照片在拍什么。"
@@ -454,6 +488,21 @@
             "href": "/tutu/guides/watermark-photos-iphone/zh-hans/#repeated-proof-watermark"
           }
         ]
+      },
+      {
+        "id": "copy-edits-missing-watermark",
+        "title": "为什么粘贴照片编辑后，文字水印没跟着过去？",
+        "paragraphs": [
+          "如果用「照片」的「拷贝编辑」带不过去「标记」水印，就分别在每张要发的图上加文字。先做共用的光线和色彩调整，裁好每张图再放署名。把短署名放在备忘录里，逐张粘进文字框。",
+          "先在这组里测两张，比如白桌面的商品照用深色署名，黑背景特写用浅色。两张都把署名放在裁切范围内，导出后按缩略图大小比较。",
+          "如果准备用批量工具，先拿两张图测试，再导出剩余照片。打开结果确认每张都有署名，并核对画幅和像素尺寸。保留无水印的原图，以便下次重新排版。"
+        ],
+        "links": [
+          {
+            "title": "把光线和色彩调整拷贝到其他照片",
+            "href": "/tutu/guides/getting-started/zh-hans/#copy-apple-photos-edits-to-other-photos"
+          }
+        ]
       }
     ],
     "questions": [
@@ -486,12 +535,16 @@
       {
         "title": "Apple 复制照片指南",
         "href": "https://support.apple.com/en-lamr/guide/iphone/iph1d6b0a5cf/27/ios/27"
+      },
+      {
+        "title": "Apple 照片拷贝编辑指南",
+        "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27"
       }
     ]
   },
   "annotate-screenshot-iphone": {
     "title": "iPhone 截图怎么加箭头、画圈和编号？",
-    "description": "用箭头、圈画、直线和局部放大标注 iPhone 截图，并检查在聊天预览里能否看清。",
+    "description": "给 iPhone 截图加可读的文字标签，修正保存后移位的标记，并核对实际要发送的版本。",
     "intro": [
       "一张 iPhone 截图只要指一个按钮，用箭头最清楚。要强调一块区域，用圆圈。需要按顺序操作，就给每一步加编号。苹果「标记」可加箭头和形状，TUTU 的「标注」还可以用序号和放大镜。",
       "现在用蓝门上的把手演示箭头和圆圈，再看怎么放大一张明信片上的灯塔。这套做法也适合解释很小的设置开关：把控件文字留出来，让箭头真正指向它，而不是挡住它。"
@@ -586,6 +639,21 @@
             "href": "/tutu/guides/annotate-screenshot-iphone/zh-hans/#draw-a-straight-line-in-markup"
           }
         ]
+      },
+      {
+        "id": "markup-text-moves-after-saving",
+        "title": "iPhone「标记」里的文字保存后移位怎么办？",
+        "paragraphs": [
+          "保存后打开实际副本，确认文字仍然指向需要说明的控件。如果旋转过的文字框移位，换成放在空白处的短横排标签，用箭头指向控件。发出前再次打开新副本检查。",
+          "例如把「重试」放在设置列表旁的空白处，箭头尖停在目标行外侧。文字离边缘留一点余量。保存、重开副本，并按对方在聊天或工单里看到的大小核对位置。",
+          "如果文字还是移位，图片用箭头或简单形状指向目标，把准确指令写在消息里。要保留之前的标注时，在副本上试，方便找回最初的版本。"
+        ],
+        "links": [
+          {
+            "title": "准备报错截图",
+            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/zh-hans/#bug-report-example"
+          }
+        ]
       }
     ],
     "questions": [
@@ -627,7 +695,7 @@
   },
   "extract-subject-from-photo-iphone": {
     "title": "iPhone 怎么抠出照片里的主体",
-    "description": "在 iPhone 上分离人物、宠物或物件。放大检查抠图边缘，再存成透明 PNG 或叠到另一张图上。",
+    "description": "从 iPhone 照片提取主体，排查长按没有出现拷贝或分享选项，并确认抠图效果。",
     "intro": [
       "选一张主体和背景反差明显的照片。如果你的 TUTU 版本在「消除」里有「提取主体」，可以先看抠图预览，在保存或复用前放大检查头发、手部和其他细边。"
     ],
@@ -662,6 +730,21 @@
           "比如要把咖啡杯放到蓝色菜单上，从「文件」导入 PNG，看看杯把中间和杯口周围能不能透出蓝色。粘贴后有白色方块时，试试直接导入文件。如果导出的原文件就有白色背景，回到抠图步骤移除后重新导出。把带白底的图转换成 PNG，白底仍会保留。",
           "如果你的 TUTU 版本有「提取主体」，可以用预览检查边缘和小空隙。想直接把主体贴到 TUTU 里另一张图上，就先打开目标照片，再参考相关教程里的贴图流程。"
         ]
+      },
+      {
+        "id": "copy-subject-not-appearing",
+        "title": "iPhone「照片」里长按主体不出现「拷贝」怎么办？",
+        "paragraphs": [
+          "在「照片」打开原图，手指长按主体本身。看到沿主体出现的轮廓再松手，然后找「拷贝」或「分享」。Apple 的使用条件是 iOS 16 或更新版本，机型为 iPhone XS、iPhone XR 或更新机型。",
+          "先拿一张主体清楚的照片测试，例如素色墙前的杯子。如果测试图能提取，原图却不行，换一张轮廓更清楚的照片。两个主体叠在一起时，尽量换成它们分开的取景。如果是在网页长按缩略图，先把有权使用的原图存下来，再在「照片」中试。",
+          "已看到轮廓但菜单还没出现时，先松手，也可以把提起的主体拖到支持接收图片的 App。需要可反复使用的文件时，把抠图导出为透明 PNG，放到一块纯色背景上确认边缘。"
+        ],
+        "links": [
+          {
+            "title": "把抠图保存为透明 PNG",
+            "href": "/tutu/guides/extract-subject-from-photo-iphone/zh-hans/#save-transparent-png"
+          }
+        ]
       }
     ],
     "questions": [
@@ -686,6 +769,10 @@
       {
         "title": "Apple 支持：在 iPhone 的「预览」中导出 PNG",
         "href": "https://support.apple.com/zh-cn/guide/iphone/iph61c20afe1/ios"
+      },
+      {
+        "title": "Apple 提取照片主体指南",
+        "href": "https://support.apple.com/en-ie/guide/iphone/iphfe4809658/ios"
       }
     ]
   },

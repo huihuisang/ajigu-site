@@ -1,7 +1,7 @@
 {
   "remove-objects-from-photos-iphone": {
     "title": "How to remove objects from photos on iPhone",
-    "description": "Remove unwanted objects from iPhone photos. Learn what the Markup eraser can delete and when to use Clean Up or TUTU.",
+    "description": "Remove objects from iPhone photos, undo an individual removal pass in TUTU, and inspect the repaired area before saving.",
     "intro": [
       "For one small object against a simple background, try Clean Up in Apple Photos if your iPhone supports it. Open the photo, tap Edit, choose Clean Up, then tap, brush over, or circle the distraction. In TUTU, open the photo, choose Remove, mark the object and its shadow, and compare the result with the original before saving.",
       "The example below removes a traffic cone from a seaside street. The same sequence works for a stray bag or a small passerby. When an object covers a face, sign, or other detail you need to keep, try a tighter selection or crop the picture instead."
@@ -131,6 +131,21 @@
             "href": "/tutu/guides/annotate-screenshot-iphone/#make-markup-lines-easier-to-see"
           }
         ]
+      },
+      {
+        "id": "undo-one-removal-pass",
+        "title": "How to undo just the last object removal in TUTU",
+        "paragraphs": [
+          "While the edit is still open in TUTU, tap Undo once and look at the part you just changed. This is useful if the most recent repair damaged a detail you wanted to keep. The editor also offers Redo if you decide that the previous result looked better.",
+          "For example, remove a small cone first and a bottle beside a bench second. If the bottle repair bends the bench leg, undo once and confirm the cone is still gone. Zoom in, mark the bottle with a tighter selection, and follow the edge of the leg at the same magnification before saving.",
+          "If you have already left the edit and there is no usable Undo history, open the original and redo the desired cleanup. Keep a separate original and use the saved result as a reference for what to repeat. Saving an edited copy to Photos requires TUTU Premium. Photos has its own Revert option for edits it tracks on the selected library item."
+        ],
+        "links": [
+          {
+            "title": "Keep a copy before reverting an Apple Photos edit",
+            "href": "/tutu/guides/getting-started/#revert-photo-keep-both-versions"
+          }
+        ]
       }
     ],
     "questions": [
@@ -171,6 +186,10 @@
       {
         "href": "https://support.apple.com/en-gb/guide/iphone/iph893c6f8bf/ios",
         "title": "Apple guide to the Markup erasers"
+      },
+      {
+        "title": "Apple guide to undoing photo edits",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph2413db0ab/27/ios/27"
       }
     ]
   },
@@ -269,7 +288,7 @@
   },
   "blur-part-of-picture-iphone": {
     "title": "How to blur part of a picture on iPhone",
-    "description": "Hide faces, plates, email addresses, and ticket QR codes on iPhone. Use opaque covers for sensitive details and check your sharing copy.",
+    "description": "Cover private details on iPhone screenshots, prepare a separate sharing copy, and check the actual file before you post it.",
     "intro": [
       "To blur only part of an iPhone photo, open the image in TUTU, choose Mosaic, mark the area, then choose Blur or Pixelate. Use a solid cover for readable identifiers such as a name, tracking number or QR code. The edit only protects what you cover.",
       "The examples use a fictional license plate and sample ID card. For a one-off solid cover on an iPhone, you can also use a filled shape in Apple Markup and inspect the exported image. A soft blur is better suited to an incidental detail where reconstruction or recognition is not a concern."
@@ -344,6 +363,21 @@
             "href": "/tutu/guides/blur-part-of-picture-iphone/#redact-email-address"
           }
         ]
+      },
+      {
+        "id": "check-a-redacted-sharing-copy",
+        "title": "How to check that a redacted screenshot is safe to share",
+        "paragraphs": [
+          "Start with a separate copy. Crop out sensitive areas or cover them with fully opaque shapes. When sharing from Photos, leave All Photos Data off if the option appears. Apple says that enabling it can send the original file with edit history.",
+          "For example, if you need to send a shipping status screenshot, keep the status and date visible and hide the complete address and tracking code. Open only the redacted version and create a separate screenshot of that visible result if you need a simple image for chat. Crop away the viewer controls and check that the remaining labels are readable.",
+          "Open the exact file you will send at full size. Check all corners, repeated identifiers and notification banners. If the screenshot copy is too small, use an editor that can export a full-size image with the cover included, then reopen that export. If sensitive details remain visible or you cannot verify the file, use a crop containing only the status or type the status in your message."
+        ],
+        "links": [
+          {
+            "title": "Check for visible location clues before sharing",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/#check-visible-location-clues"
+          }
+        ]
       }
     ],
     "questions": [
@@ -381,7 +415,7 @@
   },
   "watermark-photos-iphone": {
     "title": "How to watermark photos on iPhone",
-    "description": "Add a single credit or repeated proof watermark on iPhone, then check the mark on wide and square crops.",
+    "description": "Add single or repeated watermarks on iPhone and keep the same credit across multiple exported photos.",
     "intro": [
       "For one visible credit in a corner, add a text box with Apple Markup. For a repeated text watermark across a proof photo, open the image in TUTU, choose Watermark, enter your text and adjust spacing, angle and opacity. Save a separate copy for sharing.",
       "A watermark helps people identify who made an image or understand that it is a proof. The example uses one short line repeated over a coastline photo, with the opacity reduced until both the text and the bright shoreline can be read."
@@ -458,6 +492,21 @@
             "href": "/tutu/guides/watermark-photos-iphone/#repeated-proof-watermark"
           }
         ]
+      },
+      {
+        "id": "copy-edits-missing-watermark",
+        "title": "Why a text watermark may be missing after pasting photo edits",
+        "paragraphs": [
+          "If Copy Edits in Photos does not carry your Markup watermark, add the text in Markup on each photo you plan to share. Apply any shared lighting or color edits first, then set the text credit on each final crop. Keep the same short wording in a note so you can paste it into each text box.",
+          "Start with two photos in your set. A product shot on a white table can use a dark credit, while a close-up on a black backdrop can use a light one. Keep the credit inside the crop on both, reopen the exports, and compare their appearance at thumbnail size.",
+          "If you plan to use a dedicated batch editor, test two files from the set before you export the rest. Make sure each export contains the credit and that no image is cropped or resized unexpectedly. Keep the unmarked source photos for future layouts."
+        ],
+        "links": [
+          {
+            "title": "Copy light and color edits to other photos",
+            "href": "/tutu/guides/getting-started/#copy-apple-photos-edits-to-other-photos"
+          }
+        ]
       }
     ],
     "questions": [
@@ -490,12 +539,16 @@
       {
         "title": "Apple guide to duplicating photos",
         "href": "https://support.apple.com/en-lamr/guide/iphone/iph1d6b0a5cf/27/ios/27"
+      },
+      {
+        "title": "Apple Photos Copy Edits guide",
+        "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27"
       }
     ]
   },
   "annotate-screenshot-iphone": {
     "title": "How to annotate a screenshot on iPhone",
-    "description": "Use arrows, circles, straight lines, and close-ups to annotate iPhone screenshots. Fix faint marks and check the result at chat-preview size.",
+    "description": "Add readable labels to iPhone screenshots, reposition a text label that moves after saving, and verify the finished copy.",
     "intro": [
       "Use an arrow for one action, a circle around an area, and numbers when the reader must follow a sequence. On iPhone, Apple Markup can add an arrow, shape, or text label. In TUTU, open the screenshot and choose Annotate for arrows, shapes, numbering and a magnifier.",
       "The recording shows a circle and arrow on a blue door, then a magnifier on a lighthouse postcard. The same placement works for a tiny setting or button in a screenshot: keep the original label visible, and point to the exact control."
@@ -593,6 +646,21 @@
             "href": "/tutu/guides/annotate-screenshot-iphone/#draw-a-straight-line-in-markup"
           }
         ]
+      },
+      {
+        "id": "markup-text-moves-after-saving",
+        "title": "What to do when a Markup text label moves after saving",
+        "paragraphs": [
+          "Save the screenshot, open the actual copy and check whether the label still points to the intended control. If a rotated text box shifted, replace it with a short upright label in clear space and use an arrow to point to the target. Check the new export before sending.",
+          "For example, place “Retry” in the open space beside a settings list, with the arrow tip just outside the relevant row. Keep the label away from the photo edge. Save, reopen and compare the placement at the size the recipient will see in chat or a ticket.",
+          "If the label still moves, send the image with an arrow or a simple shape and put the exact instruction in the message. If you need to keep the original annotation set, work on a duplicate so you can recover the version you started from."
+        ],
+        "links": [
+          {
+            "title": "Prepare screenshots for a bug report",
+            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/#bug-report-example"
+          }
+        ]
       }
     ],
     "questions": [
@@ -634,7 +702,7 @@
   },
   "extract-subject-from-photo-iphone": {
     "title": "How to cut out a subject from a photo on iPhone",
-    "description": "Extract a person, pet, or object from an iPhone photo. Check the cutout edges and save a transparent PNG for use on another image.",
+    "description": "Lift a subject from an iPhone photo, troubleshoot missing Copy or Share options, and inspect a cutout before using it on another image.",
     "intro": [
       "Choose a photo where the subject stands out from the background. If your TUTU version has Extract Subject in Remove, use its preview to check hair, hands, and other fine edges before saving or reusing the result."
     ],
@@ -669,6 +737,21 @@
           "Imagine placing a coffee mug on a blue menu. Import the PNG from Files and check whether the blue shows through the handle and around the rim. If a white rectangle appears after pasting, import the file directly. If the exported file itself has a white rectangle, remove the background again and re-export. Converting an image with a solid background to PNG keeps that background.",
           "If your TUTU editor includes Extract Subject, use its preview to inspect edges and small gaps. To place the subject on another photo in TUTU, open the destination photo and use the sticker workflow in the related guide."
         ]
+      },
+      {
+        "id": "copy-subject-not-appearing",
+        "title": "What to do when Copy Subject does not appear in iPhone Photos",
+        "paragraphs": [
+          "Open the original in Photos and press and hold the main subject itself. Release after the outline appears, then look for Copy or Share. Apple lists iOS 16 or later on iPhone XS, iPhone XR, and newer models.",
+          "Test with a normal photo of a mug against a plain wall. If that works but the image you wanted does not, try a clearer source. For two overlapping subjects, use a shot in which the one you want has a distinct edge. If you were browsing a web thumbnail, save a photo you are allowed to reuse and try the full copy in Photos.",
+          "If you can lift a subject but do not see a menu immediately, release your finger after the outline appears, or drag the lifted subject into an app that accepts images. For a file you can reuse, export the cutout as a transparent PNG and test it over a solid background."
+        ],
+        "links": [
+          {
+            "title": "Save a cutout as a transparent PNG",
+            "href": "/tutu/guides/extract-subject-from-photo-iphone/#save-transparent-png"
+          }
+        ]
       }
     ],
     "questions": [
@@ -693,6 +776,10 @@
       {
         "title": "Apple Support: export PNG in Preview",
         "href": "https://support.apple.com/en-gb/guide/iphone/iph61c20afe1/ios"
+      },
+      {
+        "title": "Apple guide to lifting a subject",
+        "href": "https://support.apple.com/en-ie/guide/iphone/iphfe4809658/ios"
       }
     ]
   },
