@@ -9,3 +9,5 @@
 定时任务：Go Sleep · 每日长尾词与 Guide，每天北京时间 09:00，在原 Go Sleep 聊天回报结果；任务配置已同步持续授权。
 
 本轮 Bing 入口的当前账号显示 ajigu.com 未验证，线上 XML 属于另一验证 key；不覆盖原验证配置。已验证并成功使用站点现有根目录 IndexNow 文本 key 向 Bing IndexNow 批量提交；后续可沿用该方式，无需创建第二个 key。HTTP 200 表示接收，不表示收录。
+
+2026-12-10 待复核：`/gosleep/guides/night-sounds/` 的实质章节更新在 GSC 单页请求中连续两次返回临时提交错误，未获入队确认；sitemap 已 Success（312 条），该页及其他变更已获 Bing IndexNow HTTP 200。该页本身已收录，下轮先看最近抓取及更新发现情况，按需处理，不为催促连续重复提交。排障指南同轮请求已接收，录梦话页沿用昨日请求。

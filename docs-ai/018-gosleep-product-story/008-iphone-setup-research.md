@@ -22,11 +22,11 @@ Semrush 美国 `snore recorder`：月量估计 140、KD 36、Informational、CPC
 | sleep recorder storage full iPhone；sleep recordings taking space；delete app lose recordings | NightSnore FAQ 实际问空间，其他录音产品支持文档出现无法保存的存储路径问题，只证明任务类别，不复制 Android 操作。以 [Apple iPhone Storage](https://support.apple.com/en-us/108429)区分本机/云容量和卸载/删除；保留可用录音，处理不需要的内容后短测，不编造最低 MB 或恢复承诺。 | 同页 `#step-7`，Free iPhone storage without deleting useful recordings first |
 | orange dot sleep recording iPhone；microphone indicator after recording；which app using microphone | [公开 iPhone 用户提问](https://www.reddit.com/r/iphone/comments/1xufyh2/iphone_microphone_indicator_constantly_on_but_no/)与声音应用隐私说明反映用户疑惑；以[Apple 硬件权限](https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios)核实。网页工具无法读取时用 Ego 直接打开官方正文留证。区分使用、最近使用、保留片段和上传；按正常结束、Control Center 和权限核对，不建议隐藏指示灯。 | `/gosleep/guides/night-sounds/#orange-microphone-indicator`，What the orange microphone indicator does and does not tell you |
 
-两篇生成页标题保持原任务，描述更新覆盖新操作问题；概览描述包含指示灯。每章开头直接答题，带可执行步骤、适用范围、失败回退、实例及相关内链。最终完整正文和 meta description 以 `guides.ts`、概览 HTML 为准，同 URL 章节共用其页面元数据，不造五个重复落地页。新完整章约 220–290 英文词，原 step-2 扩写而不改变锚点，另四章追加。未执行实际录音/通话/删除测试，没有将建议写成实测。
+两篇生成页标题保持原任务，描述更新覆盖新操作问题；概览描述包含指示灯。每章开头直接答题，带可执行步骤、适用范围、失败回退、实例及相关内链。最终完整正文和 meta description 以 `guides.ts`、概览 HTML 为准，同 URL 章节共用其页面元数据，不造五个重复落地页。原 step-2 扩写而不改变锚点，另四章追加。未执行实际录音/通话/删除测试，没有将建议写成实测。
 
 ## GSC 基线与限制
 
-截至本轮可读的 12 月 7 日完整数据，11 月 24–30 日与 12 月 1–7 日各 1 曝光、0 点击，来自旧子域。唯一可见非品牌词 `snoring sounds in words` 在前窗口曝光 1、位置 86；后一窗口未回传查询明细，不能当作非品牌曝光为零。总样本和延迟不足以解释新内容的效果。
+GSC 为全国家、全设备的页面过滤汇总，不等同美国关键词样本。截至本轮可读的 12 月 7 日完整数据，11 月 24–30 日与 12 月 1–7 日各 1 曝光、0 点击，来自旧子域。唯一可见非品牌词 `snoring sounds in words` 在前窗口曝光 1、位置 86；后一窗口未回传查询明细，不能当作非品牌曝光为零。总样本和延迟不足以解释新内容的效果。
 
 六篇检查五篇 PASS 且 canonical 一致；昨天新增报告页已收录，最近抓取 12 月 9 日 01:36:53 UTC。这是单站收录观察，不证明提交因果或排名提升。录梦话页 API 仍为 unknown，昨日浏览器显示 discovered，存在接口/时点差异，不能写成掉索引。其余旧页最近抓取还在 12 月 7–8 日，不声称已抓取本轮章节。
 
