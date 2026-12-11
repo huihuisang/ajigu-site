@@ -320,6 +320,12 @@
         "paragraphs": [
           "Blur smooths nearby pixels, so outlines and colors can remain recognizable. Pixelation groups them into blocks, but a small number or a face can still be guessed from coarse shapes or context. An opaque cover replaces the visible region with one color. Use it for text and machine-readable codes, then verify the flattened image.",
           "For a face in a crowd, check reflections, badges, or clothing that can identify a person even after the face is hidden. For a vehicle, check the second plate, window reflections, or a side sticker if your intention is to hide identifying details."
+        ],
+        "links": [
+          {
+            "title": "How to blur or hide a license plate in an iPhone photo",
+            "href": "/tutu/guides/hide-license-plate-iphone-photo/"
+          }
         ]
       },
       {
@@ -548,7 +554,7 @@
   },
   "annotate-screenshot-iphone": {
     "title": "How to annotate a screenshot on iPhone",
-    "description": "Annotate iPhone screenshots with arrows, circles, numbers, and close-ups. Check the final image so the reader can find the right control.",
+    "description": "Annotate a screenshot or full webpage on iPhone, choose an image or PDF, and keep arrows and labels clear after saving.",
     "intro": [
       "Use an arrow for one action, a circle around an area, and numbers when the reader must follow a sequence. On iPhone, Apple Markup can add an arrow, shape, or text label. In TUTU, open the screenshot and choose Annotate for arrows, shapes, numbering and a magnifier.",
       "The recording shows a circle and arrow on a blue door, then a magnifier on a lighthouse postcard. The same placement works for a tiny setting or button in a screenshot: keep the original label visible, and point to the exact control."
@@ -659,6 +665,21 @@
             "href": "/tutu/guides/iphone-markup-text-moves-after-saving/"
           }
         ]
+      },
+      {
+        "id": "full-page-screenshot",
+        "title": "How to take a full-page screenshot on iPhone before marking it up",
+        "paragraphs": [
+          "Open the webpage in Safari. Quickly press and release Side and Volume Up together, or Side and Home on an iPhone with a Home button. Open the thumbnail if one appears, then choose Full Page in the capture view.",
+          "Drag on the preview strip to check the bottom of the page. For a delivery receipt, keep the order status and date, crop out the address if possible, then circle the delivery line. Choose Save to Photos for an image or Save PDF to Files for a document.",
+          "If Full Page is missing, try the original webpage in Safari. Some app screens only offer the visible area. Capture overlapping sections and check that no line is missing before combining the images."
+        ],
+        "links": [
+          {
+            "title": "How to combine iPhone screenshots into one PDF",
+            "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -695,6 +716,10 @@
       {
         "title": "Apple shape recognition guide",
         "href": "https://support.apple.com/guide/iphone/add-text-shapes-stickers-and-more-iphcdb1d0bc7/27/ios/27"
+      },
+      {
+        "title": "Capture a full page on iPhone",
+        "href": "https://support.apple.com/en-us/guide/iphone/iphc872c0115/ios"
       }
     ]
   },
@@ -990,7 +1015,7 @@
   },
   "make-sticker-from-photo-iphone": {
     "title": "How to make a photo sticker on iPhone",
-    "description": "Make a sticker in iPhone Photos, add an outline for contrast, and check how it looks against the background you plan to use.",
+    "description": "Create a photo sticker on iPhone, add an outline, place it on another picture, or remove a duplicate from your sticker collection.",
     "intro": [
       "Make a sticker for Messages with Apple Photos, or use the TUTU sticker workflow to place a source photo or cutout onto another image."
     ],
@@ -1065,6 +1090,21 @@
           {
             "title": "Save a cutout as a transparent PNG",
             "href": "/tutu/guides/extract-subject-from-photo-iphone/#save-transparent-png"
+          }
+        ]
+      },
+      {
+        "id": "delete-photo-sticker",
+        "title": "How to delete a sticker you made from an iPhone photo",
+        "paragraphs": [
+          "Open any photo in Photos, tap Edit → Markup → Add → Add Sticker. In the collection, touch and hold the sticker you want to discard and choose Remove. Reopen the collection to check the result. You can cancel the photo edit if you made no changes.",
+          "For two similar dog stickers, compare the ears or outline before removing one. If a tap puts the sticker on the photo, undo the placement and press and hold its thumbnail in the collection instead.",
+          "Removing a sticker from the collection leaves the source photo in your library. It also leaves any sticker already baked into a saved image. To change that image, go back to a clean copy and place the sticker you want."
+        ],
+        "links": [
+          {
+            "title": "How to turn a Live Photo into a still on iPhone",
+            "href": "/tutu/guides/live-photo-to-still-iphone/"
           }
         ]
       }
@@ -1387,6 +1427,195 @@
       {
         "title": "User report about text shifting after saving",
         "href": "https://www.reddit.com/r/applehelp/comments/1aciyg5/"
+      }
+    ]
+  },
+  "hide-license-plate-iphone-photo": {
+    "title": "How to blur or hide a license plate in an iPhone photo",
+    "description": "Cover a license plate with iPhone Markup or TUTU, catch reflections and angled corners, and check the still image you plan to post.",
+    "intro": [
+      "To hide a plate number, crop it out or cover it with a fully opaque rectangle. Blur can soften the look of a parked car in the background, but a few recognizable characters may still give away the number."
+    ],
+    "steps": [
+      {
+        "title": "Start with a still copy",
+        "text": "In Photos, open the picture and use More → Duplicate. For a Live Photo, make a separate still first. An edit to one frame cannot protect the rest of a moving clip."
+      },
+      {
+        "title": "Fill the rectangle",
+        "text": "On the copy, choose Edit → Markup → Add → Add Shape. Pick a rectangle, give it a solid fill and set opacity to 100%. Drag the corners past all four edges of the plate."
+      },
+      {
+        "title": "Look beyond the bumper",
+        "text": "For a used-car listing, check a showroom window behind the car and the other cars at the edge of the frame. Cover each readable reflection separately. Repeat for every photo in the listing."
+      },
+      {
+        "title": "Inspect the actual attachment",
+        "text": "Save, then open the edited file at full size. Zoom in on both ends of the plate. Keep All Photos Data off if offered when sharing. If you still see a digit, enlarge the cover or crop the plate out before uploading."
+      }
+    ],
+    "imageAlt": "A black rectangle hides the rear plate of a teal car by the sea.",
+    "mediaNote": "Leave a margin beyond the first and last characters, especially on an angled plate.",
+    "sections": [
+      {
+        "id": "plate-cover",
+        "title": "If you want a softer blur in TUTU",
+        "paragraphs": [
+          "Open the still in Mosaic and draw a manual selection around the plate. Choose Blur for a softer background. For a number that must stay private, switch to Solid Cover and check the corners again. Saving to Photos requires TUTU Premium.",
+          "On a three-quarter view the far end of the plate looks smaller. A narrow strip through the middle can leave one corner readable. Expand the rectangle vertically until it covers the highest and lowest points."
+        ],
+        "links": [
+          {
+            "title": "How to remove location from iPhone photos before sharing",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can I just use the highlighter?",
+        "text": "A translucent stroke can leave the number visible. Use a filled shape and check the center as well as the outline."
+      },
+      {
+        "title": "Does this also cover a video?",
+        "text": "These steps cover a still image. For a video, use a video editor and check the plate throughout the clip before posting."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple Markup shapes and opacity",
+        "href": "https://support.apple.com/en-us/guide/iphone/iphcdb1d0bc7/ios"
+      },
+      {
+        "title": "Apple Photos sharing options",
+        "href": "https://support.apple.com/en-us/guide/iphone/iphf28f17237/ios"
+      }
+    ]
+  },
+  "combine-iphone-screenshots-into-one-pdf": {
+    "title": "How to combine iPhone screenshots into one PDF",
+    "description": "Turn several iPhone screenshots into a single PDF with one image per page. Reorder pages in Preview and check the text before you upload.",
+    "intro": [
+      "On iOS 26 or later, export your first screenshot as a PDF in Preview. Open that PDF and insert the other screenshots from Files. You can then move the pages without taking the screenshots again."
+    ],
+    "steps": [
+      {
+        "title": "Collect the finished screenshots",
+        "text": "In Photos, select the edited copies, tap Share → Save to Files and choose one folder. Open each image and check for personal details before it becomes a page."
+      },
+      {
+        "title": "Make page one",
+        "text": "Open the first image in Preview. Tap the menu beside the filename, choose Export, select PDF and save it under a distinct name such as “Order history”."
+      },
+      {
+        "title": "Insert the next images",
+        "text": "Open the new PDF in Preview. Tap the page to reveal the controls and show the sidebar. Touch and hold a thumbnail, choose Insert from File and pick the next screenshot. Repeat for the remaining images."
+      },
+      {
+        "title": "Check the sequence",
+        "text": "Drag thumbnails into reading order. For a support request, put the order confirmation first, the payment status second and the error last. Reopen the PDF in Files and zoom in on the smallest line of text on each page."
+      }
+    ],
+    "imageAlt": "Two phone screens showing a mountain and a sun become two pages in one document.",
+    "mediaNote": "Each screenshot gets its own page, so readers can zoom in without losing the sequence.",
+    "sections": [
+      {
+        "id": "pdf-order",
+        "title": "If you only see one page or have no Preview app",
+        "paragraphs": [
+          "Check the filename and extension. You may have reopened the first screenshot. If the PDF has only one thumbnail, insert the other images into that PDF instead of exporting each image separately.",
+          "On an older iPhone, select the images together in Files and look under More or Quick Actions for Create PDF. Check the resulting order. If that command is missing, use a PDF editor with page insertion on another device."
+        ],
+        "links": [
+          {
+            "title": "How to annotate iPhone screenshots for a bug report",
+            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Will this create one long image?",
+        "text": "The result is a multipage document. To capture a continuous Safari page, try Full Page while taking the screenshot."
+      },
+      {
+        "title": "What if the upload is too large?",
+        "text": "Keep the original PDF. Export a second copy with a smaller file size in Preview, then compare a small detail such as a receipt total in both copies."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Export images in Preview",
+        "href": "https://support.apple.com/en-us/guide/iphone/iph61c20afe1/ios"
+      },
+      {
+        "title": "Insert and rearrange PDF pages",
+        "href": "https://support.apple.com/en-us/guide/iphone/iphbf4977cff/ios"
+      }
+    ]
+  },
+  "live-photo-to-still-iphone": {
+    "title": "How to turn a Live Photo into a still on iPhone",
+    "description": "Pick a sharp frame, share one still image or keep a separate copy, and check that the original Live Photo still plays.",
+    "intro": [
+      "For a single send, tap Share in Photos and turn off LIVE in the share preview. To keep a still in your library, use Duplicate as Still Photo when available. Choose the frame first if the current one looks blurry."
+    ],
+    "steps": [
+      {
+        "title": "Check the original",
+        "text": "Open the Live Photo in Photos and press and hold to play it. If you only have a screenshot or a JPEG, return to the original Live Photo to see the other frames."
+      },
+      {
+        "title": "Pick a frame",
+        "text": "To keep the original untouched, work on a Live Photo duplicate. Tap Edit, then the Live Photos control. Slide the frame selector, release it, choose Make Key Photo and tap Done. For a jumping dog, look for a frame with sharp eyes and paws."
+      },
+      {
+        "title": "Choose what to keep",
+        "text": "For a library copy, open More → Duplicate and choose Duplicate as Still Photo if offered. To save a file instead, tap Share, turn off LIVE in the preview, then choose Save to Files."
+      },
+      {
+        "title": "Compare both results",
+        "text": "Open the saved still and check the frame at full size. Go back to the original in Photos and hold it to confirm playback. If the wrong moment was saved, repeat from the Live Photo with a different key photo."
+      }
+    ],
+    "imageAlt": "A dog jumps over a log, with the middle frame of a three-frame strip selected.",
+    "mediaNote": "Compare the edges of the paws in nearby frames before picking one.",
+    "sections": [
+      {
+        "id": "portrait-effect",
+        "title": "When you want to keep the portrait effect",
+        "paragraphs": [
+          "Apple notes that changing the key photo can remove the portrait effect from a Live Photo taken with that effect on iPhone 15 or later. Keep the original and compare a duplicate before choosing which version to share.",
+          "If you want an animated sticker later, use the original Live Photo as your source. The still is useful for a static cutout, a photo listing or an upload that only accepts images."
+        ],
+        "links": [
+          {
+            "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+            "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Does turning LIVE off save storage?",
+        "text": "Turning playback off is reversible. It does not guarantee a smaller library, and a separate copy takes additional space."
+      },
+      {
+        "title": "What if the site asks for JPG?",
+        "text": "A still can be HEIC. Check the saved file’s format and export it as JPEG if the site requires that extension."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Edit a Live Photo",
+        "href": "https://support.apple.com/en-us/guide/iphone/iphd8dbb3291/ios"
+      },
+      {
+        "title": "Share a still photo",
+        "href": "https://support.apple.com/en-us/104966"
       }
     ]
   }

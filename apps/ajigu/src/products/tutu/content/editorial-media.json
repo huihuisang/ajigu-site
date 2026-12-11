@@ -12,10 +12,11 @@
     "related": ["remove-objects-from-photos-iphone", "blur-part-of-picture-iphone"]
   },
   "blur-part-of-picture-iphone": {
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "shot": "mosaic",
     "video": true,
     "related": [
+      "hide-license-plate-iphone-photo",
       "remove-location-from-iphone-photos-before-sharing",
       "remove-text-from-picture-iphone",
       "annotate-screenshot-iphone"
@@ -31,12 +32,13 @@
     "shot": "annotation",
     "video": true,
     "related": [
+      "combine-iphone-screenshots-into-one-pdf",
       "iphone-markup-text-moves-after-saving",
       "annotate-iphone-screenshots-for-bug-reports",
       "blur-part-of-picture-iphone",
       "watermark-photos-iphone"
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   "getting-started": {
     "cover": "/tutu/assets/feature-previews/startup-mode-cover.webp",
@@ -76,8 +78,12 @@
     "video": false,
     "width": 900,
     "height": 1000,
-    "related": ["extract-subject-from-photo-iphone", "annotate-screenshot-iphone"],
-    "updated": "2026-12-09"
+    "related": [
+      "live-photo-to-still-iphone",
+      "extract-subject-from-photo-iphone",
+      "annotate-screenshot-iphone"
+    ],
+    "updated": "2026-12-11"
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "updated": "2026-12-09",
@@ -124,5 +130,47 @@
     "width": 1536,
     "height": 1024,
     "related": ["annotate-screenshot-iphone", "annotate-iphone-screenshots-for-bug-reports"]
+  },
+  "hide-license-plate-iphone-photo": {
+    "updated": "2026-12-11",
+    "cover": "/tutu/assets/guide-editorial/2026-12-11/plate.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-11/plate.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": [
+      "blur-part-of-picture-iphone",
+      "remove-location-from-iphone-photos-before-sharing",
+      "live-photo-to-still-iphone"
+    ]
+  },
+  "combine-iphone-screenshots-into-one-pdf": {
+    "updated": "2026-12-11",
+    "cover": "/tutu/assets/guide-editorial/2026-12-11/pdf.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-11/pdf.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": [
+      "annotate-screenshot-iphone",
+      "annotate-iphone-screenshots-for-bug-reports",
+      "blur-part-of-picture-iphone"
+    ]
+  },
+  "live-photo-to-still-iphone": {
+    "updated": "2026-12-11",
+    "cover": "/tutu/assets/guide-editorial/2026-12-11/still.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-11/still.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": [
+      "make-sticker-from-photo-iphone",
+      "convert-heic-to-jpg-on-iphone",
+      "extract-subject-from-photo-iphone"
+    ]
   }
 }

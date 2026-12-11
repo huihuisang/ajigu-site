@@ -94,6 +94,9 @@ const moodskAlternates = (slug = "") =>
       `https://ajigu.com${root}${slug ? `${slug}/` : ""}`,
     ]),
   );
+const plateSlug = "hide-license-plate-iphone-photo";
+const screenshotPdfSlug = "combine-iphone-screenshots-into-one-pdf";
+const stillPhotoSlug = "live-photo-to-still-iphone";
 const convertSlug = "convert-heic-to-jpg-on-iphone";
 const cutoutTroubleshootingSlug = "iphone-copy-subject-not-working";
 const markupTroubleshootingSlug = "iphone-markup-text-moves-after-saving";
@@ -215,13 +218,16 @@ try {
     }
     if (entry.id === "tutu") {
       const guideLocale = entry.locale === "zh-Hant" ? "zh-Hans" : entry.locale;
-      assert.equal(links.length, 13, target);
+      assert.equal(links.length, 16, target);
       for (const slug of [
         bugReportSlug,
         locationSlug,
         convertSlug,
         cutoutTroubleshootingSlug,
         markupTroubleshootingSlug,
+        plateSlug,
+        screenshotPdfSlug,
+        stillPhotoSlug,
       ]) {
         const newGuide = tutuAlternates(slug)[guideLocale];
         assert.ok(links.includes(new URL(new URL(newGuide).pathname, origin).href), target);
@@ -409,7 +415,11 @@ try {
       }
       const relatedGuideSlugs =
         {
-          "annotate-screenshot-iphone": [bugReportSlug, markupTroubleshootingSlug],
+          "annotate-screenshot-iphone": [
+            bugReportSlug,
+            markupTroubleshootingSlug,
+            screenshotPdfSlug,
+          ],
           [markupTroubleshootingSlug]: ["annotate-screenshot-iphone", bugReportSlug],
           "extract-subject-from-photo-iphone": [cutoutTroubleshootingSlug],
           [cutoutTroubleshootingSlug]: [
@@ -417,7 +427,11 @@ try {
             "make-sticker-from-photo-iphone",
           ],
           [bugReportSlug]: ["annotate-screenshot-iphone"],
-          [privacySlug]: [locationSlug],
+          [privacySlug]: [locationSlug, plateSlug],
+          [plateSlug]: [privacySlug, locationSlug, stillPhotoSlug],
+          [screenshotPdfSlug]: ["annotate-screenshot-iphone", bugReportSlug, privacySlug],
+          [stillPhotoSlug]: ["make-sticker-from-photo-iphone", convertSlug],
+          "make-sticker-from-photo-iphone": [stillPhotoSlug],
           [locationSlug]: [privacySlug, convertSlug],
           [convertSlug]: ["getting-started", locationSlug],
           "getting-started": [convertSlug],
