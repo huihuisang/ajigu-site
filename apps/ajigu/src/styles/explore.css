@@ -1,0 +1,101 @@
+.explore-intro {
+  text-align: center;
+  padding: var(--space-16) 0 var(--space-12);
+}
+.explore-main p {
+  color: var(--ink-secondary);
+  text-wrap: pretty;
+}
+.explore-intro p {
+  margin-top: var(--space-4);
+}
+.experiment-list {
+  display: grid;
+  gap: var(--space-6);
+}
+.experiment {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(300px, 1fr);
+  align-items: center;
+  padding: var(--card-inset);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-panel);
+  background: var(--surface-control);
+  box-shadow: var(--shadow-panel);
+}
+.experiment-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-inner);
+  background: var(--surface-paper);
+}
+.experiment-media :is(img, video) {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+.experiment-media button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  cursor: pointer;
+  color: white;
+  border-radius: inherit;
+  outline-offset: -5px;
+}
+.experiment-media button span {
+  position: absolute;
+  left: var(--space-4);
+  bottom: var(--space-4);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  border: 1px solid #fff6;
+  background: rgb(0 0 0 / 50%);
+  backdrop-filter: blur(10px);
+  transition: background var(--motion-fast);
+}
+.experiment-media button:hover span {
+  background: rgb(0 0 0 / 75%);
+}
+.experiment-media svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+.experiment-media .playing svg:first-child,
+.experiment-media button:not(.playing) svg:last-child {
+  display: none;
+}
+.experiment-copy {
+  padding: var(--card-padding);
+}
+.experiment-copy time {
+  color: var(--ink-secondary);
+  font-size: var(--type-caption);
+  font-variant-numeric: tabular-nums;
+}
+.experiment-copy h2 {
+  margin: var(--space-3) 0 var(--space-4);
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.16;
+}
+.experiment-copy p {
+  margin-bottom: var(--space-6);
+  line-height: 1.75;
+}
+@media (max-width: 800px) {
+  .explore-intro {
+    padding: var(--space-12) 0 var(--space-8);
+  }
+  .experiment {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .experiment-copy {
+    padding: var(--space-6) var(--space-4) var(--space-5);
+  }
+}

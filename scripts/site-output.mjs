@@ -142,7 +142,9 @@ export async function transformPublic(root, directory) {
   const homes = JSON.parse(
     await readFile(path.join(root, "apps/ajigu/src/content/home.json"), "utf8"),
   );
-  allURLs.push(...homes.map(({ route }) => `${origin}${route}contact/`));
+  allURLs.push(
+    ...homes.flatMap(({ route }) => [`${origin}${route}contact/`, `${origin}${route}explore/`]),
+  );
   for (const site of Object.keys(legacySites)) {
     const product = path.join(directory, site);
     const sitemap = await readFile(path.join(product, "sitemap.xml"), "utf8");

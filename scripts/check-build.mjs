@@ -20,6 +20,7 @@ import {
 } from "../packages/site-kit/config/guide-indexes.mjs";
 import { files } from "./site-output.mjs";
 import { migrateText } from "../packages/site-kit/config/urls.mjs";
+import { experiments } from "../apps/ajigu/src/content/experiments.ts";
 import tutuEn from "../apps/ajigu/src/products/tutu/content/editorial-en.json" with { type: "json" };
 import tutuZh from "../apps/ajigu/src/products/tutu/content/editorial-zh-hans.json" with { type: "json" };
 
@@ -71,7 +72,9 @@ export async function checkBuild() {
   const rootSitemap = await readFile(path.join(locations.root, "sitemap.xml"), "utf8");
   const expectedURLs = [...rootSitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url);
   const homes = await json(path.join(locations.root, "apps/ajigu/src/content/home.json"));
-  expectedURLs.push(...homes.map(({ route }) => `${origin}${route}contact/`));
+  expectedURLs.push(
+    ...homes.flatMap(({ route }) => [`${origin}${route}contact/`, `${origin}${route}explore/`]),
+  );
   for (const [site] of Object.entries(legacySites)) {
     const source = await readFile(
       path.join(locations.root, "apps/ajigu/public", site, "sitemap.xml"),
@@ -109,6 +112,44 @@ export async function checkBuild() {
         `${url}: old-host dependency ${href}`,
       );
       if (target.origin === origin) await access(urlFile(locations.site, target.pathname));
+    }
+  }
+  const entries = experiments.toSorted((a, b) => b.date.localeCompare(a.date));
+  assert.ok(entries.length > 0);
+  assert.equal(new Set(entries.map((entry) => entry.href)).size, entries.length);
+  for (const { route, locale } of homes) {
+    const explore = route + "explore/";
+    for (const href of [route, route + "contact/", explore]) {
+      const $ = load(await readFile(urlFile(locations.site, href), "utf8"));
+      const link = $("header a").filter((_, a) => $(a).attr("href") === explore);
+      assert.equal(link.length, 1, href);
+      if (href !== explore) continue;
+      assert.equal(link.attr("aria-current"), "page");
+      assert.equal($("html").attr("lang"), locale);
+      assert.equal($("meta[property='og:url']").attr("content"), origin + explore);
+      assert.deepEqual(
+        $("link[hreflang]")
+          .map((_, a) => $(a).attr("href"))
+          .get(),
+        [...homes, homes[0]].map((h) => origin + h.route + "explore/"),
+      );
+      const cards = $("main article");
+      assert.equal(cards.length, entries.length);
+      for (const [i, entry] of entries.entries()) {
+        const card = cards.eq(i);
+        assert.equal(card.find("h2").text().trim(), entry.text[locale].title);
+        assert.equal(card.find("a").attr("href"), entry.href);
+        assert.equal(card.find("a").attr("target"), "_blank");
+        assert.equal(card.find("time").attr("datetime"), entry.date);
+        await access(urlFile(locations.site, entry.poster));
+        if (entry.preview) {
+          const video = card.find("video");
+          assert.equal(video.attr("poster"), entry.poster);
+          assert.equal(video.attr("preload"), "none");
+          assert.equal(video.attr("src"), entry.preview);
+          assert.ok(!video.is("[autoplay]"));
+        } else assert.equal(card.find("img").attr("src"), entry.poster);
+      }
     }
   }
   const summaries = [];

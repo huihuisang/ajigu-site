@@ -133,6 +133,16 @@ the existing support email, GitHub profile and public feedback link. Language
 switching keeps the contact page open. Run `pnpm test:contact` after building to
 check navigation, metadata and responsive layouts with and without JavaScript.
 
+## Explore
+
+The studio navigation links to `explore/` under each language root. Publish the
+standalone experiment in [Ajigu-Studio/experiments](https://github.com/Ajigu-Studio/experiments)
+first. Verify its public HTTPS link before adding a dated entry with five
+translations to `apps/ajigu/src/content/experiments.ts`. Put a landscape poster
+and an optional silent MP4 in `apps/ajigu/public/explore/`. Newer entries appear
+first. The gallery loads videos on demand and opens the full experience in a
+new tab. Run `pnpm verify` to check every locale, asset and destination.
+
 ## Nameplate Studio
 
 - `/nameplate/` — English

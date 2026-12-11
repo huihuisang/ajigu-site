@@ -25,7 +25,7 @@ interface Props {
   icon: string;
   route: string;
   home?: boolean;
-  contactPage?: boolean;
+  studioPage?: "contact" | "explore";
   copy: StudioCopy;
   languages: LanguageLink[];
   language: string;
@@ -46,7 +46,7 @@ export function SiteHeader({
   productAction,
   route,
   home,
-  contactPage,
+  studioPage,
   copy,
   languages,
   language,
@@ -64,8 +64,9 @@ export function SiteHeader({
     productLinks ||
     (home
       ? [
-          { href: contactPage ? `${route}#apps` : "#apps", label: copy.work },
-          { href: `${route}contact/`, label: copy.contact, current: contactPage },
+          { href: studioPage ? `${route}#apps` : "#apps", label: copy.work },
+          { href: `${route}explore/`, label: copy.explore, current: studioPage === "explore" },
+          { href: `${route}contact/`, label: copy.contact, current: studioPage === "contact" },
         ]
       : [
           { href: "#features", label: copy.features },
@@ -97,7 +98,9 @@ export function SiteHeader({
         </a>
         <NavigationMenu
           aria-label={copy.work}
-          className={productLinks ? "story-nav-links" : "ml-auto"}
+          className={
+            productLinks ? "story-nav-links" : home ? "ml-auto studio-page-links" : "ml-auto"
+          }
         >
           <NavigationMenuList>
             {links.map((link) => (

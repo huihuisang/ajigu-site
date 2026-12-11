@@ -1,0 +1,173 @@
+---
+import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
+import { SiteHeader } from "@ajigu/site-kit/components/SiteHeader";
+import { SiteFooter } from "@ajigu/site-kit/components/SiteFooter";
+import { getCopy } from "@ajigu/site-kit/copy";
+import { LinkButton } from "@ajigu/ui/components/link-button";
+import { Play, Pause } from "@ajigu/ui/icons";
+import homes from "../content/home.json";
+import { experiments, exploreCopy } from "../content/experiments";
+import "../styles/explore.css";
+
+interface Props {
+  page: (typeof homes)[number];
+}
+const { page } = Astro.props;
+const locale = page.locale as keyof typeof exploreCopy;
+const copy = getCopy(locale);
+const text = exploreCopy[locale];
+const entries = experiments.toSorted((a, b) => b.date.localeCompare(a.date));
+const languages = page.languages.map((link) => ({ ...link, href: link.href + "explore/" }));
+const title = copy.explore + " — ajigu";
+const url = "https://ajigu.com" + page.route + "explore/";
+const image = "https://ajigu.com" + entries[0].poster;
+const fields: Record<string, string> = {
+  description: text.intro,
+  "og:title": title,
+  "twitter:title": title,
+  "og:description": text.intro,
+  "twitter:description": text.intro,
+  "og:url": url,
+  "og:image": image,
+  "twitter:image": image,
+  "twitter:card": "summary_large_image",
+};
+const metadata = {
+  title,
+  meta: page.metadata.meta.map((tag) => ({
+    ...tag,
+    content: fields[("property" in tag ? tag.property : tag.name) || ""] ?? tag.content,
+  })),
+  links: page.metadata.links.map((link) =>
+    link.rel === "canonical" || link.rel === "alternate"
+      ? { ...link, href: link.href + "explore/" }
+      : link,
+  ),
+  structuredData: [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: title,
+      url,
+      description: text.intro,
+      inLanguage: locale,
+      hasPart: entries.map((entry) => ({
+        "@type": "WebPage",
+        name: entry.text[locale].title,
+        url: entry.href,
+      })),
+    },
+  ],
+};
+const dates = new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UTC" });
+---
+
+<SiteLayout metadata={metadata} locale={locale} languages={languages}>
+  <a class="studio-skip" href="#main">
+    {copy.skip}
+  </a>
+  <SiteHeader
+    client:load
+    name="ajigu"
+    icon="/assets/logo.webp"
+    route={page.route}
+    home
+    studioPage="explore"
+    copy={copy}
+    languages={languages}
+    language={locale}
+  />
+  <main id="main" class="explore-main studio-shell">
+    <div class="explore-intro">
+      <h1>{copy.explore}</h1>
+      <p>{text.intro}</p>
+    </div>
+    <div class="experiment-list">
+      {entries.map(({ date, href, poster, preview, text: translations }, i) => {
+        const { title, description } = translations[locale];
+        return (
+          <article class="experiment" aria-labelledby={"experiment-" + i}>
+            <div class="experiment-media">
+              {preview ? (
+                <div data-preview>
+                  <video
+                    controls
+                    playsinline
+                    muted
+                    preload="none"
+                    poster={poster}
+                    src={preview}
+                    aria-label={title}
+                    width="800"
+                    height="450"
+                  ></video>
+                  <button
+                    type="button"
+                    hidden
+                    aria-label={text.play + " · " + title}
+                    data-play={text.play + " · " + title}
+                    data-pause={text.pause + " · " + title}
+                  >
+                    <span>
+                      <Play aria-hidden="true" />
+                      <Pause aria-hidden="true" />
+                    </span>
+                  </button>
+                </div>
+              ) : (
+                <img
+                  src={poster}
+                  alt={title}
+                  width="800"
+                  height="450"
+                  loading={i ? "lazy" : "eager"}
+                />
+              )}
+            </div>
+            <div class="experiment-copy">
+              <time datetime={date}>{dates.format(new Date(date))}</time>
+              <h2 id={"experiment-" + i}>{title}</h2>
+              <p>{description}</p>
+              <div title={text.tab}>
+                <LinkButton href={href} label={text.open} external arrow />
+              </div>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </main>
+  <SiteFooter signatureLabel={copy.signatureLabel} client:load links={page.contactLinks} />
+</SiteLayout>
+<script>
+  for (const preview of document.querySelectorAll<HTMLElement>("[data-preview]")) {
+    const video = preview.querySelector("video")!;
+    const button = preview.querySelector("button")!;
+    const update = () => {
+      button.setAttribute(
+        "aria-label",
+        (video.paused ? button.dataset.play : button.dataset.pause)!,
+      );
+      button.classList.toggle("playing", !video.paused);
+    };
+    video.controls = false;
+    button.hidden = false;
+    button.addEventListener("click", async () => {
+      if (!video.paused) {
+        video.pause();
+        return;
+      }
+      document.querySelectorAll<HTMLVideoElement>("[data-preview] video").forEach((other) => {
+        if (other !== video) other.pause();
+      });
+      try {
+        await video.play();
+      } catch {
+        button.hidden = true;
+        video.controls = true;
+      }
+    });
+    video.addEventListener("play", update);
+    video.addEventListener("pause", update);
+  }
+</script>

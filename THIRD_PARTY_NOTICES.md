@@ -54,3 +54,10 @@ The expanded TUTU guides reuse these screenshots, matching editor outcomes
 and short ranges from the same localized App Store preview.
 The cutout, photo sticker, and startup previews use TUTU's beach sample photos,
 the app's subject extraction engine, and editor and onboarding captures.
+
+The Explore poster and silent preview for Rainy Night in Fuzhou come from
+[ajigu's experiment](https://github.com/Ajigu-Studio/experiments/tree/main/fuzhou-rain).
+The image was generated in Gemini and the preview was recorded from the interactive
+renderer. The approach to isolating lights is based on
+[KANA's demonstration](https://x.com/KanaWorks_AI/status/2130907191117062567).
+Three.js runs on the independent experiment page, which includes its MIT notice.

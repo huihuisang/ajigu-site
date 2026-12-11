@@ -2,6 +2,7 @@
 import homes from "../content/home.json";
 import nameplates from "../content/nameplate.json";
 import HomePage from "../components/HomePage.astro";
+import ExplorePage from "../components/ExplorePage.astro";
 import ContactPage from "../components/ContactPage.astro";
 import NameplatePage from "../components/NameplatePage.astro";
 import TypeNotePage from "../products/typenote/Page.astro";
@@ -47,6 +48,10 @@ export function getStaticPaths() {
       params: { route: home.route.slice(1, -1) || undefined },
       props: { home },
     })),
+    ...homes.map((explore) => ({
+      params: { route: `${explore.route}explore`.slice(1) },
+      props: { explore },
+    })),
     ...homes.map((contact) => ({
       params: { route: `${contact.route}contact`.slice(1) },
       props: { contact },
@@ -84,6 +89,7 @@ export function getStaticPaths() {
 }
 const {
   home,
+  explore,
   contact,
   nameplate,
   product,
@@ -101,6 +107,7 @@ const {
 ---
 
 {home && <HomePage page={home} />}
+{explore && <ExplorePage page={explore} />}
 {contact && <ContactPage page={contact} />}
 {nameplate && <NameplatePage page={nameplate} />}
 {product === "typenote" && <TypeNotePage />}

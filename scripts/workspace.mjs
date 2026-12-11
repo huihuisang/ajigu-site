@@ -43,11 +43,13 @@ export async function preparePublic(name) {
         filter: (source) => !source.startsWith(path.join(locations.root, "nameplate/about")),
       });
     }
-    await cp(
-      path.join(locations.root, "apps/ajigu/public/gallery"),
-      path.join(locations.public, "gallery"),
-      { recursive: true },
-    );
+    for (const folder of ["gallery", "explore"]) {
+      await cp(
+        path.join(locations.root, "apps/ajigu/public", folder),
+        path.join(locations.public, folder),
+        { recursive: true },
+      );
+    }
   } else {
     await cp(path.join(locations.root, `apps/${name}/public`), locations.public, {
       recursive: true,

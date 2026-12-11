@@ -930,3 +930,32 @@ body {
     display: none;
   }
 }
+
+.studio-page-links [data-slot="navigation-menu-link"][aria-current="page"] {
+  color: var(--ink-heading);
+  background: var(--surface-paper);
+}
+@media (max-width: 460px) {
+  .studio-page-links [data-slot="navigation-menu-list"] {
+    gap: 0;
+  }
+  .studio-nav .studio-page-links [data-slot="navigation-menu-link"] {
+    padding-inline: 6px;
+  }
+  .studio-nav:has(.studio-page-links) .language-switcher [data-icon="inline-end"] {
+    display: none;
+  }
+}
+@media (max-width: 416px) {
+  .studio-nav:has(.studio-page-links) .studio-brand-name {
+    display: none;
+  }
+  .studio-nav:has(.studio-page-links) {
+    gap: var(--space-1);
+  }
+}
+@media (max-width: 350px) {
+  .studio-nav .studio-page-links [data-slot="navigation-menu-link"] {
+    padding-inline: 4px;
+  }
+}
