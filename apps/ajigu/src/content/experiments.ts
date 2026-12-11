@@ -46,7 +46,7 @@ type Experiment = {
 
 export const experiments: Experiment[] = [
   {
-    href: "https://ajigu-studio.github.io/experiments/fuzhou-rain/",
+    href: "https://experiments.ajigu.com/fuzhou-rain/",
     date: "2026-12-11",
     poster: "/explore/fuzhou-rain.webp",
     preview: "/explore/fuzhou-rain.mp4",
