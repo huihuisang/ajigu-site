@@ -64,6 +64,12 @@
         "title": "How to remove a person without bending the background",
         "paragraphs": [
           "A small person against a distant wall can usually be marked as one object. If the person overlaps a railing, work in smaller areas so the repair has visible rail sections nearby. On a beach photo, include feet and the shadow on the sand. Remove other people one at a time so you can undo only the pass that distorted the image."
+        ],
+        "links": [
+          {
+            "title": "How to put two photos side by side on iPhone",
+            "href": "/tutu/guides/put-two-photos-side-by-side-iphone/"
+          }
         ]
       },
       {
@@ -421,7 +427,7 @@
   },
   "watermark-photos-iphone": {
     "title": "How to watermark photos on iPhone",
-    "description": "Add single or repeated watermarks on iPhone and keep the same credit across multiple exported photos.",
+    "description": "Add a photo watermark on iPhone and check its placement, visibility and orientation before exporting.",
     "intro": [
       "For one visible credit in a corner, add a text box with Apple Markup. For a repeated text watermark across a proof photo, open the image in TUTU, choose Watermark, enter your text and adjust spacing, angle and opacity. Save a separate copy for sharing.",
       "A watermark helps people identify who made an image or understand that it is a proof. The example uses one short line repeated over a coastline photo, with the opacity reduced until both the text and the bright shoreline can be read."
@@ -513,6 +519,21 @@
             "href": "/tutu/guides/getting-started/#copy-apple-photos-edits-to-other-photos"
           }
         ]
+      },
+      {
+        "id": "fix-mirrored-text-before-watermarking",
+        "title": "How to fix mirrored lettering before adding a watermark",
+        "paragraphs": [
+          "If a product label or shirt logo reads backward, correct the orientation on a copy before adding your signature. In Photos, open Edit → Crop and tap Flip once. Tap Done and reopen the copy to check that the original lettering reads properly.",
+          "Then add the watermark and check both the label and the new signature in your saved image. If you already watermarked a mirrored image, restart from the clean copy. Flipping the finished version also reverses the watermark.",
+          "For a future selfie, Settings → Camera → Mirror Front Camera controls whether the saved shot matches the front camera preview. Changing that setting leaves existing photos as they were."
+        ],
+        "links": [
+          {
+            "title": "How to put two photos side by side on iPhone",
+            "href": "/tutu/guides/put-two-photos-side-by-side-iphone/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -549,6 +570,14 @@
       {
         "title": "Apple Photos Copy Edits guide",
         "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27"
+      },
+      {
+        "title": "Apple guide to flipping a photo",
+        "href": "https://support.apple.com/guide/iphone/iph0f3ebb1dd/ios"
+      },
+      {
+        "title": "Apple front camera settings",
+        "href": "https://support.apple.com/guide/iphone/iph1b88429a6/ios"
       }
     ]
   },
@@ -725,7 +754,7 @@
   },
   "extract-subject-from-photo-iphone": {
     "title": "How to cut out a subject from a photo on iPhone",
-    "description": "Lift a person, pet, or object from an iPhone photo, inspect the edges, and save a transparent cutout you can reuse.",
+    "description": "Lift a person, pet, or object from an iPhone photo, inspect the edges, and save a transparent cutout you can reuse. Check that the PNG stays transparent.",
     "intro": [
       "Choose a photo where the subject stands out from the background. If your TUTU version has Extract Subject in Remove, use its preview to check hair, hands, and other fine edges before saving or reusing the result."
     ],
@@ -771,6 +800,21 @@
           {
             "title": "iPhone Copy Subject not working? How to get a cutout",
             "href": "/tutu/guides/iphone-copy-subject-not-working/"
+          }
+        ]
+      },
+      {
+        "id": "png-background-looks-solid",
+        "title": "Why a transparent PNG can look white or black on iPhone",
+        "paragraphs": [
+          "Keep the original PNG in Files and open it in an editor that supports layers. Place the cutout above a bright colored layer, then change that layer to a second color. If both colors show through around the subject, the file still has transparency even if Photos previews it on white or black.",
+          "If a solid rectangle stays visible on both colors, check the format and inspect the original and the received copy separately. JPEG cannot preserve transparency. A file ending in .png can still have an opaque background already baked in.",
+          "If the original passes but the received copy fails, send the original PNG as a file from Files and repeat the two-color test on what arrives. If both copies fail, re-export from the cutout editor with transparency enabled if supported."
+        ],
+        "links": [
+          {
+            "title": "How to make a photo sticker on iPhone",
+            "href": "/tutu/guides/make-sticker-from-photo-iphone/"
           }
         ]
       }
@@ -1136,7 +1180,7 @@
   },
   "remove-location-from-iphone-photos-before-sharing": {
     "title": "How to remove location from iPhone photos before sharing",
-    "description": "Turn off photo location for a single share, remove a saved location, or stop the iPhone Camera from tagging new photos.",
+    "description": "Turn off location for one photo or a group before sharing from iPhone, then check the outgoing copies for visible clues.",
     "intro": [
       "To share a photo without sending its GPS location, open it in Photos, tap Share → Options, and turn Location off before choosing the recipient. This changes the data sent with that share. Change the saved location separately if you want the photo in your library to stop showing a map."
     ],
@@ -1181,6 +1225,21 @@
           {
             "title": "Remove a saved location or turn it off for a share",
             "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/#steps"
+          }
+        ]
+      },
+      {
+        "id": "hide-location-for-a-photo-batch",
+        "title": "How to hide location when sharing several iPhone photos",
+        "paragraphs": [
+          "In Photos, tap Select and choose the images for this send. Tap Share → Options and turn off Location. Leave All Photos Data off if shown. Then send the selection through your intended app. This changes what you share in this send while keeping the library originals.",
+          "For a set of three home listing photos, check a received copy of each image before posting. If the destination has a file info panel, check it for a map or location. When it has no way to inspect metadata, try the same route with a test photo first or use a copy you have verified separately.",
+          "Look at the image content too. Street signs, an address on a package or a house number can identify a place even after location data is removed. Crop or cover the visible details on the copies before sharing."
+        ],
+        "links": [
+          {
+            "title": "How to blur part of a picture on iPhone",
+            "href": "/tutu/guides/blur-part-of-picture-iphone/"
           }
         ]
       }
@@ -1267,6 +1326,10 @@
           {
             "title": "Check the pixel dimensions of a saved photo",
             "href": "/tutu/guides/remove-objects-from-photos-iphone/#check-saved-photo-dimensions"
+          },
+          {
+            "title": "How to compress an iPhone photo for an upload limit",
+            "href": "/tutu/guides/compress-iphone-photo-for-upload/"
           }
         ]
       }
@@ -1616,6 +1679,132 @@
       {
         "title": "Share a still photo",
         "href": "https://support.apple.com/en-us/104966"
+      }
+    ]
+  },
+  "compress-iphone-photo-for-upload": {
+    "title": "How to compress an iPhone photo for an upload limit",
+    "description": "Compress an iPhone photo to fit a 1 MB or 2 MB upload limit. Check the actual file size, pixel dimensions and text before sending.",
+    "intro": [
+      "If the uploader rejects a photo because it is too large, make a smaller copy in Preview on iOS 26 or later. Export a JPEG at a slightly lower quality first to keep the pixel dimensions. Check the saved file against the form’s limit."
+    ],
+    "steps": [
+      {
+        "title": "Read the upload rules",
+        "text": "Check the maximum file size, the accepted format and the minimum width or height. If a form wants a JPEG under 1 MB and at least 1200 pixels wide, your export must pass all three checks."
+      },
+      {
+        "title": "Save a copy in Files",
+        "text": "In Photos, select the version you plan to upload and tap Share → Save to Files. If you edited it in TUTU, use the saved edited copy. Saving from TUTU to Photos requires Premium."
+      },
+      {
+        "title": "Export a smaller JPEG",
+        "text": "Open the image in Preview and tap the menu next to the filename. Choose Export → JPEG, move the size slider a little left and save under a new name. If it is still over the limit, return to the source for the next attempt."
+      },
+      {
+        "title": "Check the file you will upload",
+        "text": "In Files, touch and hold the exported copy and tap Get Info to check its size and format. Open the copy and zoom in on a small detail such as a label or receipt total. Pick that filename in the uploader."
+      }
+    ],
+    "imageAlt": "An illustration shows two copies of the same lighthouse photo at different sizes.",
+    "mediaNote": "Keep the original, then check the smaller copy against the upload requirements.",
+    "sections": [
+      {
+        "id": "stay-under-the-limit",
+        "title": "If the file still exceeds the limit",
+        "paragraphs": [
+          "Resize a copy without cropping if the uploader allows fewer pixels. Keep the aspect ratio and avoid going below the required width or height. If the dimensions are fixed, adjust JPEG quality from the source instead. Check the smallest detail again after exporting.",
+          "Without Preview on iPhone, open the image in Preview on a Mac and choose File → Export → JPEG to adjust quality. Leave a little room under the size limit in case the uploader rounds differently."
+        ],
+        "links": [
+          {
+            "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+            "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/#resize-jpeg-without-cropping"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can I just rename .heic to .jpg?",
+        "text": "Changing the filename leaves the file format unchanged. Export as JPEG when the form requires it."
+      },
+      {
+        "title": "Does a smaller file always have fewer pixels?",
+        "text": "JPEG quality and pixel dimensions are separate controls. Start with quality when you need to keep the original dimensions. Resize when the form permits it."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Preview export and file size",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph61c20afe1/27/ios/27"
+      },
+      {
+        "title": "Convert image file types in Preview on Mac",
+        "href": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
+      }
+    ]
+  },
+  "put-two-photos-side-by-side-iphone": {
+    "title": "How to put two photos side by side on iPhone",
+    "description": "Make one before-and-after image on iPhone with Shortcuts. Check panel order and use the same crop to show exactly what changed.",
+    "intro": [
+      "Build a shortcut with Select Photos, Combine Images set to Horizontally, and Save to Photo Album. Run it with the original and the edited copy, then check left and right in the new image."
+    ],
+    "steps": [
+      {
+        "title": "Prepare a matched pair",
+        "text": "Open the two source photos. Keep the same crop and orientation when showing an edit. For a cleanup example, save an edited copy with the traffic cone gone and keep the original with the cone."
+      },
+      {
+        "title": "Choose the input photos",
+        "text": "Create a new shortcut in Shortcuts. Add Select Photos, open its options and turn on Select Multiple. Give the shortcut a name you can find again, such as Before and After."
+      },
+      {
+        "title": "Make a horizontal strip",
+        "text": "Add Combine Images below Select Photos and choose Horizontally. If the action shows Spacing, add a small gap. Add Save to Photo Album below it and confirm that its input is the combined image."
+      },
+      {
+        "title": "Check the saved comparison",
+        "text": "Run the shortcut and select the original first, then the edited image. Reopen the result in Photos and verify that the cone is on the left in this example. Zoom in to compare the stones next to the cone and the repair."
+      }
+    ],
+    "imageAlt": "Two pictures show a courtyard before and after a traffic cone is removed.",
+    "mediaNote": "Keep the same framing on both sides so readers can see what changed.",
+    "sections": [
+      {
+        "id": "fix-order-and-framing",
+        "title": "If the sides are reversed or the crops differ",
+        "paragraphs": [
+          "Try selecting in the opposite order and compare the output. If the picker still gives an inconvenient order, add a short Before or After label to each panel after combining so the result is unambiguous.",
+          "If one side looks larger, start from two copies with the same aspect ratio and framing. For a cleanup comparison, use the same starting image for both copies and keep the crop unchanged through the edit."
+        ],
+        "links": [
+          {
+            "title": "How to combine iPhone screenshots into one PDF",
+            "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "What if nothing appears in Photos?",
+        "text": "Check that Save to Photo Album is the last action, receives the combined image and has permission to save. Look in the album selected in that action."
+      },
+      {
+        "title": "Should I use a PDF instead?",
+        "text": "Use this method for a single image people can view in chat or a listing. Use a multipage PDF if people need to read text on separate screenshots at full size."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Create a shortcut on iPhone",
+        "href": "https://support.apple.com/guide/shortcuts/create-a-custom-shortcut-apd84c576f8c/ios"
+      },
+      {
+        "title": "Combine Images action walkthrough",
+        "href": "https://maketecheasier.com/put-two-photos-side-by-side-iphone/"
       }
     ]
   }

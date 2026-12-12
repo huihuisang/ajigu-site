@@ -64,6 +64,12 @@
         "title": "消除路人时怎么保住背景细节？",
         "paragraphs": [
           "先处理离主要人物远、背景简单的路人。一张沙滩照里，鞋子和投影都要包含进去。路人如果正好挡住栏杆，用小范围逐段处理，把周围完好的栏杆留在选区之外，便于照着检查。多个人分别处理，一处修坏只撤销最近那次。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么把两张照片左右拼在一起？",
+            "href": "/tutu/guides/put-two-photos-side-by-side-iphone/zh-hans/"
+          }
         ]
       },
       {
@@ -419,7 +425,7 @@
   },
   "watermark-photos-iphone": {
     "title": "iPhone 怎么给照片加文字水印？",
-    "description": "在 iPhone 照片上添加单枚或重复水印，并检查多张导出图是否都保留了同样的署名。",
+    "description": "在 iPhone 给照片加水印，保存前核对署名的摆放、可读性和文字方向。",
     "intro": [
       "想在 iPhone 照片角落加一个署名，可以用苹果自带「标记」加文字框。要给样片加平铺文字水印，在 TUTU 打开照片，切到「水印」，输入文字，依次调字号、间距、角度和透明度，导出一张带水印的副本。",
       "示例把一行短字铺在海湾照片上。调透明度时同时看海水和岩石：水印在两个区域都读得清，也应该让人能看出照片在拍什么。"
@@ -509,6 +515,21 @@
             "href": "/tutu/guides/getting-started/zh-hans/#copy-apple-photos-edits-to-other-photos"
           }
         ]
+      },
+      {
+        "id": "fix-mirrored-text-before-watermarking",
+        "title": "文字左右反了，怎么修正后再加水印？",
+        "paragraphs": [
+          "商品标签或衣服上的字反了时，先在副本上纠正方向。在「照片」点「编辑 → 裁剪」，点一次翻转按钮。点「完成」之后重新打开，确认画面里的字能正常读。",
+          "再给这份图加水印。保存后同时核对标签和署名。如果已经在镜像图上加过水印，回到未加字的副本重做。直接翻转成品也会把水印翻反。",
+          "以后拍自拍时，可以用「设置 → 相机 → 镜像前置镜头」选择保存的照片是否与前置预览一致。这个设置只影响之后拍的照片。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么把两张照片左右拼在一起？",
+            "href": "/tutu/guides/put-two-photos-side-by-side-iphone/zh-hans/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -545,6 +566,14 @@
       {
         "title": "Apple 照片拷贝编辑指南",
         "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27"
+      },
+      {
+        "title": "Apple 照片翻转指南",
+        "href": "https://support.apple.com/guide/iphone/iph0f3ebb1dd/ios"
+      },
+      {
+        "title": "Apple 前置镜头设置",
+        "href": "https://support.apple.com/guide/iphone/iph1b88429a6/ios"
       }
     ]
   },
@@ -718,7 +747,7 @@
   },
   "extract-subject-from-photo-iphone": {
     "title": "iPhone 怎么抠出照片里的主体",
-    "description": "从 iPhone 照片抠出人物、宠物或物品，检查边缘，并保存可反复使用的透明抠图。",
+    "description": "从 iPhone 照片抠出人物、宠物或物品，检查边缘，并保存可反复使用的透明抠图，并检查 PNG 的透明背景。",
     "intro": [
       "选一张主体和背景反差明显的照片。如果你的 TUTU 版本在「消除」里有「提取主体」，可以先看抠图预览，在保存或复用前放大检查头发、手部和其他细边。"
     ],
@@ -764,6 +793,21 @@
           {
             "title": "iPhone 长按照片找不到「拷贝主体」怎么办？",
             "href": "/tutu/guides/iphone-copy-subject-not-working/zh-hans/"
+          }
+        ]
+      },
+      {
+        "id": "png-background-looks-solid",
+        "title": "为什么透明 PNG 在 iPhone 上看起来有白底或黑底？",
+        "paragraphs": [
+          "先把原始 PNG 留在「文件」里，再用支持图层的编辑器打开。把抠出的主体放在一层鲜艳的底色上，再换成另一种颜色。如果主体周围能跟着换色，即使「照片」预览时看着是白底或黑底，文件仍保留透明区域。",
+          "如果两种底色上都一直盖着一个矩形，检查原文件和收到的副本各是什么格式。JPEG 不支持透明。即使文件名以 .png 结尾，也可能在导出时已经把实色背景合进去了。",
+          "原文件有透明区域，收到的图却有底色时，从「文件」把原始 PNG 当文件发送，然后在收件端再做一次两色底图测试。如果原文件也没有透明区域，在抠图编辑器里选择支持透明背景的导出选项重新保存。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么把照片做成贴纸",
+            "href": "/tutu/guides/make-sticker-from-photo-iphone/zh-hans/"
           }
         ]
       }
@@ -1126,7 +1170,7 @@
   },
   "remove-location-from-iphone-photos-before-sharing": {
     "title": "iPhone 分享照片前怎么去掉定位信息？",
-    "description": "关闭某次 iPhone 照片分享的定位，移除已存储的位置，或让相机拍新照片时不再记录地点。",
+    "description": "在 iPhone 分享单张或多张照片前关闭位置，并检查实际发出的副本有无可见线索。",
     "intro": [
       "在「照片」打开图片，点「分享 → 选项」，关闭「位置」，再选收件人。这会关闭本次分享附带的定位信息。如果想让图库里的这张照片不再显示地图，需要另外修改照片的位置。"
     ],
@@ -1171,6 +1215,21 @@
           {
             "title": "移除已保存的位置或关闭单次分享的定位",
             "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/zh-hans/#steps"
+          }
+        ]
+      },
+      {
+        "id": "hide-location-for-a-photo-batch",
+        "title": "iPhone 一次分享多张照片时怎么去掉定位？",
+        "paragraphs": [
+          "在「照片」点「选择」，选好这次要发的所有图片。点「分享 → 选项」，关闭「位置」。如果出现「所有照片数据」，保持关闭。然后选发送用的 App。这会调整本次分享的数据，图库原图仍保留。",
+          "例如准备发三张房屋照片，先在接收端逐张打开。如果有文件信息面板，查看是否还显示地图或位置。接收端无法看元数据时，可以用一张测试图先走同样的分享流程，也可以改用已核验的副本。",
+          "同时检查画面里的线索。路牌、快递单上的地址或门牌号都可能暴露地点。发布前在副本上裁掉或盖住这些内容。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么给照片局部模糊、给截图打码？",
+            "href": "/tutu/guides/blur-part-of-picture-iphone/zh-hans/"
           }
         ]
       }
@@ -1257,6 +1316,10 @@
           {
             "title": "核对保存后照片的像素尺寸",
             "href": "/tutu/guides/remove-objects-from-photos-iphone/zh-hans/#check-saved-photo-dimensions"
+          },
+          {
+            "title": "iPhone 照片怎么压缩到 1 MB 以下再上传？",
+            "href": "/tutu/guides/compress-iphone-photo-for-upload/zh-hans/"
           }
         ]
       }
@@ -1606,6 +1669,132 @@
       {
         "title": "以静态照片分享",
         "href": "https://support.apple.com/zh-cn/104966"
+      }
+    ]
+  },
+  "compress-iphone-photo-for-upload": {
+    "title": "iPhone 照片怎么压缩到 1 MB 以下再上传？",
+    "description": "在 iPhone 上压缩照片以满足 1 MB 或 2 MB 的上传限制。提交前核对文件大小、像素尺寸和小字是否清楚。",
+    "intro": [
+      "如果表单提示照片太大，可以在 iOS 26 或更高版本用「预览」导出一份较小的副本。先稍微降低 JPEG 质量，保留像素尺寸，再核对副本是否达到表单要求。"
+    ],
+    "steps": [
+      {
+        "title": "先看上传要求",
+        "text": "看清文件大小上限、可接收的格式和最低宽高。例如表单要求小于 1 MB、宽至少 1200 像素的 JPEG，导出后得逐项检查。"
+      },
+      {
+        "title": "把待上传的副本存到「文件」",
+        "text": "在「照片」选好要上传的版本，点「分享」再选「存储到文件」。如果用图图修过图，要选保存后的成品。图图保存到相册需要 Premium。"
+      },
+      {
+        "title": "导出较小的 JPEG",
+        "text": "在「预览」打开图片，点文件名旁的菜单，选「导出」和 JPEG。将大小滑块稍微往左调，用新名字保存。如果仍然超限，回到源图再导出一次。"
+      },
+      {
+        "title": "检查真正要上传的文件",
+        "text": "在「文件」中长按导出的图片，点「显示简介」，核对大小和格式。打开副本放大，看看标签或收据总额等小字是否清楚。上传时选刚才保存的文件名。"
+      }
+    ],
+    "imageAlt": "插画展示了同一张灯塔照片的两份不同大小的副本。",
+    "mediaNote": "保留原图，再按上传要求检查较小的副本。",
+    "sections": [
+      {
+        "id": "stay-under-the-limit",
+        "title": "还是超过大小限制怎么办？",
+        "paragraphs": [
+          "如果表单允许较少的像素，可按比例缩小副本并保留整个画面。宽高别低于要求。如果尺寸固定，从源图再调整 JPEG 质量。导出后重新检查最小的一处细节。",
+          "如果 iPhone 没有「预览」，可用 Mac 的「预览」打开源图，通过「文件 → 导出 → JPEG」调节质量。给文件大小稍微留点余量，避免上传端取整后仍提示超限。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么在上传前把 HEIC 照片转成 JPG？",
+            "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/zh-hans/#resize-jpeg-without-cropping"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "把 .heic 改成 .jpg 可以吗？",
+        "text": "改文件名不会转换格式。表单要求 JPEG 时，请重新导出。"
+      },
+      {
+        "title": "较小的文件一定会减少像素吗？",
+        "text": "JPEG 质量和像素尺寸可以分别调节。要保留宽高就先调质量，表单允许再改像素。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "预览的导出和文件大小设置",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph61c20afe1/27/ios/27"
+      },
+      {
+        "title": "在 Mac 预览中转换图像格式",
+        "href": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
+      }
+    ]
+  },
+  "put-two-photos-side-by-side-iphone": {
+    "title": "iPhone 怎么把两张照片左右拼在一起？",
+    "description": "用 iPhone「快捷指令」把修改前后的照片拼成一张。统一裁切并核对左右顺序，让变化一眼可见。",
+    "intro": [
+      "在「快捷指令」中依次加入「选择照片」、「合并图像」和「存储到相簿」，把合并方向设为水平。运行时选原图和编辑后的副本，保存后检查左右有没有反。"
+    ],
+    "steps": [
+      {
+        "title": "准备构图一致的两张图",
+        "text": "打开两张源图。做修图对比时保留同样的构图和方向。比如消除路锥后另存一张，保留有路锥的原图。"
+      },
+      {
+        "title": "选择要拼的照片",
+        "text": "打开「快捷指令」并新建一条。加入「选择照片」，展开选项并打开「选择多张」。取个好找的名字，例如「修图前后」。"
+      },
+      {
+        "title": "横向合并",
+        "text": "在「选择照片」下方添加「合并图像」，方向选水平。如果有间距设置，可以给两图之间留一点空隙。再添加「存储到相簿」，确认保存的是合并后的图像。"
+      },
+      {
+        "title": "打开拼好的图核对",
+        "text": "运行快捷指令，先选原图，再选修完的图。在「照片」里打开结果，确认左边是有路锥的那张。放大比较路锥旁边的石板和修补后的位置。"
+      }
+    ],
+    "imageAlt": "两张庭院照片并排展示，左边有路锥，右边已去掉。",
+    "mediaNote": "两边保留同样的构图，方便直接对照变化。",
+    "sections": [
+      {
+        "id": "fix-order-and-framing",
+        "title": "左右反了，或者两张裁切不一样",
+        "paragraphs": [
+          "试着反过来选图，再看看保存结果。如果仍不方便控制顺序，拼好后给两侧加上「修改前」和「修改后」的短标签。",
+          "如果两边主体的大小差很多，先准备比例和取景一致的两份副本。对比消除效果时，从同一张照片出发，编辑过程中保留裁切范围。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么把多张截图合成一个 PDF？",
+            "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/zh-hans/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "「照片」里找不到结果怎么办？",
+        "text": "确认最后一步是「存储到相簿」，输入是合并后的图像，并且授权了保存。也可以看看该动作选的是哪个相簿。"
+      },
+      {
+        "title": "什么时候适合用 PDF？",
+        "text": "聊天或商品介绍需要一张图时用横向拼图。需要逐张放大阅读截图小字时，可以一页放一张截图，做成多页 PDF。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "在 iPhone 上创建快捷指令",
+        "href": "https://support.apple.com/guide/shortcuts/create-a-custom-shortcut-apd84c576f8c/ios"
+      },
+      {
+        "title": "合并图像操作示例",
+        "href": "https://maketecheasier.com/put-two-photos-side-by-side-iphone/"
       }
     ]
   }
