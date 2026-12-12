@@ -17,3 +17,7 @@
 ## 2026-12-11 内容分工
 
 五项补既有指南并同步英中：系统指针大小/颜色、固定壁纸不轮换、隐藏桌面文件项目 → customize-mac-desktop；照片组件更换可用尺寸、放入通知中心 → photo-widget-on-mac。隐藏文件项目与此前隐藏组件使用不同设置组；尺寸与选图、配色是不同结果，不为措辞差异新建 URL。已发照片指南的索引读数在 discovered 与 unknown 间波动，仍无可确认收录，不将短期状态解释成流量结果。
+
+## 2026-12-12 内容分工
+
+五项补既有指南并同步英中：粘贴 PNG 成通用文件符号 → change-folder-icons-on-mac；桌面名称截断与实际文件夹重命名 → folder-icons-with-text；查看文件夹项目数量 → folder-color-system-on-mac；Moodsk 简短便签与 Stickies 窗口区别 → customize-mac-desktop。不同操作分别承接，不为同义词新增页。壁纸 Fit 具体菜单缺当前 Apple 资料支持、时区与批量编辑缺本轮完整发布核验，保留候选，不写成已验证步骤。
