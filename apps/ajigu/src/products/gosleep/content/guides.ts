@@ -48,10 +48,10 @@ export const gosleepGuides = [
   },
   {
     slug: "no-sleep-recordings",
-    updated: "2026-12-10",
+    updated: "2026-12-13",
     title: "No Sleep Recordings in the Morning? Check These Things First",
     description:
-      "Missing sleep clips? Check interrupted sessions, microphone access, retained audio, and iPhone storage before deleting recordings or reinstalling the app.",
+      "Missing sleep clips or history after moving to a new iPhone? Check sessions, retained audio, storage, and sync before deleting original recordings.",
     steps: [
       {
         title: "Check whether a session exists",
@@ -80,6 +80,10 @@ export const gosleepGuides = [
       {
         title: "Free iPhone storage without deleting useful recordings first",
         body: `<p>Check available iPhone storage before deleting Go Sleep or its recordings. Device storage, iCloud capacity, a saved report, and a retained audio file are different things; more cloud space is not proof that a missing local clip can be recovered.</p><ol><li>Open Settings, General, then iPhone Storage. Check available space and which items use it. <a href="https://support.apple.com/en-us/108429">Apple explains this storage view</a> and its recommendations.</li><li>Review removable downloads or other content you no longer need. Read each action’s scope before accepting it, and preserve any important playable sleep clip using the <a href="${root}night-sounds/#export-a-clip-without-publishing">export checklist</a>.</li><li>After freeing space, check the available amount again and run a short session. Keep any actual storage error and its time if recording still fails; do not infer the cause solely from a low-space warning.</li><li>For existing clips, review <a href="#step-5">retention and playback</a> separately. Contact <a href="/gosleep/support/">support</a> before removing data you still need.</li></ol><p>For example, buying more iCloud capacity does not by itself remove downloaded files from the phone. Apple also distinguishes offloading an app, which retains documents and data, from deleting it, which removes related data. Neither is a first-step promise to repair an unavailable recording.</p><p>Go Sleep has no published universal free-space requirement in this guide. Do not borrow another recorder’s megabytes-per-night figure or expect a new retention setting to restore removed audio.</p>`,
+      },
+      {
+        title: "Check missing history after moving to a new iPhone",
+        body: '<p>Keep the old iPhone and its playable clips available while checking the new one. Installing Go Sleep again or seeing an active purchase does not, by itself, verify that every report and audio file transferred. A saved report and a playable clip need separate checks.</p><ol><li>On the old device, identify a few records you still need and confirm which clips actually play. Note their dates and saved session times.</li><li>If you use Go Sleep’s optional private iCloud Sync, check the Apple Account and sync settings on both devices. Its <a href="https://apps.apple.com/us/app/go-sleep-snore-recorder/id6799618137">public description</a> says private sync is free; that does not promise recovery of audio already removed by retention.</li><li>Allow any actual sync or restore process to complete using the conditions it requests. On the new phone, compare the chosen reports and replay the corresponding available clips rather than treating a populated history list as a complete transfer.</li><li>If something remains missing, preserve the old device’s data and contact <a href="/gosleep/support/">support</a> with both app/iOS versions, the affected dates, and visible sync or restore messages. Do not send private audio unless needed and agreed.</li></ol><p><a href="https://support.apple.com/en-us/108770">Apple distinguishes iCloud syncing from iCloud Backup</a>. Neither a purchase receipt nor more cloud capacity proves that a particular file was in a successful backup or sync. This checklist does not prescribe restoring over the new phone or guarantee that every type of data transfers the same way.</p><p>For example, finding a December 10 report on the new phone while only the old phone plays its clip is an incomplete playback check, not proof that the original was lost. Preserve that original and use the <a href="/gosleep/guides/night-sounds/#export-a-clip-without-publishing">private export checklist</a> for important playable examples. Erasing or trading in the old phone should follow your own verified transfer, not an assumption made from an empty list.</p>',
       },
     ],
   },
@@ -113,9 +117,10 @@ export const gosleepGuides = [
   },
   {
     slug: "snoring-score-sleep-apnea",
+    updated: "2026-12-13",
     title: "Does a High Snoring Score Mean Sleep Apnea?",
     description:
-      "Compare snoring recordings with a consistent setup and understand score limits. An audio trend cannot diagnose or rule out sleep apnea.",
+      "Understand snoring scores, compare sound observations, and keep CPAP treatment decisions with your clinician instead of relying on an app recording.",
     steps: [
       {
         title: "Keep sound trends separate from diagnosis",
@@ -136,6 +141,10 @@ export const gosleepGuides = [
       {
         title: "Compare nights with a consistent setup and a simple log",
         body: `<p>Compare recordings made under similar conditions before interpreting a changed number. Different recording lengths, microphone positions, or room sounds can make two nights difficult to compare, even when both have a visible report.</p><ol><li>Use the same phone and bedside position, with the microphone uncovered. Note a different room or a second sleeper instead of silently treating that night as equivalent.</li><li>Check the recorded start and end times and any available data-quality context. Recording duration is not the same as a clinically measured time asleep.</li><li>Keep a separate note of the date, recorded period, room noise, phone position, and how you felt during the day. Use the values the report actually supplies; leave unavailable values blank.</li><li>When trying a non-medical setup adjustment, change one detail at a time and look across several comparable nights. Keep partial or unusually noisy sessions visibly separate in your notes.</li></ol><p>For example, a seven-hour bedside session and a two-hour session recorded near the floor should not be treated as a clean before-and-after comparison. A lower value may reflect the changed recording conditions rather than a change in your night sounds.</p><p>An observational log cannot establish that an adjustment caused an improvement, and it does not diagnose sleep apnea. The <a href="https://www.nhlbi.nih.gov/health/sleep-apnea/diagnosis">NHLBI explains the role of clinical evaluation and sleep studies</a>. Do not change prescribed treatment to run an app experiment; bring persistent symptoms and relevant notes to your healthcare professional.</p>`,
+      },
+      {
+        title: "Keep CPAP treatment checks separate from room-audio observations",
+        body: '<p>A bedside sound recording cannot establish whether prescribed CPAP treatment is working or whether its settings should change. Go Sleep is not a CPAP monitor, leak meter, or source of a clinical apnea index. A quieter recording is not permission to stop treatment, and a louder clip does not identify an equipment fault.</p><ol><li>Follow your clinician’s treatment plan. Do not remove a mask, change pressure, or stop prescribed treatment simply to make a before-and-after recording.</li><li>Keep a note that the recording was made while using your usual equipment. Record the phone position, saved period, and any sound you noticed, without diagnosing a leak or obstruction from its tone.</li><li>Replay available events as room audio. A machine, tubing, another sleeper, or other room noise may contribute; an app label does not isolate a physiological sound from those sources.</li><li>If you have persistent symptoms or equipment concerns, ask your treatment team what information it wants. Keep any CPAP-device report separate from a phone sound report, and use the agreed private channel if sharing an example.</li></ol><p>The <a href="https://www.nhlbi.nih.gov/health/cpap">NHLBI explains CPAP use and provider follow-up</a>, including reviewing the machine’s data. This guide does not substitute an app score for that assessment or teach you to change treatment settings.</p><p><strong>Illustrative note:</strong> “Usual prescribed setup; phone on nightstand; repeated hiss-like sound in a retained clip at 2:10 a.m.; source not established.” That is a listening observation, not a verified mask leak or a treatment-effectiveness result. Use the <a href="/gosleep/guides/partner-snoring-recordings/">uncertain-source checklist</a> and the <a href="/gosleep/guides/read-sleep-sound-report/#step-3">appointment-record checklist</a> to preserve context. If a useful clip was not retained, describe the concern to your treatment team rather than delaying advice to produce a recording.</p>',
       },
     ],
   },
@@ -203,7 +212,7 @@ export const gosleepGuides = [
   },
   {
     slug: "voice-memos-vs-sleep-recorder-iphone",
-    updated: "2026-12-10",
+    updated: "2026-12-13",
     title: "Voice Memos or a Sleep Recorder on iPhone: Which Should You Use?",
     description:
       "Compare Voice Memos with Go Sleep for nighttime audio: a manually reviewed recording versus detected event clips, plus privacy, transcription, and cost limits.",
@@ -227,6 +236,10 @@ export const gosleepGuides = [
       {
         title: "Make the choice with one small check",
         body: '<p><strong>Choose Voice Memos</strong> when your main requirement is a manually controlled file and you accept reviewing it yourself. Check Apple\u2019s instructions and your exact recording setup.</p><p><strong>Choose Go Sleep</strong> when your main requirement is reviewing selected possible night-sound events and their report context. Use the <a href="/gosleep/guides/record-sleep-talking-iphone/">setup guide</a> and check the current feature and retention limits.</p><p><strong>Do I need both recording at once?</strong> No. This guide does not assume simultaneous microphone access works. Test one recorder at a time and preserve the notes that make each attempt understandable.</p><p><strong>Which is more accurate?</strong> We have not performed a controlled comparison here. Audible recording quality, classification, recording continuity, and medical diagnosis are different questions. Choose the output that meets your task, then verify that output on your phone.</p><p>If the task is finding out what you sound like while sleeping alone, continue with the <a href="/gosleep/guides/how-to-know-if-you-snore-when-you-sleep-alone/">solo-night observation guide</a>.</p>',
+      },
+      {
+        title: "Find the recording in the app that created it",
+        body: '<p>Start in the app you used to record. A playable Go Sleep event does not automatically become a Voice Memos item or a file you can browse in Files. Those are different apps and destinations; a missing item there is not enough to conclude that the Go Sleep recording failed.</p><ol><li>Identify which app started the session. If it was Go Sleep, open the intended night and look for its available events. If it was Voice Memos, look in that app’s recording list.</li><li>Replay the source you can actually find, checking its date and saved period. A report without playable audio is a separate <a href="/gosleep/guides/no-sleep-recordings/#step-5">retention or playback question</a>.</li><li>If you previously exported a Go Sleep video, check the destination you chose, such as Photos. Use the <a href="/gosleep/guides/night-sounds/#export-a-clip-without-publishing">export checklist</a> to verify a new saved copy.</li><li>If no export was made, do not invent a path or assume that private iCloud Sync creates a browsable iCloud Drive folder. Ask <a href="/gosleep/support/">support</a> about the supported export for your version and intended destination.</li></ol><p>For example, a clip may play in Go Sleep while Voice Memos contains no recording for that night. That is consistent with using Go Sleep, rather than evidence that Voice Memos deleted it. A video exported later to Photos is an additional copy with its own save date.</p><p>For a shorter version of an exported video, use the <a href="/gosleep/guides/trim-sleep-recording-video-iphone/">Photos trimming guide</a>. If you only enabled a bedtime schedule and never started an audio session, first read <a href="/gosleep/guides/iphone-sleep-focus-vs-sound-recording/">Sleep Focus versus sound recording</a>. Finding the source comes before deciding which file manager or editor should contain a copy.</p>',
       },
     ],
   },
@@ -285,6 +298,64 @@ export const gosleepGuides = [
       {
         title: "Keep medical questions separate from the app comparison",
         body: '<p>No conversion in this guide turns an app sound score into a diagnosis. A quiet recording or a lower score is not a reason to dismiss breathing concerns; a higher score is not a diagnosis either.</p><p>The <a href="https://www.nhlbi.nih.gov/health/sleep-apnea/diagnosis">NHLBI describes sleep-apnea assessment and sleep studies</a>. If symptoms prompted the comparison, ask a healthcare professional what assessment and records are appropriate. Do not delay seeking advice while trying to make two apps agree.</p><p>For a practical next step, keep the date, recording coverage, each original metric, and a short description of an available clip. Follow the <a href="/gosleep/guides/read-sleep-sound-report/#step-3">appointment-record checklist</a> before sending private audio. If your aim is to compare positions rather than products, use the <a href="/gosleep/guides/snoring-sleeping-position-notes/">sleeping-position notes guide</a>; it keeps reported position separate from the position actually observed at an event.</p>',
+      },
+    ],
+  },
+  {
+    slug: "iphone-sleep-focus-vs-sound-recording",
+    updated: "2026-12-13",
+    title: "Does iPhone Sleep Focus Record Snoring?",
+    description:
+      "Sleep Focus manages bedtime distractions; a recorder captures audio. Set up the two separately and check what actually saved before relying on overnight clips.",
+    steps: [
+      {
+        title: "Separate the sleep schedule from the sound recording",
+        body: '<p>Turning on Sleep Focus is not the same as starting a snoring recording. Sleep Focus manages distractions around bedtime; a sound recorder needs its own recording session. Do not expect audio clips just because a bedtime schedule, a dimmed screen, or a Focus icon appeared.</p><p><a href="https://support.apple.com/en-euro/guide/iphone/iphaf56dceb4/ios">Apple’s sleep setup guide</a> describes schedules, wake-up options, and Sleep Focus. <a href="https://apps.apple.com/us/app/go-sleep-snore-recorder/id6799618137">Go Sleep’s public description</a> describes a different task: using the iPhone microphone to organize selected night-sound events into playable clips. Neither a Focus icon nor a scheduled bedtime verifies that such a recording started.</p><p>This guide is for someone who wants to use bedtime settings and a sound recorder together. It does not promise an automatic connection between them or a new sleep-stage measurement.</p>',
+      },
+      {
+        title: "Set bedtime options for the interruptions you want to manage",
+        body: '<p>Use Health’s sleep setup and the Sleep Focus controls appropriate to your iOS version to review your bedtime schedule and allowed interruptions. Keep important people and contact routes available according to your needs; reducing distractions does not require treating the phone as unreachable.</p><p>Check the next scheduled bedtime and wake-up options rather than assuming a weekday schedule covers the weekend. Apple’s guide explains that schedules and alarms can be configured separately. A selected bedtime is a plan, not an audio start time.</p><p>If your main concern is waking up, use the <a href="/gosleep/guides/record-sleep-talking-iphone/#step-8">separate alarm checklist</a>. An alarm sounding correctly, a Focus turning on, and a recorder continuing to run are three different observations. This article does not establish that every combination works without interruption.</p>',
+      },
+      {
+        title: "Start and check the recorder deliberately",
+        body: '<p>When you want bedroom audio, open Go Sleep and deliberately start the intended session. Check the recording state shown by the app rather than substituting a system bedtime indicator for that check.</p><ol><li>Use a stable, ventilated bedside surface with the microphone uncovered. Tell anyone sharing the room what you plan to record.</li><li>Allow the requested microphone access if you choose to use the recorder. A Focus setting does not replace that permission.</li><li>Note the time you actually start the session. If bedtime was scheduled for 11 p.m. but recording began at 11:25 p.m., do not describe the earlier 25 minutes as recorded.</li><li>Before depending on an overnight session, use the <a href="/gosleep/guides/record-sleep-talking-iphone/#step-4">short locked-screen check</a> with your intended setup.</li></ol><p>Go Sleep saves selected detected events, not an all-night raw file. A short awake check can help inspect session behavior, but an ordinary test sentence is not guaranteed to be retained as an event.</p>',
+      },
+      {
+        title: "Review the saved period before looking for clips",
+        body: '<p>In the morning, find the intended recording and compare its saved start and end times with the period you meant to capture. Then review available events. Focus history or a sleep schedule cannot fill a gap in an audio session.</p><p><strong>Illustrative example:</strong> Sleep Focus was scheduled from 11 p.m. to 7 a.m., while the recorder saved a session from 11:25 p.m. to 3 a.m. Keep those two periods separate. The saved sound session does not describe the full scheduled period, and the missing interval should not be labelled quiet sleep.</p><p>If no session exists, continue with the <a href="/gosleep/guides/no-sleep-recordings/">missing-recordings checklist</a>. If a session exists without playable clips, check event detection and retention separately instead of changing Focus settings at random. For a record shown under an unexpected date, use the <a href="/gosleep/guides/read-sleep-sound-report/#step-6">cross-midnight lookup</a>.</p>',
+      },
+      {
+        title: "Keep privacy and interpretation as separate decisions",
+        body: '<p>Choosing Sleep Focus does not make an audio recording private, public, or synced. Review the recorder’s storage and sharing choices separately. Go Sleep distinguishes local recordings, optional private iCloud Sync, and a clip you explicitly publish to Discover.</p><p>Before sharing, listen for another person or identifying conversation and obtain permission where needed. The <a href="/gosleep/guides/night-sounds/">night-sounds guide</a> explains uncertain categories and storage choices. If you are deciding which kind of recording to make, compare <a href="/gosleep/guides/voice-memos-vs-sleep-recorder-iphone/">a longer Voice Memos file with selected event clips</a>.</p><p>Bedtime settings and sound observations also do not establish a medical diagnosis. Use the report only for the information it actually supplies, and discuss breathing concerns with a healthcare professional rather than relying on a Focus schedule or a quiet clip list.</p>',
+      },
+    ],
+  },
+  {
+    slug: "trim-sleep-recording-video-iphone",
+    updated: "2026-12-13",
+    title: "How to Trim a Sleep Recording Video on iPhone",
+    description:
+      "Shorten an exported Go Sleep clip in Photos, save a separate copy, and check its sound and private details before sharing. Keep the original recording intact.",
+    steps: [
+      {
+        title: "Start with an exported video and choose the excerpt",
+        body: '<p>To shorten a sleep clip exported as a video, open that saved video in Photos and trim its beginning or end. Keep a separate copy and replay it before sharing. These are Photos editing steps, not a claim that Go Sleep has a built-in audio editor.</p><p>This guide applies to a playable video you have already exported. It does not recover expired clips or turn a night report into continuous audio. Go Sleep’s published version history includes video exports and saving to Photos; the <a href="/gosleep/guides/night-sounds/#export-a-clip-without-publishing">private export checklist</a> covers that earlier step.</p><p>First listen to the whole available clip. Decide what the recipient needs to hear and what unnecessary conversation lies outside that portion. Obtain permission from anyone else audible. A shorter excerpt can still reveal a voice, a name, or identifying text on the video.</p>',
+      },
+      {
+        title: "Save and check the export before editing it",
+        body: '<p>Open the intended Go Sleep clip, use its video-export controls, and save the video to Photos. Review the preview and chosen destination. Saving a video for editing does not require publishing the clip to Discover.</p><ol><li>Open Photos and locate the saved video. Its save date may differ from the night when the sound was recorded.</li><li>Play it and confirm that it contains the intended sound at an audible, comfortable volume.</li><li>Keep the Go Sleep original and the full exported video while preparing your shorter copy.</li></ol><p>If you cannot find a playable export, stop here. Follow any actual permission or storage message and preserve the in-app clip. The <a href="/gosleep/guides/no-sleep-recordings/#step-5">retention and playback section</a> addresses unavailable originals; trimming cannot restore missing source audio. If the export controls differ in your version, ask <a href="/gosleep/support/">support</a> rather than assuming that a report image is an audio-bearing video.</p>',
+      },
+      {
+        title: "Trim the ends in Photos and save another clip",
+        body: '<p><a href="https://support.apple.com/en-gb/104968">Apple’s video-editing instructions</a> describe the Photos workflow:</p><ol><li>Open the exported video in Photos and choose Edit.</li><li>Move the handles at the two ends of the video timeline to choose where the excerpt begins and ends.</li><li>Use playback to preview the selected portion before saving.</li><li>Choose Done, then Save Video as New Clip when that option is offered, so the full export remains alongside the shorter version.</li></ol><p>Check the options actually shown on your iOS version. End trimming does not remove a private word in the middle while keeping both surrounding portions. If your intended excerpt needs that operation, choose a different continuous portion or do not share it; this guide does not provide an in-app middle-cut workflow.</p><p>Apple distinguishes saving over the edited video from saving a new clip. A newly saved clip cannot itself be reverted to the full original, so keep that original separately when you need its context.</p>',
+      },
+      {
+        title: "Replay the saved copy, including its visible details",
+        body: '<p>Exit the editor, open the shorter saved video, and play it from beginning to end. Verify both the sound and what remains visible on the recording card. Do not assume that the preview and the saved file contain exactly the portion you intended.</p><p><strong>Illustrative example:</strong> a 20-second export contains the sound you want from seconds 6–12. Select that continuous portion, save another clip, and replay the result. If private speech is also audible during those seconds, trimming the ends has not removed it. The example is an editing scenario, not a real Go Sleep recording or a guarantee of clip length.</p><p>Keep the original event time in any explanatory note. A file saved today does not move the original event to today. The <a href="/gosleep/guides/read-sleep-sound-report/#step-6">date and timestamp checklist</a> helps distinguish the night, event, and export dates.</p>',
+      },
+      {
+        title: "Share the checked copy without treating trimming as anonymization",
+        body: '<p>Select the checked shorter file when sharing, rather than accidentally attaching the full export next to it. Review the recipient and channel. If the recording is for a clinic, ask what it accepts and explain that the example was shortened; the <a href="/gosleep/guides/read-sleep-sound-report/#step-3">appointment-record checklist</a> explains what context to keep.</p><p>A trimmed file is not guaranteed anonymous, and editing a Photos copy does not erase the original in Go Sleep or every other saved copy. Photos also has its own cloud and sharing settings, separate from the recorder.</p><p>If you cannot create an excerpt with enough context and appropriate privacy, keep a written description instead of publishing the audio. For locating the source and understanding where copies appear, use the <a href="/gosleep/guides/voice-memos-vs-sleep-recorder-iphone/#step-6">recording-location checklist</a>. Keep the checked excerpt clearly identified as an excerpt.</p>',
       },
     ],
   },
