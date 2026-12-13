@@ -579,7 +579,7 @@
   },
   "annotate-screenshot-iphone": {
     "title": "iPhone 截图怎么加箭头、画圈和编号？",
-    "description": "在 iPhone 上给截图画箭头、圈重点和加编号，截取整个网页后选择存为图片或 PDF，保存后检查标记位置。",
+    "description": "给 iPhone 截图或整页网页加箭头、标签或手写签名，并核对保存后的图片。",
     "intro": [
       "一张 iPhone 截图只要指一个按钮，用箭头最清楚。要强调一块区域，用圆圈。需要按顺序操作，就给每一步加编号。苹果「标记」可加箭头和形状，TUTU 的「标注」还可以用序号和放大镜。",
       "现在用蓝门上的把手演示箭头和圆圈，再看怎么放大一张明信片上的灯塔。这套做法也适合解释很小的设置开关：把控件文字留出来，让箭头真正指向它，而不是挡住它。"
@@ -702,6 +702,21 @@
             "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/zh-hans/"
           }
         ]
+      },
+      {
+        "id": "add-a-signature-to-a-screenshot",
+        "title": "怎么在 iPhone 截图上加手写签名？",
+        "paragraphs": [
+          "用「照片」打开截图副本，点「编辑」进入「标记」。点加号，如果有「添加签名」，就选它。画好署名或首字母并确认，再拖到空白处。",
+          "例如给内部审阅稿留个署名，把它放在不遮住正文的位置。保存后重开真正要发的图片，确认没有移位。Apple 会保存创建过的签名供支持标记的界面重复使用，选用前看清是哪一个。",
+          "当前编辑器没有「添加签名」时，可以把截图副本打开到「照片」再试。只需要打字署名时，用「添加文本」。若只需对方看到屏幕内容，另外发一份没有签名的副本。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么把 PDF 的一页存成图片？",
+            "href": "/tutu/guides/save-pdf-page-as-image-iphone/zh-hans/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -742,6 +757,14 @@
       {
         "title": "在 iPhone 上截取整页",
         "href": "https://support.apple.com/zh-cn/guide/iphone/iphc872c0115/ios"
+      },
+      {
+        "title": "在「标记」中添加项目",
+        "href": "https://support.apple.com/en-ie/guide/iphone/iphcdb1d0bc7/27/ios/27"
+      },
+      {
+        "title": "添加或重复使用签名",
+        "href": "https://support.apple.com/en-sg/guide/iphone/iph1d3607e5c/27/ios/27"
       }
     ]
   },
@@ -843,7 +866,7 @@
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "title": "用 iPhone 编号截图写一份能复现的 App 问题报告",
-    "description": "准备 iPhone 报错截图，标出控件，并核对对方实际收到的附件能否看清小字。",
+    "description": "准备清楚的 iPhone 问题截图，并把报错原文贴进反馈，方便客服检索和复现。",
     "intro": [
       "先截一张问题出现前的画面，再截一张显示结果的画面。截图上的数字和复现步骤用同一套编号，对方就能顺着你的操作找到哪一步出了问题。"
     ],
@@ -891,6 +914,21 @@
             "href": "/tutu/guides/annotate-screenshot-iphone/zh-hans/#markup-magnifier-missing"
           }
         ]
+      },
+      {
+        "id": "copy-error-text-with-live-text",
+        "title": "用实况文本复制截图里的报错原文",
+        "paragraphs": [
+          "在运行 iOS 15 或更新版本的 iPhone XS、XR 或更新机型上，用「照片」打开截图。如果出现「实况文本」图标，点它后选中报错行，再点「拷贝」。把文字贴到带标记的截图旁边，客服就能搜索原文。",
+          "把粘贴结果与截图逐字核对。比如模拟错误码「SYNC-O01」里，字母 O 和数字 0 很像。保留便于复现的字符及换行，去掉密码、会话代码和账号资料。",
+          "实况文本没出现时，查看「设置 → 通用 → 语言与地区」中是否可以开启。如果字号太小或语言不支持，手动抄下报错，并附上一张能看清上下文的裁剪图。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 截图怎么加箭头、画圈和编号？",
+            "href": "/tutu/guides/annotate-screenshot-iphone/zh-hans/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -919,6 +957,10 @@
       {
         "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios",
         "title": "Apple 照片共享选项"
+      },
+      {
+        "title": "用实况文本拷贝文字",
+        "href": "https://support.apple.com/en-in/120004"
       }
     ]
   },
@@ -1584,6 +1626,10 @@
           {
             "title": "用 iPhone 编号截图写一份能复现的 App 问题报告",
             "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/zh-hans/"
+          },
+          {
+            "title": "iPhone 怎么把 PDF 的一页存成图片？",
+            "href": "/tutu/guides/save-pdf-page-as-image-iphone/zh-hans/"
           }
         ]
       }
@@ -1710,6 +1756,10 @@
           {
             "title": "iPhone 怎么在上传前把 HEIC 照片转成 JPG？",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/zh-hans/#resize-jpeg-without-cropping"
+          },
+          {
+            "title": "iPhone 怎么把照片裁成正方形？",
+            "href": "/tutu/guides/crop-photo-to-square-iphone/zh-hans/"
           }
         ]
       }
@@ -1737,7 +1787,7 @@
   },
   "put-two-photos-side-by-side-iphone": {
     "title": "iPhone 怎么把两张照片左右拼在一起？",
-    "description": "用 iPhone「快捷指令」把修改前后的照片拼成一张。统一裁切并核对左右顺序，让变化一眼可见。",
+    "description": "用 iPhone 快捷指令把两张照片左右或上下拼在一起，分享前核对顺序。",
     "intro": [
       "在「快捷指令」中依次加入「选择照片」、「合并图像」和「存储到相簿」，把合并方向设为水平。运行时选原图和编辑后的副本，保存后检查左右有没有反。"
     ],
@@ -1775,6 +1825,21 @@
             "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/zh-hans/"
           }
         ]
+      },
+      {
+        "id": "combine-photos-vertically",
+        "title": "iPhone 怎么把两张图上下拼在一起？",
+        "paragraphs": [
+          "打开前面做好的快捷指令。在「合并图像」把水平方向改成垂直，保持「存储到相簿」接收合并结果。想保留两个排法时，可以先复制这条快捷指令。",
+          "要在窄屏展示修图前后，先选原图，再选编辑图。两张用同一裁剪范围。保存后检查原图是否在上面，编辑图是否在下面。顺序不对可以倒过来选，或给两张图分别加上标签。",
+          "在聊天里的实际显示大小看一遍。如果长图太高导致小字读不清，就分开发两张；想对方逐页阅读，可以放在 PDF 的两页里。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么把多张截图合成一个 PDF？",
+            "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/zh-hans/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1795,6 +1860,136 @@
       {
         "title": "合并图像操作示例",
         "href": "https://maketecheasier.com/put-two-photos-side-by-side-iphone/"
+      }
+    ]
+  },
+  "crop-photo-to-square-iphone": {
+    "title": "iPhone 怎么把照片裁成正方形？",
+    "description": "用 iPhone「照片」的正方形预设裁图，给圆形头像留出空间，并在上传前核对成品。",
+    "intro": [
+      "在「照片」打开一份副本，点「编辑 → 裁剪」，在比例菜单中选「正方形」。如果要做头像，在脸的周围留点空隙，免得圆形预览把耳朵或下巴切掉。"
+    ],
+    "steps": [
+      {
+        "title": "保留原来的照片",
+        "text": "在「照片」点「更多 → 复制」，打开副本再裁剪。这样原来的横幅构图还在。"
+      },
+      {
+        "title": "选择正方形比例",
+        "text": "进入「编辑」中的「裁剪」，点比例按钮后选「正方形」。在裁剪框内移动照片，把重要的内容放到中间附近。"
+      },
+      {
+        "title": "给主体留点空隙",
+        "text": "给狗狗做头像时，让两只耳朵和下巴离边缘远一点。想象正方形里面有个圆，把重要的内容从四个角往内移。裁商品照时记得给整个商品留一点边距。"
+      },
+      {
+        "title": "看上传时的预览",
+        "text": "点「完成」后重新打开副本。向上轻扫或点信息按钮，确认宽和高的像素数相同。上传后先看目标 App 的头像预览，再确认使用。"
+      }
+    ],
+    "imageAlt": "横幅狗狗照片旁是以狗脸为中心的正方形裁剪图，圆线表示头像显示范围。",
+    "mediaNote": "给主体留出空间，使圆形预览也能看清脸部。",
+    "sections": [
+      {
+        "id": "if-the-square-crop-is-too-tight",
+        "title": "正方形放不下重要内容怎么办？",
+        "paragraphs": [
+          "在裁剪框里缩小照片，或换一张取景更宽的原图。如果每条边都要保留，用排版工具把整张图放到有留白的正方形画布里。横图直接裁成正方形会切掉部分侧边。",
+          "如果表单要求刚好 600 × 600 像素，先裁成正方形，再把副本等比缩放到指定尺寸。正方形预设会让两边等长，实际像素数取决于源图与裁剪范围。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么在上传前把 HEIC 照片转成 JPG？",
+            "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/zh-hans/#resize-jpeg-without-cropping"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "可以用截图来裁吗？",
+        "text": "手里有原图时优先用原图。通常能留下更多取景空间，也不会把手机界面截进去。"
+      },
+      {
+        "title": "选「正方形」会保存成圆形图片吗？",
+        "text": "保存的是正方形。很多头像界面显示时会自行遮住四个角。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "在「照片」中裁剪图片",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph0f3ebb1dd/ios"
+      },
+      {
+        "title": "查看照片像素尺寸",
+        "href": "https://support.apple.com/en-ie/guide/iphone/iph0edb9c18f/27/ios/27"
+      }
+    ]
+  },
+  "save-pdf-page-as-image-iphone": {
+    "title": "iPhone 怎么把 PDF 的一页存成图片？",
+    "description": "在 iPhone「预览」中把 PDF 指定页存成 JPEG 或 PNG，保留完整的原文档。",
+    "intro": [
+      "在 iOS 26 或更高版本的「预览」里复制 PDF，只在副本中保留需要的一页，再导出为 JPEG 或 PNG。如果原 PDF 只有一页，可以直接导出。"
+    ],
+    "steps": [
+      {
+        "title": "先复制 PDF",
+        "text": "在「预览」打开 PDF，点文件名旁边的菜单，选择「复制」。编辑前核对文件名。比如保留原来的三页课件，把副本命名为「鲸鱼插图」。"
+      },
+      {
+        "title": "保留要导出的一页",
+        "text": "点按页面显示工具栏，打开缩略图边栏。在副本里长按不需要的页面缩略图，选「删除页面」。导出前与原文件比对，确认留下的是正确的一页。"
+      },
+      {
+        "title": "选择图片格式",
+        "text": "点副本文件名旁边的菜单，选「导出」。表单指定 JPEG 时就选 JPEG。如果对方接受 PNG，页内又有细线或小字，可以选 PNG。如果有分辨率设置，设到足够看清小字，再检查文件大小。"
+      },
+      {
+        "title": "打开保存的图片",
+        "text": "在「文件」找到成品，检查格式、四角和最小的字。发送这份图片。需要可搜索文字或可点击的链接时，保留原 PDF。"
+      }
+    ],
+    "imageAlt": "有鲸鱼插图的一页从多页文档中单独导出为一张图片。",
+    "mediaNote": "只导出用得上的一页，保留完整文档以供查阅。",
+    "sections": [
+      {
+        "id": "pdf-page-export-troubleshooting",
+        "title": "找不到「预览」里的导出怎么办？",
+        "paragraphs": [
+          "如果只是发在聊天里，把整页放进屏幕，截图后裁掉查看器控件。放大看小字是否能读清。表单若规定像素尺寸或扫描质量，在另一台设备用 PDF 编辑器导出。",
+          "页面里有个人信息时，另外做一份适合分享的副本。检查画面和实际附件中的内容。需要选中文字、使用辅助阅读或打开链接时，用原 PDF 更合适。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么给照片局部模糊、给截图打码？",
+            "href": "/tutu/guides/blur-part-of-picture-iphone/zh-hans/#check-a-redacted-sharing-copy"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "JPG 和 PDF 页面的尺寸相同吗？",
+        "text": "图片按像素计，像素数取决于导出分辨率。提交前请对照表单的要求。"
+      },
+      {
+        "title": "导出的图片里还能点链接吗？",
+        "text": "导出图只保留页面外观。需要交互链接和可选文字时，保留原 PDF。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "从「预览」导出图片",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph61c20afe1/27/ios/27"
+      },
+      {
+        "title": "在「预览」中编辑 PDF 页面",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iphbf4977cff/27/ios/27"
+      },
+      {
+        "title": "在「预览」中复制 PDF",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph0bd249ff4/27/ios/27"
       }
     ]
   }

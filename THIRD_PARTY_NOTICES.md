@@ -21,7 +21,8 @@ Moodsk guide cover illustrations combine original artwork with Lucide icons
 already covered by the project’s runtime notices.
 The TUTU guide artwork under `guide-editorial/2026-12-06/`,
 `guide-editorial/2026-12-07/`, `guide-editorial/2026-12-10/`,
-`guide-editorial/2026-12-11/`, and `guide-editorial/2026-12-12/` is AI-generated.
+`guide-editorial/2026-12-11/`, `guide-editorial/2026-12-12/`, and
+`guide-editorial/2026-12-13/` is AI-generated.
 The site identifies these images as illustrations.
 The GitHub icon path is retained from that website. Existing Nameplate resources
 remain unchanged. No third-party web font is introduced.

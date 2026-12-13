@@ -583,7 +583,7 @@
   },
   "annotate-screenshot-iphone": {
     "title": "How to annotate a screenshot on iPhone",
-    "description": "Annotate a screenshot or full webpage on iPhone, choose an image or PDF, and keep arrows and labels clear after saving.",
+    "description": "Annotate an iPhone screenshot or full webpage with arrows, labels or a handwritten signature, then verify the saved image.",
     "intro": [
       "Use an arrow for one action, a circle around an area, and numbers when the reader must follow a sequence. On iPhone, Apple Markup can add an arrow, shape, or text label. In TUTU, open the screenshot and choose Annotate for arrows, shapes, numbering and a magnifier.",
       "The recording shows a circle and arrow on a blue door, then a magnifier on a lighthouse postcard. The same placement works for a tiny setting or button in a screenshot: keep the original label visible, and point to the exact control."
@@ -709,6 +709,21 @@
             "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/"
           }
         ]
+      },
+      {
+        "id": "add-a-signature-to-a-screenshot",
+        "title": "How to add a handwritten signature to a screenshot",
+        "paragraphs": [
+          "Open a duplicate screenshot in Photos, tap Edit and enter Markup. Tap the plus button and choose Add Signature if shown. Draw a short signature or initials, confirm, then move the mark to a blank area.",
+          "For a private review copy, keep your initials away from important text. Save and reopen the exact image you plan to send to check their placement. Apple saves created signatures for reuse in supported Markup screens, so check that you selected the right one.",
+          "If Add Signature is absent in that editor, open a screenshot copy in Photos and try its Markup tools. Use Add Text if a typed label meets the need. Share a separate copy without your signature when you only need to show what is on the screen."
+        ],
+        "links": [
+          {
+            "title": "How to save one PDF page as an image on iPhone",
+            "href": "/tutu/guides/save-pdf-page-as-image-iphone/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -749,6 +764,14 @@
       {
         "title": "Capture a full page on iPhone",
         "href": "https://support.apple.com/en-us/guide/iphone/iphc872c0115/ios"
+      },
+      {
+        "title": "Add items in Markup",
+        "href": "https://support.apple.com/en-ie/guide/iphone/iphcdb1d0bc7/27/ios/27"
+      },
+      {
+        "title": "Add or reuse a signature",
+        "href": "https://support.apple.com/en-sg/guide/iphone/iph1d3607e5c/27/ios/27"
       }
     ]
   },
@@ -850,7 +873,7 @@
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "title": "How to annotate iPhone screenshots for a bug report",
-    "description": "Prepare an iPhone bug-report screenshot, annotate the control, and check that fine labels are readable in the attachment the recipient receives.",
+    "description": "Prepare readable screenshots for an iPhone bug report and copy the exact error text so support can search and reproduce it.",
     "intro": [
       "Capture the screen just before the problem and another showing the result. Give each screenshot the same number as the written step it illustrates. This lets the reader follow your taps and see where the result changed."
     ],
@@ -898,6 +921,21 @@
             "href": "/tutu/guides/annotate-screenshot-iphone/#markup-magnifier-missing"
           }
         ]
+      },
+      {
+        "id": "copy-error-text-with-live-text",
+        "title": "Copy the exact error text from a screenshot with Live Text",
+        "paragraphs": [
+          "In Photos, open the screenshot on an iPhone XS, XR or later with iOS 15 or later. Tap Live Text when the icon is shown, select the error line and tap Copy. Paste it into the report beside the annotated screenshot so support can search for the message.",
+          "Compare the pasted text with the image. In a test error such as “SYNC-O01”, the letter O and digit 0 may look similar. Preserve the characters and line breaks that help reproduce the issue. Leave out passwords, session codes and account details.",
+          "If Live Text is missing, check Settings → General → Language & Region and enable Live Text where available. If the font is too small or the language unsupported, type the line manually and attach a legible crop showing the relevant context."
+        ],
+        "links": [
+          {
+            "title": "How to annotate a screenshot on iPhone",
+            "href": "/tutu/guides/annotate-screenshot-iphone/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -926,6 +964,10 @@
       {
         "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios",
         "title": "Apple Photos sharing options"
+      },
+      {
+        "title": "Copy text with Live Text",
+        "href": "https://support.apple.com/en-in/120004"
       }
     ]
   },
@@ -1594,6 +1636,10 @@
           {
             "title": "How to annotate iPhone screenshots for a bug report",
             "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/"
+          },
+          {
+            "title": "How to save one PDF page as an image on iPhone",
+            "href": "/tutu/guides/save-pdf-page-as-image-iphone/"
           }
         ]
       }
@@ -1720,6 +1766,10 @@
           {
             "title": "How to convert an iPhone HEIC photo to JPG before uploading",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/#resize-jpeg-without-cropping"
+          },
+          {
+            "title": "How to crop a photo to a square on iPhone",
+            "href": "/tutu/guides/crop-photo-to-square-iphone/"
           }
         ]
       }
@@ -1747,7 +1797,7 @@
   },
   "put-two-photos-side-by-side-iphone": {
     "title": "How to put two photos side by side on iPhone",
-    "description": "Make one before-and-after image on iPhone with Shortcuts. Check panel order and use the same crop to show exactly what changed.",
+    "description": "Use iPhone Shortcuts to combine two photos side by side or vertically and check the order before sharing.",
     "intro": [
       "Build a shortcut with Select Photos, Combine Images set to Horizontally, and Save to Photo Album. Run it with the original and the edited copy, then check left and right in the new image."
     ],
@@ -1785,6 +1835,21 @@
             "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/"
           }
         ]
+      },
+      {
+        "id": "combine-photos-vertically",
+        "title": "How to stack two photos vertically on iPhone",
+        "paragraphs": [
+          "Open the shortcut you made above. In Combine Images, change Horizontally to Vertically and keep Save to Photo Album connected to the combined output. You can duplicate the shortcut first if you want to keep both layout choices.",
+          "For a repair comparison on a narrow screen, select the original and then the edited photo. Start with the same crop, then check that the original is on top and the edited version is below. If the order differs, try the opposite selection order or label each half.",
+          "Check the result at the size people will see in chat. If the strip is too tall and small lettering is hard to read, share the two files individually or put them on separate PDF pages."
+        ],
+        "links": [
+          {
+            "title": "How to combine iPhone screenshots into one PDF",
+            "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1805,6 +1870,136 @@
       {
         "title": "Combine Images action walkthrough",
         "href": "https://maketecheasier.com/put-two-photos-side-by-side-iphone/"
+      }
+    ]
+  },
+  "crop-photo-to-square-iphone": {
+    "title": "How to crop a photo to a square on iPhone",
+    "description": "Use a square crop in iPhone Photos, leave room for a circular profile preview, and check the exported photo before uploading.",
+    "intro": [
+      "In Photos, open a copy, tap Edit → Crop, then choose Square in the aspect ratio menu. If it is for a profile picture, leave room around the face so the app can show it in a circle without cutting off the ears or chin."
+    ],
+    "steps": [
+      {
+        "title": "Keep a separate original",
+        "text": "Tap More → Duplicate in Photos. Open the duplicate for your square crop so the wide version stays available."
+      },
+      {
+        "title": "Choose the square preset",
+        "text": "Tap Edit and open Crop. Tap the aspect ratio button, then choose Square. Move the photo within the square to put the important detail near the center."
+      },
+      {
+        "title": "Leave a little margin",
+        "text": "For a dog profile picture, keep both ears and the chin away from the edges. Imagine a circle inside the square and keep important details away from its corners. For a product, leave room around the entire item."
+      },
+      {
+        "title": "Check the upload preview",
+        "text": "Tap Done and reopen the cropped copy. In Photos, swipe up or tap Info to check that the width and height are equal. Preview the image in the destination app before confirming."
+      }
+    ],
+    "imageAlt": "A wide dog photo beside a centered square crop with an illustrated circular profile preview.",
+    "mediaNote": "Leave some space around the subject so its features are visible in a circle.",
+    "sections": [
+      {
+        "id": "if-the-square-crop-is-too-tight",
+        "title": "If important details do not fit",
+        "paragraphs": [
+          "Zoom back out within the crop or choose a wider original. If you need every edge of the image, put it on a square canvas with margins in a layout editor. A square crop of a wide image always removes some of the sides.",
+          "If the form asks for exactly 600 × 600 pixels, make the square first and resize a copy to the required dimensions. Cropping to the Square preset gives equal sides, but the actual pixel count depends on the original and the framing."
+        ],
+        "links": [
+          {
+            "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+            "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/#resize-jpeg-without-cropping"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can I use a screenshot to make the square?",
+        "text": "Use the original photo when available. It usually leaves more room to crop and avoids adding phone interface elements."
+      },
+      {
+        "title": "Will the Square preset make the actual file round?",
+        "text": "The saved image is square. Many profile screens apply their own circular mask at display time."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Crop photos in Photos",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph0f3ebb1dd/ios"
+      },
+      {
+        "title": "See photo dimensions",
+        "href": "https://support.apple.com/en-ie/guide/iphone/iph0edb9c18f/27/ios/27"
+      }
+    ]
+  },
+  "save-pdf-page-as-image-iphone": {
+    "title": "How to save one PDF page as an image on iPhone",
+    "description": "Export a single PDF page as JPEG or PNG in iPhone Preview and keep the original document intact.",
+    "intro": [
+      "In Preview on iOS 26 or later, duplicate the PDF, keep only the page you need in that copy, then export it as JPEG or PNG. For a one-page PDF, you can go straight to Export."
+    ],
+    "steps": [
+      {
+        "title": "Make a working copy",
+        "text": "Open the PDF in Preview. Use the menu beside its filename and choose Duplicate. Check the filename before editing. For example, keep the original three-page handout and name the copy Whale diagram."
+      },
+      {
+        "title": "Keep the intended page",
+        "text": "Tap the page to reveal controls and show the thumbnail sidebar. Touch and hold each page you do not need in the copy and choose Delete Page. Check the remaining thumbnail against the original before exporting."
+      },
+      {
+        "title": "Choose an image format",
+        "text": "From the menu beside the copy’s filename, tap Export. Choose JPEG for a form that requires it, or PNG if the recipient accepts it and the page has small lettering or crisp lines. If a resolution setting appears, use enough for the smaller details and check the resulting size."
+      },
+      {
+        "title": "Open the saved image",
+        "text": "Find the export in Files. Check its format, all four corners and the smallest label. Send the image file and keep the original PDF for readers who need searchable text or working links."
+      }
+    ],
+    "imageAlt": "A whale diagram is shown as one image beside the document pages it came from.",
+    "mediaNote": "Export only the page you need and keep the original document available.",
+    "sections": [
+      {
+        "id": "pdf-page-export-troubleshooting",
+        "title": "If you cannot export from Preview",
+        "paragraphs": [
+          "For an informal chat, fit the entire page on screen, take a screenshot and crop away the viewer controls. Check if the smallest text is readable. For a form with image dimensions or a scan-quality requirement, export from a PDF editor on another device.",
+          "When the file contains private details, make and verify a safe sharing copy. Check both the visible contents and the file you attach. Use the original PDF when exact text selection, accessible reading or link navigation is important."
+        ],
+        "links": [
+          {
+            "title": "How to blur part of a picture on iPhone",
+            "href": "/tutu/guides/blur-part-of-picture-iphone/#check-a-redacted-sharing-copy"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Is a JPG the same size as the PDF page?",
+        "text": "An image has pixel dimensions. Those depend on its export resolution and can differ from the dimensions requested by a form."
+      },
+      {
+        "title": "Can I tap links in the exported image?",
+        "text": "The export renders the page visually. Keep the PDF if readers need its interactive links or selectable text."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Export images from Preview",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph61c20afe1/27/ios/27"
+      },
+      {
+        "title": "Edit PDF pages in Preview",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iphbf4977cff/27/ios/27"
+      },
+      {
+        "title": "Duplicate a PDF in Preview",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph0bd249ff4/27/ios/27"
       }
     ]
   }

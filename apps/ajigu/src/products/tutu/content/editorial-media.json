@@ -42,7 +42,7 @@
       "blur-part-of-picture-iphone",
       "watermark-photos-iphone"
     ],
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "getting-started": {
     "cover": "/tutu/assets/feature-previews/startup-mode-cover.webp",
@@ -90,7 +90,7 @@
     "updated": "2026-12-11"
   },
   "annotate-iphone-screenshots-for-bug-reports": {
-    "updated": "2026-12-09",
+    "updated": "2026-12-13",
     "shot": "annotation",
     "video": true,
     "related": ["annotate-screenshot-iphone", "blur-part-of-picture-iphone"]
@@ -154,7 +154,7 @@
     ]
   },
   "combine-iphone-screenshots-into-one-pdf": {
-    "updated": "2026-12-11",
+    "updated": "2026-12-13",
     "cover": "/tutu/assets/guide-editorial/2026-12-11/pdf.webp",
     "screenshot": "/tutu/assets/guide-editorial/2026-12-11/pdf.webp",
     "video": false,
@@ -182,7 +182,7 @@
     ]
   },
   "compress-iphone-photo-for-upload": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "cover": "/tutu/assets/guide-editorial/2026-12-12/compress.webp",
     "screenshot": "/tutu/assets/guide-editorial/2026-12-12/compress.webp",
     "video": false,
@@ -196,7 +196,7 @@
     ]
   },
   "put-two-photos-side-by-side-iphone": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "cover": "/tutu/assets/guide-editorial/2026-12-12/side-by-side.webp",
     "screenshot": "/tutu/assets/guide-editorial/2026-12-12/side-by-side.webp",
     "video": false,
@@ -207,6 +207,34 @@
       "remove-objects-from-photos-iphone",
       "annotate-screenshot-iphone",
       "combine-iphone-screenshots-into-one-pdf"
+    ]
+  },
+  "crop-photo-to-square-iphone": {
+    "updated": "2026-12-13",
+    "cover": "/tutu/assets/guide-editorial/2026-12-13/square-crop.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-13/square-crop.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": [
+      "compress-iphone-photo-for-upload",
+      "watermark-photos-iphone",
+      "convert-heic-to-jpg-on-iphone"
+    ]
+  },
+  "save-pdf-page-as-image-iphone": {
+    "updated": "2026-12-13",
+    "cover": "/tutu/assets/guide-editorial/2026-12-13/pdf-page.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-13/pdf-page.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": [
+      "combine-iphone-screenshots-into-one-pdf",
+      "annotate-screenshot-iphone",
+      "compress-iphone-photo-for-upload"
     ]
   }
 }

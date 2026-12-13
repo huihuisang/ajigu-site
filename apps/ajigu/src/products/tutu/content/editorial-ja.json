@@ -644,7 +644,7 @@
   },
   "annotate-screenshot-iphone": {
     "title": "iPhoneのスクショに矢印や丸を入れる方法",
-    "description": "iPhoneで矢印や丸を付ける手順と、Safariでページ全体を撮って書き込み、画像やPDFで保存する方法を紹介します。",
+    "description": "iPhoneのスクリーンショットやWebページに矢印、ラベル、手書きの署名を加え、保存画像を確認します。",
     "intro": [
       "スクショで「ここを押して」と伝えるなら矢印を一つ置き、複数のボタンを順に押すなら番号を付けます。読む人が画面上の文字も確認できるよう、印の位置を少しずらすのがコツです。"
     ],
@@ -749,6 +749,21 @@
             "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/ja/"
           }
         ]
+      },
+      {
+        "id": "add-a-signature-to-a-screenshot",
+        "title": "iPhoneのスクショに手書きの署名を入れるには",
+        "paragraphs": [
+          "「写真」でスクショのコピーを開き、編集画面からマークアップに進みます。＋を押し、「署名を追加」が表示されたら選びます。署名やイニシャルを書いて確定し、空いている所へ移動します。",
+          "確認用の画像なら、大事な文字を隠さない場所にイニシャルを置きます。保存後に送る画像を開き直し、位置を確認します。作成済みの署名は対応するマークアップ画面で再利用できるため、選ぶ署名をよく確認します。",
+          "項目がなければ、スクショのコピーを「写真」で開いてマークアップを試します。文字入力でよい場合は「テキストを追加」を使います。画面だけを見せたいときは署名の入っていないコピーを送ります。"
+        ],
+        "links": [
+          {
+            "title": "iPhoneでPDFの1ページだけを画像にする方法",
+            "href": "/tutu/guides/save-pdf-page-as-image-iphone/ja/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -789,6 +804,14 @@
       {
         "title": "フルページのスクリーンショットを撮る",
         "href": "https://support.apple.com/ja-jp/guide/iphone/iphc872c0115/ios"
+      },
+      {
+        "title": "マークアップで項目を追加する",
+        "href": "https://support.apple.com/en-ie/guide/iphone/iphcdb1d0bc7/27/ios/27"
+      },
+      {
+        "title": "署名を追加して再利用する",
+        "href": "https://support.apple.com/en-sg/guide/iphone/iph1d3607e5c/27/ios/27"
       }
     ]
   },
@@ -1026,7 +1049,7 @@
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "title": "iPhoneのスクショに番号を付けてアプリの不具合を報告する方法",
-    "description": "iPhoneの不具合報告用のスクリーンショットに印を付け、相手が受け取った画像で小さな文字を読めるか確認します。",
+    "description": "iPhoneで不具合報告に使うスクリーンショットを整え、エラーの原文もコピーして再現しやすくします。",
     "intro": [
       "問題が起きる直前の画面と、結果が分かる画面を撮ります。スクリーンショットには文章の手順と同じ番号を付けます。読む人が操作順を追い、どこで問題が起きたかを確認できます。"
     ],
@@ -1074,6 +1097,21 @@
             "href": "/tutu/guides/annotate-screenshot-iphone/ja/#markup-magnifier-missing"
           }
         ]
+      },
+      {
+        "id": "copy-error-text-with-live-text",
+        "title": "テキスト認識表示でスクショのエラー文をコピーする",
+        "paragraphs": [
+          "iOS 15以降のiPhone XS、XR以降で、「写真」からスクショを開きます。テキスト認識表示のボタンが出たらタップし、エラー行を選んでコピーします。書き込んだスクショに加えて文面も報告に貼り付けると、サポート担当者が検索できます。",
+          "貼り付けた文面を画像と照らし合わせます。例のエラーコード「SYNC-O01」では、アルファベットのOと数字の0が似ています。再現に必要な文字と行を残し、パスワード、セッションコード、アカウント情報は除きます。",
+          "ボタンが見当たらなければ「設定」の「一般」から「言語と地域」を開き、テキスト認識表示をオンにできるか確認します。文字が小さすぎる場合や対応外の言語では、手で転記し、周囲も読めるスクショを添えます。"
+        ],
+        "links": [
+          {
+            "title": "iPhoneのスクショに矢印や丸を入れる方法",
+            "href": "/tutu/guides/annotate-screenshot-iphone/ja/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1102,6 +1140,10 @@
       {
         "href": "https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios",
         "title": "Apple 写真の共有オプション"
+      },
+      {
+        "title": "テキスト認識表示で文字をコピーする",
+        "href": "https://support.apple.com/en-in/120004"
       }
     ]
   },
@@ -1521,6 +1563,10 @@
           {
             "title": "iPhoneのスクショに番号を付けてアプリの不具合を報告する方法",
             "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/ja/"
+          },
+          {
+            "title": "iPhoneでPDFの1ページだけを画像にする方法",
+            "href": "/tutu/guides/save-pdf-page-as-image-iphone/ja/"
           }
         ]
       }
@@ -1647,6 +1693,10 @@
           {
             "title": "iPhoneのHEIC写真をアップロード前にJPGに変換する方法",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/ja/#resize-jpeg-without-cropping"
+          },
+          {
+            "title": "iPhoneで写真を正方形にトリミングする方法",
+            "href": "/tutu/guides/crop-photo-to-square-iphone/ja/"
           }
         ]
       }
@@ -1674,7 +1724,7 @@
   },
   "put-two-photos-side-by-side-iphone": {
     "title": "iPhoneで写真2枚を横に並べて1枚にする方法",
-    "description": "iPhoneの「ショートカット」で編集前後の画像を1枚にまとめます。左右の順番と構図をそろえ、変化が伝わるようにします。",
+    "description": "iPhoneの「ショートカット」で写真2枚を横または縦に並べ、保存してから順番を確かめます。",
     "intro": [
       "「写真を選択」「イメージを結合」「写真アルバムに保存」をこの順に追加し、結合方向を横にします。元の画像と編集した画像を選んで実行し、保存した画像の左右を確認します。"
     ],
@@ -1712,6 +1762,21 @@
             "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/ja/"
           }
         ]
+      },
+      {
+        "id": "combine-photos-vertically",
+        "title": "iPhoneで写真2枚を縦に並べるには",
+        "paragraphs": [
+          "先ほど作ったショートカットを開き、「イメージを結合」の向きを横から縦に変更します。「写真アルバムに保存」には結合結果が渡るようにします。横並びも使う場合は、先にショートカットを複製します。",
+          "細い画面で編集前後を比べるなら、同じ範囲を切り取った元の写真と編集後の写真を順に選びます。元の写真が上、編集後が下になっているか見ます。逆なら選ぶ順番を変えるか、各画像に短い見出しを付けます。",
+          "チャットで見える大きさまで縮めて確認します。縦長になりすぎて文字が読めない場合は、画像を個別に送るか、PDFの別々のページに分けます。"
+        ],
+        "links": [
+          {
+            "title": "iPhoneで複数のスクショを1つのPDFにまとめる方法",
+            "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/ja/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1732,6 +1797,136 @@
       {
         "title": "イメージを結合する操作例",
         "href": "https://maketecheasier.com/put-two-photos-side-by-side-iphone/"
+      }
+    ]
+  },
+  "crop-photo-to-square-iphone": {
+    "title": "iPhoneで写真を正方形にトリミングする方法",
+    "description": "iPhoneの「写真」で正方形に切り取り、丸いプロフィール表示に収まるか投稿前に確認します。",
+    "intro": [
+      "「写真」でコピーを開き、編集画面の「切り取り」で縦横比を「スクエア」にします。プロフィール画像に使う場合は顔の周囲を少し広く残すと、丸く表示されたときに耳やあごが切れにくくなります。"
+    ],
+    "steps": [
+      {
+        "title": "元の写真を残す",
+        "text": "「写真」のその他メニューで「複製」を選びます。コピーだけを切り取れば、元の横長の構図はそのまま使えます。"
+      },
+      {
+        "title": "正方形を選ぶ",
+        "text": "編集画面で「切り取り」を開き、縦横比ボタンをタップして「スクエア」を選びます。枠の中で写真を動かし、大事な部分を中央に寄せます。"
+      },
+      {
+        "title": "四隅に余白を取る",
+        "text": "犬のアイコンなら耳とあごを端から離します。正方形の中に円が入ると考え、大事な部分を四隅に置かないようにします。商品なら本体全体が収まるよう少し余白を残します。"
+      },
+      {
+        "title": "アップロード時の表示を確認する",
+        "text": "「完了」を押して画像を開き直します。上にスワイプするか情報ボタンを押し、幅と高さのピクセル数が同じか確認します。設定を確定する前に、アップロード先でもプレビューします。"
+      }
+    ],
+    "imageAlt": "横長の犬の写真と、犬の顔を中心に切り取った正方形。円はアイコンの表示範囲を示す。",
+    "mediaNote": "顔の周りに余裕を残し、丸く表示されたときの見え方を確認します。",
+    "sections": [
+      {
+        "id": "if-the-square-crop-is-too-tight",
+        "title": "大事な部分が正方形に収まらないとき",
+        "paragraphs": [
+          "枠内で写真を縮小するか、より広い範囲が写った元画像を使います。端まで全部残したい場合は、レイアウト用の編集アプリで正方形の用紙に余白付きで配置します。横長の写真から直接切り取れば、左右の一部が欠けます。",
+          "フォームが600 × 600ピクセルを指定する場合は、先に正方形にし、コピーをそのサイズに縮小します。「スクエア」は縦横比の設定です。実際のピクセル数は元画像や切り取る範囲で変わります。"
+        ],
+        "links": [
+          {
+            "title": "iPhoneのHEIC写真をアップロード前にJPGに変換する方法",
+            "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/ja/#resize-jpeg-without-cropping"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "スクリーンショットを切り取ってもいいですか？",
+        "text": "元の写真があれば、そちらを使うと切り取る範囲に余裕があり、端末の画面表示も写り込みません。"
+      },
+      {
+        "title": "「スクエア」を選ぶと画像ファイルも丸くなりますか？",
+        "text": "保存される画像は正方形です。プロフィール画面によっては表示するときに四隅を隠します。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "「写真」でトリミングする",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph0f3ebb1dd/ios"
+      },
+      {
+        "title": "写真のピクセル数を確認する",
+        "href": "https://support.apple.com/en-ie/guide/iphone/iph0edb9c18f/27/ios/27"
+      }
+    ]
+  },
+  "save-pdf-page-as-image-iphone": {
+    "title": "iPhoneでPDFの1ページだけを画像にする方法",
+    "description": "iPhoneの「プレビュー」で必要なPDFページをJPEGやPNGに書き出し、元のPDFを残します。",
+    "intro": [
+      "iOS 26以降の「プレビュー」でPDFを複製し、コピーに必要な1ページだけを残してJPEGまたはPNGで書き出します。もとから1ページのPDFならそのまま書き出せます。"
+    ],
+    "steps": [
+      {
+        "title": "作業用のコピーを作る",
+        "text": "「プレビュー」でPDFを開き、ファイル名の横にあるメニューから「複製」を選びます。編集する前に名前を確認します。たとえば3ページの資料を残し、コピーに「クジラの図」のような名前を付けます。"
+      },
+      {
+        "title": "使うページだけを残す",
+        "text": "ページをタップして操作ボタンを出し、サイドバーでサムネールを表示します。コピー側で不要なページを長押しし、「ページを削除」を選びます。残したページを元のPDFと照合します。"
+      },
+      {
+        "title": "形式を選ぶ",
+        "text": "コピーのファイル名の横から「書き出す」を選びます。フォームで指定されているならJPEG、細い線や小さな文字が多く受け取り側が対応しているならPNGを選びます。解像度を設定できる場合は細部が読める値を選び、書き出したあとに容量を確認します。"
+      },
+      {
+        "title": "保存した画像を開く",
+        "text": "「ファイル」で書き出した画像を開き、形式、四隅、一番小さい文字を確認します。画像を添付し、文字の検索やリンクを使う場合に備えて元のPDFも残します。"
+      }
+    ],
+    "imageAlt": "複数ページの資料から、クジラの図があるページだけを1枚の画像にする例。",
+    "mediaNote": "必要な1ページを書き出し、元の資料は全ページ残しておきます。",
+    "sections": [
+      {
+        "id": "pdf-page-export-troubleshooting",
+        "title": "「プレビュー」で書き出せないとき",
+        "paragraphs": [
+          "チャットに手軽に貼るなら、ページ全体を表示してスクリーンショットを撮り、閲覧アプリのボタンを切り取ります。小さい文字まで読めるか拡大して確認します。画像サイズやスキャン品質の指定がある場合は別の端末のPDF編集アプリで書き出します。",
+          "個人情報が含まれる場合は、共有用のコピーを用意して表示内容と添付ファイルを確認します。テキスト選択や読み上げ、リンクの操作が必要な場合は元のPDFを使います。"
+        ],
+        "links": [
+          {
+            "title": "iPhoneで写真にモザイクをかける方法｜顔・スクショの一部",
+            "href": "/tutu/guides/blur-part-of-picture-iphone/ja/#check-a-redacted-sharing-copy"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "JPGのサイズは元のPDFと同じですか？",
+        "text": "画像はピクセル数で表します。出力解像度で変わるため、送信先の指定と見比べてください。"
+      },
+      {
+        "title": "書き出した画像のリンクはタップできますか？",
+        "text": "そのページの見た目を画像にします。リンクの操作や文字の選択が必要ならPDFを残してください。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "プレビューから画像を書き出す",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph61c20afe1/27/ios/27"
+      },
+      {
+        "title": "プレビューでPDFのページを編集する",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iphbf4977cff/27/ios/27"
+      },
+      {
+        "title": "プレビューでPDFを複製する",
+        "href": "https://support.apple.com/en-gb/guide/iphone/iph0bd249ff4/27/ios/27"
       }
     ]
   }
