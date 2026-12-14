@@ -45,6 +45,7 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
     ...routes,
     ...generated.map((page) => page.route),
     "/walkbox/privacy/",
+    "/typenote/guides/keyboard-sounds-not-working/",
     ...tutuGuides.flat(),
     ...moodskGuides.flat(),
   ];

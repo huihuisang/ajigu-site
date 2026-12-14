@@ -226,6 +226,44 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
         };
       });
   }
+  if (id === "typenote" && locale === "en") {
+    return [
+      {
+        ...item(
+          "keyboard-sounds-not-working",
+          "TypeNote Not Playing Keyboard Sounds on Mac?",
+          "If your Mac plays other audio but TypeNote is silent, test with a blank TextEdit document, then check the active sound and Input Monitoring in that order.",
+          [
+            {
+              title: "Start with two simple checks",
+              body: "Play a short sound in another app first. If you cannot hear that either, check mute, volume, and <a href='https://support.apple.com/en-us/102411'>the selected sound output</a>, especially after connecting a display or headphones. Then open a blank TextEdit document and type a few ordinary letters. Do not test in a password field or with a keyboard shortcut.",
+            },
+            {
+              title: "Check the app and choose a bundled sound",
+              body: "Open TypeNote from Applications if its menu bar icon is absent. If the TypeNote menu says Paused, turn on the switch beside its title. Select a built-in demo score and a bundled instrument such as Acoustic Grand Piano. Check that the instrument volume is not all the way down. Retest in TextEdit before switching back to an imported SoundFont or score. If a built-in sound works, start by checking the imported file or selection, not your Mac permissions.",
+            },
+            {
+              title: "Check Input Monitoring for TypeNote only",
+              body: "If typing works but the sound does not, open Apple menu → System Settings → Privacy &amp; Security → Input Monitoring. Turn on access for the copy of TypeNote you chose to install, then quit and reopen the app if prompted. <a href='https://support.apple.com/en-bn/guide/mac-help/mchl4cedafb6/mac'>Apple explains what this permission allows</a>. Do not change access for unrelated apps.",
+            },
+            {
+              title: "If it works in TextEdit but not somewhere else",
+              body: "If ordinary letters play in TextEdit, your audio and basic key detection worked in that test. Try the same letters in a normal document in the affected app. TypeNote 1.0 skips key presses with Command, Control, or Option held, so keyboard shortcuts are not a useful sound test. Leave password and other protected inputs out of the test.",
+            },
+            {
+              title: "Stop changing settings once the cause is clear",
+              body: "If other apps are also silent, fix the output first. If only imported sounds fail, keep a bundled sound selected while checking the import. If TypeNote remains silent in TextEdit with a bundled instrument and Input Monitoring enabled, note your macOS version and whether other audio works. That is more useful in a support report than a list of unrelated settings you changed.",
+            },
+          ],
+          "/studio/screens/typenote-library.webp",
+          undefined,
+          true,
+        ),
+        index: "02",
+        updated: "2026-12-08",
+      },
+    ];
+  }
   if (id === "gosleep" && locale === "en") {
     return gosleepGuides.map((guide, index) => ({
       ...item(
