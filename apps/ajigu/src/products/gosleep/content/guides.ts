@@ -48,10 +48,10 @@ export const gosleepGuides = [
   },
   {
     slug: "no-sleep-recordings",
-    updated: "2026-12-13",
+    updated: "2026-12-14",
     title: "No Sleep Recordings in the Morning? Check These Things First",
     description:
-      "Missing sleep clips or history after moving to a new iPhone? Check sessions, retained audio, storage, and sync before deleting original recordings.",
+      "Missing sleep clips? Check saved sessions, force-quitting, retained audio, storage, and phone transfers before deleting original recordings.",
     steps: [
       {
         title: "Check whether a session exists",
@@ -84,6 +84,10 @@ export const gosleepGuides = [
       {
         title: "Check missing history after moving to a new iPhone",
         body: '<p>Keep the old iPhone and its playable clips available while checking the new one. Installing Go Sleep again or seeing an active purchase does not, by itself, verify that every report and audio file transferred. A saved report and a playable clip need separate checks.</p><ol><li>On the old device, identify a few records you still need and confirm which clips actually play. Note their dates and saved session times.</li><li>If you use Go Sleep’s optional private iCloud Sync, check the Apple Account and sync settings on both devices. Its <a href="https://apps.apple.com/us/app/go-sleep-snore-recorder/id6799618137">public description</a> says private sync is free; that does not promise recovery of audio already removed by retention.</li><li>Allow any actual sync or restore process to complete using the conditions it requests. On the new phone, compare the chosen reports and replay the corresponding available clips rather than treating a populated history list as a complete transfer.</li><li>If something remains missing, preserve the old device’s data and contact <a href="/gosleep/support/">support</a> with both app/iOS versions, the affected dates, and visible sync or restore messages. Do not send private audio unless needed and agreed.</li></ol><p><a href="https://support.apple.com/en-us/108770">Apple distinguishes iCloud syncing from iCloud Backup</a>. Neither a purchase receipt nor more cloud capacity proves that a particular file was in a successful backup or sync. This checklist does not prescribe restoring over the new phone or guarantee that every type of data transfers the same way.</p><p>For example, finding a December 10 report on the new phone while only the old phone plays its clip is an incomplete playback check, not proof that the original was lost. Preserve that original and use the <a href="/gosleep/guides/night-sounds/#export-a-clip-without-publishing">private export checklist</a> for important playable examples. Erasing or trading in the old phone should follow your own verified transfer, not an assumption made from an empty list.</p>',
+      },
+      {
+        title: "Locking the screen is different from swiping the recorder away",
+        body: '<p>Do not treat swiping Go Sleep away in the App Switcher as the normal way to leave a recording running. Locking the screen, moving to another app, and deliberately quitting the recorder are different actions. After a quit or restart, inspect the actual saved period instead of assuming that recording continued or resumed automatically.</p><ol><li>For an overnight attempt, deliberately start the intended session and check the recording state shown in the app.</li><li>Use the <a href="/gosleep/guides/record-sleep-talking-iphone/#step-4">short locked-screen check</a> to examine that setup while awake. Do not replace it with swiping the app’s preview away.</li><li>If you already quit the recorder, reopen it and compare the saved session’s start/end with the quit time you remember. If you want to continue and it is no longer recording, deliberately start another session and note the new period.</li><li>If the app was frozen, preserve any visible message and useful recordings before following app troubleshooting. Contact <a href="/gosleep/support/">support</a> with the iOS/app version and the sequence of actions if the problem repeats.</li></ol><p><a href="https://support.apple.com/en-euro/guide/iphone/iph83bfec492/ios">Apple explains quitting and reopening an app</a> and notes that routine quitting is generally unnecessary. That is not a promise that an active audio recorder uses no resources; it is a reason not to turn an App Switcher cleanup habit into an overnight recording method.</p><p>For example, a session ending around the time you swiped away its app does not describe sounds later that night. Preserve that timing as context, not proof of a particular failure mechanism. If a widget is your preferred entry, use the <a href="/gosleep/guides/start-sleep-recording-iphone-widget/">Home Screen workflow</a> and verify the session after any required app opening or permission step.</p>',
       },
     ],
   },
@@ -150,10 +154,10 @@ export const gosleepGuides = [
   },
   {
     slug: "read-sleep-sound-report",
-    updated: "2026-12-12",
+    updated: "2026-12-14",
     title: "How to Read a Go Sleep Sound Report",
     description:
-      "Read a Go Sleep sound report: check dates across midnight, compare counts and duration, and separate sound observations from sleep stages.",
+      "Read a Go Sleep report: check event times, waking notes, dates, counts and duration without treating sounds as sleep stages or causes of awakening.",
     steps: [
       {
         title: "A missing snoring score is not the same as zero",
@@ -178,6 +182,10 @@ export const gosleepGuides = [
       {
         title: "Find an overnight session when the date looks wrong",
         body: '<p>Locate the recording by its saved start and end times before deciding that it is missing or on the wrong day. An overnight period can cross midnight, while a report label, an event timestamp, and an exported file’s date describe different things. This guide does not assume a particular calendar-grouping rule in Go Sleep.</p><ol><li>Check the intended bedtime date and the following morning in the app’s available history. Open likely sessions and read the saved period, rather than relying only on a day heading.</li><li>Compare the session times with what you remember recording. Note whether you started after midnight, travelled between time zones, or changed the phone’s date settings.</li><li>If the phone clock itself is wrong, follow <a href="https://support.apple.com/en-gb/101619">Apple’s date and time troubleshooting</a>. Check the current controls for your iOS version. Do not change the device clock simply to move an app record to another day.</li><li>If you still cannot identify the session, preserve the record and ask <a href="/gosleep/support/">support</a> how that version groups nights. Include the displayed date, start/end times, iOS/app versions, and any time-zone change, without sending private audio by default.</li></ol><p><strong>Illustrative example:</strong> a session from 11:45 p.m. on December 11 to 6:30 a.m. on December 12 spans two calendar dates. A clip at 1:10 a.m. falls within that period. A video exported on December 13 has a later file date, which does not move the original sound event to December 13.</p><p>If you cannot find a saved session on either relevant date, continue with the <a href="/gosleep/guides/no-sleep-recordings/">missing-recordings checklist</a>. If only the original clip is unavailable, use its separate retention section. Do not delete, reinstall, or rewrite old records as the first response to an unclear date; preserve the information needed to understand the display.</p>',
+      },
+      {
+        title: "Compare an event time with a waking note without assuming the cause",
+        body: '<p>A retained sound near a remembered waking time can be useful context, but it does not prove that the sound woke you. A Go Sleep event time is an audio observation, not a verified awakening marker or a measurement of why you woke.</p><ol><li>If you happen to remember a waking moment, note its approximate time when convenient. Do not deliberately interrupt your sleep to produce observations for the app.</li><li>Check whether the saved session actually covers that period, and locate any available event nearby. Do not invent sound for an unrecorded gap.</li><li>Replay the clip and describe what was audible, keeping uncertainty about its source. A sound may come from someone who was already awake or from another person in the room.</li><li>Keep the remembered time and the audio time as separate fields. If either is uncertain, mark it approximate; a close match is still not a causal test.</li></ol><p><strong>Illustrative note:</strong> “I remember being awake around 3:15 a.m.; a retained clip at 3:12 contains repeated rough sounds; I do not know whether that sound woke me.” That is more faithful to the observation than “the app confirmed why I woke up.” A different ordering of sounds and wakefulness is also possible.</p><p>Go Sleep saves selected events rather than continuous raw audio. The absence of a nearby clip cannot establish that the room was silent or explain the waking moment. For a practical way to keep the two observations together, use the <a href="/gosleep/guides/sleep-sound-diary-apple-notes/">private Notes diary</a>. The <a href="#step-5">sound-timeline and sleep-stage explanation</a> covers the related measurement boundary.</p><p>If persistent sleep or breathing concerns prompted the review, keep your own symptoms separate from the app label and discuss them with a healthcare professional. Do not delay advice while trying to obtain a matching sound clip.</p>',
       },
     ],
   },
@@ -332,10 +340,10 @@ export const gosleepGuides = [
   },
   {
     slug: "trim-sleep-recording-video-iphone",
-    updated: "2026-12-13",
+    updated: "2026-12-14",
     title: "How to Trim a Sleep Recording Video on iPhone",
     description:
-      "Shorten an exported Go Sleep clip in Photos, save a separate copy, and check its sound and private details before sharing. Keep the original recording intact.",
+      "Trim an exported Go Sleep video in Photos, keep a separate copy, and troubleshoot silent playback before sharing the checked excerpt.",
     steps: [
       {
         title: "Start with an exported video and choose the excerpt",
@@ -356,6 +364,68 @@ export const gosleepGuides = [
       {
         title: "Share the checked copy without treating trimming as anonymization",
         body: '<p>Select the checked shorter file when sharing, rather than accidentally attaching the full export next to it. Review the recipient and channel. If the recording is for a clinic, ask what it accepts and explain that the example was shortened; the <a href="/gosleep/guides/read-sleep-sound-report/#step-3">appointment-record checklist</a> explains what context to keep.</p><p>A trimmed file is not guaranteed anonymous, and editing a Photos copy does not erase the original in Go Sleep or every other saved copy. Photos also has its own cloud and sharing settings, separate from the recorder.</p><p>If you cannot create an excerpt with enough context and appropriate privacy, keep a written description instead of publishing the audio. For locating the source and understanding where copies appear, use the <a href="/gosleep/guides/voice-memos-vs-sleep-recorder-iphone/#step-6">recording-location checklist</a>. Keep the checked excerpt clearly identified as an excerpt.</p>',
+      },
+      {
+        title: "The exported video plays, but you cannot hear the sound",
+        body: '<p>First distinguish a playback problem from a silent exported copy. A moving video card does not prove that its audio is audible, while silence on one speaker route does not prove that the original Go Sleep clip has no sound. Preserve the in-app original and the full export while checking.</p><ol><li>Open the saved video in Photos and reveal its playback controls. Check the video’s mute/volume control and the current media volume at a comfortable level. <a href="https://support.apple.com/en-gb/guide/iphone/iph3d267610/26/ios/26">Apple’s Photos playback guide</a> shows the video controls.</li><li>Check where playback is going, such as the phone speaker or connected headphones. Use a familiar, non-private audio source to check that output route if needed; this checks playback, not the microphone originally used to record.</li><li>Replay the original event in Go Sleep. Then compare the untrimmed export with the shorter copy, if you made one. Keep the results separate: source audio, full export, and edited copy are not the same file.</li><li>If the source is audible but an export remains silent, preserve both and contact <a href="/gosleep/support/">support</a> with app/iOS versions, export destination, and which copies play correctly. Do not delete the working original or assume that changing microphone permission repairs an existing export.</li></ol><p>For example, an audible full export and a silent shortened copy point you toward reviewing the edit or repeating it from the preserved full video. They do not prove that the overnight recording failed. Follow the <a href="#step-3">separate-copy trimming steps</a> and replay the new result before sending it.</p><p>If the original clip itself is no longer playable, use the <a href="/gosleep/guides/no-sleep-recordings/#step-5">retention and playback checklist</a>. Raising playback volume cannot restore audio that is unavailable, and this guide does not promise recovery of an expired source.</p>',
+      },
+    ],
+  },
+  {
+    slug: "start-sleep-recording-iphone-widget",
+    updated: "2026-12-14",
+    title: "Start a Sleep Recording from Your iPhone Home Screen",
+    description:
+      "Add a Go Sleep Home Screen widget, use the available recording shortcut, and check the actual session. A widget on the screen does not mean recording has started.",
+    steps: [
+      {
+        title: "Set up the recorder before using its widget",
+        body: '<p>You can use Go Sleep’s Home Screen entry to reach recording more quickly. Add an available Go Sleep widget, use the recording action it offers, and check the session in the app. Merely adding a widget or seeing last night’s information does not start tonight’s recording.</p><p>Go Sleep’s <a href="https://apps.apple.com/us/app/go-sleep-snore-recorder/id6799618137">public description</a> includes starting a recording and viewing night-sound activity from the Home Screen. This guide covers that entry point. It does not promise the same controls on every widget layout, a Lock Screen recorder, or recording without an unlock or permission request.</p><p>First open Go Sleep on the iPhone you intend to use. Complete the microphone-access decision and familiarize yourself with its session controls. A widget is not a substitute for that initial setup. The <a href="/gosleep/guides/record-sleep-talking-iphone/">recording setup guide</a> covers microphone placement and a short session check.</p>',
+      },
+      {
+        title: "Add the available Go Sleep Home Screen widget",
+        body: '<p><a href="https://support.apple.com/en-us/118610">Apple’s widget instructions</a> describe the Home Screen process:</p><ol><li>Touch and hold an empty area of the Home Screen until the apps jiggle.</li><li>Choose Edit, then Add Widget, using the controls shown on your iOS version.</li><li>Find Go Sleep in the widget gallery. Review the layouts actually offered; use one that provides the recording entry you want rather than assuming every report widget is a start control.</li><li>Add the selected widget and finish editing the Home Screen.</li></ol><p>If the widget is inside a rotating stack, make sure you can find it when needed. Its presence in a stack is still only a Home Screen arrangement, not a scheduled recording. Do not change a working overnight setup solely to match a particular widget size mentioned for another app.</p>',
+      },
+      {
+        title: "Use the shortcut and verify the session state",
+        body: "<p>When you are ready to record, use the widget’s available recording action. Follow any request to unlock the phone, open the app, or allow microphone access. Then inspect the actual recording state in Go Sleep.</p><ol><li>Before tapping repeatedly, check whether a session is already running. Read the current action instead of assuming every tap means “start.”</li><li>If the widget takes you into the app, complete the intended start there and note the start time.</li><li>Keep the iPhone on a stable, ventilated bedside surface with its microphone exposed, and let anyone sharing the room know you are recording.</li><li>Use the app’s session state as your check. A Home Screen card, old report, or clock display does not verify that a new session began.</li></ol><p><strong>Illustrative example:</strong> adding the widget at 10 p.m. and starting a session at 11:20 p.m. are two different events. Do not count the earlier interval as recorded simply because the widget was visible.</p>",
+      },
+      {
+        title: "Check the workflow once while awake",
+        body: '<p>Before relying on the shortcut overnight, try a short session while awake. Use the same Home Screen entry and accessory setup you plan to use at bedtime. Check that the intended session appears with the expected saved period after you stop it.</p><p>Use the <a href="/gosleep/guides/record-sleep-talking-iphone/#step-4">locked-screen check</a> for that separate behavior. Do not swipe the recorder away as part of the test and then assume it will resume; the <a href="/gosleep/guides/no-sleep-recordings/#step-9">locking versus force-quitting checklist</a> explains that distinction.</p><p>Go Sleep keeps selected detected event clips. A short ordinary sentence is not guaranteed to create an event, so an empty clip list is not, by itself, a complete test result. Record whether the session existed and what period it covered separately from whether a particular sound was retained.</p>',
+      },
+      {
+        title: "Use the app directly if the widget does not help",
+        body: '<p>If Go Sleep does not appear in the gallery, check that it is installed and open the app directly before checking the available widgets again. If a widget action does not produce the expected session, preserve any visible message and use the app’s normal recording entry.</p><p>Do not delete the app and its existing recordings as the first response to a missing widget. If the problem persists, give <a href="/gosleep/support/">support</a> your iPhone/iOS and app versions, the layout selected, and what the tap actually did. An awake check is useful context, not a guarantee that every future night will record successfully.</p><p>For bedtime automation questions, read <a href="/gosleep/guides/iphone-sleep-focus-vs-sound-recording/">Sleep Focus versus sound recording</a>. A sleep schedule, a Home Screen shortcut, and a saved sound session should remain separate checks.</p>',
+      },
+    ],
+  },
+  {
+    slug: "sleep-sound-diary-apple-notes",
+    updated: "2026-12-14",
+    title: "Keep a Private Sleep Sound Diary in Apple Notes",
+    description:
+      "Keep dated observations and selected Go Sleep video exports together in Apple Notes. Check the note’s destination, replay attachments, and separate sound from inference.",
+    steps: [
+      {
+        title: "Choose a note destination before adding bedroom audio",
+        body: '<p>You can keep a manual sound diary in Apple Notes by writing a dated observation and attaching a selected exported video. Start with a note in a folder you control, check its account and sharing status, and confirm that the attachment plays. This is a manual record, not an automatic import of your Go Sleep history or a speech transcript.</p><p>Check the folder and account used for the note before adding bedroom audio. A note stored in iCloud or another account has that service’s own sync and sharing behavior; “I did not post to Discover” does not mean that every external copy stays only on the phone.</p><p><a href="https://support.apple.com/en-hk/118442">Apple’s Notes guide</a> explains note creation and attachments. If an account or note does not accept the video you want to add, keep a written entry with a clear reference to the separately saved clip rather than assuming every Notes account supports the same attachment workflow.</p>',
+      },
+      {
+        title: "Write a small entry with the source and its context",
+        body: "<p>Create a new note, or add a dated entry to your own existing diary. Keep what was recorded separate from what you remember or infer. Use the same few fields so that later entries remain understandable.</p><ul><li>Night and saved recording period, including both dates when it crosses midnight.</li><li>Event time and what you actually heard in an available clip.</li><li>Room context, such as a fan, a shared room, or an interruption.</li><li>Your own remembered observations, marked approximate when appropriate.</li><li>Where the original and any exported copy can be found.</li></ul><p><strong>Illustrative entry:</strong> “December 14 review; session December 13, 11:20 p.m.–December 14, 6:40 a.m.; clip at 2:18 a.m.; repeated rough sounds; fan running; source uncertain.” These are example fields, not a real recording or a conclusion about sleep quality.</p><p>The recorded period is not automatically the time you were asleep. If a clinician gives you a specific sleep diary or form, follow that request rather than treating this sound-note template as a replacement.</p>",
+      },
+      {
+        title: "Attach a checked video copy when it is useful",
+        body: '<p>For a Go Sleep snoring clip you want to keep with the entry, first use the <a href="/gosleep/guides/night-sounds/#export-a-clip-without-publishing">private video-export checklist</a> and confirm that the saved video plays in Photos. Sharing to Notes is a separate destination choice from publishing to Discover.</p><ol><li>Open the intended note and use its attachment control to choose the saved photo or video, following <a href="https://support.apple.com/en-mide/guide/iphone/iph23f4d9aa9/ios">Apple’s attachment instructions</a>.</li><li>Select the checked video for the intended night, not a different export with a similar thumbnail.</li><li>Add a short label with the original event time and whether the attachment is a full exported clip or a shortened excerpt.</li><li>Open the attachment from the saved note and verify its sound and content.</li></ol><p>If you need a shorter continuous example, use the <a href="/gosleep/guides/trim-sleep-recording-video-iphone/">Photos trimming guide</a> first. Editing and attaching an external copy does not alter every original or establish an all-night audio archive.</p>',
+      },
+      {
+        title: "Review the entry without filling missing gaps",
+        body: '<p>When reviewing several entries, compare the source, recording period, and room context before comparing observations. An attached excerpt describes that excerpt; it cannot explain intervals without retained audio.</p><p>For example, a note with a clip and a later note with no playable clip should not be summarized as “snoring stopped.” The second entry may simply have no retained example. Keep the written observation and any unavailable audio status separate.</p><p>If you are comparing a sound time with a remembered waking moment, use the <a href="/gosleep/guides/read-sleep-sound-report/#step-7">event-time and waking-note checklist</a>. A nearby timestamp does not prove what woke you. If a field is unknown, leave it unknown instead of deriving it from a sound category.</p><p>You can also keep the diary text-only. A useful written context record does not require attaching private bedroom audio to every entry.</p>',
+      },
+      {
+        title: "Keep each saved copy’s privacy and retention separate",
+        body: '<p>Listen for another person, names, or identifying conversations before attaching or sharing a video, and obtain permission where relevant. Review the note’s collaborators and destination rather than assuming that a note is private because you created it.</p><p>Go Sleep’s clip retention, a video saved to Photos, and an attachment stored in Notes are separate copies and settings. Deleting or losing one is not proof that all others were deleted or that another copy can restore the app’s original event.</p><p>If an attachment becomes unavailable, check whether the original in Go Sleep or the exported video in Photos still plays. Preserve any remaining copy and describe the affected destination when asking for help. For locating the source, use the <a href="/gosleep/guides/voice-memos-vs-sleep-recorder-iphone/#step-6">recording-location guide</a>. If you only need to communicate a concern, keep the written note and ask the recipient what information and channel it accepts before sending audio.</p>',
       },
     ],
   },
