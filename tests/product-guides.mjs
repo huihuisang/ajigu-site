@@ -94,6 +94,8 @@ const moodskAlternates = (slug = "") =>
       `https://ajigu.com${root}${slug ? `${slug}/` : ""}`,
     ]),
   );
+const dateStampSlug = "remove-date-stamp-from-photo-iphone";
+const restoreSlug = "recover-deleted-photo-iphone";
 const frameSlug = "save-video-frame-as-photo-iphone";
 const photoDateSlug = "change-photo-date-time-iphone";
 const squareSlug = "crop-photo-to-square-iphone";
@@ -247,7 +249,7 @@ try {
     }
     if (entry.id === "tutu") {
       const guideLocale = entry.locale === "zh-Hant" ? "zh-Hans" : entry.locale;
-      assert.equal(links.length, 22, target);
+      assert.equal(links.length, 24, target);
       for (const slug of [
         bugReportSlug,
         locationSlug,
@@ -263,6 +265,8 @@ try {
         pdfPageSlug,
         frameSlug,
         photoDateSlug,
+        dateStampSlug,
+        restoreSlug,
       ]) {
         const newGuide = tutuAlternates(slug)[guideLocale];
         assert.ok(links.includes(new URL(new URL(newGuide).pathname, origin).href), target);
@@ -475,6 +479,8 @@ try {
           [pdfPageSlug]: [screenshotPdfSlug, "annotate-screenshot-iphone", compressSlug],
           [frameSlug]: [stillPhotoSlug, "annotate-screenshot-iphone", "getting-started"],
           [photoDateSlug]: ["getting-started", locationSlug, stillPhotoSlug],
+          [dateStampSlug]: ["remove-text-from-picture-iphone", photoDateSlug, squareSlug],
+          [restoreSlug]: ["getting-started", photoDateSlug, "remove-text-from-picture-iphone"],
           "remove-objects-from-photos-iphone": [compareSlug],
           "getting-started": [convertSlug],
         }[slug] ?? [];

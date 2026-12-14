@@ -250,11 +250,17 @@
         "id": "remove-date-stamp",
         "title": "How to remove a date stamp from a photo on iPhone",
         "paragraphs": [
-          "Open the picture in Photos. If the date is visible on the image, crop or erase the printed digits. If you only see the date after swiping up, use Adjust Date & Time in Photos to change the recorded capture date.",
-          "For a stamp near the edge, open the photo in Photos and choose Edit → Crop. Drag the crop boundary just past the date. Check that the frame still includes everything you want to keep, then tap Done. This works well for the orange date in the corner of a scanned print.",
-          "To keep the full frame, open the photo in TUTU and choose Remove → Text. Zoom in and select the date. Use Strokes for thin digits when you can see the background between them. Use Rectangle for a solid date strip or a thick outline. If Text misses one or two digits, switch to the brush and mark the remaining digits and their shadows separately.",
-          "If a stamp runs across the pavement and the edge of a shoe, start with the digits on the pavement. Zoom in and use a smaller brush along the shoe. Undo and narrow the selection if its outline bends or fades. Check for faint digits or seams up close, then zoom out to see how the repair looks at normal size.",
-          "TUTU lets you try the edit for free. Saving to Photos requires TUTU Premium. Before sharing or printing, open the saved copy and check the repaired area once more. Keep the original if you need to preserve the exact details."
+          "For a date printed inside the picture, crop the edge or remove the digits while keeping the original. The step-by-step date stamp guide shows how to choose the method and inspect the repaired area."
+        ],
+        "links": [
+          {
+            "title": "How to remove a date stamp from a photo on iPhone",
+            "href": "/tutu/guides/remove-date-stamp-from-photo-iphone/"
+          },
+          {
+            "title": "How to change a photo’s date and time on iPhone",
+            "href": "/tutu/guides/change-photo-date-time-iphone/"
+          }
         ]
       },
       {
@@ -313,7 +319,7 @@
   },
   "blur-part-of-picture-iphone": {
     "title": "How to blur part of a picture on iPhone",
-    "description": "Cover private details on iPhone screenshots, prepare a separate sharing copy, and check the actual file before you post it.",
+    "description": "Cover private details on iPhone screenshots, prepare a separate sharing copy, and check the actual file before you post it Includes the status bar.",
     "intro": [
       "To blur only part of an iPhone photo, open the image in TUTU, choose Mosaic, mark the area, then choose Blur or Pixelate. Use a solid cover for readable identifiers such as a name, tracking number or QR code. The edit only protects what you cover.",
       "The examples use a fictional license plate and sample ID card. For a one-off solid cover on an iPhone, you can also use a filled shape in Apple Markup and inspect the exported image. A soft blur is better suited to an incidental detail where reconstruction or recognition is not a concern."
@@ -409,6 +415,21 @@
             "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/#check-visible-location-clues"
           }
         ]
+      },
+      {
+        "id": "hide-screenshot-status-bar",
+        "title": "Hide the status bar before sharing an iPhone screenshot",
+        "paragraphs": [
+          "Make a copy and crop away the top strip in Photos if the screenshot only needs to show content below it. Leave room above the first line you need. In a support screenshot, keep the app title and back button if they help identify the screen.",
+          "If cropping disturbs the layout, add a fully opaque rectangle in Markup or use a solid cover in TUTU over only the private area. For example, hide a carrier name while keeping the page title visible. Leave enough margin to cover all the characters.",
+          "Save the edited copy and reopen the exact file you intend to send. Check both top corners and any attached banners. If the status bar is part of the problem, keep a private copy without the edit for trusted support."
+        ],
+        "links": [
+          {
+            "title": "How to annotate a screenshot on iPhone",
+            "href": "/tutu/guides/annotate-screenshot-iphone/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -441,6 +462,10 @@
       {
         "title": "Ticketmaster guide to sharing ticket photos",
         "href": "https://blog.ticketmaster.com/sharing-tickets-pics-online-safely/"
+      },
+      {
+        "title": "Capture and crop a screenshot",
+        "href": "https://support.apple.com/guide/iphone/take-a-screenshot-iphc872c0115/27/ios/27"
       }
     ]
   },
@@ -892,7 +917,7 @@
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "title": "How to annotate iPhone screenshots for a bug report",
-    "description": "Prepare readable screenshots for an iPhone bug report and copy the exact error text so support can search and reproduce it.",
+    "description": "Annotate iPhone screenshots for a bug report, copy the error text and save the checked image in Files for support.",
     "intro": [
       "Capture the screen just before the problem and another showing the result. Give each screenshot the same number as the written step it illustrates. This lets the reader follow your taps and see where the result changed."
     ],
@@ -953,6 +978,21 @@
           {
             "title": "How to annotate a screenshot on iPhone",
             "href": "/tutu/guides/annotate-screenshot-iphone/"
+          }
+        ]
+      },
+      {
+        "id": "save-screenshot-as-a-file",
+        "title": "Save the annotated screenshot as a file for support",
+        "paragraphs": [
+          "Open the finished screenshot in Photos and choose Share → Save to Files. Pick a folder you can find again. Rename the saved image in Files when helpful, such as “02-after-retry.png” if it is a PNG.",
+          "When the support form offers a file picker, choose the saved copy from Files. This makes it easier to attach the checked version. Open it after saving and confirm the arrows, small print and any covers remain visible.",
+          "If the form accepts only JPEG or PDF, export to the required format, then reopen the exported file. Keep the source image in case the recipient needs a sharper crop."
+        ],
+        "links": [
+          {
+            "title": "How to combine iPhone screenshots into one PDF",
+            "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/"
           }
         ]
       }
@@ -1054,6 +1094,10 @@
           {
             "title": "Find an edited photo saved from TUTU",
             "href": "/tutu/guides/getting-started/#find-saved-edit"
+          },
+          {
+            "title": "How to recover a deleted photo on iPhone",
+            "href": "/tutu/guides/recover-deleted-photo-iphone/"
           }
         ]
       },
@@ -1948,7 +1992,7 @@
   },
   "crop-photo-to-square-iphone": {
     "title": "How to crop a photo to a square on iPhone",
-    "description": "Use a square crop in iPhone Photos, leave room for a circular profile preview, and check the exported photo before uploading.",
+    "description": "Crop an iPhone photo to a square, straighten a tilted horizon and leave room for a circular profile preview.",
     "intro": [
       "In Photos, open a copy, tap Edit → Crop, then choose Square in the aspect ratio menu. If it is for a profile picture, leave room around the face so the app can show it in a circle without cutting off the ears or chin."
     ],
@@ -1984,6 +2028,21 @@
           {
             "title": "How to convert an iPhone HEIC photo to JPG before uploading",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/#resize-jpeg-without-cropping"
+          }
+        ]
+      },
+      {
+        "id": "straighten-before-square-crop",
+        "title": "Straighten a crooked horizon before making the square crop",
+        "paragraphs": [
+          "Open a copy in Photos and go to Edit → Crop. Choose Straighten and move the slider a little at a time until a reliable reference, such as a sea horizon, follows the grid. Then apply the Square ratio and finish framing.",
+          "Straightening can crop the edges. For a beach photo with a dog beside the horizon, check that the ears and paws still fit. Move the frame after straightening so you can see exactly what will be kept.",
+          "If an important part gets clipped, reduce the correction, use a wider original or place the photo on a square canvas with margins. Check the preview at the size people will see."
+        ],
+        "links": [
+          {
+            "title": "How to compress an iPhone photo for an upload limit",
+            "href": "/tutu/guides/compress-iphone-photo-for-upload/"
           }
         ]
       }
@@ -2199,6 +2258,132 @@
       {
         "title": "Sort the photo library",
         "href": "https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27"
+      }
+    ]
+  },
+  "remove-date-stamp-from-photo-iphone": {
+    "title": "How to remove a date stamp from a photo on iPhone",
+    "description": "Remove a visible date from an iPhone photo, keep the framing when cropping would cut off details, and inspect the repaired area.",
+    "intro": [
+      "If the date is visible inside the photo, crop it away when it sits near the edge. To keep the whole frame, use TUTU’s Text removal or a small manual brush. If you only see the date in the Info panel, adjust the capture date in Photos."
+    ],
+    "steps": [
+      {
+        "title": "Save the unedited picture",
+        "text": "Keep an original copy, especially for a scanned print. Open a duplicate and zoom in until you can see whether the digits cross an edge, a shadow or a fine pattern."
+      },
+      {
+        "title": "Try a narrow crop first",
+        "text": "In Photos, tap Edit → Crop. Move the edge just past the stamp. For a seaside boardwalk photo, make sure the rail and the path still fit before tapping Done."
+      },
+      {
+        "title": "Keep the full frame with Text removal",
+        "text": "Open the picture in TUTU and choose Remove → Text. Select only the date. Use Strokes for thin digits with texture between them, or Rectangle for a solid strip. If recognition misses a digit, mark it with a small brush."
+      },
+      {
+        "title": "Reopen and compare the saved copy",
+        "text": "Compare the area at the same zoom. Check for orange flecks and breaks in the wood grain. Undo and try a smaller selection when a seam bends. Saving to Photos requires TUTU Premium."
+      }
+    ],
+    "imageAlt": "Matching boardwalk images show an orange date before removal and clear boards afterward.",
+    "mediaNote": "Check the surface behind the digits for leftover color and broken lines.",
+    "sections": [
+      {
+        "id": "when-the-date-overlaps-an-edge",
+        "title": "If the stamp crosses more than one surface",
+        "paragraphs": [
+          "Remove the digits in smaller groups. If a date runs across a fence post and pavement, repair the pavement portion first, then trace the remaining digits along the post. Start from the original again if a previous repair distorted the area.",
+          "Busy textures can be hard to reconstruct. Try a slightly tighter crop if it preserves the subject. For archival or documentary use, keep the unaltered source alongside the presentation copy."
+        ],
+        "links": [
+          {
+            "title": "How to change a photo’s date and time on iPhone",
+            "href": "/tutu/guides/change-photo-date-time-iphone/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can changing the Info date erase the orange numbers?",
+        "text": "Info changes the recorded capture date. A visible stamp is part of the image and needs a crop or pixel edit."
+      },
+      {
+        "title": "Can I keep the orange date only on the original?",
+        "text": "Yes. Export a separate edited copy and compare both files before sharing or printing."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Crop and straighten photos",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph0f3ebb1dd/ios"
+      },
+      {
+        "title": "TUTU on the App Store",
+        "href": "https://apps.apple.com/us/app/ai-photo-eraser-and-blur-tutu/id6480340301"
+      }
+    ]
+  },
+  "recover-deleted-photo-iphone": {
+    "title": "How to recover a deleted photo on iPhone",
+    "description": "Recover a photo from Recently Deleted, verify which version came back, and check other copies when it is missing.",
+    "intro": [
+      "In Photos, open Recently Deleted under Utilities, unlock it and recover the image. Apple keeps deleted items there for 30 days unless they are permanently deleted sooner. Check whether you recovered the original or the edited copy before starting again."
+    ],
+    "steps": [
+      {
+        "title": "Open Recently Deleted",
+        "text": "Go to Photos, find Utilities in Collections and tap Recently Deleted. Older layouts may put it under Albums. Use Face ID, Touch ID or your passcode if prompted."
+      },
+      {
+        "title": "Recover the right item",
+        "text": "Open the photo and tap Recover, then confirm. For example, if a plant listing has two similar pictures, compare the position of the pot and the crop before recovering."
+      },
+      {
+        "title": "Find it in the library",
+        "text": "Return to Photos. Check around the capture date or search for the subject. Open the image and compare the framing to the version you were expecting."
+      },
+      {
+        "title": "Keep the version you need",
+        "text": "If both the original and edited copy come back, keep them separate and use a caption or album to distinguish them. For a new edit, open a copy in TUTU. Saving the finished edit to Photos requires Premium."
+      }
+    ],
+    "imageAlt": "A photo of potted daisies is returned from a tray to an album.",
+    "mediaNote": "Check the recovered photo’s framing to tell an original from an edited copy.",
+    "sections": [
+      {
+        "id": "when-recently-deleted-is-empty",
+        "title": "If Recently Deleted is empty",
+        "paragraphs": [
+          "If you use iCloud Photos, check the same Apple Account and its Recently Deleted collection at iCloud.com/photos. Deletions can sync across devices. If you may have hidden the photo, check Hidden too.",
+          "After permanent deletion, Photos cannot recover the item from Recently Deleted. Look for a separate export in Files, an attachment you sent, or a copy on a computer. If the photo is present but an edit changed its look, check Photos’ Revert option on the relevant item."
+        ],
+        "links": [
+          {
+            "title": "Get started with TUTU",
+            "href": "/tutu/guides/getting-started/#revert-photo-keep-both-versions"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Will Photos recover the editing session in TUTU?",
+        "text": "Recover restores the file that was deleted from Photos. Use the recovered image as a source for a new edit if the previous session is unavailable."
+      },
+      {
+        "title": "Why is the photo not at the end of the library?",
+        "text": "Look around its capture date. The current sort or filters can affect where it appears."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Recover deleted photos on iPhone",
+        "href": "https://support.apple.com/en-gb/104967"
+      },
+      {
+        "title": "Recover Photos items on iCloud.com",
+        "href": "https://support.apple.com/guide/icloud/delete-and-recover-photos-and-videos-mm08b49040b5/icloud"
       }
     ]
   }

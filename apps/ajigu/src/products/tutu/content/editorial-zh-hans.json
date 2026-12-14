@@ -252,11 +252,17 @@
         "id": "remove-date-stamp",
         "title": "iPhone 照片上的日期水印怎么去掉？",
         "paragraphs": [
-          "用「照片」打开图片。如果日期印在画面上，可以裁掉或消除数字。如果只有上滑查看照片信息时才看得到日期，可以在「照片」里用「调整日期与时间」修改拍摄时间记录。",
-          "日期贴着边缘时，在「照片」里点「编辑」，再点裁剪按钮。把裁剪框收进来，刚好避开日期。确认鞋子、手或其他想保留的细节都还在，再点「完成」。扫描老照片时，角落里的橙色日期就可以这样处理。",
-          "要保留完整画面，就在 TUTU 里打开照片，进入「消除」里的文字工具。放大后选中日期。数字细、字缝里看得见背景时，先试笔画消除。有粗描边或整条底色时，用矩形把它们一并框住。如果漏识别了一两个数字，换手动笔刷，单独涂掉剩余数字和字影。",
-          "如果日期刚好横跨地面和鞋边，先处理地面上的数字。再放大，用小笔刷贴着鞋边处理。鞋的轮廓变弯或变淡时，撤回后缩小选区。近看有没有残字或接缝，再缩回正常大小看看修补区是否显眼。",
-          "TUTU 可以免费试编辑，存到「照片」需要 TUTU Premium。分享或打印前，打开实际保存的那张图再看一遍修补区。需要保留真实细节时，留好原图。"
+          "日期如果印在照片里，可以裁去边缘或消除数字，并保留原图。去日期戳指南介绍了怎么选方法、检查纹理和确认保存后的副本。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么去掉照片上的日期戳？",
+            "href": "/tutu/guides/remove-date-stamp-from-photo-iphone/zh-hans/"
+          },
+          {
+            "title": "iPhone 怎么修改照片的拍摄日期和时间？",
+            "href": "/tutu/guides/change-photo-date-time-iphone/zh-hans/"
+          }
         ]
       },
       {
@@ -315,7 +321,7 @@
   },
   "blur-part-of-picture-iphone": {
     "title": "iPhone 怎么给照片局部模糊、给截图打码？",
-    "description": "在 iPhone 截图上遮住私人信息，准备单独的分享副本，并在发出前打开实际文件检查。",
+    "description": "在 iPhone 截图上遮住私人信息，准备单独的分享副本，并在发出前打开实际文件检查，包括截图状态栏。",
     "intro": [
       "只模糊 iPhone 照片的一块区域时，可以在 TUTU 打开图片，切到「打码」，圈出目标，再选择模糊或马赛克。号码、姓名、二维码等必须读不到的内容，用不透明的纯色遮盖，然后打开导出的副本检查。",
       "示例用的是虚构车牌和样例证件。只想在苹果手机上快速遮住一行字，也可以用系统「标记」里的填充形状。需要调整模糊强度、对不同位置用不同效果，或尝试自动识别时，再进专门的打码工具。"
@@ -411,6 +417,21 @@
             "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/zh-hans/#check-visible-location-clues"
           }
         ]
+      },
+      {
+        "id": "hide-screenshot-status-bar",
+        "title": "分享 iPhone 截图前怎么隐藏状态栏？",
+        "paragraphs": [
+          "先复制一份。如果需要展示的内容都在状态栏下方，在「照片」里裁掉最上面一条，给第一行内容留出空隙。给客服发图时，如果 App 标题和返回按钮能帮助定位页面，记得留住它们。",
+          "如果裁掉顶部会破坏布局，可以在「标记」里加完全不透明的矩形，或在图图用纯色遮盖框住需要隐藏的区域。例如盖住运营商名称，保留页面标题。色块要盖住全部字符并留一点余量。",
+          "保存后重开真正要附上的文件，检查顶部两角和通知横幅。如果问题恰好出在状态栏，留一份未经遮盖的副本，仅发给可信的支持人员。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 截图怎么加箭头、画圈和编号？",
+            "href": "/tutu/guides/annotate-screenshot-iphone/zh-hans/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -443,6 +464,10 @@
       {
         "title": "Ticketmaster 分享票面照片说明",
         "href": "https://blog.ticketmaster.com/sharing-tickets-pics-online-safely/"
+      },
+      {
+        "title": "截取和裁剪截图",
+        "href": "https://support.apple.com/guide/iphone/take-a-screenshot-iphc872c0115/27/ios/27"
       }
     ]
   },
@@ -889,7 +914,7 @@
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "title": "用 iPhone 编号截图写一份能复现的 App 问题报告",
-    "description": "准备清楚的 iPhone 问题截图，并把报错原文贴进反馈，方便客服检索和复现。",
+    "description": "为 iPhone 问题反馈标记截图、复制报错原文，并把复核后的图存到「文件」方便上传。",
     "intro": [
       "先截一张问题出现前的画面，再截一张显示结果的画面。截图上的数字和复现步骤用同一套编号，对方就能顺着你的操作找到哪一步出了问题。"
     ],
@@ -950,6 +975,21 @@
           {
             "title": "iPhone 截图怎么加箭头、画圈和编号？",
             "href": "/tutu/guides/annotate-screenshot-iphone/zh-hans/"
+          }
+        ]
+      },
+      {
+        "id": "save-screenshot-as-a-file",
+        "title": "把标记好的截图存成文件再发给客服",
+        "paragraphs": [
+          "在「照片」打开成品，点「分享 → 存储到文件」，选一个容易找到的文件夹。需要区分几张图时可以在「文件」里重命名，例如把 PNG 命名为「02-重试后.png」。",
+          "反馈表单可从文件选择器上传时，选刚保存的那份。保存后打开核对，确认箭头和小字清楚，遮盖区域也仍完整。",
+          "如果表单只收 JPEG 或 PDF，按要求导出，再重开导出的文件核对。保留源图，方便对方需要更清晰的局部时补发。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么把多张截图合成一个 PDF？",
+            "href": "/tutu/guides/combine-iphone-screenshots-into-one-pdf/zh-hans/"
           }
         ]
       }
@@ -1048,6 +1088,10 @@
           {
             "title": "查找 TUTU 保存的编辑照片",
             "href": "/tutu/guides/getting-started/zh-hans/#find-saved-edit"
+          },
+          {
+            "title": "iPhone 上误删的照片怎么找回？",
+            "href": "/tutu/guides/recover-deleted-photo-iphone/zh-hans/"
           }
         ]
       },
@@ -1942,7 +1986,7 @@
   },
   "crop-photo-to-square-iphone": {
     "title": "iPhone 怎么把照片裁成正方形？",
-    "description": "用 iPhone「照片」的正方形预设裁图，给圆形头像留出空间，并在上传前核对成品。",
+    "description": "用 iPhone 把照片裁成正方形，拉直倾斜的地平线，并为圆形头像留出空间。",
     "intro": [
       "在「照片」打开一份副本，点「编辑 → 裁剪」，在比例菜单中选「正方形」。如果要做头像，在脸的周围留点空隙，免得圆形预览把耳朵或下巴切掉。"
     ],
@@ -1978,6 +2022,21 @@
           {
             "title": "iPhone 怎么在上传前把 HEIC 照片转成 JPG？",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/zh-hans/#resize-jpeg-without-cropping"
+          }
+        ]
+      },
+      {
+        "id": "straighten-before-square-crop",
+        "title": "做正方形裁剪前先拉直倾斜的地平线",
+        "paragraphs": [
+          "在「照片」打开副本，进入「编辑 → 裁剪」。选拉直工具，逐点调整滑块，让海平面之类可靠的参考线与网格对齐，再选「正方形」完成取景。",
+          "拉直时边缘可能被裁掉。比如拍了海边的狗狗，检查耳朵和爪子都还在。拉直以后再移动裁剪框，就能看清最终会保留哪些内容。",
+          "主体被切到时，少调整一点，换取景更宽的原图，或把图片放到有留白的正方形画布里。按实际展示大小检查预览。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 照片怎么压缩到 1 MB 以下再上传？",
+            "href": "/tutu/guides/compress-iphone-photo-for-upload/zh-hans/"
           }
         ]
       }
@@ -2193,6 +2252,132 @@
       {
         "title": "给照片图库排序",
         "href": "https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27"
+      }
+    ]
+  },
+  "remove-date-stamp-from-photo-iphone": {
+    "title": "iPhone 怎么去掉照片上的日期戳？",
+    "description": "去掉 iPhone 照片里的可见日期，尽量保留原来的构图，并检查修补区域有无残留。",
+    "intro": [
+      "如果日期直接印在照片里，且靠近边缘，可以先试裁掉。想保留整个画面时，用图图的文字消除或手动画笔。如果只在信息面板看到日期，请在「照片」里调整拍摄时间。"
+    ],
+    "steps": [
+      {
+        "title": "保留未经编辑的照片",
+        "text": "扫描老照片时尤其要保留原件。打开一份副本并放大，看看数字是否压过边线、阴影或细密纹理。"
+      },
+      {
+        "title": "先试着少裁一点",
+        "text": "在「照片」点「编辑 → 裁剪」，把边缘移到日期戳内侧。比如海边木栈道的照片，点「完成」前检查栏杆和步道还在画面里。"
+      },
+      {
+        "title": "保留构图时用文字消除",
+        "text": "在图图打开照片，进入「消除 → 文字」，只选日期。笔画细、数字之间有纹理时可用笔画模式；遇到整块底色的日期条可以用矩形模式。漏识别的数字用小笔刷单独处理。"
+      },
+      {
+        "title": "重新打开保存的副本对照",
+        "text": "在同样的放大比例下检查橙色残点和不连贯的木纹。如果接缝变弯，撤销后缩小选区再试。用图图保存到「照片」需要 Premium。"
+      }
+    ],
+    "imageAlt": "两张相同的木栈道画面，左侧带橙色日期戳，右侧显示去掉日期后的木板。",
+    "mediaNote": "放大查看数字后方的纹理，检查有无残色或断开的线条。",
+    "sections": [
+      {
+        "id": "when-the-date-overlaps-an-edge",
+        "title": "日期跨过两种纹理时",
+        "paragraphs": [
+          "把日期分成几段处理。如果一部分印在栏杆立柱上，另一部分印在地面上，可以先处理平地上的数字，再用小选区处理立柱上的残余。如果前一轮修补使结构变形，回到原图重做。",
+          "复杂纹理可能难以还原。只要能保留主体，也可以多裁掉一点。用于存档或记录时，把未经处理的源图和展示用的副本一起保留。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么修改照片的拍摄日期和时间？",
+            "href": "/tutu/guides/change-photo-date-time-iphone/zh-hans/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "改信息里的日期能去掉橙色数字吗？",
+        "text": "信息面板修改的是记录里的拍摄时间。印在画面上的日期需要裁剪或处理对应的像素。"
+      },
+      {
+        "title": "可以只在原图上留日期吗？",
+        "text": "可以。另存处理后的副本，分享或打印前打开两张图对照。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "裁剪和拉直照片",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph0f3ebb1dd/ios"
+      },
+      {
+        "title": "图图的 App Store 页面",
+        "href": "https://apps.apple.com/us/app/ai-photo-eraser-and-blur-tutu/id6480340301"
+      }
+    ]
+  },
+  "recover-deleted-photo-iphone": {
+    "title": "iPhone 上误删的照片怎么找回？",
+    "description": "从 iPhone「最近删除」恢复照片，确认找回的是原图还是编辑后的副本，并检查其他备份。",
+    "intro": [
+      "在「照片」的「实用工具」里打开「最近删除」，解锁后恢复图片。Apple 会保留删除项目 30 天，提前永久删除的项目除外。找回后先确认版本再继续编辑。"
+    ],
+    "steps": [
+      {
+        "title": "打开「最近删除」",
+        "text": "在「照片」的「精选集」里找到「实用工具」，点「最近删除」。部分较旧的布局在「相簿」里。按提示用面容 ID、触控 ID 或密码解锁。"
+      },
+      {
+        "title": "恢复正确的那一张",
+        "text": "打开图片，点「恢复」并确认。比如两张商品照都拍了同一盆花，可以根据花盆的位置和裁剪范围辨认所需版本。"
+      },
+      {
+        "title": "回到图库查找",
+        "text": "返回「照片」，按拍摄日期附近找，也可以搜索主体。打开图片，和预想的取景范围对照。"
+      },
+      {
+        "title": "分别保留原图和成品",
+        "text": "如果找回了原图与编辑图，用说明文字或相簿区分。需要重新修图时，选副本在图图打开。将修完的图保存到「照片」需要 Premium。"
+      }
+    ],
+    "imageAlt": "一张雏菊盆栽照片从收纳盒回到相册。",
+    "mediaNote": "查看找回照片的构图，辨认是原图还是编辑后的副本。",
+    "sections": [
+      {
+        "id": "when-recently-deleted-is-empty",
+        "title": "「最近删除」里没有怎么办？",
+        "paragraphs": [
+          "使用 iCloud 照片时，核对 Apple 账户，再看 iCloud.com/photos 的「最近删除」。删除可能在设备之间同步。如果可能是隐藏了图片，也到「已隐藏」看看。",
+          "项目永久删除后，无法再从「最近删除」恢复。找找「文件」里另存的图、以前发送的附件或电脑上的副本。照片还在，只是编辑改变了外观时，查看该项目是否可用「复原」。"
+        ],
+        "links": [
+          {
+            "title": "TUTU 入门：首次启动与默认编辑模式",
+            "href": "/tutu/guides/getting-started/zh-hans/#revert-photo-keep-both-versions"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "这会恢复图图上次的编辑会话吗？",
+        "text": "恢复的是从「照片」中被删除的那个图像文件。如果无法继续之前的会话，用找回的图片开始一次新编辑。"
+      },
+      {
+        "title": "为什么找回的照片不在图库最后？",
+        "text": "先到拍摄日期附近找。当前的排序方式或筛选条件会影响照片的显示位置。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "恢复 iPhone 上删除的照片",
+        "href": "https://support.apple.com/en-gb/104967"
+      },
+      {
+        "title": "在 iCloud.com 恢复照片",
+        "href": "https://support.apple.com/guide/icloud/delete-and-recover-photos-and-videos-mm08b49040b5/icloud"
       }
     ]
   }

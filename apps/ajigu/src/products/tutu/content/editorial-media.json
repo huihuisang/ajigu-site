@@ -10,13 +10,13 @@
     ]
   },
   "remove-text-from-picture-iphone": {
-    "updated": "2026-12-05",
+    "updated": "2026-12-15",
     "shot": "text-erase",
     "video": false,
     "related": ["remove-objects-from-photos-iphone", "blur-part-of-picture-iphone"]
   },
   "blur-part-of-picture-iphone": {
-    "updated": "2026-12-11",
+    "updated": "2026-12-15",
     "shot": "mosaic",
     "video": true,
     "related": [
@@ -61,7 +61,7 @@
       "blur-part-of-picture-iphone",
       "annotate-screenshot-iphone"
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "extract-subject-from-photo-iphone": {
     "updated": "2026-12-12",
@@ -90,7 +90,7 @@
     "updated": "2026-12-14"
   },
   "annotate-iphone-screenshots-for-bug-reports": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-15",
     "shot": "annotation",
     "video": true,
     "related": ["annotate-screenshot-iphone", "blur-part-of-picture-iphone"]
@@ -210,7 +210,7 @@
     ]
   },
   "crop-photo-to-square-iphone": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-15",
     "cover": "/tutu/assets/guide-editorial/2026-12-13/square-crop.webp",
     "screenshot": "/tutu/assets/guide-editorial/2026-12-13/square-crop.webp",
     "video": false,
@@ -259,6 +259,34 @@
       "getting-started",
       "remove-location-from-iphone-photos-before-sharing",
       "live-photo-to-still-iphone"
+    ]
+  },
+  "remove-date-stamp-from-photo-iphone": {
+    "updated": "2026-12-15",
+    "cover": "/tutu/assets/guide-editorial/2026-12-15/date-stamp.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-15/date-stamp.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": [
+      "remove-text-from-picture-iphone",
+      "change-photo-date-time-iphone",
+      "crop-photo-to-square-iphone"
+    ]
+  },
+  "recover-deleted-photo-iphone": {
+    "updated": "2026-12-15",
+    "cover": "/tutu/assets/guide-editorial/2026-12-15/recover-photo.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-15/recover-photo.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": [
+      "getting-started",
+      "change-photo-date-time-iphone",
+      "remove-text-from-picture-iphone"
     ]
   }
 }
