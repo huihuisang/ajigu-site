@@ -161,6 +161,15 @@
   content: "";
 }
 
+.story-tour-guide {
+  position: relative;
+  justify-self: start;
+  padding-block: var(--space-1);
+  font-size: 0.9em;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 .story-tour-option p,
 .story-review-grid figcaption p {
   font-size: 0.9em;

@@ -1,8 +1,11 @@
 import { useState, type ReactNode } from "react";
-import type { Feature } from "../models";
+import type { Feature, GuideEntry } from "../models";
 
 interface Props {
-  items: (Feature & { image?: { src: string; width: number; height: number } })[];
+  items: (Feature & {
+    image?: { src: string; width: number; height: number };
+    guide?: Pick<GuideEntry, "href" | "title">;
+  })[];
   children?: ReactNode;
 }
 
@@ -11,7 +14,7 @@ export function ProductFeatureTour({ items, children }: Props) {
   return (
     <div className="story-tour">
       <div className="story-tour-options">
-        {items.map(({ title, body }, i) => (
+        {items.map(({ title, body, guide }, i) => (
           <div key={title} className="story-tour-option" data-active={i === active}>
             <h3>
               <button
@@ -25,6 +28,11 @@ export function ProductFeatureTour({ items, children }: Props) {
               </button>
             </h3>
             <p id={`feature-detail-${i}`}>{body}</p>
+            {guide && (
+              <a className="story-tour-guide" href={guide.href}>
+                {guide.title}
+              </a>
+            )}
           </div>
         ))}
       </div>
