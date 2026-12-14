@@ -43,3 +43,11 @@ GSC 完整数据仍截止 12 月 8 日，两个连续七日窗口各 1 曝光、
 今日十篇检查八篇 PASS，昨天结果比较新页已收录；声音概览/报告页有 12 月 12 日新抓取，但未直接核对 Google 所存章节全文。录梦话、Voice Memos 比较页仍已发现未收录，不因此催促已接收请求。final 查询截至 12 月 10 日，前后七日各 1 曝光、0 点击，不能判断增长。美国免费宽词 `sleep recorder iphone` 20/月是第三方估计，不分配给五个长尾。
 
 本轮源码 `2addfb13d9ecb14c6a781bca924ad888d4a5890d` 完整 CI 与部署成功，正式站版本吻合；五页、99 条内部链接、十二篇目录及 root sitemap 359 条通过回读。GSC 根 sitemap 提交成功，最终显示 12 月 13 日提交/读取、Success、359 条。两篇新指南、文件位置、换机与 CPAP 章节五个变更 URL 请求均接收，Bing IndexNow 七条 HTTP 200。后续先看抓取和收录，不为催促重复提交；接收不等于收录。
+
+## 2026-12-14 内容与回执
+
+本轮新增 Home Screen 小组件启动入口、Apple Notes 私人声音日记两篇完整指南；排障页加锁屏与强退区分，报告页加事件时间与醒来笔记对照，裁短页加无声视频排障，共五项不同任务，目录现有十四篇。研究与关键词见 [019](../docs-ai/018-gosleep-product-story/019-widget-and-private-review-research.md)，实际发布与回执见 [020](../docs-ai/018-gosleep-product-story/020-widget-and-private-review-release.md)。后续勿重复这些任务，不声称免解锁启动、自动 Notes 导入、自动检测觉醒或音频因果诊断；示例非实测。
+
+十二篇检查八篇 PASS，排障、评分有 12 月 13 日新抓取。昨天 Focus/裁短页与梦话、Voice Memos 比较页仍已发现未收录，不为催促重复请求不变页。final 窗口 11-28–12-11 前后七日均 1 曝光、0 点击，不能判断增长。Google 实际 Texas IP 且有个性化；Semrush 美国宽词 `sleep diary` 2.9K/月仅属第三方宽词估计，不分配给精确长尾。
+
+内容源码 `f968e97ad2927735bb73f0bdec32a0851be6d12b` 完整 CI 与 Pages 部署成功，线上版本吻合。五页及 109 条内部链接、十四篇目录、根 sitemap 369 条通过回读。GSC 根 sitemap 提交成功；小组件/Notes 两新页和排障页三项请求接收。报告页更新请求返回 `Quota Exceeded`，裁短页随即未尝试；报告页本身仍已收录。下轮先看两页抓取与更新发现，额度恢复且仍需时补交报告页和裁短页，不催促已经入队的三项。Bing IndexNow 七条 HTTP 200。接收不代表抓取或收录。
