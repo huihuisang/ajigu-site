@@ -33,10 +33,20 @@ if (desktopGuide) catalog.featured = [desktopGuide, ...catalog.featured.slice(0,
 const storeAction = page.actions[0];
 const download = page.sections.find(({ id }) => id === "download")!;
 const previews = moodskFeaturePreviews(locale);
-const features = (Object.keys(copy.features) as (keyof typeof previews)[]).map((key) => ({
-  ...copy.features[key],
-  image: previews[key],
-}));
+const featureGuideSlugs: Partial<Record<keyof typeof previews, string>> = {
+  widgets: "photo-widget-on-mac",
+  wallpapers: "video-wallpaper-on-mac",
+};
+const features = (Object.keys(copy.features) as (keyof typeof previews)[]).map((key) => {
+  const slug = featureGuideSlugs[key];
+  return {
+    ...copy.features[key],
+    image: previews[key],
+    guide: slug
+      ? catalog.entries.find(({ href }) => href === `${catalog.href}${slug}/`)
+      : undefined,
+  };
+});
 const details = page.sections
   .filter(({ id }) => id !== "download")
   .map((section) => {

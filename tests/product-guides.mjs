@@ -164,6 +164,29 @@ try {
       (language) => document.documentElement.lang === language,
       entry.locale,
     );
+    if (entry.id === "moodsk") {
+      const root = moodskCatalog[entry.locale === "en-GB" ? "en" : entry.locale];
+      const slugs = ["photo-widget-on-mac", "video-wallpaper-on-mac"];
+      const response = await page.request.get(url.href);
+      assert.ok(response.ok(), url.href);
+      const html = load(await response.text());
+      const links = html("#features a.story-tour-guide").toArray();
+      assert.deepEqual(
+        links.map((link) => html(link).attr("href")),
+        slugs.map((slug) => `${root}${slug}/`),
+        entry.route,
+      );
+      for (const slug of slugs) {
+        const href = `${root}${slug}/`;
+        await page.locator(`#features a[href="${href}"]`).click();
+        await page.waitForURL(origin + href);
+        assert.equal(
+          await page.locator('link[rel="canonical"]').getAttribute("href"),
+          `https://ajigu.com${href}`,
+        );
+        await page.goto(url.href, { waitUntil: "domcontentloaded" });
+      }
+    }
     const featured = await page
       .locator("#guides .story-guide-card a")
       .evaluateAll((links) => links.map((link) => link.href));
