@@ -1,7 +1,7 @@
 {
   "remove-objects-from-photos-iphone": {
     "title": "How to remove objects from photos on iPhone",
-    "description": "Remove objects from iPhone photos, undo an individual removal pass in TUTU, and inspect the repaired area before saving.",
+    "description": "Remove objects from iPhone photos, compare Apple Clean Up and TUTU, and troubleshoot a Clean Up download that stalls.",
     "intro": [
       "For one small object against a simple background, try Clean Up in Apple Photos if your iPhone supports it. Open the photo, tap Edit, choose Clean Up, then tap, brush over, or circle the distraction. In TUTU, open the photo, choose Remove, mark the object and its shadow, and compare the result with the original before saving.",
       "The example below removes a traffic cone from a seaside street. The same sequence works for a stray bag or a small passerby. When an object covers a face, sign, or other detail you need to keep, try a tighter selection or crop the picture instead."
@@ -152,6 +152,21 @@
             "href": "/tutu/guides/getting-started/#revert-photo-keep-both-versions"
           }
         ]
+      },
+      {
+        "id": "clean-up-download-stuck",
+        "title": "If iPhone Clean Up stays on Downloading",
+        "paragraphs": [
+          "Check Settings → Apple Intelligence & Siri to confirm the feature is on and look for a download status. Apple recommends keeping the iPhone connected to Wi-Fi and power while its models download. Check available storage if the download fails, then try Clean Up again after setup finishes.",
+          "Test with one simple photo of an object against a plain background. If the test photo opens Clean Up, check whether the original needs to load in Photos first. If multiple photos stay at Downloading, note the iOS version and the message when asking Apple Support.",
+          "When you need a result now, crop away an object at the edge or try the Erase tool in TUTU on a copy. The App Store listing says TUTU editing runs on the device and saving to Photos requires Premium."
+        ],
+        "links": [
+          {
+            "title": "How to crop a photo to a square on iPhone",
+            "href": "/tutu/guides/crop-photo-to-square-iphone/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -196,6 +211,10 @@
       {
         "title": "Apple guide to undoing photo edits",
         "href": "https://support.apple.com/en-gb/guide/iphone/iph2413db0ab/27/ios/27"
+      },
+      {
+        "title": "TUTU on the App Store",
+        "href": "https://apps.apple.com/us/app/ai-photo-eraser-and-blur-tutu/id6480340301"
       }
     ]
   },
@@ -973,7 +992,7 @@
   },
   "getting-started": {
     "title": "Get started with TUTU",
-    "description": "Choose a starting mode in TUTU, find saved copies, and use Apple Photos to copy selected color and lighting adjustments across a set.",
+    "description": "Choose a starting mode in TUTU, find saved copies, and use Apple Photos to copy selected color and lighting adjustments across a set. Find your saved edit with a searchable caption.",
     "intro": [
       "Find the editing modes, choose what opens next time, and replay TUTU’s onboarding and mode guides."
     ],
@@ -1052,6 +1071,21 @@
             "href": "/tutu/guides/getting-started/#revert-photo-keep-both-versions"
           }
         ]
+      },
+      {
+        "id": "find-edits-by-caption",
+        "title": "Find a saved edit by adding a photo caption",
+        "paragraphs": [
+          "Open the finished copy in Photos, swipe up and tap the caption field. Use words you will remember, such as “teal lamp listing final”. Close Info, then enter part of that phrase in Photos Search.",
+          "Add the caption to the edited copy itself. If the original and edited version look similar, open the result and check the changed part before attaching it. A caption helps you find the copy in Photos. Add a visible text label in an editor when readers need to see it on the image.",
+          "If the result does not appear, reopen Info to check that the caption was saved and try a shorter word. You can also put the finished copies in an album and open it directly."
+        ],
+        "links": [
+          {
+            "title": "How to change a photo’s date and time on iPhone",
+            "href": "/tutu/guides/change-photo-date-time-iphone/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1096,12 +1130,20 @@
       {
         "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27",
         "title": "Apple Photos Copy Edits and Paste Edits"
+      },
+      {
+        "title": "See and adjust photo information",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "title": "Search for photos and videos",
+        "href": "https://support.apple.com/guide/iphone/search-for-photos-and-videos-iph392d77d5f/ios"
       }
     ]
   },
   "make-sticker-from-photo-iphone": {
     "title": "How to make a photo sticker on iPhone",
-    "description": "Create a photo sticker on iPhone, add an outline, place it on another picture, or remove a duplicate from your sticker collection.",
+    "description": "Make, find, and manage photo stickers on iPhone, including what to check when a sticker is missing from the keyboard.",
     "intro": [
       "Make a sticker for Messages with Apple Photos, or use the TUTU sticker workflow to place a source photo or cutout onto another image."
     ],
@@ -1193,6 +1235,21 @@
             "href": "/tutu/guides/live-photo-to-still-iphone/"
           }
         ]
+      },
+      {
+        "id": "photo-stickers-missing-from-keyboard",
+        "title": "If a photo sticker is missing from the iPhone keyboard",
+        "paragraphs": [
+          "In a Messages conversation, open the emoji keyboard and go to Stickers, or open the Stickers option from the message’s Add menu. Check the sticker collection there. A third-party app may show a different picker from Messages.",
+          "To check whether creation worked, make one test sticker from a photo with a clear subject. Open the sticker collection again and look for that new sticker. If the test sticker appears but an older sticker is missing on another Apple device, check that both devices use the same Apple Account. Photo stickers sync with iCloud.",
+          "If there is no Add Sticker option in Photos, use the cutout troubleshooting guide. If the sticker appears in Messages only, share the composition as a saved image when the other app does not support your sticker picker."
+        ],
+        "links": [
+          {
+            "title": "iPhone Copy Subject not working? How to get a cutout",
+            "href": "/tutu/guides/iphone-copy-subject-not-working/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1217,6 +1274,14 @@
       {
         "title": "Apple guide to sending Live Stickers in Messages",
         "href": "https://support.apple.com/guide/iphone/send-stickers-iph37b0bfe7b/27/ios/27"
+      },
+      {
+        "title": "Make stickers from photos",
+        "href": "https://support.apple.com/guide/iphone/make-stickers-from-your-photos-iph9b4106303/ios"
+      },
+      {
+        "title": "Find stickers on the iPhone keyboard",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph69df21ec5/27/ios/27"
       }
     ]
   },
@@ -1282,6 +1347,10 @@
           {
             "title": "How to blur part of a picture on iPhone",
             "href": "/tutu/guides/blur-part-of-picture-iphone/"
+          },
+          {
+            "title": "How to change a photo’s date and time on iPhone",
+            "href": "/tutu/guides/change-photo-date-time-iphone/"
           }
         ]
       }
@@ -1703,6 +1772,10 @@
           {
             "title": "How to convert an iPhone HEIC photo to JPG before uploading",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/"
+          },
+          {
+            "title": "How to save a frame from an iPhone video as a photo",
+            "href": "/tutu/guides/save-video-frame-as-photo-iphone/"
           }
         ]
       }
@@ -2000,6 +2073,132 @@
       {
         "title": "Duplicate a PDF in Preview",
         "href": "https://support.apple.com/en-gb/guide/iphone/iph0bd249ff4/27/ios/27"
+      }
+    ]
+  },
+  "save-video-frame-as-photo-iphone": {
+    "title": "How to save a frame from an iPhone video as a photo",
+    "description": "Save a still from a video in iPhone Photos, choose a sharp frame, and check the image before cropping or sharing it.",
+    "intro": [
+      "On iOS 27, pause a video in Photos at the moment you want. Tap More and choose Save Video Frame as Photo. Photos creates a separate still you can crop, annotate, or share while keeping the video."
+    ],
+    "steps": [
+      {
+        "title": "Start from the source video",
+        "text": "Open the original in Photos. If you have a low-quality copy from a chat, try to find the original recording before picking the frame."
+      },
+      {
+        "title": "Pause on a clear moment",
+        "text": "Play the clip and pause near the part you want. Move slowly through the timeline. In a beach clip, look for a moment when the kite’s outline and tail are sharp."
+      },
+      {
+        "title": "Save the frame",
+        "text": "Tap More, then Save Video Frame as Photo. Open the newly saved image from Photos and confirm you got the intended moment."
+      },
+      {
+        "title": "Check the image before sharing",
+        "text": "Zoom in on the part that matters and use Info to check the dimensions. Crop and annotate the still as needed. Inspect the actual copy you will attach."
+      }
+    ],
+    "imageAlt": "Three frames show a red kite in flight, beside a single still image from the same scene.",
+    "mediaNote": "Compare nearby frames and choose one with clear edges before saving.",
+    "sections": [
+      {
+        "id": "video-frame-export-unavailable",
+        "title": "If you do not see Save Video Frame as Photo",
+        "paragraphs": [
+          "Check your iOS version and whether you opened a video in Photos. A Live Photo uses a different workflow. On an older iOS version, take a screenshot of the paused video, hide player controls if possible, then crop away the borders.",
+          "A screenshot is limited to what the screen displays. If you need more detail than the screenshot has, use a video editor with still-frame export and start from the original recording."
+        ],
+        "links": [
+          {
+            "title": "How to turn a Live Photo into a still on iPhone",
+            "href": "/tutu/guides/live-photo-to-still-iphone/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Does Apple make the frame sharper?",
+        "text": "The exported still uses an existing moment in the video. Try a nearby frame if motion blur or low light makes the subject soft."
+      },
+      {
+        "title": "Where did my still go?",
+        "text": "Look in Photos and try sorting by recently added. Open it and check the image details if you see both the still and the video."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Save a video frame as a photo",
+        "href": "https://support.apple.com/en-euro/guide/iphone/prpgpkjxvfn9/27/ios/27"
+      },
+      {
+        "title": "Sort the photo library",
+        "href": "https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27"
+      }
+    ]
+  },
+  "change-photo-date-time-iphone": {
+    "title": "How to change a photo’s date and time on iPhone",
+    "description": "Correct the capture date of a scanned, imported, or mislabeled photo in iPhone Photos and find it in the right part of your library.",
+    "intro": [
+      "Open the image in Photos, tap More → Adjust Date & Time, then enter the correct date and time. Verify the edit in Info and use the capture-date sort if the photo still appears under today."
+    ],
+    "steps": [
+      {
+        "title": "Check the current date",
+        "text": "Open the image, swipe up or tap Info, and note the date, time and time zone. Keep a record if you may want to restore those values later."
+      },
+      {
+        "title": "Open the date editor",
+        "text": "Tap More and choose Adjust Date & Time. Use the calendar and clock to enter the corrected values. For travel photos, check the time zone if the editor shows it."
+      },
+      {
+        "title": "Confirm the result",
+        "text": "Tap Adjust. For example, if a picnic print was scanned today but its back reads July 2004, set a date only as precise as your records allow. Use a caption to keep any uncertainty visible to you in the library."
+      },
+      {
+        "title": "Find the image in your timeline",
+        "text": "Open Info again and verify the new values. If the library sorting menu shows Added and Captured, choose Captured. On other versions, choose Sort by Date Captured."
+      }
+    ],
+    "imageAlt": "Two vintage picnic photos beside a calendar and a clock.",
+    "mediaNote": "Check the date and time in the information panel after adjusting it.",
+    "sections": [
+      {
+        "id": "date-in-shared-copies",
+        "title": "If the photo still shows the wrong date somewhere else",
+        "paragraphs": [
+          "Check whether you are viewing the same library item. A copy already sent to someone else has its own metadata. Open the copy you plan to send and check its date where the destination lets you inspect it.",
+          "If the date you entered looks wrong, reopen Adjust Date & Time and correct it from your notes. If a printed date is visible on the picture, handle the visible text separately. The date editor does not change the pixels."
+        ],
+        "links": [
+          {
+            "title": "How to remove location from iPhone photos before sharing",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Will changing the capture date move it in Recently Added?",
+        "text": "Recently Added follows when the image entered the library. Use capture-date sorting to check the corrected timeline."
+      },
+      {
+        "title": "What if I only know the year?",
+        "text": "Keep a caption such as “Summer 2004, exact date unknown.” If you set an approximate date for sorting, the caption can explain it."
+      }
+    ],
+    "sources": [
+      {
+        "title": "See and adjust photo information",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "title": "Sort the photo library",
+        "href": "https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27"
       }
     ]
   }

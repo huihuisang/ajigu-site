@@ -1,7 +1,7 @@
 {
   "remove-objects-from-photos-iphone": {
     "title": "iPhone 照片怎么消除路人和杂物？",
-    "description": "消除 iPhone 照片里的杂物，在 TUTU 单独撤销一次消除，并在保存前检查修复位置。",
+    "description": "在 iPhone 照片中移除物体，了解系统「消除」和图图的用法，并排查「消除」一直下载的问题。",
     "intro": [
       "如果你的 iPhone 支持苹果相册的「消除」，打开照片，点编辑，选择「消除」，再点选、涂抹或圈出杂物。在 TUTU 里，打开照片后选「消除」，标记物体和它的阴影，处理完成后按同样的比例对比原图。",
       "下面用一张海边街景演示去掉橙色路锥。小件杂物、背景里的人和简单的电线都可以按这个流程试。路人如果挡住了主角的脸，或者电线跨过一块看得清的招牌，先缩小处理范围，必要时裁剪。消除会估算新背景，原图请单独留一份。"
@@ -150,6 +150,21 @@
             "href": "/tutu/guides/getting-started/zh-hans/#revert-photo-keep-both-versions"
           }
         ]
+      },
+      {
+        "id": "clean-up-download-stuck",
+        "title": "iPhone「消除」一直显示正在下载怎么办？",
+        "paragraphs": [
+          "到「设置 → Apple 智能与 Siri」确认功能已开启，并查看是否显示下载状态。Apple 建议下载模型时接通电源并保持 Wi-Fi 连接。下载失败时检查可用储存空间，设置完成后再打开「消除」。",
+          "选一张简单背景、主体清楚的照片试一次。如果测试图能打开「消除」，再看原图是不是还在「照片」里加载。多张图都停在下载时，记下 iOS 版本和提示文字，联系 Apple 支持排查。",
+          "急着处理时，可以裁掉边缘物体，或用图图的消除工具编辑副本。App Store 说明图图的编辑在设备上运行，保存到「照片」需要 Premium。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么把照片裁成正方形？",
+            "href": "/tutu/guides/crop-photo-to-square-iphone/zh-hans/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -194,6 +209,14 @@
       {
         "title": "Apple 撤销照片编辑指南",
         "href": "https://support.apple.com/en-gb/guide/iphone/iph2413db0ab/27/ios/27"
+      },
+      {
+        "title": "设置 Apple 智能",
+        "href": "https://support.apple.com/en-us/121115"
+      },
+      {
+        "title": "图图的 App Store 页面",
+        "href": "https://apps.apple.com/us/app/ai-photo-eraser-and-blur-tutu/id6480340301"
       }
     ]
   },
@@ -966,7 +989,7 @@
   },
   "getting-started": {
     "title": "TUTU 入门：首次启动与默认编辑模式",
-    "description": "了解 TUTU 的编辑模式和保存副本，并用 Apple「照片」把选定的色彩或光线调整用到多张图。",
+    "description": "了解 TUTU 的编辑模式和保存副本，并用 Apple「照片」把选定的色彩或光线调整用到多张图，并用可检索的说明找回保存后的成品。",
     "intro": ["了解 TUTU 的五段新手演示、默认编辑模式，以及如何重看引导和各模式教程。"],
     "steps": [
       {
@@ -1042,6 +1065,21 @@
             "href": "/tutu/guides/getting-started/zh-hans/#revert-photo-keep-both-versions"
           }
         ]
+      },
+      {
+        "id": "find-edits-by-caption",
+        "title": "用照片说明找回保存后的编辑图",
+        "paragraphs": [
+          "在「照片」打开编辑后的成品，向上轻扫，点说明文字栏。写上以后记得住的短语，例如「蓝绿色台灯 商品图 最终版」。关闭信息面板，在「照片」搜索这段话的部分词。",
+          "把说明加给编辑后的那张。原图和成品很像时，点开搜索结果，确认改动的地方再附图。说明帮你在图库里查找；需要收件人直接在图上看到文字时，用编辑器另加可见标签。",
+          "搜不到时，打开信息面板确认说明已保存，试试其中较短的词。也可以把成品统一放到一个相簿，以后直接打开相簿。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 怎么修改照片的拍摄日期和时间？",
+            "href": "/tutu/guides/change-photo-date-time-iphone/zh-hans/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1086,12 +1124,20 @@
       {
         "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27",
         "title": "Apple 照片拷贝与粘贴编辑指南"
+      },
+      {
+        "title": "查看和调整照片信息",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "title": "搜索照片和视频",
+        "href": "https://support.apple.com/guide/iphone/search-for-photos-and-videos-iph392d77d5f/ios"
       }
     ]
   },
   "make-sticker-from-photo-iphone": {
     "title": "iPhone 怎么把照片做成贴纸",
-    "description": "在 iPhone 上把照片做成贴纸、加描边、贴到另一张照片上，也可以从贴纸收藏里移除做重复的贴纸。",
+    "description": "制作、查找和管理 iPhone 照片贴纸，遇到键盘里没有贴纸时逐步排查。",
     "intro": [
       "想贴进信息聊天，用系统相册；想把另一张照片的主体贴到底图上，可以用 TUTU 的标注贴图。"
     ],
@@ -1183,6 +1229,21 @@
             "href": "/tutu/guides/live-photo-to-still-iphone/zh-hans/"
           }
         ]
+      },
+      {
+        "id": "photo-stickers-missing-from-keyboard",
+        "title": "键盘里找不到 iPhone 照片贴纸怎么办？",
+        "paragraphs": [
+          "在「信息」的对话里打开表情符号键盘，进入「贴纸」，也可以从消息的添加菜单打开贴纸收藏。先在这里找一遍。其他 App 可能用不同的贴纸选择器。",
+          "选一张主体边缘清楚的照片新建一个测试贴纸，再打开贴纸收藏确认它出现了。新贴纸正常，旧贴纸只在另一台 Apple 设备上找不到时，核对两台设备有没有登录同一 Apple 账户。照片贴纸会通过 iCloud 同步。",
+          "如果「照片」没有「添加贴纸」，按抠图教程检查主体选择。如果只有「信息」能看到贴纸，而目标 App 的选择器不支持，可以将做好的组合保存成图片再分享。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 长按照片找不到「拷贝主体」怎么办？",
+            "href": "/tutu/guides/iphone-copy-subject-not-working/zh-hans/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1207,6 +1268,14 @@
       {
         "title": "Apple「信息」发送实况贴纸指南",
         "href": "https://support.apple.com/guide/iphone/send-stickers-iph37b0bfe7b/27/ios/27"
+      },
+      {
+        "title": "用照片创建贴纸",
+        "href": "https://support.apple.com/guide/iphone/make-stickers-from-your-photos-iph9b4106303/ios"
+      },
+      {
+        "title": "在 iPhone 键盘里找贴纸",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph69df21ec5/27/ios/27"
       }
     ]
   },
@@ -1272,6 +1341,10 @@
           {
             "title": "iPhone 怎么给照片局部模糊、给截图打码？",
             "href": "/tutu/guides/blur-part-of-picture-iphone/zh-hans/"
+          },
+          {
+            "title": "iPhone 怎么修改照片的拍摄日期和时间？",
+            "href": "/tutu/guides/change-photo-date-time-iphone/zh-hans/"
           }
         ]
       }
@@ -1693,6 +1766,10 @@
           {
             "title": "iPhone 怎么在上传前把 HEIC 照片转成 JPG？",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/zh-hans/"
+          },
+          {
+            "title": "iPhone 怎么把视频的一帧存成照片？",
+            "href": "/tutu/guides/save-video-frame-as-photo-iphone/zh-hans/"
           }
         ]
       }
@@ -1990,6 +2067,132 @@
       {
         "title": "在「预览」中复制 PDF",
         "href": "https://support.apple.com/en-gb/guide/iphone/iph0bd249ff4/27/ios/27"
+      }
+    ]
+  },
+  "save-video-frame-as-photo-iphone": {
+    "title": "iPhone 怎么把视频的一帧存成照片？",
+    "description": "在 iPhone「照片」中从视频保存一张静态图，挑选清晰的画面，并在裁剪或分享前核对成品。",
+    "intro": [
+      "在 iOS 27 的「照片」中把视频暂停在需要的画面，点「更多」，选择将视频帧存为照片。「照片」会另存一张静态图，方便裁剪、标记或分享，原视频仍保留。"
+    ],
+    "steps": [
+      {
+        "title": "打开原始视频",
+        "text": "在「照片」找到源视频。手里只有聊天里收到的低清副本时，先找原始录制文件再选帧。"
+      },
+      {
+        "title": "停在清晰的一刻",
+        "text": "播放后在需要的位置附近暂停，慢慢拖动进度条。比如海边放风筝的视频，可以挑风筝轮廓和尾巴都清楚的一帧。"
+      },
+      {
+        "title": "保存这一帧",
+        "text": "点「更多」，选择将视频帧存为照片。回到图库打开新照片，确认保存的是想要的瞬间。"
+      },
+      {
+        "title": "分享前放大检查",
+        "text": "放大最重要的部分，通过信息面板核对像素尺寸。需要的话再裁剪或做标记，发送前打开真正要附上的那一份。"
+      }
+    ],
+    "imageAlt": "三帧画面展示海边飞行的红风筝，旁边是一张单独保存的静态照片。",
+    "mediaNote": "比较相邻几帧，挑轮廓清楚的一张保存。",
+    "sections": [
+      {
+        "id": "video-frame-export-unavailable",
+        "title": "找不到从视频保存照片的选项怎么办？",
+        "paragraphs": [
+          "先核对 iOS 版本，确认是在「照片」里打开普通视频。实况照片有自己的选帧方式。在旧版 iOS 上，可以暂停后截图，尽量隐藏播放控件，再裁掉多余边框。",
+          "截图的清晰度受屏幕显示限制。如果需要更细的画面，在支持导出静态帧的视频编辑器里打开原始录像，再导出一帧。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 实况照片怎么选一帧存成静态图？",
+            "href": "/tutu/guides/live-photo-to-still-iphone/zh-hans/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "保存时会让画面更清晰吗？",
+        "text": "保存使用视频里已有的画面。如果受动作模糊或光线影响，可以试试相邻几帧。"
+      },
+      {
+        "title": "保存好的照片在哪？",
+        "text": "在「照片」按最近添加排序找找。如果视频和静态图同时出现，打开信息面板确认文件类型。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "将视频帧保存为照片",
+        "href": "https://support.apple.com/en-euro/guide/iphone/prpgpkjxvfn9/27/ios/27"
+      },
+      {
+        "title": "给照片图库排序",
+        "href": "https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27"
+      }
+    ]
+  },
+  "change-photo-date-time-iphone": {
+    "title": "iPhone 怎么修改照片的拍摄日期和时间？",
+    "description": "在 iPhone「照片」里纠正扫描、导入或日期有误的图片，按正确拍摄时间找回它。",
+    "intro": [
+      "打开图片，点「更多 → 调整日期与时间」，输入正确的日期和时间。回到信息面板核对。如果图还排在今天，改用按拍摄日期排序。"
+    ],
+    "steps": [
+      {
+        "title": "先查看当前日期",
+        "text": "打开图片，向上轻扫或点信息按钮，记下当前日期、时间和时区。以后要改回去时，手里有原来的记录。"
+      },
+      {
+        "title": "打开日期设置",
+        "text": "点「更多」，选择「调整日期与时间」。用日历和时钟修改日期及时间。旅行照片最好看一眼编辑器里显示的时区。"
+      },
+      {
+        "title": "确认修改",
+        "text": "点「调整」。例如今天扫描的野餐照背面写了「2004 年 7 月」。如果只知道月份，可以用说明文字保留这条线索；为了排序设置近似日期时，也在说明里注明。"
+      },
+      {
+        "title": "在时间线里找回照片",
+        "text": "重新打开信息面板，核对日期和时刻。图库排序如果有「添加」和「拍摄」，选择按拍摄时间；旧版界面可以找「按拍摄日期排序」。"
+      }
+    ],
+    "imageAlt": "老式野餐照旁摆着带圈记号的日历和时钟。",
+    "mediaNote": "调整后重开信息面板检查日期和时间。",
+    "sections": [
+      {
+        "id": "date-in-shared-copies",
+        "title": "在别处还显示原来的日期怎么办？",
+        "paragraphs": [
+          "确认打开的是同一个图库项目。已经发给别人的副本有自己的元数据。要核对发出去的日期，打开真正要发送的文件，在接收端允许查看时再检查一次。",
+          "设置有误时，再打开「调整日期与时间」，按原来的记录修正。如果画面上印了日期，要单独处理可见文字。调整拍摄日期只改图库记录。"
+        ],
+        "links": [
+          {
+            "title": "iPhone 分享照片前怎么去掉定位信息？",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/zh-hans/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "改完日期后，图片会在「最近添加」里换位置吗？",
+        "text": "「最近添加」跟随导入图库的时间。要检查改完的拍摄日期，请切到按拍摄时间排序。"
+      },
+      {
+        "title": "只知道年份怎么办？",
+        "text": "可以写「2004 年夏天，具体日期未知」。如果为了排序填了近似日期，这条说明可以交代原因。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "查看和调整照片信息",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "title": "给照片图库排序",
+        "href": "https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "getting-started": {
     "title": "TUTUの使い方｜iPhoneの写真編集モードと初期設定",
-    "description": "TUTUの編集モードと保存先を確認し、Appleの写真アプリで色や明るさの調整をほかの写真にコピーします。",
+    "description": "TUTUの編集モードと保存先を確認し、Appleの写真アプリで色や明るさの調整をほかの写真にコピーします。キャプションを使って保存した編集画像も探せます。",
     "intro": [
       "TUTUを入れて最初に迷いやすいのは、どの道具で編集を始めるかです。まずはサンプル写真で練習し、よく使うモードを起動時に開くよう設定しておくと、次に編集するときに探す手間が省けます。"
     ],
@@ -79,6 +79,21 @@
             "href": "/tutu/guides/getting-started/ja/#revert-photo-keep-both-versions"
           }
         ]
+      },
+      {
+        "id": "find-edits-by-caption",
+        "title": "保存した編集画像をキャプションで探す",
+        "paragraphs": [
+          "「写真」で編集後の画像を開いて上にスワイプし、キャプション欄をタップします。「青緑のランプ 出品用 最終版」など覚えやすい言葉を入力します。情報を閉じてから「写真」の検索でその一部を入力します。",
+          "キャプションは編集後の画像に付けます。元画像と似ているなら検索結果を開き、修正箇所を見てから添付します。画像の中に文字を見せたい場合は、編集アプリでテキストを重ねます。",
+          "検索に出なければ情報を開き、キャプションの保存を確認し、短い単語で探します。仕上げた写真をアルバムにまとめて直接開く方法もあります。"
+        ],
+        "links": [
+          {
+            "title": "iPhoneの写真で撮影日時を変更する方法",
+            "href": "/tutu/guides/change-photo-date-time-iphone/ja/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -127,12 +142,20 @@
       {
         "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27",
         "title": "Apple 写真の編集内容のコピーとペースト"
+      },
+      {
+        "title": "写真の情報を確認・編集する",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "title": "写真やビデオを検索する",
+        "href": "https://support.apple.com/guide/iphone/search-for-photos-and-videos-iph392d77d5f/ios"
       }
     ]
   },
   "remove-objects-from-photos-iphone": {
     "title": "iPhoneの写真から人や不要なものを消す方法",
-    "description": "iPhoneの写真に写った不要な物を消し、TUTUで最後の消去を取り消して、保存前に仕上がりを確かめます。",
+    "description": "iPhoneの写真から物を消す方法と、クリーンアップのダウンロードが止まるときの確認手順を紹介します。",
     "intro": [
       "旅行写真に写り込んだ人や、風景を横切る電線を消したいときは、消したい物の周囲まで見ておきましょう。影やガラスへの映り込みが残ると、物だけ消えても違和感が出ます。"
     ],
@@ -271,6 +294,21 @@
             "href": "/tutu/guides/getting-started/ja/#revert-photo-keep-both-versions"
           }
         ]
+      },
+      {
+        "id": "clean-up-download-stuck",
+        "title": "iPhoneの「クリーンアップ」がダウンロード中のままなら",
+        "paragraphs": [
+          "「設定」の「Apple IntelligenceとSiri」で機能がオンか、ダウンロードの表示があるかを確認します。Appleはモデルをダウンロードする間、Wi-Fiと電源に接続しておくよう案内しています。失敗した場合は空き容量を確認し、セットアップが終わった後に試します。",
+          "背景が単純で被写体がはっきりした写真で試します。その写真では開ける場合は、元の画像が「写真」で読み込まれたか確認します。複数の画像で止まるなら、iOSのバージョンと表示を控えてAppleサポートに相談できます。",
+          "急ぐなら端の物を切り取るか、コピーにTUTUの消去ツールを試します。App Storeの案内では、TUTUは端末上で編集し、「写真」への保存にはPremiumが必要です。"
+        ],
+        "links": [
+          {
+            "title": "iPhoneで写真を正方形にトリミングする方法",
+            "href": "/tutu/guides/crop-photo-to-square-iphone/ja/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -311,6 +349,14 @@
       {
         "title": "Apple 写真編集を戻す方法",
         "href": "https://support.apple.com/en-gb/guide/iphone/iph2413db0ab/27/ios/27"
+      },
+      {
+        "title": "Apple Intelligenceを設定する",
+        "href": "https://support.apple.com/en-us/121115"
+      },
+      {
+        "title": "App StoreのTUTU",
+        "href": "https://apps.apple.com/us/app/ai-photo-eraser-and-blur-tutu/id6480340301"
       }
     ]
   },
@@ -924,7 +970,7 @@
   },
   "make-sticker-from-photo-iphone": {
     "title": "iPhoneの写真でステッカーを作る方法｜別の写真に貼る手順も",
-    "description": "iPhoneの写真からステッカーを作り、縁取りを付けて別の写真に貼る方法と、重複したステッカーを一覧から削除する手順です。",
+    "description": "iPhoneで写真のステッカーを作って管理し、キーボードに出ない場合の確認方法も紹介します。",
     "intro": [
       "メッセージで使うステッカーはiPhoneの写真アプリから作れます。自分の写真の上に切り抜きを重ねたいなら、貼り付け先の写真を先に開き、画面上で大きさや向きを調整します。"
     ],
@@ -1016,6 +1062,21 @@
             "href": "/tutu/guides/live-photo-to-still-iphone/ja/"
           }
         ]
+      },
+      {
+        "id": "photo-stickers-missing-from-keyboard",
+        "title": "写真から作ったステッカーがキーボードに出ないとき",
+        "paragraphs": [
+          "「メッセージ」の会話で絵文字キーボードを開いてステッカーに切り替えるか、追加メニューからステッカーを開きます。まずそこで探します。他社アプリでは違う選択画面を使うことがあります。",
+          "輪郭が分かりやすい写真からテスト用のステッカーを作り、一覧に出るか確認します。別のApple端末だけで以前のステッカーが見当たらないときは、同じApple Accountを使っているか確認します。写真のステッカーはiCloudで同期されます。",
+          "「写真」に「ステッカーを追加」が出なければ、被写体の切り抜きの手順を確認します。送信先のアプリで使えない場合は、ステッカーを載せた画像として保存してから送れます。"
+        ],
+        "links": [
+          {
+            "title": "iPhoneで被写体を長押ししても「コピー」が出ないとき",
+            "href": "/tutu/guides/iphone-copy-subject-not-working/ja/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1044,6 +1105,14 @@
       {
         "title": "Apple メッセージでステッカーを送る方法",
         "href": "https://support.apple.com/guide/iphone/send-stickers-iph37b0bfe7b/27/ios/27"
+      },
+      {
+        "title": "写真からステッカーを作る",
+        "href": "https://support.apple.com/guide/iphone/make-stickers-from-your-photos-iph9b4106303/ios"
+      },
+      {
+        "title": "iPhoneのキーボードでステッカーを探す",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph69df21ec5/27/ios/27"
       }
     ]
   },
@@ -1209,6 +1278,10 @@
           {
             "title": "iPhoneで写真にモザイクをかける方法｜顔・スクショの一部",
             "href": "/tutu/guides/blur-part-of-picture-iphone/ja/"
+          },
+          {
+            "title": "iPhoneの写真で撮影日時を変更する方法",
+            "href": "/tutu/guides/change-photo-date-time-iphone/ja/"
           }
         ]
       }
@@ -1630,6 +1703,10 @@
           {
             "title": "iPhoneのHEIC写真をアップロード前にJPGに変換する方法",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/ja/"
+          },
+          {
+            "title": "iPhoneで動画の1コマを写真として保存する方法",
+            "href": "/tutu/guides/save-video-frame-as-photo-iphone/ja/"
           }
         ]
       }
@@ -1927,6 +2004,132 @@
       {
         "title": "プレビューでPDFを複製する",
         "href": "https://support.apple.com/en-gb/guide/iphone/iph0bd249ff4/27/ios/27"
+      }
+    ]
+  },
+  "save-video-frame-as-photo-iphone": {
+    "title": "iPhoneで動画の1コマを写真として保存する方法",
+    "description": "iPhoneの「写真」で動画から静止画を取り出し、鮮明なコマか確認してから切り取りや共有をします。",
+    "intro": [
+      "iOS 27の「写真」で動画を見たいコマで止めます。その他のメニューからビデオフレームを写真として保存する項目を選びます。元の動画を残したまま、切り取りやマークアップができる写真が別に作られます。"
+    ],
+    "steps": [
+      {
+        "title": "元の動画を開く",
+        "text": "「写真」で元の動画を探します。チャットで受け取った低解像度のコピーしかなければ、撮影時のファイルを探してからコマを選びます。"
+      },
+      {
+        "title": "鮮明なところで一時停止する",
+        "text": "動画を再生し、欲しい場面の近くで止めて、再生位置をゆっくり動かします。浜辺でたこを揚げる映像なら、たこの輪郭と尾がくっきり見える場面を探します。"
+      },
+      {
+        "title": "静止画を保存する",
+        "text": "その他のメニューからビデオフレームを写真として保存する項目を選びます。ライブラリで新しい写真を開き、狙った場面が残ったか確認します。"
+      },
+      {
+        "title": "送る前に拡大する",
+        "text": "大事な箇所を拡大し、情報画面でピクセル数を確認します。必要なら切り取りや書き込みを行い、実際に送る画像を開いて確かめます。"
+      }
+    ],
+    "imageAlt": "赤いたこが飛ぶ3コマと、同じ場面を抜き出した静止画。",
+    "mediaNote": "前後のコマを見比べ、輪郭がはっきりしているものを選びます。",
+    "sections": [
+      {
+        "id": "video-frame-export-unavailable",
+        "title": "動画を写真として保存する項目が見つからない場合",
+        "paragraphs": [
+          "iOSのバージョンと、「写真」で普通の動画を開いているか確認します。Live Photosの静止画は別の操作で取り出します。古いiOSでは一時停止し、できれば操作ボタンを隠してスクリーンショットを撮り、余分な縁を切り取ります。",
+          "スクリーンショットの細かさは画面表示に左右されます。より多くのディテールが必要なら、フレームの書き出しに対応する動画編集アプリで元の動画を開きます。"
+        ],
+        "links": [
+          {
+            "title": "iPhoneのLive Photosから好きな1コマを静止画にする方法",
+            "href": "/tutu/guides/live-photo-to-still-iphone/ja/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "保存するとぼけが取れますか？",
+        "text": "動画に入っているコマを使います。動きや暗さでぼけているなら、前後のコマも探します。"
+      },
+      {
+        "title": "保存した写真はどこにありますか？",
+        "text": "「写真」で最近追加した順に並べます。動画と静止画が並ぶ場合は開いて情報を確認します。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ビデオのフレームを写真として保存する",
+        "href": "https://support.apple.com/en-euro/guide/iphone/prpgpkjxvfn9/27/ios/27"
+      },
+      {
+        "title": "写真ライブラリを並べ替える",
+        "href": "https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27"
+      }
+    ]
+  },
+  "change-photo-date-time-iphone": {
+    "title": "iPhoneの写真で撮影日時を変更する方法",
+    "description": "iPhoneの「写真」でスキャンや取り込みでずれた撮影日時を修正し、撮影日順で見つけられるようにします。",
+    "intro": [
+      "「写真」で画像を開いて、その他のメニューから「日時を調整」を選び、正しい日時を入れます。情報を開き直して確認し、今日の位置に残る場合は撮影日順に切り替えます。"
+    ],
+    "steps": [
+      {
+        "title": "今の日時を確認する",
+        "text": "画像を上にスワイプするか情報ボタンを押し、今の日時と時間帯をメモします。元の値に戻したくなったときに使えます。"
+      },
+      {
+        "title": "日時を調整する",
+        "text": "その他のメニューで「日時を調整」を選び、カレンダーと時計で修正します。旅行先の写真は、設定画面に時間帯が表示されていれば確認します。"
+      },
+      {
+        "title": "入力を確定する",
+        "text": "「調整」を押します。たとえば今日スキャンした野外の写真に「2004年7月」とあれば、キャプションへ記録します。並べ替えのためにおおよその日付を置くなら、そのことも書き添えます。"
+      },
+      {
+        "title": "撮影日順で探す",
+        "text": "情報を開き直し、入力した日時を確認します。ライブラリの並べ替えメニューから撮影日を基準にする項目を選びます。"
+      }
+    ],
+    "imageAlt": "昔のピクニック写真の横に、日に丸を付けたカレンダーと時計がある。",
+    "mediaNote": "変更後に情報画面を開き直し、日時を確認します。",
+    "sections": [
+      {
+        "id": "date-in-shared-copies",
+        "title": "別の場所では変更前の日時が表示されるとき",
+        "paragraphs": [
+          "同じライブラリ項目を開いているか確認します。すでに送ったコピーには別のメタデータがあります。これから共有するファイルの日時は、受け取り側で情報を表示できるときに確認します。",
+          "日時を誤った場合は「日時を調整」を開き、メモを見て直します。写真に日付が写り込んでいる場合は、画像上の文字を別に処理します。"
+        ],
+        "links": [
+          {
+            "title": "iPhone で写真を共有する前に位置情報を削除する方法",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/ja/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "最近追加した順で表示する位置も変わりますか？",
+        "text": "最近追加した順はライブラリに入れた時点で決まります。修正した日付を見るには撮影日順を使います。"
+      },
+      {
+        "title": "年しか分からない場合は？",
+        "text": "「2004年夏、詳しい日付は不明」とキャプションに残せます。おおよその日付を設定した場合も区別できます。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "写真の情報を確認・編集する",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "title": "写真ライブラリを並べ替える",
+        "href": "https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27"
       }
     ]
   }

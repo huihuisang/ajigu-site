@@ -1,6 +1,6 @@
 {
   "remove-objects-from-photos-iphone": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-14",
     "shot": "erase",
     "video": true,
     "related": [
@@ -61,7 +61,7 @@
       "blur-part-of-picture-iphone",
       "annotate-screenshot-iphone"
     ],
-    "updated": "2026-12-09"
+    "updated": "2026-12-14"
   },
   "extract-subject-from-photo-iphone": {
     "updated": "2026-12-12",
@@ -87,7 +87,7 @@
       "extract-subject-from-photo-iphone",
       "annotate-screenshot-iphone"
     ],
-    "updated": "2026-12-11"
+    "updated": "2026-12-14"
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "updated": "2026-12-13",
@@ -96,7 +96,7 @@
     "related": ["annotate-screenshot-iphone", "blur-part-of-picture-iphone"]
   },
   "remove-location-from-iphone-photos-before-sharing": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-14",
     "cover": "/tutu/assets/guide-editorial/2026-12-06/02-share-without-location.webp",
     "screenshot": "/tutu/assets/guide-editorial/2026-12-06/02-share-without-location.webp",
     "video": false,
@@ -168,7 +168,7 @@
     ]
   },
   "live-photo-to-still-iphone": {
-    "updated": "2026-12-11",
+    "updated": "2026-12-14",
     "cover": "/tutu/assets/guide-editorial/2026-12-11/still.webp",
     "screenshot": "/tutu/assets/guide-editorial/2026-12-11/still.webp",
     "video": false,
@@ -235,6 +235,30 @@
       "combine-iphone-screenshots-into-one-pdf",
       "annotate-screenshot-iphone",
       "compress-iphone-photo-for-upload"
+    ]
+  },
+  "save-video-frame-as-photo-iphone": {
+    "updated": "2026-12-14",
+    "cover": "/tutu/assets/guide-editorial/2026-12-14/video-frame.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-14/video-frame.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": ["live-photo-to-still-iphone", "annotate-screenshot-iphone", "getting-started"]
+  },
+  "change-photo-date-time-iphone": {
+    "updated": "2026-12-14",
+    "cover": "/tutu/assets/guide-editorial/2026-12-14/photo-date.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-14/photo-date.webp",
+    "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
+    "related": [
+      "getting-started",
+      "remove-location-from-iphone-photos-before-sharing",
+      "live-photo-to-still-iphone"
     ]
   }
 }

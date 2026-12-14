@@ -1,7 +1,7 @@
 {
   "getting-started": {
     "title": "TUTU 사용법｜아이폰 사진 편집 모드와 시작 설정",
-    "description": "TUTU 편집 모드와 저장본을 확인하고 Apple 사진 앱으로 여러 사진에 색상과 밝기 조정을 복사하세요.",
+    "description": "TUTU 편집 모드와 저장본을 확인하고 Apple 사진 앱으로 여러 사진에 색상과 밝기 조정을 복사하세요. 캡션으로 저장한 편집본을 찾아보세요.",
     "intro": [
       "TUTU를 처음 열었다면 예시 사진으로 도구부터 살펴보세요. 어떤 작업을 자주 하는지 알면 시작 모드를 정하기 쉽고, 다음 편집 때 필요한 도구를 바로 열 수 있습니다."
     ],
@@ -79,6 +79,21 @@
             "href": "/tutu/guides/getting-started/ko/#revert-photo-keep-both-versions"
           }
         ]
+      },
+      {
+        "id": "find-edits-by-caption",
+        "title": "캡션으로 저장한 편집 사진 찾기",
+        "paragraphs": [
+          "사진 앱에서 완성본을 열고 위로 쓸어올린 뒤 캡션 필드를 탭합니다. ‘청록색 램프 판매용 최종본’처럼 기억할 말을 적습니다. 정보를 닫고 사진 앱 검색에서 그 말의 일부를 입력하세요.",
+          "캡션을 편집한 사본에 붙입니다. 원본과 결과가 비슷하면 검색 결과에서 사진을 열고 바꾼 부분을 확인한 뒤 첨부합니다. 보는 사람에게 이미지 위에 문구를 보여 줘야 한다면 편집기에서 텍스트를 추가하세요.",
+          "찾을 수 없다면 정보 화면에서 캡션이 저장됐는지 보고 더 짧은 단어로 검색합니다. 완성본을 앨범에 모아 바로 열 수도 있습니다."
+        ],
+        "links": [
+          {
+            "title": "아이폰 사진의 촬영 날짜와 시간을 바꾸는 법",
+            "href": "/tutu/guides/change-photo-date-time-iphone/ko/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -127,12 +142,20 @@
       {
         "href": "https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/27/ios/27",
         "title": "Apple 사진 편집 복사와 붙여넣기 안내"
+      },
+      {
+        "title": "사진 정보 보기 및 조정하기",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "title": "사진 및 비디오 검색하기",
+        "href": "https://support.apple.com/guide/iphone/search-for-photos-and-videos-iph392d77d5f/ios"
       }
     ]
   },
   "remove-objects-from-photos-iphone": {
     "title": "아이폰 사진에서 사람이나 물체를 지우는 방법",
-    "description": "iPhone 사진의 물체를 제거하고 TUTU에서 마지막 작업을 되돌린 뒤 보정 결과를 저장 전에 확인하세요.",
+    "description": "아이폰 사진에서 물체를 지우고 클린업 다운로드가 멈췄을 때 확인할 설정과 대안을 알아보세요.",
     "intro": [
       "여행 사진의 행인이나 풍경 속 전선을 지울 때는 물체 주변부터 살펴보세요. 바닥에 드리운 그림자나 창문에 비친 모습이 남으면 물체를 지운 자리만 더 눈에 띌 수 있습니다."
     ],
@@ -271,6 +294,21 @@
             "href": "/tutu/guides/getting-started/ko/#revert-photo-keep-both-versions"
           }
         ]
+      },
+      {
+        "id": "clean-up-download-stuck",
+        "title": "아이폰 클린업이 다운로드 중에 멈췄을 때",
+        "paragraphs": [
+          "설정의 Apple Intelligence 및 Siri에서 기능이 켜져 있는지와 다운로드 상태를 확인합니다. Apple은 모델을 받는 동안 Wi-Fi와 전원에 연결하라고 안내합니다. 실패할 경우 사용 가능한 저장 공간을 확인하고 설정이 끝난 뒤 다시 시도하세요.",
+          "단순한 배경과 뚜렷한 피사체가 있는 사진 한 장으로 시험합니다. 테스트 사진에서 클린업이 열리면 원래 사진이 사진 앱에 모두 로드됐는지 확인하세요. 여러 사진에서 멈추면 iOS 버전과 메시지를 기록해 Apple 지원에 문의할 수 있습니다.",
+          "지금 결과가 필요하다면 가장자리의 물체를 잘라 내거나 복사본에 TUTU 지우개 기능을 써 보세요. App Store 안내에 따르면 TUTU 편집은 기기에서 처리되며 사진 앱에 저장하려면 Premium이 필요합니다."
+        ],
+        "links": [
+          {
+            "title": "아이폰에서 사진을 정사각형으로 자르는 법",
+            "href": "/tutu/guides/crop-photo-to-square-iphone/ko/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -311,6 +349,14 @@
       {
         "title": "Apple 사진 편집 되돌리기 안내",
         "href": "https://support.apple.com/en-gb/guide/iphone/iph2413db0ab/27/ios/27"
+      },
+      {
+        "title": "Apple Intelligence 설정하기",
+        "href": "https://support.apple.com/en-us/121115"
+      },
+      {
+        "title": "App Store의 TUTU",
+        "href": "https://apps.apple.com/us/app/ai-photo-eraser-and-blur-tutu/id6480340301"
       }
     ]
   },
@@ -924,7 +970,7 @@
   },
   "make-sticker-from-photo-iphone": {
     "title": "아이폰 사진 스티커 만들기｜다른 사진에 붙이는 방법",
-    "description": "아이폰 사진으로 스티커를 만들고 테두리를 넣어 다른 사진에 붙이거나 중복된 스티커를 모음에서 삭제하는 방법입니다.",
+    "description": "아이폰 사진 스티커를 만들고 찾는 방법과 키보드에 스티커가 없을 때 확인할 사항을 알아보세요.",
     "intro": [
       "메시지에서 사용할 스티커는 아이폰 사진 앱에서 만들 수 있습니다. 배경 사진 위에 다른 사진이나 인물 누끼를 올려 한 장의 이미지로 만들려면, 붙일 바탕 사진부터 엽니다."
     ],
@@ -1016,6 +1062,21 @@
             "href": "/tutu/guides/live-photo-to-still-iphone/ko/"
           }
         ]
+      },
+      {
+        "id": "photo-stickers-missing-from-keyboard",
+        "title": "아이폰 키보드에 사진 스티커가 보이지 않을 때",
+        "paragraphs": [
+          "메시지 대화에서 이모지 키보드를 열어 스티커로 전환하거나 메시지 추가 메뉴에서 스티커를 엽니다. 우선 여기에서 찾아보세요. 다른 앱의 선택 화면에는 표시 옵션이 다를 수 있습니다.",
+          "윤곽이 뚜렷한 피사체 사진으로 테스트 스티커를 하나 만든 뒤 모음에 나타나는지 확인합니다. 새 스티커는 보이는데 오래된 스티커가 다른 Apple 기기에만 없다면 같은 Apple 계정을 사용 중인지 확인하세요. 사진 스티커는 iCloud로 동기화됩니다.",
+          "사진 앱에서 스티커 추가가 보이지 않으면 피사체 추출 문제를 확인하세요. 메시지에만 스티커가 보인다면 대상 앱에서 사용할 수 있도록 스티커를 붙인 사진을 저장해 공유할 수 있습니다."
+        ],
+        "links": [
+          {
+            "title": "iPhone 사진에서 피사체를 길게 눌러도 복사가 안 나올 때",
+            "href": "/tutu/guides/iphone-copy-subject-not-working/ko/"
+          }
+        ]
       }
     ],
     "questions": [
@@ -1044,6 +1105,14 @@
       {
         "title": "Apple 메시지에서 스티커 보내기 안내",
         "href": "https://support.apple.com/guide/iphone/send-stickers-iph37b0bfe7b/27/ios/27"
+      },
+      {
+        "title": "사진으로 스티커 만들기",
+        "href": "https://support.apple.com/guide/iphone/make-stickers-from-your-photos-iph9b4106303/ios"
+      },
+      {
+        "title": "아이폰 키보드에서 스티커 찾기",
+        "href": "https://support.apple.com/en-ca/guide/iphone/iph69df21ec5/27/ios/27"
       }
     ]
   },
@@ -1209,6 +1278,10 @@
           {
             "title": "아이폰 사진 모자이크 하는 법｜얼굴과 스크린샷 일부 가리기",
             "href": "/tutu/guides/blur-part-of-picture-iphone/ko/"
+          },
+          {
+            "title": "아이폰 사진의 촬영 날짜와 시간을 바꾸는 법",
+            "href": "/tutu/guides/change-photo-date-time-iphone/ko/"
           }
         ]
       }
@@ -1630,6 +1703,10 @@
           {
             "title": "iPhone의 HEIC 사진을 업로드하기 전에 JPG로 변환하는 방법",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/ko/"
+          },
+          {
+            "title": "아이폰에서 동영상 한 장면을 사진으로 저장하는 법",
+            "href": "/tutu/guides/save-video-frame-as-photo-iphone/ko/"
           }
         ]
       }
@@ -1927,6 +2004,132 @@
       {
         "title": "미리보기에서 PDF 복제하기",
         "href": "https://support.apple.com/en-gb/guide/iphone/iph0bd249ff4/27/ios/27"
+      }
+    ]
+  },
+  "save-video-frame-as-photo-iphone": {
+    "title": "아이폰에서 동영상 한 장면을 사진으로 저장하는 법",
+    "description": "아이폰 사진 앱에서 선명한 프레임을 정지 사진으로 저장하고 자르거나 공유하기 전에 결과를 확인하세요.",
+    "intro": [
+      "iOS 27의 사진 앱에서 영상이 원하는 화면에 도달하면 일시 정지합니다. 더 보기에서 비디오 프레임을 사진으로 저장하는 항목을 선택하세요. 원본 영상은 그대로 두고 자르거나 마크업할 수 있는 사진이 따로 생깁니다."
+    ],
+    "steps": [
+      {
+        "title": "원본 영상 열기",
+        "text": "사진 앱에서 처음 촬영한 영상을 엽니다. 채팅에서 받은 저화질 사본만 있다면 먼저 원본 녹화 파일을 찾아 보세요."
+      },
+      {
+        "title": "선명한 장면에서 멈추기",
+        "text": "원하는 순간 가까이에서 멈추고 재생 위치를 천천히 움직입니다. 해변에서 연을 날리는 영상이라면 연의 테두리와 꼬리가 선명한 장면을 고릅니다."
+      },
+      {
+        "title": "프레임을 사진으로 저장하기",
+        "text": "더 보기에서 비디오 프레임을 사진으로 저장하는 항목을 탭합니다. 사진 앱에서 새로 저장한 이미지를 열어 원하는 순간인지 확인하세요."
+      },
+      {
+        "title": "공유 전에 확대해 확인하기",
+        "text": "중요한 부분을 확대하고 정보 화면에서 픽셀 치수를 확인합니다. 필요한 경우 사진을 자르거나 표시를 추가한 뒤 실제 첨부할 사본을 열어 봅니다."
+      }
+    ],
+    "imageAlt": "해변 위로 빨간 연이 날아가는 세 장면과 같은 영상에서 저장한 정지 사진.",
+    "mediaNote": "앞뒤 장면을 비교해 윤곽이 또렷한 순간을 고르세요.",
+    "sections": [
+      {
+        "id": "video-frame-export-unavailable",
+        "title": "프레임을 사진으로 저장하는 항목이 보이지 않는다면",
+        "paragraphs": [
+          "iOS 버전을 확인하고 사진 앱에서 일반 동영상을 열었는지 살펴보세요. Live Photo는 별도의 방법으로 장면을 저장합니다. 이전 버전에서는 재생을 멈추고 할 수 있다면 재생 제어기를 숨긴 뒤 스크린샷을 찍어 가장자리를 잘라 냅니다.",
+          "스크린샷의 세부 표현은 화면에 표시되는 범위와 해상도에 좌우됩니다. 더 세밀한 사진이 필요하면 원본 영상을 정지 프레임 내보내기를 지원하는 편집기에서 엽니다."
+        ],
+        "links": [
+          {
+            "title": "아이폰 Live Photo에서 원하는 장면을 정지 사진으로 저장하는 법",
+            "href": "/tutu/guides/live-photo-to-still-iphone/ko/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "저장하면 더 선명해지나요?",
+        "text": "동영상에 있는 장면을 그대로 사용합니다. 움직임이나 어두운 조명 때문에 흐리다면 앞뒤 프레임을 비교해 보세요."
+      },
+      {
+        "title": "저장한 사진은 어디에 있나요?",
+        "text": "사진 앱에서 최근 추가한 순서로 정렬해 보세요. 영상과 이미지가 모두 보이면 열어서 정보 화면을 확인합니다."
+      }
+    ],
+    "sources": [
+      {
+        "title": "동영상 프레임을 사진으로 저장하기",
+        "href": "https://support.apple.com/en-euro/guide/iphone/prpgpkjxvfn9/27/ios/27"
+      },
+      {
+        "title": "사진 보관함 정렬하기",
+        "href": "https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27"
+      }
+    ]
+  },
+  "change-photo-date-time-iphone": {
+    "title": "아이폰 사진의 촬영 날짜와 시간을 바꾸는 법",
+    "description": "아이폰 사진 앱에서 스캔했거나 가져온 이미지의 촬영 날짜를 고치고 보관함의 올바른 날짜에서 찾아보세요.",
+    "intro": [
+      "사진 앱에서 이미지를 열고 더 보기의 날짜 및 시간 조절을 선택해 올바른 값을 입력합니다. 정보 화면에서 확인하고 여전히 오늘 날짜 위치에 있다면 촬영일 기준으로 정렬합니다."
+    ],
+    "steps": [
+      {
+        "title": "현재 날짜 확인하기",
+        "text": "이미지를 위로 쓸어올리거나 정보 버튼을 누릅니다. 나중에 되돌릴 수 있도록 현재 날짜와 시간, 시간대를 적어 둡니다."
+      },
+      {
+        "title": "날짜 편집 열기",
+        "text": "더 보기에서 날짜 및 시간 조절을 탭합니다. 달력과 시계로 수정한 값을 입력합니다. 여행 사진이라면 화면에 시간대가 표시될 때 함께 확인하세요."
+      },
+      {
+        "title": "변경 내용 확정하기",
+        "text": "조절을 탭합니다. 예를 들어 오늘 스캔한 소풍 사진에 ‘2004년 7월’만 적혀 있다면 그 내용을 캡션으로 남깁니다. 정렬을 위해 대략적인 날짜를 설정했다면 캡션에 그 사실도 적습니다."
+      },
+      {
+        "title": "촬영일 순으로 찾기",
+        "text": "정보 화면을 다시 열어 설정한 날짜와 시간을 확인합니다. 보관함 정렬 메뉴에서 추가한 날짜 대신 촬영한 날짜 기준을 고릅니다."
+      }
+    ],
+    "imageAlt": "오래된 소풍 사진 두 장 옆에 달력과 시계가 놓인 모습.",
+    "mediaNote": "수정한 뒤 정보 화면을 열어 날짜와 시간을 확인하세요.",
+    "sections": [
+      {
+        "id": "date-in-shared-copies",
+        "title": "다른 앱에서 여전히 날짜가 다르게 보인다면",
+        "paragraphs": [
+          "같은 보관함 항목을 보고 있는지 확인합니다. 이전에 보낸 사본에는 별도의 메타데이터가 있습니다. 받을 앱에서 정보를 확인할 수 있다면 이번에 실제로 공유할 파일을 열어 날짜를 점검하세요.",
+          "입력한 날짜가 잘못됐다면 날짜 및 시간 조절을 다시 열고 메모한 값과 대조해 고칩니다. 사진에 날짜가 직접 찍혀 있다면 이미지 속 글자는 별도로 처리합니다."
+        ],
+        "links": [
+          {
+            "title": "iPhone에서 사진을 공유하기 전에 위치 정보 지우기",
+            "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/ko/"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "최근 추가한 순서도 바뀌나요?",
+        "text": "최근 추가 순서는 보관함에 넣은 시각을 따릅니다. 수정한 촬영일을 보려면 촬영일 기준으로 정렬하세요."
+      },
+      {
+        "title": "연도밖에 모르면 어떻게 하나요?",
+        "text": "‘2004년 여름, 날짜 미상’ 같은 캡션을 남겨 둘 수 있습니다. 정렬용 날짜가 대략적인 값이라는 점도 기록해 두세요."
+      }
+    ],
+    "sources": [
+      {
+        "title": "사진 정보 보기 및 조정하기",
+        "href": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "title": "사진 보관함 정렬하기",
+        "href": "https://support.apple.com/guide/iphone/sort-and-filter-the-photo-library-iph2e66e2f2c/27/ios/27"
       }
     ]
   }
