@@ -1,0 +1,83 @@
+---
+import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
+import { productGuides } from "../../content/product-guides";
+import { resourceMetadata } from "../../content/resource-meta";
+import { productSource, storyProduct } from "../../content/story-products";
+import { agentCopy, moodskAgentPath } from "./content/agent";
+import type pages from "./content/pages.json";
+
+interface Props {
+  page: (typeof pages)[number];
+}
+
+const { page } = Astro.props;
+const locale = page.locale as keyof typeof agentCopy;
+const copy = agentCopy[locale];
+const route = moodskAgentPath(page.route);
+const product = storyProduct("moodsk");
+const source = productSource("moodsk", locale);
+const languages = page.languages.map((language) => ({
+  ...language,
+  href: moodskAgentPath(language.href),
+}));
+const metadata = resourceMetadata({
+  route,
+  title: copy.title,
+  description: copy.intro,
+  languages,
+  product: "moodsk",
+});
+---
+
+<ProductStoryLayout
+  {product}
+  {metadata}
+  {locale}
+  {route}
+  {languages}
+  productRoute={source.route}
+  intro={source.intro}
+  guideHref={productGuides("moodsk", locale).href}
+>
+  <main id="main" class="studio-shell story-section">
+    <article class="agent-guide prose">
+      <h1>{copy.title}</h1>
+      <p>{copy.intro}</p>
+      <p>
+        <strong>{copy.availability}</strong>
+      </p>
+
+      <section id="download">
+        <h2>{copy.setup}</h2>
+        <ol>
+          {copy.steps.map((step) => (
+            <li>{step}</li>
+          ))}
+        </ol>
+        <p>
+          <a href="/moodsk/assets/agent/SKILL.md" download="SKILL.md">
+            {copy.skill}
+          </a>
+        </p>
+      </section>
+
+      <section>
+        <h2>{copy.commands}</h2>
+        <p>{copy.example}</p>
+        <pre><code>moodsk status --json<br />moodsk theme search "ocean"<br />moodsk theme apply THEME_ID</code></pre>
+        <p>{copy.control}</p>
+      </section>
+    </article>
+  </main>
+</ProductStoryLayout>
+
+<style>
+  .agent-guide {
+    width: min(100%, 68ch);
+    margin-inline: auto;
+    overflow-wrap: anywhere;
+  }
+  pre {
+    overflow-x: auto;
+  }
+</style>

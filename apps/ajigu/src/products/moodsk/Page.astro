@@ -17,6 +17,7 @@ import type pages from "./content/pages.json";
 import product from "./content/product.json";
 import story from "./content/story.json";
 import { moodskFeaturePreviews } from "./content/preview";
+import { agentCopy, moodskAgentPath } from "./content/agent";
 import Onboarding from "./components/Onboarding";
 
 interface Props {
@@ -111,6 +112,11 @@ const metadata = {
       <Fragment slot="actions">
         <LinkButton {...storeAction} />
         <LinkButton href="#desktop-demo" label={copy.preview} variant="outline" />
+        <LinkButton
+          href={moodskAgentPath(Astro.props.page.route)}
+          label={agentCopy[locale].link}
+          variant="ghost"
+        />
       </Fragment>
       <div slot="art" class="moodsk-hero-art">
         <img
