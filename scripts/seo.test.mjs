@@ -18,7 +18,7 @@ function tags(html, name) {
 test("every sitemap URL has matching canonical and share metadata", async () => {
   const sitemap = await readFile(new URL("sitemap.xml", root), "utf8");
   const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url);
-  const generated = (await Promise.all(["loglift", "walkbox"].map(async (product) =>
+  const generated = (await Promise.all(["loglift", "walkbox", "deskdeck"].map(async (product) =>
     JSON.parse(await readFile(new URL(`apps/ajigu/src/products/${product}/content/pages.json`, root), "utf8"))
   ))).flat();
   const tutuLegacySitemap = await readFile(new URL("apps/ajigu/public/tutu/sitemap.xml", root), "utf8");
@@ -44,6 +44,9 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
   const expectedRoutes = [
     ...routes,
     ...generated.map((page) => page.route),
+    ...generated.filter((page) => page.route.startsWith("/deskdeck/")).flatMap(({ route }) =>
+      ["guides", "guides/switch-spaces"].map((folder) => route.replace("/deskdeck/", `/deskdeck/${folder}/`))
+    ),
     "/walkbox/privacy/",
     "/typenote/guides/keyboard-sounds-not-working/",
     ...tutuGuides.flat(),

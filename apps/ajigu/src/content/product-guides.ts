@@ -11,6 +11,7 @@ import { tutuEditorialRoutes, tutuGuideLocales } from "../products/tutu/content/
 import { gosleepGuides } from "../products/gosleep/content/guides";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
+import deskdeck from "../products/deskdeck/content/pages.json";
 import nameplate from "./nameplate.json";
 import {
   birthdayGuideDescription,
@@ -36,6 +37,7 @@ const languagesById: Record<StoryProduct, string[]> = {
   nameplate: ["en", "zh-Hans"],
   loglift: ["en", "zh-Hans", "zh-Hant", "ja", "ko"],
   walkbox: ["en", "zh-Hans", "zh-Hant", "ja", "ko"],
+  deskdeck: ["en", "zh-Hans", "zh-Hant", "ja", "ko"],
 };
 const labels: Record<string, string> = {
   en: "English",
@@ -315,6 +317,18 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
         ),
         index: "02",
       },
+    ];
+  }
+  if (id === "deskdeck") {
+    const page = deskdeck.find((p) => p.locale === locale) || deskdeck[0];
+    return [
+      item(
+        "switch-spaces",
+        page.guide.title,
+        page.guide.description,
+        page.guide.steps,
+        "/studio/screens/deskdeck-writing.webp",
+      ),
     ];
   }
   if (id === "walkbox") {

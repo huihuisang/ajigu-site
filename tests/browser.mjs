@@ -31,6 +31,12 @@ const logliftPages = JSON.parse(
     "utf8",
   ),
 );
+const deskdeckPages = JSON.parse(
+  await readFile(
+    new URL("../apps/ajigu/src/products/deskdeck/content/pages.json", import.meta.url),
+    "utf8",
+  ),
+);
 const walkboxPages = JSON.parse(
   await readFile(
     new URL("../apps/ajigu/src/products/walkbox/content/pages.json", import.meta.url),
@@ -54,7 +60,7 @@ try {
       externalFonts.push(request.url());
   });
   const cases = [
-    ...[...logliftPages, ...walkboxPages].map(({ route, locale }) => ({
+    ...[...logliftPages, ...walkboxPages, ...deskdeckPages].map(({ route, locale }) => ({
       site: "ajigu",
       route,
       language: locale,
@@ -347,6 +353,23 @@ try {
     }
   }
   const products = ["moodsk", "gosleep", "dailyapod", "tutu"];
+  for (const detail of deskdeckPages) {
+    const home = detail.route.slice("/deskdeck".length);
+    await page.goto(preview.origins.ajigu + home);
+    await page.locator('[data-product-id="deskdeck"]').click();
+    await page.waitForURL(preview.origins.ajigu + detail.route);
+    await expect(page.locator("html")).toHaveAttribute("lang", detail.locale);
+    await expect(page.locator("#showcase img")).toHaveCount(2);
+    await expect(page.locator("#download a").first()).toHaveAttribute("href", home + "contact/");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      "https://ajigu.com" + detail.route,
+    );
+    await page.locator("#guides .story-guide-card a").first().click();
+    await page.waitForURL(preview.origins.ajigu + "/deskdeck/guides/switch-spaces" + home);
+    await page.locator("#download a").first().click();
+    await page.waitForURL(preview.origins.ajigu + home + "contact/");
+  }
   for (const detail of logliftPages) {
     const homeRoute = detail.route.slice("/loglift".length);
     await page.goto(preview.origins.ajigu + homeRoute, { waitUntil: "networkidle" });

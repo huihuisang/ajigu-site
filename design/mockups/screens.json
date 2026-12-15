@@ -282,5 +282,29 @@
       "capture": "Official DeskDeck Desktop Space previews artwork, captured 2026-12-15 in Chrome at 1440x960, 2x. Padded for the gallery mask. Not a native app screenshot.",
       "sourceSHA256": "076b660646cacc0e7f7a01c91c05b8d68e81d615bfb8db8e315464aca627765d"
     }
+  },
+  "design/mockups/screens/deskdeck-design.webp": {
+    "sha256": "dbfe6aa50b726b5e82eb382977653812c067ad655437ee0493a048ac8404bf47",
+    "size": [
+      2200,
+      1560
+    ],
+    "product": "deskdeck",
+    "proof": {
+      "capture": "Native DesktopSpaceMenu with isolated sample data, DeskDeck 0.1.0 (6) Debug, commit 0e52ac3, 2026-12-15. NSHostingView bitmap capture in a temporary test build using bundled onboarding wallpapers.",
+      "sourceSHA256": "93e7176356428dd516cca3ff25ef993875874ba1993e2bca21b3659598764235"
+    }
+  },
+  "design/mockups/screens/deskdeck-writing.webp": {
+    "sha256": "b1bef719de463a2bd06cb9e0e868e0ab6beb1bc06d060b489fc6643232f24450",
+    "size": [
+      2200,
+      1560
+    ],
+    "product": "deskdeck",
+    "proof": {
+      "capture": "Native DesktopSpaceMenu with isolated sample data, DeskDeck 0.1.0 (6) Debug, commit 0e52ac3, 2026-12-15. NSHostingView bitmap capture in a temporary test build using bundled onboarding wallpapers.",
+      "sourceSHA256": "55d6da6555c829a81f24aa177955e040b3802d8e6382f44fd7535ab7f7876831"
+    }
   }
 }

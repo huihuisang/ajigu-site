@@ -62,9 +62,10 @@
     ]
   },
   "deskdeck": {
-    "artwork": true,
+    "template": "apple-macbookpro14",
+    "screenBackground": "#fbfaf8",
     "screens": [
-      "design/mockups/screens/deskdeck-art.webp"
+      "design/mockups/screens/deskdeck-design.webp"
     ]
   }
 }

@@ -78,7 +78,7 @@
       {
         "id": "deskdeck",
         "name": "DeskDeck",
-        "url": "https://deskdeck.ajigu.com/en",
+        "url": "/deskdeck/",
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
@@ -339,7 +339,7 @@
       {
         "id": "deskdeck",
         "name": "DeskDeck",
-        "url": "https://deskdeck.ajigu.com/zh-hans",
+        "url": "/deskdeck/zh-hans/",
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
@@ -578,7 +578,7 @@
       {
         "id": "deskdeck",
         "name": "DeskDeck",
-        "url": "https://deskdeck.ajigu.com/zh-hans",
+        "url": "/deskdeck/zh-hant/",
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
@@ -817,7 +817,7 @@
       {
         "id": "deskdeck",
         "name": "DeskDeck",
-        "url": "https://deskdeck.ajigu.com/ja",
+        "url": "/deskdeck/ja/",
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
@@ -1056,7 +1056,7 @@
       {
         "id": "deskdeck",
         "name": "DeskDeck",
-        "url": "https://deskdeck.ajigu.com/ko",
+        "url": "/deskdeck/ko/",
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
