@@ -31,6 +31,12 @@ const logliftPages = JSON.parse(
     "utf8",
   ),
 );
+const deskdeckPages = JSON.parse(
+  await readFile(
+    new URL("../apps/ajigu/src/products/deskdeck/content/pages.json", import.meta.url),
+    "utf8",
+  ),
+);
 const walkboxPages = JSON.parse(
   await readFile(
     new URL("../apps/ajigu/src/products/walkbox/content/pages.json", import.meta.url),
@@ -54,7 +60,7 @@ try {
       externalFonts.push(request.url());
   });
   const cases = [
-    ...[...logliftPages, ...walkboxPages].map(({ route, locale }) => ({
+    ...[...logliftPages, ...walkboxPages, ...deskdeckPages].map(({ route, locale }) => ({
       site: "ajigu",
       route,
       language: locale,
@@ -121,13 +127,23 @@ try {
         assert.match(await page.locator("#hero h1").textContent(), /Rec\.709/);
       }
       if (galleryPage) {
-        assert.equal(await page.locator(".work-tile").count(), 8);
+        assert.equal(await page.locator(".work-tile").count(), 9);
         assert.deepEqual(
           await page
             .locator(".work-tile")
             .evaluateAll((tiles) => tiles.map((tile) => tile.dataset.productId)),
-          ["walkbox", "loglift", "gosleep", "tutu", "moodsk", "nameplate", "typenote", "dailyapod"],
-          `${entry.route}: newest availability dates first`,
+          [
+            "deskdeck",
+            "walkbox",
+            "loglift",
+            "gosleep",
+            "tutu",
+            "moodsk",
+            "nameplate",
+            "typenote",
+            "dailyapod",
+          ],
+          `${entry.route}: featured product, then newest availability dates first`,
         );
         const clipped = await page.locator(".gallery-card").evaluateAll((cards) =>
           cards.flatMap((card) => {
@@ -146,7 +162,7 @@ try {
         );
         assert.deepEqual(clipped, [], `${entry.route}@${width}: clipped gallery copy`);
 
-        assert.equal(await page.locator(".gallery-mockup").count(), 8);
+        assert.equal(await page.locator(".gallery-mockup").count(), 9);
         const tutu = page.locator('[data-product-id="tutu"]');
         await expect(tutu).toHaveAttribute("href", `https://ajigu.com/tutu${entry.route}`);
         await expect(tutu.locator(".gallery-platform")).toHaveText("iPhone · iPad · Mac");
@@ -166,7 +182,7 @@ try {
           await page
             .locator(".gallery-mockup")
             .evaluateAll((items) => items.map((el) => getComputedStyle(el).transform)),
-          Array(8).fill("none"),
+          Array(9).fill("none"),
         );
 
         const grid = await page
@@ -175,7 +191,7 @@ try {
         assert.equal(grid, width > 760 ? 2 : 1);
         assert.equal(await page.locator(".gallery-release time").count(), 7);
         assert.equal(await page.locator(".gallery-pricing").count(), 7);
-        assert.equal(await page.locator(".gallery-summary .gallery-platform").count(), 8);
+        assert.equal(await page.locator(".gallery-summary .gallery-platform").count(), 9);
         assert.equal(await page.locator(".gallery-summary .gallery-pricing").count(), 7);
         assert.equal(
           await page
@@ -337,6 +353,23 @@ try {
     }
   }
   const products = ["moodsk", "gosleep", "dailyapod", "tutu"];
+  for (const detail of deskdeckPages) {
+    const home = detail.route.slice("/deskdeck".length);
+    await page.goto(preview.origins.ajigu + home);
+    await page.locator('[data-product-id="deskdeck"]').click();
+    await page.waitForURL(preview.origins.ajigu + detail.route);
+    await expect(page.locator("html")).toHaveAttribute("lang", detail.locale);
+    await expect(page.locator("#showcase img")).toHaveCount(2);
+    await expect(page.locator("#download a").first()).toHaveAttribute("href", home + "contact/");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      "https://ajigu.com" + detail.route,
+    );
+    await page.locator("#guides .story-guide-card a").first().click();
+    await page.waitForURL(preview.origins.ajigu + "/deskdeck/guides/switch-spaces" + home);
+    await page.locator("#download a").first().click();
+    await page.waitForURL(preview.origins.ajigu + home + "contact/");
+  }
   for (const detail of logliftPages) {
     const homeRoute = detail.route.slice("/loglift".length);
     await page.goto(preview.origins.ajigu + homeRoute, { waitUntil: "networkidle" });
@@ -556,7 +589,7 @@ try {
   }
   await page.locator("#replay").click();
   await page.goto(preview.origins.ajigu + "/zh-hans/", { waitUntil: "networkidle" });
-  assert.equal(await page.locator(".work-tile").count(), 8);
+  assert.equal(await page.locator(".work-tile").count(), 9);
   assert.equal(await page.locator(".studio-hero,.studio-beliefs").count(), 0);
   await page.locator('[data-product-id="typenote"]').click();
   await page.waitForURL(preview.origins.typenote + "/?lang=zh");

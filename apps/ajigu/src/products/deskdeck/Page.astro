@@ -1,0 +1,49 @@
+---
+import ProductLanding from "@ajigu/site-kit/layouts/ProductLanding.astro";
+import { productGuides } from "../../content/product-guides";
+import { storyProducts } from "../../content/story-products";
+import pages from "./content/pages.json";
+import product from "./content/product.json";
+
+interface Props {
+  page: (typeof pages)[number];
+}
+const { page } = Astro.props;
+---
+
+<ProductLanding
+  page={page}
+  product={product}
+  catalog={productGuides("deskdeck", page.locale)}
+  platforms={storyProducts.deskdeck[1]}
+>
+  <div slot="workflow-media" class="deskdeck-spaces">
+    {page.spaces.map((space) => (
+      <figure>
+        <img src={space.image} alt={space.alt} width="2200" height="1560" loading="lazy" />
+        <figcaption>{space.caption}</figcaption>
+      </figure>
+    ))}
+  </div>
+</ProductLanding>
+
+<style>
+  .deskdeck-spaces {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+    gap: 24px;
+  }
+  figure {
+    margin: 0;
+  }
+  img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+  }
+  figcaption {
+    margin-top: 16px;
+    color: var(--muted-foreground);
+  }
+</style>

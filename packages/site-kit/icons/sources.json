@@ -188,5 +188,16 @@
     "width": 256,
     "height": 256,
     "proof": "Original icon from the WalkBox iOS project."
+  },
+  {
+    "product": "deskdeck",
+    "role": "icon",
+    "source": "../DeskDeck-Website/public/deskdeck-icon.png",
+    "sourceSHA256": "4aae72ae69bf8c8849c9a3ac0f2aa688f38467439596896246f35572ffdcd77b",
+    "file": "packages/site-kit/icons/deskdeck.webp",
+    "sha256": "4310c684afb972f6f20c467170730136eec09f42188427fef58895cc6e0ea2d0",
+    "width": 256,
+    "height": 256,
+    "proof": "DeskDeck official website icon from the navigation bar and hero."
   }
 ]

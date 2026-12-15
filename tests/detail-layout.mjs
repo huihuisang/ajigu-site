@@ -23,7 +23,7 @@ const cases = [
   { site: "ajigu", route: "/nameplate/about/zh-hans/", language: "zh-Hans" },
   ...(
     await Promise.all(
-      ["loglift", "walkbox"].map(async (product) =>
+      ["loglift", "walkbox", "deskdeck"].map(async (product) =>
         JSON.parse(
           await readFile(
             new URL(`../apps/ajigu/src/products/${product}/content/pages.json`, import.meta.url),

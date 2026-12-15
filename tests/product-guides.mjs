@@ -12,12 +12,12 @@ const evidence = path.join(output, "guides");
 await mkdir(evidence, { recursive: true });
 const read = async (file) => JSON.parse(await readFile(new URL(file, import.meta.url), "utf8"));
 const cases = [];
-for (const id of ["dailyapod", "gosleep", "moodsk", "tutu", "loglift", "walkbox"]) {
+for (const id of ["dailyapod", "gosleep", "moodsk", "tutu", "loglift", "walkbox", "deskdeck"]) {
   const pages = await read(`../apps/ajigu/src/products/${id}/content/pages.json`);
   for (const { route, locale } of pages) {
     cases.push({
       id,
-      route: ["loglift", "walkbox"].includes(id) ? route : productPath(id, route),
+      route: ["loglift", "walkbox", "deskdeck"].includes(id) ? route : productPath(id, route),
       locale,
     });
   }

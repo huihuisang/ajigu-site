@@ -60,5 +60,12 @@
       "design/mockups/screens/walkbox-route.webp",
       "design/mockups/screens/walkbox-arrival.webp"
     ]
+  },
+  "deskdeck": {
+    "template": "apple-macbookpro14",
+    "screenBackground": "#fbfaf8",
+    "screens": [
+      "design/mockups/screens/deskdeck-design.webp"
+    ]
   }
 }

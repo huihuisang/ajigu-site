@@ -1,0 +1,1032 @@
+[
+  {
+    "route": "/deskdeck/",
+    "locale": "en",
+    "metadata": {
+      "title": "DeskDeck — A Mac desktop for each project",
+      "meta": [
+        {
+          "name": "description",
+          "content": "Keep design files on one desktop and drafts on another. Switch spaces to bring back the files, wallpaper and icon positions you left there."
+        },
+        {
+          "property": "og:title",
+          "content": "DeskDeck — A Mac desktop for each project"
+        },
+        {
+          "property": "og:description",
+          "content": "Keep design files on one desktop and drafts on another. Switch spaces to bring back the files, wallpaper and icon positions you left there."
+        },
+        {
+          "property": "og:url",
+          "content": "https://ajigu.com/deskdeck/"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "property": "og:image",
+          "content": "https://ajigu.com/gallery/deskdeck-mockup.webp"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        }
+      ],
+      "links": [
+        {
+          "rel": "icon",
+          "href": "/studio/icons/deskdeck.webp"
+        },
+        {
+          "rel": "canonical",
+          "href": "https://ajigu.com/deskdeck/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://ajigu.com/deskdeck/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-Hans",
+          "href": "https://ajigu.com/deskdeck/zh-hans/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-Hant",
+          "href": "https://ajigu.com/deskdeck/zh-hant/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ja",
+          "href": "https://ajigu.com/deskdeck/ja/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://ajigu.com/deskdeck/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://ajigu.com/deskdeck/"
+        }
+      ],
+      "structuredData": []
+    },
+    "languages": [
+      {
+        "code": "en",
+        "label": "English",
+        "href": "/deskdeck/"
+      },
+      {
+        "code": "zh-Hans",
+        "label": "简体中文",
+        "href": "/deskdeck/zh-hans/"
+      },
+      {
+        "code": "zh-Hant",
+        "label": "繁體中文",
+        "href": "/deskdeck/zh-hant/"
+      },
+      {
+        "code": "ja",
+        "label": "日本語",
+        "href": "/deskdeck/ja/"
+      },
+      {
+        "code": "ko",
+        "label": "한국어",
+        "href": "/deskdeck/ko/"
+      }
+    ],
+    "heading": "DeskDeck",
+    "claim": "A Mac desktop for each project",
+    "intro": "Keep design files on one desktop and drafts on another. Switch spaces to bring back the files, wallpaper and icon positions you left there.",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Ask about the release"
+      },
+      {
+        "href": "#showcase",
+        "label": "See how it works"
+      }
+    ],
+    "note": "Mac app preview with sample files and a Simplified Chinese interface.",
+    "showcaseTitle": "From design to writing",
+    "mainId": "main",
+    "spaces": [
+      {
+        "image": "/studio/screens/deskdeck-design.webp",
+        "alt": "Design space with an orange mountain wallpaper and four project files",
+        "caption": "Keep the brief, sketches and cover together while you design."
+      },
+      {
+        "image": "/studio/screens/deskdeck-writing.webp",
+        "alt": "Writing space with a blue lake wallpaper and two text files",
+        "caption": "Switch to Writing and only the draft and outline appear."
+      }
+    ],
+    "sections": [
+      {
+        "id": "features",
+        "title": "What changes with a space?",
+        "items": [
+          {
+            "title": "Separate files",
+            "body": "<p>Each space has its own set of desktop files. Switch back to pick up your project where you left it.</p>"
+          },
+          {
+            "title": "Shared files across styles",
+            "body": "<p>Try a new wallpaper or rearrange your icons without creating another set of files.</p>"
+          },
+          {
+            "title": "Quick Switch",
+            "body": "<p>Press Command–K in DeskDeck to find a space or style by name and preview it.</p>"
+          }
+        ]
+      },
+      {
+        "id": "faq",
+        "title": "Frequently asked questions",
+        "questions": [
+          {
+            "question": "Can I link a space to a macOS desktop?",
+            "answer": "<p>Yes. On the desktop you want to use, select a space in DeskDeck and choose Bind Desktop.</p>"
+          },
+          {
+            "question": "When can I download DeskDeck?",
+            "answer": "<p>The public download is not available yet. Contact us for release information.</p>"
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "title": "Release updates",
+        "body": "<p>The public download is not available yet. Contact us for release information.</p>",
+        "links": [
+          {
+            "href": "/contact/",
+            "label": "Ask about the release"
+          }
+        ]
+      }
+    ],
+    "guide": {
+      "title": "Switch between two desktop spaces",
+      "description": "Set up a separate desktop for writing and return to your design files later.",
+      "steps": [
+        {
+          "title": "Start with your design space",
+          "body": "Open DeskDeck and check the desktop preview. Rename the space Design so you can find it later."
+        },
+        {
+          "title": "Create a writing space",
+          "body": "Choose New Space and name it Writing. Switch to it and put your draft and outline on the desktop."
+        },
+        {
+          "title": "Return to Design",
+          "body": "Press Command–K in DeskDeck and search for Design. Check the preview and switch to bring back your design files."
+        }
+      ]
+    },
+    "footerLinks": [
+      {
+        "href": "/contact/",
+        "label": "Support"
+      }
+    ]
+  },
+  {
+    "route": "/deskdeck/zh-hans/",
+    "locale": "zh-Hans",
+    "metadata": {
+      "title": "DeskDeck — 每个项目，都有自己的 Mac 桌面",
+      "meta": [
+        {
+          "name": "description",
+          "content": "设计稿放在一个桌面，文章草稿放在另一个。切回项目时，文件、壁纸和图标位置一起恢复。"
+        },
+        {
+          "property": "og:title",
+          "content": "DeskDeck — 每个项目，都有自己的 Mac 桌面"
+        },
+        {
+          "property": "og:description",
+          "content": "设计稿放在一个桌面，文章草稿放在另一个。切回项目时，文件、壁纸和图标位置一起恢复。"
+        },
+        {
+          "property": "og:url",
+          "content": "https://ajigu.com/deskdeck/zh-hans/"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:locale",
+          "content": "zh_CN"
+        },
+        {
+          "property": "og:image",
+          "content": "https://ajigu.com/gallery/deskdeck-mockup.webp"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        }
+      ],
+      "links": [
+        {
+          "rel": "icon",
+          "href": "/studio/icons/deskdeck.webp"
+        },
+        {
+          "rel": "canonical",
+          "href": "https://ajigu.com/deskdeck/zh-hans/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://ajigu.com/deskdeck/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-Hans",
+          "href": "https://ajigu.com/deskdeck/zh-hans/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-Hant",
+          "href": "https://ajigu.com/deskdeck/zh-hant/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ja",
+          "href": "https://ajigu.com/deskdeck/ja/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://ajigu.com/deskdeck/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://ajigu.com/deskdeck/"
+        }
+      ],
+      "structuredData": []
+    },
+    "languages": [
+      {
+        "code": "en",
+        "label": "English",
+        "href": "/deskdeck/"
+      },
+      {
+        "code": "zh-Hans",
+        "label": "简体中文",
+        "href": "/deskdeck/zh-hans/"
+      },
+      {
+        "code": "zh-Hant",
+        "label": "繁體中文",
+        "href": "/deskdeck/zh-hant/"
+      },
+      {
+        "code": "ja",
+        "label": "日本語",
+        "href": "/deskdeck/ja/"
+      },
+      {
+        "code": "ko",
+        "label": "한국어",
+        "href": "/deskdeck/ko/"
+      }
+    ],
+    "heading": "DeskDeck",
+    "claim": "每个项目，都有自己的 Mac 桌面",
+    "intro": "设计稿放在一个桌面，文章草稿放在另一个。切回项目时，文件、壁纸和图标位置一起恢复。",
+    "actions": [
+      {
+        "href": "/zh-hans/contact/",
+        "label": "咨询发布进展"
+      },
+      {
+        "href": "#showcase",
+        "label": "查看使用示例"
+      }
+    ],
+    "note": "Mac 应用实机界面，使用示例文件。",
+    "showcaseTitle": "从设计切换到写作",
+    "mainId": "main",
+    "spaces": [
+      {
+        "image": "/studio/screens/deskdeck-design.webp",
+        "alt": "橙色山景壁纸的设计空间，右侧排列着四个项目文件",
+        "caption": "做设计时，项目简报、草图、封面和笔记都放在手边。"
+      },
+      {
+        "image": "/studio/screens/deskdeck-writing.webp",
+        "alt": "蓝色湖景壁纸的写作空间，右侧只有两个文本文件",
+        "caption": "切到写作空间，桌面上只留下草稿和提纲。"
+      }
+    ],
+    "sections": [
+      {
+        "id": "features",
+        "title": "切换空间时，哪些内容会变？",
+        "items": [
+          {
+            "title": "按空间分开文件",
+            "body": "<p>每个空间都有自己的桌面文件。切回设计空间，就能接着处理之前的设计稿。</p>"
+          },
+          {
+            "title": "同一空间，多种样式",
+            "body": "<p>只想换张壁纸或调整图标位置时，新建样式就好。不同样式共用同一批桌面文件。</p>"
+          },
+          {
+            "title": "快速切换",
+            "body": "<p>在 DeskDeck 中按下 ⌘ K，输入空间或样式名称，切换前先看看桌面预览。</p>"
+          }
+        ]
+      },
+      {
+        "id": "faq",
+        "title": "常见问题",
+        "questions": [
+          {
+            "question": "可以关联 macOS 的不同桌面吗？",
+            "answer": "<p>可以。先切到要关联的系统桌面，再在 DeskDeck 中选中空间，点击「绑定桌面」。</p>"
+          },
+          {
+            "question": "现在可以下载 DeskDeck 吗？",
+            "answer": "<p>暂未开放公开下载。如需了解发布进展，可以联系我们。</p>"
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "title": "了解发布进展",
+        "body": "<p>暂未开放公开下载。如需了解发布进展，可以联系我们。</p>",
+        "links": [
+          {
+            "href": "/zh-hans/contact/",
+            "label": "咨询发布进展"
+          }
+        ]
+      }
+    ],
+    "guide": {
+      "title": "如何在两个桌面空间之间切换",
+      "description": "为写作准备一个单独的桌面，写完后再回到设计项目。",
+      "steps": [
+        {
+          "title": "给当前空间命名",
+          "body": "打开 DeskDeck，确认预览里是你的设计文件，把这个空间重命名为「设计」。"
+        },
+        {
+          "title": "创建写作空间",
+          "body": "点击「新建空间」，命名为「写作」。切换过去后，把草稿和提纲放到桌面上。"
+        },
+        {
+          "title": "回到设计项目",
+          "body": "在 DeskDeck 中按下 ⌘ K，搜索「设计」。确认预览后切换，之前的设计文件就会回到桌面。"
+        }
+      ]
+    },
+    "footerLinks": [
+      {
+        "href": "/zh-hans/contact/",
+        "label": "联系支持"
+      }
+    ]
+  },
+  {
+    "route": "/deskdeck/zh-hant/",
+    "locale": "zh-Hant",
+    "metadata": {
+      "title": "DeskDeck — 每個專案，都有自己的 Mac 桌面",
+      "meta": [
+        {
+          "name": "description",
+          "content": "設計稿放在一個桌面，文章草稿放在另一個。切回專案時，檔案、桌布和圖示位置會一起還原。"
+        },
+        {
+          "property": "og:title",
+          "content": "DeskDeck — 每個專案，都有自己的 Mac 桌面"
+        },
+        {
+          "property": "og:description",
+          "content": "設計稿放在一個桌面，文章草稿放在另一個。切回專案時，檔案、桌布和圖示位置會一起還原。"
+        },
+        {
+          "property": "og:url",
+          "content": "https://ajigu.com/deskdeck/zh-hant/"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:locale",
+          "content": "zh_TW"
+        },
+        {
+          "property": "og:image",
+          "content": "https://ajigu.com/gallery/deskdeck-mockup.webp"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        }
+      ],
+      "links": [
+        {
+          "rel": "icon",
+          "href": "/studio/icons/deskdeck.webp"
+        },
+        {
+          "rel": "canonical",
+          "href": "https://ajigu.com/deskdeck/zh-hant/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://ajigu.com/deskdeck/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-Hans",
+          "href": "https://ajigu.com/deskdeck/zh-hans/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-Hant",
+          "href": "https://ajigu.com/deskdeck/zh-hant/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ja",
+          "href": "https://ajigu.com/deskdeck/ja/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://ajigu.com/deskdeck/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://ajigu.com/deskdeck/"
+        }
+      ],
+      "structuredData": []
+    },
+    "languages": [
+      {
+        "code": "en",
+        "label": "English",
+        "href": "/deskdeck/"
+      },
+      {
+        "code": "zh-Hans",
+        "label": "简体中文",
+        "href": "/deskdeck/zh-hans/"
+      },
+      {
+        "code": "zh-Hant",
+        "label": "繁體中文",
+        "href": "/deskdeck/zh-hant/"
+      },
+      {
+        "code": "ja",
+        "label": "日本語",
+        "href": "/deskdeck/ja/"
+      },
+      {
+        "code": "ko",
+        "label": "한국어",
+        "href": "/deskdeck/ko/"
+      }
+    ],
+    "heading": "DeskDeck",
+    "claim": "每個專案，都有自己的 Mac 桌面",
+    "intro": "設計稿放在一個桌面，文章草稿放在另一個。切回專案時，檔案、桌布和圖示位置會一起還原。",
+    "actions": [
+      {
+        "href": "/zh-hant/contact/",
+        "label": "詢問發佈進度"
+      },
+      {
+        "href": "#showcase",
+        "label": "查看使用範例"
+      }
+    ],
+    "note": "Mac 應用程式畫面，使用範例檔案與簡體中文介面。",
+    "showcaseTitle": "從設計切換到寫作",
+    "mainId": "main",
+    "spaces": [
+      {
+        "image": "/studio/screens/deskdeck-design.webp",
+        "alt": "橘色山景桌布的設計空間，右側排列四個專案檔案",
+        "caption": "做設計時，專案簡報、草圖、封面和筆記都放在手邊。"
+      },
+      {
+        "image": "/studio/screens/deskdeck-writing.webp",
+        "alt": "藍色湖景桌布的寫作空間，右側只有兩個文字檔",
+        "caption": "切到寫作空間，桌面上只留下草稿和大綱。"
+      }
+    ],
+    "sections": [
+      {
+        "id": "features",
+        "title": "切換空間時，哪些內容會改變？",
+        "items": [
+          {
+            "title": "依空間分開檔案",
+            "body": "<p>每個空間都有自己的桌面檔案。切回設計空間，就能繼續處理之前的設計稿。</p>"
+          },
+          {
+            "title": "同一空間，多種樣式",
+            "body": "<p>只想換張桌布或調整圖示位置時，新增樣式即可。不同樣式共用同一批桌面檔案。</p>"
+          },
+          {
+            "title": "快速切換",
+            "body": "<p>在 DeskDeck 中按下 ⌘ K，輸入空間或樣式名稱，切換前先預覽桌面。</p>"
+          }
+        ]
+      },
+      {
+        "id": "faq",
+        "title": "常見問題",
+        "questions": [
+          {
+            "question": "可以連結不同的 macOS 桌面嗎？",
+            "answer": "<p>可以。先切到想連結的系統桌面，再於 DeskDeck 中選取空間，綁定目前的桌面。</p>"
+          },
+          {
+            "question": "現在可以下載 DeskDeck 嗎？",
+            "answer": "<p>目前尚未開放公開下載。如需瞭解發佈進度，請聯絡我們。</p>"
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "title": "瞭解發佈進度",
+        "body": "<p>目前尚未開放公開下載。如需瞭解發佈進度，請聯絡我們。</p>",
+        "links": [
+          {
+            "href": "/zh-hant/contact/",
+            "label": "詢問發佈進度"
+          }
+        ]
+      }
+    ],
+    "guide": {
+      "title": "如何在兩個桌面空間之間切換",
+      "description": "為寫作準備獨立的桌面，寫完後再回到設計專案。",
+      "steps": [
+        {
+          "title": "為目前的空間命名",
+          "body": "開啟 DeskDeck，確認預覽中是你的設計檔案，將這個空間重新命名為「設計」。"
+        },
+        {
+          "title": "建立寫作空間",
+          "body": "新增空間，命名為「寫作」。切換過去後，把草稿和大綱放到桌面上。"
+        },
+        {
+          "title": "回到設計專案",
+          "body": "在 DeskDeck 中按下 ⌘ K，搜尋「設計」。確認預覽後切換，之前的設計檔案就會回到桌面。"
+        }
+      ]
+    },
+    "footerLinks": [
+      {
+        "href": "/zh-hant/contact/",
+        "label": "聯絡支援"
+      }
+    ]
+  },
+  {
+    "route": "/deskdeck/ja/",
+    "locale": "ja",
+    "metadata": {
+      "title": "DeskDeck — 作業ごとに、Mac のデスクトップを使い分ける",
+      "meta": [
+        {
+          "name": "description",
+          "content": "デザインの資料と執筆中の原稿を別々のスペースに。切り替えると、ファイルも壁紙もアイコンの位置も元に戻ります。"
+        },
+        {
+          "property": "og:title",
+          "content": "DeskDeck — 作業ごとに、Mac のデスクトップを使い分ける"
+        },
+        {
+          "property": "og:description",
+          "content": "デザインの資料と執筆中の原稿を別々のスペースに。切り替えると、ファイルも壁紙もアイコンの位置も元に戻ります。"
+        },
+        {
+          "property": "og:url",
+          "content": "https://ajigu.com/deskdeck/ja/"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:locale",
+          "content": "ja_JP"
+        },
+        {
+          "property": "og:image",
+          "content": "https://ajigu.com/gallery/deskdeck-mockup.webp"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        }
+      ],
+      "links": [
+        {
+          "rel": "icon",
+          "href": "/studio/icons/deskdeck.webp"
+        },
+        {
+          "rel": "canonical",
+          "href": "https://ajigu.com/deskdeck/ja/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://ajigu.com/deskdeck/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-Hans",
+          "href": "https://ajigu.com/deskdeck/zh-hans/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-Hant",
+          "href": "https://ajigu.com/deskdeck/zh-hant/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ja",
+          "href": "https://ajigu.com/deskdeck/ja/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://ajigu.com/deskdeck/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://ajigu.com/deskdeck/"
+        }
+      ],
+      "structuredData": []
+    },
+    "languages": [
+      {
+        "code": "en",
+        "label": "English",
+        "href": "/deskdeck/"
+      },
+      {
+        "code": "zh-Hans",
+        "label": "简体中文",
+        "href": "/deskdeck/zh-hans/"
+      },
+      {
+        "code": "zh-Hant",
+        "label": "繁體中文",
+        "href": "/deskdeck/zh-hant/"
+      },
+      {
+        "code": "ja",
+        "label": "日本語",
+        "href": "/deskdeck/ja/"
+      },
+      {
+        "code": "ko",
+        "label": "한국어",
+        "href": "/deskdeck/ko/"
+      }
+    ],
+    "heading": "DeskDeck",
+    "claim": "作業ごとに、Mac のデスクトップを使い分ける",
+    "intro": "デザインの資料と執筆中の原稿を別々のスペースに。切り替えると、ファイルも壁紙もアイコンの位置も元に戻ります。",
+    "actions": [
+      {
+        "href": "/ja/contact/",
+        "label": "公開予定を問い合わせる"
+      },
+      {
+        "href": "#showcase",
+        "label": "使い方を見る"
+      }
+    ],
+    "note": "サンプルファイルを使った Mac 版の画面です。表示言語は簡体字中国語です。",
+    "showcaseTitle": "デザインから執筆へ",
+    "mainId": "main",
+    "spaces": [
+      {
+        "image": "/studio/screens/deskdeck-design.webp",
+        "alt": "夕焼けの山を背景にファイルが4つ並ぶデザイン用スペース",
+        "caption": "デザイン中は、企画書、ラフ、表紙、メモを手元に置いておけます。"
+      },
+      {
+        "image": "/studio/screens/deskdeck-writing.webp",
+        "alt": "湖を背景にテキストファイルが2つ並ぶ執筆用スペース",
+        "caption": "執筆用に切り替えると、デスクトップには原稿と構成案だけが並びます。"
+      }
+    ],
+    "sections": [
+      {
+        "id": "features",
+        "title": "スペースを切り替えると何が変わる？",
+        "items": [
+          {
+            "title": "ファイルを作業別に管理",
+            "body": "<p>スペースごとに別のファイルを表示します。デザイン用に戻れば、すぐに前の作業を再開できます。</p>"
+          },
+          {
+            "title": "同じファイルで複数のスタイル",
+            "body": "<p>壁紙やアイコンの配置だけを変えたいときは、スタイルを追加します。同じスペース内のファイルは共通です。</p>"
+          },
+          {
+            "title": "クイック切り替え",
+            "body": "<p>DeskDeck で ⌘ K を押し、スペースやスタイルの名前を検索すると、切り替える前にプレビューを確認できます。</p>"
+          }
+        ]
+      },
+      {
+        "id": "faq",
+        "title": "よくある質問",
+        "questions": [
+          {
+            "question": "macOS のデスクトップと連携できますか？",
+            "answer": "<p>はい。連携したいデスクトップに移動し、DeskDeck でスペースを選んで現在のデスクトップに紐付けます。</p>"
+          },
+          {
+            "question": "今すぐダウンロードできますか？",
+            "answer": "<p>一般向けダウンロードはまだ開始していません。公開予定についてはお問い合わせください。</p>"
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "title": "公開予定について",
+        "body": "<p>一般向けダウンロードはまだ開始していません。公開予定についてはお問い合わせください。</p>",
+        "links": [
+          {
+            "href": "/ja/contact/",
+            "label": "公開予定を問い合わせる"
+          }
+        ]
+      }
+    ],
+    "guide": {
+      "title": "2つのスペースを切り替える方法",
+      "description": "執筆用のデスクトップを用意して、書き終えたらデザイン作業に戻りましょう。",
+      "steps": [
+        {
+          "title": "現在のスペースに名前を付ける",
+          "body": "DeskDeck を開き、プレビューで資料を確認してからスペース名を「デザイン」に変更します。"
+        },
+        {
+          "title": "執筆用のスペースを作る",
+          "body": "新しいスペースに「執筆」と名前を付けます。切り替えたら原稿と構成案をデスクトップに置きます。"
+        },
+        {
+          "title": "デザインに戻る",
+          "body": "DeskDeck で ⌘ K を押し、「デザイン」を検索します。プレビューを確認して切り替えると資料が戻ります。"
+        }
+      ]
+    },
+    "footerLinks": [
+      {
+        "href": "/ja/contact/",
+        "label": "お問い合わせ"
+      }
+    ]
+  },
+  {
+    "route": "/deskdeck/ko/",
+    "locale": "ko",
+    "metadata": {
+      "title": "DeskDeck — 프로젝트마다 다른 Mac 데스크탑",
+      "meta": [
+        {
+          "name": "description",
+          "content": "디자인 자료와 원고를 각각 다른 공간에 두세요. 공간을 전환하면 파일과 배경화면, 아이콘 위치가 함께 돌아옵니다."
+        },
+        {
+          "property": "og:title",
+          "content": "DeskDeck — 프로젝트마다 다른 Mac 데스크탑"
+        },
+        {
+          "property": "og:description",
+          "content": "디자인 자료와 원고를 각각 다른 공간에 두세요. 공간을 전환하면 파일과 배경화면, 아이콘 위치가 함께 돌아옵니다."
+        },
+        {
+          "property": "og:url",
+          "content": "https://ajigu.com/deskdeck/ko/"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:locale",
+          "content": "ko_KR"
+        },
+        {
+          "property": "og:image",
+          "content": "https://ajigu.com/gallery/deskdeck-mockup.webp"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        }
+      ],
+      "links": [
+        {
+          "rel": "icon",
+          "href": "/studio/icons/deskdeck.webp"
+        },
+        {
+          "rel": "canonical",
+          "href": "https://ajigu.com/deskdeck/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "en",
+          "href": "https://ajigu.com/deskdeck/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-Hans",
+          "href": "https://ajigu.com/deskdeck/zh-hans/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "zh-Hant",
+          "href": "https://ajigu.com/deskdeck/zh-hant/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ja",
+          "href": "https://ajigu.com/deskdeck/ja/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "ko",
+          "href": "https://ajigu.com/deskdeck/ko/"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "x-default",
+          "href": "https://ajigu.com/deskdeck/"
+        }
+      ],
+      "structuredData": []
+    },
+    "languages": [
+      {
+        "code": "en",
+        "label": "English",
+        "href": "/deskdeck/"
+      },
+      {
+        "code": "zh-Hans",
+        "label": "简体中文",
+        "href": "/deskdeck/zh-hans/"
+      },
+      {
+        "code": "zh-Hant",
+        "label": "繁體中文",
+        "href": "/deskdeck/zh-hant/"
+      },
+      {
+        "code": "ja",
+        "label": "日本語",
+        "href": "/deskdeck/ja/"
+      },
+      {
+        "code": "ko",
+        "label": "한국어",
+        "href": "/deskdeck/ko/"
+      }
+    ],
+    "heading": "DeskDeck",
+    "claim": "프로젝트마다 다른 Mac 데스크탑",
+    "intro": "디자인 자료와 원고를 각각 다른 공간에 두세요. 공간을 전환하면 파일과 배경화면, 아이콘 위치가 함께 돌아옵니다.",
+    "actions": [
+      {
+        "href": "/ko/contact/",
+        "label": "출시 일정 문의"
+      },
+      {
+        "href": "#showcase",
+        "label": "사용 예시 보기"
+      }
+    ],
+    "note": "예시 파일을 사용한 Mac 앱 화면입니다. 인터페이스는 중국어 간체로 표시됩니다.",
+    "showcaseTitle": "디자인에서 글쓰기로",
+    "mainId": "main",
+    "spaces": [
+      {
+        "image": "/studio/screens/deskdeck-design.webp",
+        "alt": "주황빛 산 배경에 프로젝트 파일 네 개가 놓인 디자인 공간",
+        "caption": "디자인할 때는 기획서, 스케치, 표지와 메모를 한곳에 모아 두세요."
+      },
+      {
+        "image": "/studio/screens/deskdeck-writing.webp",
+        "alt": "푸른 호수 배경에 텍스트 파일 두 개가 놓인 글쓰기 공간",
+        "caption": "글쓰기 공간으로 바꾸면 초안과 개요만 보입니다."
+      }
+    ],
+    "sections": [
+      {
+        "id": "features",
+        "title": "공간을 바꾸면 무엇이 달라지나요?",
+        "items": [
+          {
+            "title": "공간별 파일 관리",
+            "body": "<p>공간마다 다른 데스크탑 파일을 표시합니다. 디자인 공간으로 돌아가면 하던 작업을 이어갈 수 있습니다.</p>"
+          },
+          {
+            "title": "같은 파일에 여러 스타일 적용",
+            "body": "<p>배경화면이나 아이콘 배치만 바꾸려면 스타일을 추가하세요. 같은 공간의 스타일은 파일을 공유합니다.</p>"
+          },
+          {
+            "title": "빠른 전환",
+            "body": "<p>DeskDeck에서 ⌘ K를 누르고 공간이나 스타일 이름을 검색하면 전환 전에 데스크탑을 미리 볼 수 있습니다.</p>"
+          }
+        ]
+      },
+      {
+        "id": "faq",
+        "title": "자주 묻는 질문",
+        "questions": [
+          {
+            "question": "macOS 데스크탑에 연결할 수 있나요?",
+            "answer": "<p>네. 연결할 데스크탑으로 이동한 다음 DeskDeck에서 공간을 선택하고 현재 데스크탑에 연결하세요.</p>"
+          },
+          {
+            "question": "지금 다운로드할 수 있나요?",
+            "answer": "<p>아직 공개 다운로드를 제공하지 않습니다. 출시 일정이 궁금하면 문의해 주세요.</p>"
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "title": "출시 소식 문의",
+        "body": "<p>아직 공개 다운로드를 제공하지 않습니다. 출시 일정이 궁금하면 문의해 주세요.</p>",
+        "links": [
+          {
+            "href": "/ko/contact/",
+            "label": "출시 일정 문의"
+          }
+        ]
+      }
+    ],
+    "guide": {
+      "title": "두 데스크탑 공간을 전환하는 방법",
+      "description": "글쓰기 전용 데스크탑을 준비하고 글을 마친 뒤 디자인 작업으로 돌아가 보세요.",
+      "steps": [
+        {
+          "title": "현재 공간에 이름 붙이기",
+          "body": "DeskDeck을 열고 미리보기에서 디자인 파일을 확인한 뒤 공간 이름을 ‘디자인’으로 변경하세요."
+        },
+        {
+          "title": "글쓰기 공간 만들기",
+          "body": "새 공간을 만들고 ‘글쓰기’로 이름을 지정하세요. 공간을 전환한 뒤 초안과 개요를 데스크탑에 놓으세요."
+        },
+        {
+          "title": "디자인으로 돌아가기",
+          "body": "DeskDeck에서 ⌘ K를 누르고 ‘디자인’을 검색하세요. 미리보기를 확인하고 전환하면 디자인 파일이 돌아옵니다."
+        }
+      ]
+    },
+    "footerLinks": [
+      {
+        "href": "/ko/contact/",
+        "label": "문의하기"
+      }
+    ]
+  }
+]

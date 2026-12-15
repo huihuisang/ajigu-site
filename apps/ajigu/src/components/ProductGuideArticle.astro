@@ -83,6 +83,7 @@ const metadata = resourceMetadata({
     {contents}
     related={markdown?.frontmatter.related?.map((slug) => `${catalog.href}${slug}/`)}
     cover={markdown ? undefined : guide.cover}
+    closingTitle={id === "deskdeck" ? product.name : undefined}
     action={source.action}
     updated={guide.updated}
   >

@@ -7,6 +7,7 @@ import dailyapod from "../products/dailyapod/content/pages.json";
 import tutu from "../products/tutu/content/pages.json";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
+import deskdeck from "../products/deskdeck/content/pages.json";
 import nameplate from "./nameplate.json";
 import translations from "../products/typenote/content/translations.json";
 import { release } from "../products/typenote/content/product";
@@ -18,6 +19,7 @@ export const storyProducts = {
   dailyapod: ["DailyApod", ["iPhone", "iPad", "Mac", "Apple Vision Pro"]],
   typenote: ["TypeNote", ["Mac"]],
   loglift: ["LogLift", ["Mac"]],
+  deskdeck: ["DeskDeck", ["Mac"]],
   walkbox: ["走走看", ["iPhone"]],
   nameplate: ["Nameplate Studio", ["Web"]],
 } as const;
@@ -33,7 +35,7 @@ export function storyProduct(id: StoryProduct): ProductIdentity {
   };
 }
 
-const pageData = { moodsk, gosleep, dailyapod, tutu, loglift, walkbox };
+const pageData = { moodsk, gosleep, dailyapod, tutu, loglift, walkbox, deskdeck };
 export function productSource(
   id: StoryProduct,
   language: string,
@@ -59,6 +61,7 @@ export function productSource(
   }
   const pages = pageData[id];
   const source = pages.find((page) => normalizeLocale(page.locale) === locale) || pages[0];
-  const page = id === "loglift" || id === "walkbox" ? source : migrateContent(source, id);
+  const page =
+    id === "loglift" || id === "walkbox" || id === "deskdeck" ? source : migrateContent(source, id);
   return { route: page.route, intro: page.intro, action: page.actions[0] };
 }
