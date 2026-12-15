@@ -14,12 +14,14 @@ import DailyApodPage from "../products/dailyapod/Page.astro";
 import TutuPage from "../products/tutu/Page.astro";
 import LogLiftPage from "../products/loglift/Page.astro";
 import WalkBoxPage from "../products/walkbox/Page.astro";
+import DeskDeckPage from "../products/deskdeck/Page.astro";
 import moodsk from "../products/moodsk/content/pages.json";
 import gosleep from "../products/gosleep/content/pages.json";
 import dailyapod from "../products/dailyapod/content/pages.json";
 import tutu from "../products/tutu/content/pages.json";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
+import deskdeck from "../products/deskdeck/content/pages.json";
 import ProductGuideDirectory from "../components/ProductGuideDirectory.astro";
 import ProductGuideArticle from "../components/ProductGuideArticle.astro";
 import ArchivedGuideArticle from "../components/ArchivedGuideArticle.astro";
@@ -87,6 +89,10 @@ export function getStaticPaths() {
       params: { route: page.route.slice(1, -1) },
       props: { logliftPage: page },
     })),
+    ...deskdeck.map((page) => ({
+      params: { route: page.route.slice(1, -1) },
+      props: { deskdeckPage: page },
+    })),
     ...walkbox.map((page) => ({
       params: { route: page.route.slice(1, -1) },
       props: { walkboxPage: page },
@@ -106,6 +112,7 @@ const {
   tutuPage,
   logliftPage,
   walkboxPage,
+  deskdeckPage,
   directory,
   guide,
   archive,
@@ -125,6 +132,7 @@ const {
 {tutuPage && <TutuPage page={tutuPage} />}
 {logliftPage && <LogLiftPage page={logliftPage} />}
 {walkboxPage && <WalkBoxPage page={walkboxPage} />}
+{deskdeckPage && <DeskDeckPage page={deskdeckPage} />}
 
 {directory && <ProductGuideDirectory id={directory.id} locale={directory.locale} />}
 {guide && <ProductGuideArticle {guide} />}
