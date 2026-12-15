@@ -60,5 +60,11 @@
       "design/mockups/screens/walkbox-route.webp",
       "design/mockups/screens/walkbox-arrival.webp"
     ]
+  },
+  "deskdeck": {
+    "artwork": true,
+    "screens": [
+      "design/mockups/screens/deskdeck-art.webp"
+    ]
   }
 }

@@ -29,8 +29,23 @@ test("studio language clusters retain reciprocal metadata and product entries", 
   for (const page of pages) {
     assert.deepEqual(
       page.products.map((product) => product.id),
-      ["typenote", "moodsk", "loglift", "gosleep", "dailyapod", "tutu", "nameplate", "walkbox"],
+      [
+        "typenote",
+        "moodsk",
+        "loglift",
+        "gosleep",
+        "dailyapod",
+        "tutu",
+        "nameplate",
+        "walkbox",
+        "deskdeck",
+      ],
     );
+    const deskdeck = page.products.find((product) => product.id === "deskdeck");
+    const language = page.locale.startsWith("zh") ? "zh-hans" : page.locale;
+    assert.equal(deskdeck.url, `https://deskdeck.ajigu.com/${language}`);
+    assert.equal(deskdeck.platform, "macOS");
+    assert.ok(deskdeck.description.trim());
     const loglift = page.products.find((product) => product.id === "loglift");
     assert.equal(loglift.url, `/loglift${page.route}`);
     assert.equal(loglift.platform, "macOS");

@@ -269,5 +269,18 @@
         1000
       ]
     }
+  },
+  "design/mockups/screens/deskdeck-art.webp": {
+    "sha256": "206d8f3cdff3e892f995ad0cec769016f95c7b016a267cc2a0df3b03d0eac1f8",
+    "size": [
+      1410,
+      1410
+    ],
+    "product": "deskdeck",
+    "proof": {
+      "source": "https://deskdeck.ajigu.com/en",
+      "capture": "Official DeskDeck Desktop Space previews artwork, captured 2026-12-15 in Chrome at 1440x960, 2x. Padded for the gallery mask. Not a native app screenshot.",
+      "sourceSHA256": "076b660646cacc0e7f7a01c91c05b8d68e81d615bfb8db8e315464aca627765d"
+    }
   }
 }

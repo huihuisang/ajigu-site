@@ -83,5 +83,13 @@
       "https://github.com/huihuisang/ajigu-site/actions/runs/43374411911"
     ],
     "note": "Date the public TestFlight invitation appeared on ajigu.com. App Store release and pricing are pending."
+  },
+  "deskdeck": {
+    "releaseDate": null,
+    "pricing": null,
+    "releasePending": true,
+    "checkedAt": "2026-12-15",
+    "sources": ["https://deskdeck.ajigu.com/en", "https://deskdeck.ajigu.com/download?lang=en"],
+    "note": "The official download returned download=unavailable. No verified public release date or price."
   }
 }

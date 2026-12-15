@@ -29,6 +29,7 @@ test("gallery assets retain source provenance and verified output bytes", async 
     "nameplate",
     "loglift",
     "walkbox",
+    "deskdeck",
   ];
   assert.deepEqual(Object.keys(gallery).sort(), products.sort());
   for (const product of products) {
@@ -95,6 +96,7 @@ test("gallery facts cover each product and all localized pricing labels", async 
   assert.equal(facts.nameplate.releaseDateEstimated, true);
   assert.equal(facts.loglift.pricing, "free");
   assert.equal(facts.walkbox.releasePending, true);
+  assert.equal(facts.deskdeck.releasePending, true);
   assert.equal(facts.tutu.pricing, "paidExport");
   for (const id of ["moodsk", "gosleep", "dailyapod"]) {
     assert.equal(facts[id].pricing, "freemium");

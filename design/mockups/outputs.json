@@ -118,5 +118,17 @@
         "sha256": "4c33f11848347724e6723c11d58a5aab42bcbe1ad10e641d8187136ff683edb8"
       }
     ]
+  },
+  "deskdeck": {
+    "file": "apps/ajigu/public/gallery/deskdeck-mockup.webp",
+    "sha256": "09fb1dc4f1584ceae845dec5d87b7cdc7256daa77e07cd54079e7cf1a14012b7",
+    "background": "transparent",
+    "template": null,
+    "screens": [
+      {
+        "file": "design/mockups/screens/deskdeck-art.webp",
+        "sha256": "206d8f3cdff3e892f995ad0cec769016f95c7b016a267cc2a0df3b03d0eac1f8"
+      }
+    ]
   }
 }
