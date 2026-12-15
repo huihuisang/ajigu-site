@@ -23,10 +23,13 @@ const availabilityDate = (id: keyof typeof productFacts) => {
   const facts = productFacts[id];
   return facts.releaseDate ?? ("publicBetaDate" in facts ? facts.publicBetaDate : "");
 };
-const products = page.products.toSorted((left, right) =>
-  availabilityDate(right.id as keyof typeof productFacts).localeCompare(
-    availabilityDate(left.id as keyof typeof productFacts),
-  ),
+const featuredProduct = "deskdeck";
+const products = page.products.toSorted(
+  (left, right) =>
+    Number(right.id === featuredProduct) - Number(left.id === featuredProduct) ||
+    availabilityDate(right.id as keyof typeof productFacts).localeCompare(
+      availabilityDate(left.id as keyof typeof productFacts),
+    ),
 );
 ---
 

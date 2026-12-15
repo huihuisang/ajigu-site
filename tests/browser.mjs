@@ -133,6 +133,7 @@ try {
             .locator(".work-tile")
             .evaluateAll((tiles) => tiles.map((tile) => tile.dataset.productId)),
           [
+            "deskdeck",
             "walkbox",
             "loglift",
             "gosleep",
@@ -141,9 +142,8 @@ try {
             "nameplate",
             "typenote",
             "dailyapod",
-            "deskdeck",
           ],
-          `${entry.route}: newest availability dates first`,
+          `${entry.route}: featured product, then newest availability dates first`,
         );
         const clipped = await page.locator(".gallery-card").evaluateAll((cards) =>
           cards.flatMap((card) => {
