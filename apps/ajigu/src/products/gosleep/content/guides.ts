@@ -121,10 +121,10 @@ export const gosleepGuides = [
   },
   {
     slug: "snoring-score-sleep-apnea",
-    updated: "2026-12-13",
+    updated: "2026-12-15",
     title: "Does a High Snoring Score Mean Sleep Apnea?",
     description:
-      "Understand snoring scores, compare sound observations, and keep CPAP treatment decisions with your clinician instead of relying on an app recording.",
+      "Understand snoring scores, CPAP and congestion context, and keep breathing or treatment decisions with your clinician instead of relying on phone audio.",
     steps: [
       {
         title: "Keep sound trends separate from diagnosis",
@@ -150,14 +150,18 @@ export const gosleepGuides = [
         title: "Keep CPAP treatment checks separate from room-audio observations",
         body: '<p>A bedside sound recording cannot establish whether prescribed CPAP treatment is working or whether its settings should change. Go Sleep is not a CPAP monitor, leak meter, or source of a clinical apnea index. A quieter recording is not permission to stop treatment, and a louder clip does not identify an equipment fault.</p><ol><li>Follow your clinician’s treatment plan. Do not remove a mask, change pressure, or stop prescribed treatment simply to make a before-and-after recording.</li><li>Keep a note that the recording was made while using your usual equipment. Record the phone position, saved period, and any sound you noticed, without diagnosing a leak or obstruction from its tone.</li><li>Replay available events as room audio. A machine, tubing, another sleeper, or other room noise may contribute; an app label does not isolate a physiological sound from those sources.</li><li>If you have persistent symptoms or equipment concerns, ask your treatment team what information it wants. Keep any CPAP-device report separate from a phone sound report, and use the agreed private channel if sharing an example.</li></ol><p>The <a href="https://www.nhlbi.nih.gov/health/cpap">NHLBI explains CPAP use and provider follow-up</a>, including reviewing the machine’s data. This guide does not substitute an app score for that assessment or teach you to change treatment settings.</p><p><strong>Illustrative note:</strong> “Usual prescribed setup; phone on nightstand; repeated hiss-like sound in a retained clip at 2:10 a.m.; source not established.” That is a listening observation, not a verified mask leak or a treatment-effectiveness result. Use the <a href="/gosleep/guides/partner-snoring-recordings/">uncertain-source checklist</a> and the <a href="/gosleep/guides/read-sleep-sound-report/#step-3">appointment-record checklist</a> to preserve context. If a useful clip was not retained, describe the concern to your treatment team rather than delaying advice to produce a recording.</p>',
       },
+      {
+        title: "Record a cold or blocked nose as context, not a proven explanation",
+        body: '<p>A cold or nasal congestion can contribute to snoring, but a phone recording cannot confirm that congestion was the only cause. If you notice snoring mainly when you feel unwell, keep that circumstance in the observation rather than labelling the night as either harmless or a diagnosis.</p><p><a href="https://www.mayoclinic.org/diseases-conditions/snoring/symptoms-causes/syc-20377694">Mayo Clinic’s snoring overview</a> includes colds and nasal congestion among relevant factors. That general explanation does not let an app identify a cold, distinguish it from an allergy, or decide whether treatment is needed.</p><ol><li>Write down the night, saved recording period, and your own description of congestion or other symptoms. Keep “felt blocked up” separate from an app’s sound category.</li><li>Replay available events and note their source uncertainty and room context. A cough-like sound, a snore-like sound, and a reported blocked nose are three different observations.</li><li>If comparing with a later ordinary night, keep phone placement similar and preserve both periods. Describe the observed difference without claiming that recovery or a particular remedy caused it.</li><li>If symptoms persist or you are concerned about breathing, ask a healthcare professional what follow-up is appropriate. Do not keep making recordings as a condition for seeking advice.</li></ol><p><strong>Illustrative example:</strong> “Congested on December 15; available clip at 1:40 a.m.; usual setup. Later recording has fewer retained clips.” This records a possible association, not proof that a cold caused every earlier sound or that a product fixed it.</p><p>Do not start, stop, or change medicines or prescribed care just to create an audio comparison. The <a href="https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms">NHLBI symptom guidance</a> includes breathing interruptions, gasping, and daytime sleepiness; raise those concerns even when a cold seems like an explanation. Keep your written context in a <a href="/gosleep/guides/sleep-sound-diary-apple-notes/">private diary</a>, and use the <a href="/gosleep/guides/read-sleep-sound-report/#step-3">appointment checklist</a> if someone asks for an example.</p>',
+      },
     ],
   },
   {
     slug: "read-sleep-sound-report",
-    updated: "2026-12-14",
+    updated: "2026-12-15",
     title: "How to Read a Go Sleep Sound Report",
     description:
-      "Read a Go Sleep report: check event times, waking notes, dates, counts and duration without treating sounds as sleep stages or causes of awakening.",
+      "Read Go Sleep event times, waking notes, counts and duration; handle distorted clips without treating sounds as sleep stages, causes of waking or diagnosis.",
     steps: [
       {
         title: "A missing snoring score is not the same as zero",
@@ -186,6 +190,10 @@ export const gosleepGuides = [
       {
         title: "Compare an event time with a waking note without assuming the cause",
         body: '<p>A retained sound near a remembered waking time can be useful context, but it does not prove that the sound woke you. A Go Sleep event time is an audio observation, not a verified awakening marker or a measurement of why you woke.</p><ol><li>If you happen to remember a waking moment, note its approximate time when convenient. Do not deliberately interrupt your sleep to produce observations for the app.</li><li>Check whether the saved session actually covers that period, and locate any available event nearby. Do not invent sound for an unrecorded gap.</li><li>Replay the clip and describe what was audible, keeping uncertainty about its source. A sound may come from someone who was already awake or from another person in the room.</li><li>Keep the remembered time and the audio time as separate fields. If either is uncertain, mark it approximate; a close match is still not a causal test.</li></ol><p><strong>Illustrative note:</strong> “I remember being awake around 3:15 a.m.; a retained clip at 3:12 contains repeated rough sounds; I do not know whether that sound woke me.” That is more faithful to the observation than “the app confirmed why I woke up.” A different ordering of sounds and wakefulness is also possible.</p><p>Go Sleep saves selected events rather than continuous raw audio. The absence of a nearby clip cannot establish that the room was silent or explain the waking moment. For a practical way to keep the two observations together, use the <a href="/gosleep/guides/sleep-sound-diary-apple-notes/">private Notes diary</a>. The <a href="#step-5">sound-timeline and sleep-stage explanation</a> covers the related measurement boundary.</p><p>If persistent sleep or breathing concerns prompted the review, keep your own symptoms separate from the app label and discuss them with a healthcare professional. Do not delay advice while trying to obtain a matching sound clip.</p>',
+      },
+      {
+        title: "Treat distorted audio as uncertain evidence, not proof of severe snoring",
+        body: '<p>A harsh, crackling, or overloaded-sounding clip does not establish how severe the original snoring was. First check whether you can understand the saved audio reliably. Distortion can limit interpretation; it is not an extra severity category supplied by the recorder.</p><ol><li>Replay at a comfortable media volume. Compare a familiar, non-private audio sample on that same output if you suspect the speaker or headphones.</li><li>Compare the original event in Go Sleep with its saved video export, if available. Note whether the problem is present in the source, the export, or only one playback route.</li><li>For a future recording, check microphone openings and use <a href="https://support.apple.com/en-us/101600">Apple’s Voice Memos microphone test</a> while awake. Preserve the affected clip; a new test does not repair an old recording.</li><li>If normal samples are clear but this event is not, describe it as distorted or unclear and keep its source uncertain. For a recurring issue, give <a href="/gosleep/support/">support</a> the app/iOS versions, affected period, and which copies play clearly.</li></ol><p><a href="https://help.rode.com/hc/en-us/articles/16024432517903-How-to-Reduce-Audio-Distortion-During-Recording">RØDE’s recording guidance</a> explains that distortion can arise before a signal reaches the recording device. That does not diagnose this iPhone clip or establish that Go Sleep exposes input-gain controls. Turning an already distorted file down may make it easier to tolerate, but it does not recreate missing detail.</p><p><strong>Illustrative note:</strong> “3:04 a.m. clip sounds crackly in the app and export; source and original loudness uncertain.” Do not turn that into “confirmed extreme snoring” or use an enhanced copy as if it were the untouched original. See <a href="#step-2">relative loudness versus calibrated measurement</a> for the separate numeric limit, and keep health concerns independent of whether this particular clip is usable.</p>',
       },
     ],
   },
@@ -402,10 +410,10 @@ export const gosleepGuides = [
   },
   {
     slug: "sleep-sound-diary-apple-notes",
-    updated: "2026-12-14",
+    updated: "2026-12-15",
     title: "Keep a Private Sleep Sound Diary in Apple Notes",
     description:
-      "Keep dated observations and selected Go Sleep video exports together in Apple Notes. Check the note’s destination, replay attachments, and separate sound from inference.",
+      "Keep dated sound observations and checked video exports in Notes. Understand why video notes cannot be locked and how to keep a separate written record.",
     steps: [
       {
         title: "Choose a note destination before adding bedroom audio",
@@ -426,6 +434,68 @@ export const gosleepGuides = [
       {
         title: "Keep each saved copy’s privacy and retention separate",
         body: '<p>Listen for another person, names, or identifying conversations before attaching or sharing a video, and obtain permission where relevant. Review the note’s collaborators and destination rather than assuming that a note is private because you created it.</p><p>Go Sleep’s clip retention, a video saved to Photos, and an attachment stored in Notes are separate copies and settings. Deleting or losing one is not proof that all others were deleted or that another copy can restore the app’s original event.</p><p>If an attachment becomes unavailable, check whether the original in Go Sleep or the exported video in Photos still plays. Preserve any remaining copy and describe the affected destination when asking for help. For locating the source, use the <a href="/gosleep/guides/voice-memos-vs-sleep-recorder-iphone/#step-6">recording-location guide</a>. If you only need to communicate a concern, keep the written note and ask the recipient what information and channel it accepts before sending audio.</p>',
+      },
+      {
+        title: "Why a diary note with a video attachment cannot be locked",
+        body: '<p>Apple Notes cannot lock a note containing a video or audio attachment. If you attach a Go Sleep video to your diary and the Lock action is unavailable, changing Face ID or choosing a different Notes password does not remove that attachment restriction.</p><p><a href="https://support.apple.com/en-us/102537">Apple’s locking guide</a> also limits eligible accounts and shared notes. A personal folder name or an unshared note is not, by itself, proof that the note is locked. Check the actual lock state rather than relying on the diary’s title.</p><ol><li>Decide whether you need a locked written observation or a note that includes playable video. They are different storage choices.</li><li>For a locked written entry, create a separate text-only note in an eligible account. Use the note’s More menu and Lock if available, then follow your chosen authentication setup.</li><li>Keep the playable clip in its separate checked location and write only the reference you need. Do not move or delete your only video copy merely to enable Lock.</li><li>After locking the written note, close its visible contents using the lock control and check the result. Choose a neutral title because a locked note’s title remains visible in the list.</li></ol><p><strong>Illustrative example:</strong> a locked text note can say “December 15, event around 2:24; checked export kept separately.” It does not lock the video in Photos, the Go Sleep original, or any previous attachment copy. Manage those destinations separately.</p><p>If you cannot make the desired note eligible, keep the information in a location whose access controls you understand rather than assuming it is protected. Do not reset a forgotten custom password as a recovery method: Apple says a reset does not unlock older notes. Use <a href="#step-5">the separate-copy checklist</a> before changing or deleting diary material.</p>',
+      },
+    ],
+  },
+  {
+    slug: "snoring-during-naps",
+    updated: "2026-12-15",
+    title: "Snoring During Naps: How to Keep a Useful Sound Record",
+    description:
+      "Review a daytime snoring observation with its recording period and room context. Keep a short nap separate from an overnight result and know when to ask for help.",
+    steps: [
+      {
+        title: "Keep the daytime observation separate from the explanation",
+        body: '<p>A recording of a daytime nap can help you describe an available snoring-like sound. It cannot explain why you snore during a nap, establish that you only snore then, or rule out a sleep disorder. Treat the nap as its own observation rather than a miniature substitute for an overnight assessment.</p><p>This guide is for adults reviewing room audio. Go Sleep’s <a href="https://apps.apple.com/us/app/go-sleep-snore-recorder/id6799618137">public description</a> covers recording and selected sound events, not a clinical nap test. No dedicated nap mode, minimum recording length, or score for every short session is promised here.</p><p>Start with what prompted the question: your own audible clip, a partner’s observation, or an app label. A label alone does not confirm that the sound came from you. Use the <a href="/gosleep/guides/partner-snoring-recordings/">shared-room checklist</a> when its source is uncertain.</p>',
+      },
+      {
+        title: "Identify the actual daytime session and setting",
+        body: '<p>If you already have a saved session, check its start and end times before interpreting any event. Write down that it was a nap attempt, the date, the room, and whether you were on a sofa or bed. Time spent recording is not confirmed time asleep.</p><ol><li>Find the saved period that covers the daytime observation, not the previous night’s report.</li><li>Note the phone position, other people, television, and any room sound that could be audible.</li><li>If someone heard snoring directly, keep their approximate observation time separate from the app’s event timestamp.</li><li>If the recording does not cover the relevant period, leave that gap unknown.</li></ol><p>For another occasion when you would normally nap, use the recorder’s ordinary controls and check what it actually saves. Do not deliberately lose sleep or change prescribed care to create a comparison. The <a href="/gosleep/guides/record-sleep-talking-iphone/">iPhone recording setup</a> explains microphone and session checks; this page does not prescribe a nap schedule.</p>',
+      },
+      {
+        title: "Listen to the retained sound before comparing totals",
+        body: '<p>Replay any available event at a comfortable volume. Describe what you hear without turning a rough, repetitive, or voice-like sound into a diagnosis. An uncertain source stays uncertain even if the category says snoring.</p><p>Go Sleep keeps selected detected events. A short session with no playable event does not establish a silent nap, and a sound near the start does not prove the moment you fell asleep. Check saved coverage and retained audio separately using the <a href="/gosleep/guides/no-sleep-recordings/">recording checklist</a>.</p><p>If a short session has no score or explanation you can use, record that as unavailable. Do not replace it with zero, estimate a full-night score, or extend the recording solely to obtain a number. The <a href="/gosleep/guides/read-sleep-sound-report/#step-1">missing-score explanation</a> covers this distinction.</p>',
+      },
+      {
+        title: "Use a small note instead of scaling a nap to a whole night",
+        body: '<p>Keep nap observations and overnight observations in separate rows. Compare the recorded periods and circumstances first; a raw clip count from a short afternoon session and a full night answers different coverage questions.</p><p><strong>Illustrative note:</strong> “December 15, afternoon; recording 2:10–2:40 p.m.; sofa; one playable rough-sound clip around 2:24; source uncertain.” An overnight entry can have its own period and room setup. The example is a note template, not a measured nap or a finding about how much you slept.</p><p>Do not multiply that one event by sixteen to predict eight hours of snoring. Nor does a different overnight result prove that the sofa, time of day, or position caused the difference. For optional context, use <a href="/gosleep/guides/snoring-sleeping-position-notes/">position notes</a> and a <a href="/gosleep/guides/sleep-sound-diary-apple-notes/">private sound diary</a>. Keep the original event time with any exported excerpt.</p>',
+      },
+      {
+        title: "Use symptoms, not a successful short recording, to decide on help",
+        body: '<p>If you are concerned about repeated loud snoring, breathing that stops and starts, gasping, or daytime sleepiness, discuss those observations with a healthcare professional. The <a href="https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms">NHLBI symptom guide</a> explains why assessment may be needed; a phone recording does not replace that assessment.</p><p>A nap without a retained clip does not settle an overnight breathing concern. Likewise, hearing snoring in a nap does not by itself establish sleep apnea. Keep your own symptoms and anyone’s direct observations separate from an app category.</p><p>If you want to share an example, first ask the recipient what it accepts, check the available clip, and obtain permission from anyone else audible. Use the <a href="/gosleep/guides/read-sleep-sound-report/#step-3">appointment-record checklist</a>. You can describe the concern in writing if no usable audio exists; do not delay advice while trying to capture a particular sound.</p>',
+      },
+    ],
+  },
+  {
+    slug: "airdrop-sleep-recording-video-mac",
+    updated: "2026-12-15",
+    title: "Send a Sleep Recording Video from iPhone to Mac with AirDrop",
+    description:
+      "Move a checked Go Sleep video export from Photos to a nearby Mac, find the received copy, and replay it. Keep the original and confirm the receiving device.",
+    steps: [
+      {
+        title: "Start with a playable video export on the iPhone",
+        body: '<p>To move a Go Sleep clip to a nearby Mac, save a video export to Photos, check it, then share that saved video with AirDrop. Open the received copy on the Mac and replay its sound before treating the transfer as complete.</p><p>This moves an exported video, not your entire Go Sleep history, a report database, or a continuous recording of the whole night. Follow the <a href="/gosleep/guides/night-sounds/#export-a-clip-without-publishing">private export checklist</a> first. Saving or sending a copy does not require publishing to Discover.</p><p>Choose the intended event and listen for private conversation before sharing. Check visible dates or names on the video as well. If a shorter example is enough, use the <a href="/gosleep/guides/trim-sleep-recording-video-iphone/">separate-copy trimming steps</a>; keep the full export and in-app original available.</p>',
+      },
+      {
+        title: "Prepare the intended nearby Mac as the receiver",
+        body: '<p><a href="https://support.apple.com/en-us/119857">Apple’s AirDrop instructions</a> require nearby devices with Wi-Fi and Bluetooth enabled; disconnect Personal Hotspot if it is in use. On the Mac, open AirDrop in Finder or its Control Center controls and check the receiving setting shown on your version.</p><p>Confirm the Mac’s identity rather than selecting a familiar-looking name in a crowded room. Use Contacts Only when it works for the intended sender. If you temporarily allow broader discovery to make the transfer, return to the receiving setting you want afterwards.</p><p>If a receiving or verification-code prompt appears, follow the prompt on the devices involved. Options vary with system versions. This guide does not promise that two devices need the same Apple Account or that every transfer requires an acceptance prompt: Apple documents automatic acceptance between your own devices signed in to the same account.</p>',
+      },
+      {
+        title: "Share the checked video through AirDrop",
+        body: "<ol><li>In Photos on the iPhone, open the saved video you already checked.</li><li>Choose Share, then AirDrop.</li><li>Select the intended Mac from the recipients actually shown.</li><li>On the receiving Mac, accept the transfer if asked, or follow any displayed verification steps.</li><li>Wait for the transfer to finish before closing or deleting the iPhone copy.</li></ol><p>Use a single clearly identified clip for the first transfer. A report screenshot may look similar to a video card but does not carry the event’s audio. Reopen the source video if you are uncertain which item you selected.</p><p><strong>Illustrative example:</strong> a video saved today may contain an event from last night. Add that original event time to your own accompanying note; the transfer time is not the recording time. Do not infer that the Mac has all the night’s events because it received this one file.</p>",
+      },
+      {
+        title: "Find and replay the received copy on the Mac",
+        body: '<p>Follow the destination shown by the receiving prompt. <a href="https://support.apple.com/en-euro/guide/mac-help/mh35868/27/mac/27">Apple’s Mac guide</a> explains that an item may be saved in Downloads or offered another destination such as Photos. Do not assume every AirDrop video appears in the same folder on every version.</p><p>Check Finder’s Downloads folder if no other destination was selected. Open the received video with the available video player and confirm its picture, sound, and intended excerpt. If you chose Photos, check there instead. Compare it with the iPhone copy before deleting anything.</p><p>An AirDrop completion message confirms a transfer event, not a full playback or backup check. Keep the received file’s location in your note. It remains a separate copy with the Mac account’s own access and backup arrangements.</p>',
+      },
+      {
+        title: "Preserve the source if discovery, transfer, or playback fails",
+        body: '<p>If the Mac does not appear, check proximity, Wi-Fi, Bluetooth, Personal Hotspot, and the receiver’s AirDrop visibility. Check the devices’ actual prompts rather than repeatedly sending to another recipient. Keep the iPhone original while resolving discovery.</p><p>If the transfer fails, preserve the saved video and note the displayed error. Retry after addressing that condition. If the video arrives but is silent, compare it with the checked iPhone export and follow the <a href="/gosleep/guides/trim-sleep-recording-video-iphone/#step-6">source, export, and playback checklist</a>. A transfer problem does not prove the overnight recording failed.</p><p>When an export itself is unavailable, contact <a href="/gosleep/support/">Go Sleep support</a> with versions and the observed step. For AirDrop-specific issues, use Apple’s device guidance. A written description is a useful fallback when the recipient cannot receive the file; do not publish bedroom audio merely to move it between devices.</p>',
       },
     ],
   },
