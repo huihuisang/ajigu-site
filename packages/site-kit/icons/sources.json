@@ -192,12 +192,12 @@
   {
     "product": "deskdeck",
     "role": "icon",
-    "source": "../DeskDeck-Website/public/deskdeck-icon.png",
-    "sourceSHA256": "4aae72ae69bf8c8849c9a3ac0f2aa688f38467439596896246f35572ffdcd77b",
+    "source": "../../App/DeskSpace/Resources/AppIcon.icon/Assets/Artwork.png",
+    "sourceSHA256": "45f805ddba8ca16986b9929505a17fa320f00e933899d8c766f745f39ea018fd",
     "file": "packages/site-kit/icons/deskdeck.webp",
-    "sha256": "4310c684afb972f6f20c467170730136eec09f42188427fef58895cc6e0ea2d0",
+    "sha256": "40da4a3c6e737395b8b3c202a0156dbf78fa9f116c8087bc7b8aea39485ba0de",
     "width": 256,
     "height": 256,
-    "proof": "DeskDeck official website icon from the navigation bar and hero."
+    "proof": "DeskDeck macOS AppIcon.icon (117152c). Extracted icon_128x128@2x.png from the compiled AppIcon.icns with iconutil and encoded as lossless WebP."
   }
 ]
