@@ -994,6 +994,16 @@
         "title": "按任务选择模式",
         "paragraphs": [
           "消除适合移掉路人和字样，打码适合分享截图前盖住隐私。水印可把署名重复铺在照片上，标注可用箭头指出重点。切换时如果应用提示放弃当前草稿，先保存或分享想留的改动。"
+        ],
+        "links": [
+          {
+            "title": "在 iPhone 上标注截图",
+            "href": "/tutu/guides/annotate-screenshot-iphone/zh-hans/"
+          },
+          {
+            "title": "为问题反馈标注 iPhone 截图",
+            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/zh-hans/"
+          }
         ]
       },
       {

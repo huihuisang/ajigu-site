@@ -1003,6 +1003,16 @@
         "title": "Pick a mode for your next edit",
         "paragraphs": [
           "Use Remove to repair the image behind an object or word. Use Mosaic when the area needs to stay covered in the shared copy. Use Watermark to mark the photo with repeated text, or Annotate to point out a detail. Save or share any edits you want to keep before switching if TUTU asks you to discard the current draft."
+        ],
+        "links": [
+          {
+            "title": "How to annotate a screenshot on iPhone",
+            "href": "/tutu/guides/annotate-screenshot-iphone/"
+          },
+          {
+            "title": "Annotate iPhone screenshots for a bug report",
+            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/"
+          }
         ]
       },
       {
