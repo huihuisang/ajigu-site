@@ -108,7 +108,51 @@ metadata.meta = [
   ...metadata.meta.filter((tag) => !keys.has(tag.name || tag.property)),
   ...originalMeta,
 ];
-const body = migrateText(archive.body, id);
+let body = migrateText(archive.body, id);
+if (id === "dailyapod") {
+  const widget = guide.href.includes("/apod-widget-iphone/");
+  const overview = guide.href.includes("/what-is-apod/");
+  const captions: Record<string, { home: string; widget: string }> = {
+    en: {
+      home: "DailyApod displays an APOD entry with its date and explanation. Tap the date to choose another day.",
+      widget: "Examples of DailyApod widgets on an iPhone Home Screen.",
+    },
+    "zh-Hans": {
+      home: "DailyApod 显示天文图、日期和解说；轻点日期可选择其他日期。",
+      widget: "DailyApod 在 iPhone 主屏幕上的小组件示例。",
+    },
+    "zh-Hant": {
+      home: "DailyApod 顯示天文圖、日期和解說；點按日期可選擇其他日期。",
+      widget: "DailyApod 在 iPhone 主畫面上的小工具範例。",
+    },
+    ja: {
+      home: "DailyApod には天文画像、日付、解説が表示されます。日付をタップすると別の日を選べます。",
+      widget: "iPhoneのホーム画面に表示したDailyApodウィジェットの例。",
+    },
+    ko: {
+      home: "DailyApod에서 천문 사진과 날짜, 설명을 볼 수 있습니다. 날짜를 탭해 다른 날을 선택하세요.",
+      widget: "iPhone 홈 화면의 DailyApod 위젯 예시.",
+    },
+  };
+  const caption = (captions[locale] || captions.en)[widget ? "widget" : "home"];
+  const image = widget ? "/dailyapod/assets/img/shot3.jpg" : "/studio/screens/dailyapod-home.webp";
+  const article = load(body, null, false);
+  const section = article(overview ? "#section-1" : "#section-2").first();
+  const figure = article('<figure class="dailyapod-guide-image"></figure>');
+  figure.append(
+    article("<img>").attr({
+      src: image,
+      alt: caption,
+      loading: "lazy",
+      decoding: "async",
+      width: widget ? "332" : "1206",
+      height: widget ? "720" : "2622",
+    }),
+  );
+  figure.append(article("<figcaption></figcaption>").text(caption));
+  section.append(figure);
+  body = article.html();
+}
 const typeNoteTroubleshooting =
   guide.href === "/typenote/guides/keyboard-sounds/"
     ? catalog.entries.find(({ href }) => href === "/typenote/guides/keyboard-sounds-not-working/")
@@ -116,7 +160,10 @@ const typeNoteTroubleshooting =
 const related = archive.related.map((href) => new URL(migrateURL(href, id), origin).pathname);
 const helpHref = id === "tutu" ? `/tutu/help/${locale === "zh-Hans" ? "zh-hans/" : ""}` : undefined;
 const cover =
-  omitUnrelatedGuideCover(guide.href) || /^\s*<figure\b/i.test(body) || body.includes(guide.cover)
+  id === "dailyapod" ||
+  omitUnrelatedGuideCover(guide.href) ||
+  /^\s*<figure\b/i.test(body) ||
+  body.includes(guide.cover)
     ? undefined
     : guide.cover;
 ---

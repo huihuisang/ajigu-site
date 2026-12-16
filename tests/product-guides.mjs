@@ -350,6 +350,21 @@ try {
       ) {
         assert.equal(archive.find(".guide-article-cover").length, 0, href);
       }
+      if (
+        /^\/dailyapod\/guides\/(?:what-is-apod|nasa-picture-on-my-birthday|find-apod-by-date|apod-widget-iphone)\//.test(
+          pathname,
+        )
+      ) {
+        const figure = archive.find(".guide-article-body figure");
+        assert.equal(figure.length, 1, href);
+        assert.ok(figure.find("img").attr("alt"), href);
+        assert.ok(figure.find("figcaption").text().trim(), href);
+        assert.equal(
+          figure.closest("section").attr("id"),
+          pathname.includes("what-is-apod") ? "section-1" : "section-2",
+          href,
+        );
+      }
       if (pathname === "/dailyapod/guides/nasa-picture-on-my-birthday/") {
         const title = "NASA APOD on Your Birthday: Find the Picture by Date";
         assert.equal($("h1").text(), title);
