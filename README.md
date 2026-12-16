@@ -205,3 +205,7 @@ The import baseline in each product module’s `compatibility.json` records orig
 including documented metadata repairs. Update it only for reviewed changes.
 The old product repositories remain intact as historical deployment targets;
 only compatibility publication uses the guarded redirect process above.
+
+### 产品详情页的政策与条款
+
+共享产品页脚统一展示隐私政策与服务条款。新增产品时，必须核实产品的实际数据处理方式，并在 `ProductStoryFooter.tsx` 的 `productPrivacy` 配置中填写该产品有效的隐私政策地址，或在产品的 `footerLinks` 中提供对应链接。优先沿用产品现有政策；不同产品不可照搬涉及照片、键盘输入、支付或账号的承诺。通用条款入口不能替代应用商店条款或开源许可证；产品有专属条款时在 `footerLinks` 中明确配置，并核对所有语言页面的链接。

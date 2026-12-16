@@ -1,0 +1,52 @@
+---
+import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
+const metadata = {
+  title: "ajigu Terms of Service",
+  meta: [{ name: "description", content: "Terms for using ajigu websites and products." }],
+  links: [{ rel: "canonical", href: "https://ajigu.com/terms/" }],
+  structuredData: [],
+};
+---
+
+<SiteLayout {metadata} locale="en">
+  <main class="studio-shell policy">
+    <a href="/">Back to ajigu</a>
+    <h1>Terms of Service</h1>
+    <p>Last updated: December 16, 2026</p>
+    <p>
+      These terms apply to ajigu websites and products that link to this page. Use them lawfully and
+      do not interfere with their operation or other users. You are responsible for your own content
+      and for keeping backups of important files.
+    </p>
+    <h2>Product licenses and purchases</h2>
+    <p>
+      Some products include their own license or are distributed through a third-party store. The
+      applicable product license, store terms, price, and purchase conditions are presented with
+      that product or purchase. Open-source components remain subject to their own licenses; these
+      terms do not take away rights granted by those licenses.
+    </p>
+    <h2>Availability and support</h2>
+    <p>
+      We may update the products or services. To the extent permitted by law, they are provided as
+      available without a guarantee of uninterrupted or error-free operation. Nothing here limits
+      consumer rights that cannot be excluded under applicable law.
+    </p>
+    <p>
+      For support or purchase questions, contact{" "}
+      <a href="mailto:support@ajigu.com">support@ajigu.com</a>.
+    </p>
+  </main>
+</SiteLayout>
+<style>
+  .policy {
+    max-width: 800px;
+    padding-block: 4rem;
+    line-height: 1.7;
+  }
+  h2 {
+    margin-top: 2rem;
+  }
+  a {
+    text-decoration: underline;
+  }
+</style>
