@@ -73,7 +73,16 @@ export function SiteHeader({
           { href: "#faq", label: copy.faq },
         ]);
   return (
-    <header className="studio-header">
+    <header className={`studio-header${appId === "dailyapod" ? " studio-header--with-home" : ""}`}>
+      {appId === "dailyapod" && (
+        <a
+          className="studio-home-shortcut"
+          href={language === "en" ? "/?lang=en" : `/${language.toLowerCase()}/`}
+          aria-label="ajigu homepage"
+        >
+          <img src="/assets/logo.webp" alt="" width="36" height="36" decoding="async" />
+        </a>
+      )}
       <div className={`studio-nav studio-shell${productLinks ? " studio-story-nav" : ""}`}>
         <a
           className={
