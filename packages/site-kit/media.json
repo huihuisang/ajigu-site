@@ -101,5 +101,171 @@
     "height": 1080,
     "bytes": 92218,
     "sha256": "f45b718f8ea8936df4d110379a9838a34f5c6a7d1c302a146daa8875db45434d"
+  },
+  "deskdeck/bind-small.mp4": {
+    "width": 960,
+    "height": 540,
+    "bytes": 844965,
+    "sha256": "c85b8c399fd36f4d6a46fe3f957446bf4d5e1b09fedae92678d48d99824c80e2",
+    "duration": 8
+  },
+  "deskdeck/bind.mp4": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 1398104,
+    "sha256": "c72729b7c5e390959ac3bfff0a7c6c143c1ef13355e48cb1e8ff5f4a7ee056fc",
+    "duration": 8
+  },
+  "deskdeck/bind.webp": {
+    "width": 1440,
+    "height": 810,
+    "bytes": 70740,
+    "sha256": "b5c632b098732d1231959ab4ad5a4c8909af1482bea1028fc90c56be13c2c868"
+  },
+  "deskdeck/first.webp": {
+    "width": 1600,
+    "height": 1028,
+    "bytes": 134258,
+    "sha256": "5e5eeea405efddb459916b644e450868d1ca3bba8be40be81bb9079753fc4a9e"
+  },
+  "deskdeck/icons-small.mp4": {
+    "width": 960,
+    "height": 540,
+    "bytes": 285157,
+    "sha256": "c25f22beb5b2a094894668e1d3f1682782c21539dea6081cc0c39634afbbf22a",
+    "duration": 3.6
+  },
+  "deskdeck/icons.mp4": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 453089,
+    "sha256": "1e1c1a6943bf00f3f210fa950d4f4572b5fcdae88f98538fb6d2802a9a86e557",
+    "duration": 3.6
+  },
+  "deskdeck/icons.webp": {
+    "width": 1440,
+    "height": 810,
+    "bytes": 83128,
+    "sha256": "860b7969893765c12c20709153bc20e831da23ca852dab7bf1ecdfb740a32273"
+  },
+  "deskdeck/look1.webp": {
+    "width": 1600,
+    "height": 1028,
+    "bytes": 98134,
+    "sha256": "8703125ee042ea7806914b6df5618cf0fc8f1ed66ac3977de2c49b6eecaa935f"
+  },
+  "deskdeck/motion.webp": {
+    "width": 1600,
+    "height": 1111,
+    "bytes": 70360,
+    "sha256": "507e2c064c92c27e0250bd1cc5f9a6c947ab6a61458afd4627c20e7ec420c5c6"
+  },
+  "deskdeck/pitch.webp": {
+    "width": 1600,
+    "height": 1028,
+    "bytes": 102644,
+    "sha256": "e84d5f2e66e71be0e0816f4411b8cdd7889c606a6e2603f341d5a2b0246a83dd"
+  },
+  "deskdeck/quick.webp": {
+    "width": 1600,
+    "height": 1028,
+    "bytes": 64878,
+    "sha256": "61f418f641be7be441c7208d01c7caad86b1cc13c56e837b3abb5661e4a1ea01"
+  },
+  "deskdeck/search-small.mp4": {
+    "width": 960,
+    "height": 540,
+    "bytes": 326316,
+    "sha256": "e4e4bf17665dfef14afb05087d4e1db3c7f84d90fa5d4e45f9af2f1e85a9b227",
+    "duration": 5
+  },
+  "deskdeck/search.mp4": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 484221,
+    "sha256": "f563bbe8a82ea3e9b3858403ceb9501201beb020e6f02549cb9e2ec3dde50e17",
+    "duration": 5
+  },
+  "deskdeck/search.webp": {
+    "width": 1440,
+    "height": 810,
+    "bytes": 49540,
+    "sha256": "0bce2a93b1e4ca12e131039e99257a60d7d7e145be774fdd7e1d38c4bd1c465a"
+  },
+  "deskdeck/studio.webp": {
+    "width": 1600,
+    "height": 1028,
+    "bytes": 134178,
+    "sha256": "2bcb8d99965388d89e72c127d7fcae64d86c2c23caa2dd8f9127bc4b787f1d5b"
+  },
+  "deskdeck/styles-small.mp4": {
+    "width": 960,
+    "height": 540,
+    "bytes": 904810,
+    "sha256": "c211959e150a8bf328a1a59cf017af9e34012aa72d687f650bc0bd03916559f9",
+    "duration": 10.5
+  },
+  "deskdeck/styles.mp4": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 1485665,
+    "sha256": "e7ca9cea2e04aace468eca5941adf3a5952fcfd743f3e40a1210c9f131313151",
+    "duration": 10.5
+  },
+  "deskdeck/styles.webp": {
+    "width": 1440,
+    "height": 810,
+    "bytes": 194524,
+    "sha256": "150f1d87815af45d5757ceccc0935b76e87b517bc5f819e15a3d40117a34beef"
+  },
+  "deskdeck/switch-small.mp4": {
+    "width": 960,
+    "height": 540,
+    "bytes": 3743501,
+    "sha256": "7a3e26e3461b60304517245412a8a75557f2514945c4a24f2074875bbf3277ad",
+    "duration": 34.5
+  },
+  "deskdeck/switch.mp4": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 9664685,
+    "sha256": "de05487055bc805c26342d6461a4bb83987cf961d89146f61401549e38c16c90",
+    "duration": 34.5
+  },
+  "deskdeck/switch.webp": {
+    "width": 1440,
+    "height": 810,
+    "bytes": 182808,
+    "sha256": "9aebf85567b1e666ea1e3583a52d749ded38d8d8fea23dc225e74d64e29ab7c7"
+  },
+  "deskdeck/theme-0.webp": {
+    "width": 1920,
+    "height": 1080,
+    "bytes": 229898,
+    "sha256": "dfba20a0f7b96170a929c9a34fc18bc4b20ede5af4bfff89c6f2e2390c0680aa"
+  },
+  "deskdeck/theme-1.webp": {
+    "width": 1920,
+    "height": 1080,
+    "bytes": 132414,
+    "sha256": "26480ecf68d4db3065933620e36989ecc9ae42bd0c4122c6563230d05cd57749"
+  },
+  "deskdeck/theme-2.webp": {
+    "width": 1920,
+    "height": 1080,
+    "bytes": 306756,
+    "sha256": "f397950610f446db9a4cb3c15fa778462a7cbac9c8ef60ab19e0979da2239a27"
+  },
+  "deskdeck/theme-3.webp": {
+    "width": 1920,
+    "height": 1080,
+    "bytes": 134088,
+    "sha256": "d64b6fed14e68dbc423f2a30066794cb0b226af46cb06d1fb634d9c0912b3cbf"
+  },
+  "deskdeck/theme-4.webp": {
+    "width": 1920,
+    "height": 1080,
+    "bytes": 236498,
+    "sha256": "9f15ec8da8f119ef19b7e392eba1a03b4e4ea9a8fcc546b62817f12ffe05aaf6"
   }
 }

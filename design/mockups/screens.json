@@ -306,5 +306,17 @@
       "capture": "Native DesktopSpaceMenu with isolated sample data, DeskDeck 0.1.0 (6) Debug, commit 0e52ac3, 2026-12-15. NSHostingView bitmap capture in a temporary test build using bundled onboarding wallpapers.",
       "sourceSHA256": "55d6da6555c829a81f24aa177955e040b3802d8e6382f44fd7535ab7f7876831"
     }
+  },
+  "design/mockups/screens/deskdeck-moodsk.webp": {
+    "sha256": "532a1516c1d238ea1595a2ea20a46f06ed03a2a9be397b21b7f23823c58e57c6",
+    "size": [
+      1920,
+      1080
+    ],
+    "product": "deskdeck",
+    "proof": {
+      "capture": "DeskDeck preview renderer 77f48628 with Moodsk Sunlit Apartment artwork and isolated sample items, 2026-12-16.",
+      "sourceSHA256": "f983b9f03b1ac329eecd806cd109bb5e297b835968e65db8c742404d10c40525"
+    }
   }
 }

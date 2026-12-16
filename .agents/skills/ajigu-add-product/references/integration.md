@@ -161,3 +161,18 @@ separately from failures introduced by the task.
 Save required evidence outside disposable output and update the relevant project
 decision record and memory index. Follow the authorized version control and
 publication workflow. Keep temporary outputs when cleanup conditions are unmet.
+
+## Scenario videos
+
+Use DeskDeck's Page.astro as the optional video example. Pick one task with an
+observable result. Show the same task on the gallery card, in the hero film
+and in the static fallback. Use ProductFilm in the hero-art and feature-tour
+slots. Supply a localized title and time-based cues starting at zero in each
+page locale. The src is a public path without an extension under /studio/media.
+For a wide film, pass wide and register the MP4, smaller MP4 (-small suffix)
+and WebP poster in packages/site-kit/media.json. For a square mobile cut,
+register both MP4 and WebP variants with the -square suffix instead. Start
+muted, keep audio optional and provide the
+same instructions in page text. Check narrow screens, manual playback, reduced
+motion and the gallery links in every locale. Document staged UI states and
+use only isolated examples for file operations.

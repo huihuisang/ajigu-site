@@ -1,0 +1,128 @@
+---
+interface Props {
+  src: string;
+  title: string;
+  cues?: { start: number; text: string }[];
+  hero?: boolean;
+  wide?: boolean;
+}
+const { src, title, cues = [], hero = false, wide = false } = Astro.props;
+---
+
+<figure class:list={["product-film", { wide }]} data-cues={JSON.stringify(cues)}>
+  <div class="screen">
+    <picture>
+      {!wide && <source media="(max-width: 640px)" srcset={src + "-square.webp"} />}
+      <img
+        src={src + ".webp"}
+        width="1440"
+        height={wide ? 810 : 900}
+        loading={hero ? "eager" : "lazy"}
+        alt={title}
+      />
+    </picture>
+    <video controls muted playsinline preload="none" aria-label={title}>
+      <source
+        media="(max-width: 640px)"
+        src={src + (wide ? "-small.mp4" : "-square.mp4")}
+        type="video/mp4"
+      />
+      <source src={src + ".mp4"} type="video/mp4" />
+    </video>
+  </div>
+  {cues.length > 0 && <figcaption>{cues[0].text}</figcaption>}
+</figure>
+<script>
+  for (const film of document.querySelectorAll<HTMLElement>(".product-film")) {
+    const video = film.querySelector("video")!;
+    const image = film.querySelector("img")!;
+    image.addEventListener("load", () => {
+      video.poster = image.currentSrc;
+    });
+    if (image.complete && image.currentSrc) video.poster = image.currentSrc;
+    const caption = film.querySelector("figcaption");
+    const cues: { start: number; text: string }[] = JSON.parse(film.dataset.cues!);
+    video.addEventListener("timeupdate", () => {
+      if (caption)
+        caption.textContent =
+          cues.filter((c) => c.start <= video.currentTime).pop()?.text || cues[0].text;
+    });
+    const fallback = () => {
+      video.hidden = true;
+      if (caption) caption.textContent = cues[0].text;
+    };
+    video.querySelector("source:last-child")?.addEventListener("error", fallback);
+    video.addEventListener("error", fallback);
+    const motion = matchMedia("(prefers-reduced-motion: reduce)");
+    const connection = (navigator as Navigator & { connection?: { saveData: boolean } }).connection;
+    let auto = true;
+    video.addEventListener("play", () => {
+      auto = false;
+    });
+    motion.addEventListener("change", () => {
+      if (motion.matches) video.pause();
+    });
+    new IntersectionObserver(
+      ([entry]) => {
+        if (entry.intersectionRatio < 0.45) {
+          if (!video.paused) {
+            video.pause();
+            auto = !video.ended;
+          }
+        } else if (auto && !motion.matches && !connection?.saveData) {
+          video.play().catch(() => {});
+        }
+      },
+      { threshold: 0.45 },
+    ).observe(video);
+  }
+</script>
+<style>
+  .product-film {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  .screen {
+    position: relative;
+    aspect-ratio: 8/5;
+    overflow: hidden;
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-panel);
+    background: #faf9f6;
+  }
+  img,
+  video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  video:not(:playing) {
+    background: transparent;
+  }
+  figcaption {
+    text-align: center;
+    padding: 16px 12px;
+    font-size: clamp(16px, 1.6vw, 21px);
+    font-weight: 550;
+    line-height: 1.45;
+    text-wrap: balance;
+  }
+  @media (max-width: 640px) {
+    .screen {
+      aspect-ratio: 1;
+    }
+  }
+  .wide .screen {
+    aspect-ratio: 16/9;
+  }
+  .wide {
+    max-width: 1100px;
+  }
+  .wide figcaption {
+    min-height: 4.4em;
+    font-variant-numeric: tabular-nums;
+  }
+</style>
