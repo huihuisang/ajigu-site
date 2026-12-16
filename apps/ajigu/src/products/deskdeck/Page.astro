@@ -10,6 +10,12 @@ interface Props {
   page: (typeof pages)[number];
 }
 const { page } = Astro.props;
+const base = "/studio/media/deskdeck/";
+const chapters = ["bind", "icons", "search"];
+const gallery = page.themes.map((label, index) => ({
+  label,
+  src: base + "theme-" + index + ".webp",
+}));
 ---
 
 <ProductLanding
@@ -21,7 +27,8 @@ const { page } = Astro.props;
   <div slot="hero-art" id="film">
     <ProductFilm
       src="/studio/media/deskdeck/switch"
-      title={page.showcaseTitle}
+      wide
+      title={page.actions[1].label}
       cues={page.cues}
       hero
     />
@@ -33,20 +40,43 @@ const { page } = Astro.props;
           <h3>{item.title}</h3>
           <div class="prose" set:html={item.body} />
         </div>
-        <ProductFilm
-          src={"/studio/media/deskdeck/" + ["styles", "search", "bind"][index]}
-          title={item.title}
-        />
+        <ProductFilm wide src={base + chapters[index]} title={item.title} />
       </article>
     ))}
+    <div class="details">
+      {page.spaces.map((space) => (
+        <figure>
+          <img src={space.image} alt={space.alt} width="1600" height="1028" loading="lazy" />
+          <figcaption>{space.caption}</figcaption>
+        </figure>
+      ))}
+    </div>
   </div>
-  <div slot="workflow-media" class="deskdeck-spaces">
-    {page.spaces.map((space) => (
-      <figure>
-        <img src={space.image} alt={space.alt} width="2200" height="1560" loading="lazy" />
-        <figcaption>{space.caption}</figcaption>
-      </figure>
-    ))}
+  <div slot="workflow-media" class="collection">
+    <fieldset>
+      <legend>{page.themeIntro}</legend>
+      <div class="picker">
+        {gallery.map(({ src, label }, i) => (
+          <label>
+            <input type="radio" name="deskdeck-theme" checked={i === 0} />
+            <img src={src} alt="" width="1920" height="1080" loading="lazy" />
+            <span>{label}</span>
+          </label>
+        ))}
+      </div>
+      <div class="stage">
+        {gallery.map(({ src, label }) => (
+          <img src={src} alt={label} width="1920" height="1080" loading="lazy" />
+        ))}
+      </div>
+    </fieldset>
+    <article>
+      <div>
+        <h3>{page.effectsTitle}</h3>
+        <p class="prose">{page.effects}</p>
+      </div>
+      <ProductFilm wide src={base + "styles"} title={page.effectsTitle} />
+    </article>
   </div>
 </ProductLanding>
 
@@ -85,7 +115,7 @@ const { page } = Astro.props;
     }
   }
 
-  .deskdeck-spaces {
+  .details {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
     gap: 24px;
@@ -102,5 +132,83 @@ const { page } = Astro.props;
   figcaption {
     margin-top: 16px;
     color: var(--muted-foreground);
+  }
+
+  .collection {
+    display: grid;
+    gap: clamp(40px, 6vw, 84px);
+  }
+  fieldset {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  legend {
+    padding: 0;
+    max-width: 64ch;
+    text-wrap: balance;
+    text-align: center;
+    color: var(--muted-foreground);
+    margin: 0 auto 24px;
+  }
+  .picker {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: clamp(7px, 1.7vw, 18px);
+    max-width: 780px;
+    margin: 0 auto 22px;
+  }
+  label {
+    position: relative;
+    cursor: pointer;
+    text-align: center;
+    font-size: clamp(11px, 1.4vw, 15px);
+    color: var(--muted-foreground);
+  }
+  label img {
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 10px;
+  }
+  input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+  }
+  label:has(:checked) {
+    color: inherit;
+    font-weight: 650;
+  }
+  label:has(:checked) img {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+  label:focus-within span {
+    text-decoration: underline;
+  }
+  .stage {
+    display: grid;
+    overflow: hidden;
+    border-radius: var(--radius-panel);
+  }
+  .stage img {
+    display: block;
+    grid-area: 1/1;
+    opacity: 0;
+  }
+  fieldset:has(label:nth-child(1) :checked) .stage img:nth-child(1),
+  fieldset:has(label:nth-child(2) :checked) .stage img:nth-child(2),
+  fieldset:has(label:nth-child(3) :checked) .stage img:nth-child(3),
+  fieldset:has(label:nth-child(4) :checked) .stage img:nth-child(4),
+  fieldset:has(label:nth-child(5) :checked) .stage img:nth-child(5) {
+    opacity: 1;
+    z-index: 1;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .stage img {
+      transition: opacity 0.3s ease;
+    }
   }
 </style>

@@ -319,15 +319,10 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
   }
   if (id === "deskdeck") {
     const page = deskdeck.find((p) => p.locale === locale) || deskdeck[0];
-    return [
-      item(
-        "switch-spaces",
-        page.guide.title,
-        page.guide.description,
-        page.guide.steps,
-        "/studio/screens/deskdeck-writing.webp",
-      ),
-    ];
+    return page.tutorials.map(({ slug, title, description, steps, cover }, index) => ({
+      ...item(slug, title, description, steps, cover),
+      index: number(index),
+    }));
   }
   if (id === "walkbox") {
     const page = walkbox.find((p) => p.locale === locale) || walkbox[0];

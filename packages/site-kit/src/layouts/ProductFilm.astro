@@ -4,24 +4,29 @@ interface Props {
   title: string;
   cues?: { start: number; text: string }[];
   hero?: boolean;
+  wide?: boolean;
 }
-const { src, title, cues = [], hero = false } = Astro.props;
+const { src, title, cues = [], hero = false, wide = false } = Astro.props;
 ---
 
-<figure class="product-film" data-cues={JSON.stringify(cues)}>
+<figure class:list={["product-film", { wide }]} data-cues={JSON.stringify(cues)}>
   <div class="screen">
     <picture>
-      <source media="(max-width: 640px)" srcset={src + "-square.webp"} />
+      {!wide && <source media="(max-width: 640px)" srcset={src + "-square.webp"} />}
       <img
         src={src + ".webp"}
         width="1440"
-        height="900"
+        height={wide ? 810 : 900}
         loading={hero ? "eager" : "lazy"}
         alt={title}
       />
     </picture>
     <video controls muted playsinline preload="none" aria-label={title}>
-      <source media="(max-width: 640px)" src={src + "-square.mp4"} type="video/mp4" />
+      <source
+        media="(max-width: 640px)"
+        src={src + (wide ? "-small.mp4" : "-square.mp4")}
+        type="video/mp4"
+      />
       <source src={src + ".mp4"} type="video/mp4" />
     </video>
   </div>
@@ -65,7 +70,6 @@ const { src, title, cues = [], hero = false } = Astro.props;
             auto = !video.ended;
           }
         } else if (auto && !motion.matches && !connection?.saveData) {
-          video.muted = true;
           video.play().catch(() => {});
         }
       },
@@ -110,5 +114,15 @@ const { src, title, cues = [], hero = false } = Astro.props;
     .screen {
       aspect-ratio: 1;
     }
+  }
+  .wide .screen {
+    aspect-ratio: 16/9;
+  }
+  .wide {
+    max-width: 1100px;
+  }
+  .wide figcaption {
+    min-height: 4.4em;
+    font-variant-numeric: tabular-nums;
   }
 </style>

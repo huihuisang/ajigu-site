@@ -360,17 +360,19 @@ try {
     await page.locator('[data-product-id="deskdeck"]').click();
     await page.waitForURL(preview.origins.ajigu + detail.route);
     await expect(page.locator("html")).toHaveAttribute("lang", detail.locale);
-    await expect(page.locator("#showcase img")).toHaveCount(2);
-    await expect(page.locator(".product-film video[controls][muted][playsinline]")).toHaveCount(4);
+    await expect(page.locator("#showcase .stage img")).toHaveCount(5);
+    await page.locator(".picker label").nth(3).click();
+    await expect(page.locator(".stage img").nth(3)).toHaveCSS("opacity", "1");
+    await expect(page.locator(".product-film video[controls][muted][playsinline]")).toHaveCount(5);
     const film = page.locator("#film video");
-    await expect(film).toHaveAccessibleName(detail.showcaseTitle);
+    await expect(film).toHaveAccessibleName(detail.actions[1].label);
     await film.scrollIntoViewIfNeeded();
     await expect(film).toHaveJSProperty("paused", true);
     if (await film.evaluate((v) => Boolean(v.canPlayType('video/mp4; codecs="avc1.640028"')))) {
       await film.evaluate(async (v) => {
         await v.play();
         v.pause();
-        v.currentTime = 12;
+        v.currentTime = 5;
       });
       await expect(page.locator("#film figcaption")).toHaveText(detail.cues[2].text);
       await expect(film).toHaveJSProperty("paused", true);

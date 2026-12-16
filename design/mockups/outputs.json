@@ -121,13 +121,13 @@
   },
   "deskdeck": {
     "file": "apps/ajigu/public/gallery/deskdeck-mockup.webp",
-    "sha256": "a50236e32386677bf9da2758a328d3e9835c6e7ea23eca647f8e62c15b7c383d",
+    "sha256": "9731c85cbafa24e1da0f0fb639a77ff1d130e43fbd0ea166784004735361663d",
     "background": "transparent",
     "template": "apple-macbookpro14",
     "screens": [
       {
-        "file": "design/mockups/screens/deskdeck-pair.webp",
-        "sha256": "eedaa43e7ba8db79e7bcb8781665328d16cbe07f457b84b7d1fcc5d478270ce6"
+        "file": "design/mockups/screens/deskdeck-moodsk.webp",
+        "sha256": "532a1516c1d238ea1595a2ea20a46f06ed03a2a9be397b21b7f23823c58e57c6"
       }
     ]
   }
