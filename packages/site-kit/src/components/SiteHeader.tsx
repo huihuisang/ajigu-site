@@ -17,7 +17,7 @@ import {
 import { LinkButton } from "@ajigu/ui/components/link-button";
 import type { LanguageLink, Link } from "../models";
 import { AppIcon } from "./AppIcon";
-import type { StudioCopy } from "../copy";
+import { normalizeLocale, type StudioCopy } from "../copy";
 import { explicitLanguageHref, saveLanguagePreference } from "../scripts/language";
 
 interface Props {
@@ -72,14 +72,15 @@ export function SiteHeader({
           { href: "#features", label: copy.features },
           { href: "#faq", label: copy.faq },
         ]);
+  const showHomeShortcut = Boolean(productBrand && appId);
+  const homeLocale = normalizeLocale(language);
+  const homeHref = ["zh-Hans", "zh-Hant", "ja", "ko"].includes(homeLocale)
+    ? `/${homeLocale.toLowerCase()}/`
+    : "/?lang=en";
   return (
-    <header className={`studio-header${appId === "dailyapod" ? " studio-header--with-home" : ""}`}>
-      {appId === "dailyapod" && (
-        <a
-          className="studio-home-shortcut"
-          href={language === "en" ? "/?lang=en" : `/${language.toLowerCase()}/`}
-          aria-label="ajigu homepage"
-        >
+    <header className={`studio-header${showHomeShortcut ? " studio-header--with-home" : ""}`}>
+      {showHomeShortcut && (
+        <a className="studio-home-shortcut" href={homeHref} aria-label="ajigu homepage">
           <img src="/assets/logo.webp" alt="" width="36" height="36" decoding="async" />
         </a>
       )}

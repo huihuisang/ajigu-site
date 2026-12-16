@@ -326,9 +326,7 @@ try {
           .children()
           .toArray()
           .map((element) => (element.tagName === "article" ? "article" : $(element).attr("id"))),
-        pathname.startsWith("/dailyapod/guides/")
-          ? ["article", "download", "related"]
-          : ["article", "related", "download"],
+        ["article", "download", "related"],
         href,
       );
       assert.equal(archive.find("#related > header a").attr("href"), new URL(target).pathname);
@@ -536,11 +534,13 @@ try {
       assert.equal(
         await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),
         false,
+        `${route}: viewport overflow`,
       );
       await page.setViewportSize({ width: 1440, height: 1000 });
       assert.equal(
         await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),
         false,
+        `${route}: viewport overflow`,
       );
       if (topic.shot === "mosaic" && locale === "zh-Hans") {
         await page

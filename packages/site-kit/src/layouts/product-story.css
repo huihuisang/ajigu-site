@@ -796,3 +796,31 @@
     --app-icon-size: 20px !important;
   }
 }
+
+.studio-header--with-home .studio-product-brand {
+  max-width: 100%;
+}
+.studio-header--with-home .studio-product-brand > span:last-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 380px) {
+  .studio-header--with-home .studio-story-nav > [data-slot="button"][data-variant="default"] {
+    max-width: 88px;
+    min-height: 40px;
+    line-height: 1.15;
+  }
+}
+
+@media (max-width: 380px) {
+  .studio-header--with-home .studio-product-brand {
+    font-size: 12px;
+  }
+  .studio-header--with-home .studio-product-brand > span:last-child {
+    white-space: normal;
+    overflow-wrap: normal;
+  }
+}
