@@ -1,0 +1,74 @@
+---
+import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
+
+const metadata = {
+  title: "DeskDeck Privacy Policy",
+  meta: [
+    {
+      name: "description",
+      content: "How DeskDeck handles desktop content, licensing, and support requests.",
+    },
+  ],
+  links: [{ rel: "canonical", href: "https://ajigu.com/deskdeck/privacy/" }],
+  structuredData: [],
+};
+---
+
+<SiteLayout {metadata} locale="en" product="deskdeck">
+  <main class="studio-shell policy">
+    <a href="/deskdeck/">Back to DeskDeck</a>
+    <h1>DeskDeck Privacy Policy</h1>
+    <p>
+      Last updated: <time datetime="2026-12-16">December 16, 2026</time>
+    </p>
+    <p>
+      DeskDeck is a macOS app provided by ajigu. This policy describes how the app and related
+      licensing and support services handle information.
+    </p>
+    <h2>Desktop content</h2>
+    <p>
+      DeskDeck accesses your Desktop files and folders when you grant macOS permission, so it can
+      organize and switch the Desktop Spaces you choose. Desktop content and space settings are
+      stored on your Mac. Keep your own backups of important files.
+    </p>
+    <h2>Licensing and purchases</h2>
+    <p>
+      If licensing is enabled and you activate a license, the app sends the license key and an
+      anonymous device identifier to our licensing service to validate the license and manage device
+      activation. The service uses Cloudflare and communicates with Creem to validate licenses. If
+      you purchase through Creem, Creem processes your payment and purchase information under its
+      own privacy policy. We do not receive your full payment card details.
+    </p>
+    <h2>Support and website</h2>
+    <p>
+      If you contact us, we use the information you provide to respond and resolve your request.
+      Website and service providers may process technical information, such as IP addresses and
+      request logs, to operate and secure their services.
+    </p>
+    <h2>Your choices and contact</h2>
+    <p>
+      You can manage DeskDeck’s file access in macOS settings. Contact{" "}
+      <a href="mailto:support@ajigu.com">support@ajigu.com</a> with privacy questions or requests
+      concerning your information. Some information may need to be retained for legal, security, or
+      transaction purposes.
+    </p>
+    <p>
+      See also <a href="https://www.creem.io/privacy">Creem’s privacy policy</a> and{" "}
+      <a href="/deskdeck/terms/">DeskDeck Terms of Service</a>.
+    </p>
+  </main>
+</SiteLayout>
+
+<style>
+  .policy {
+    max-width: 800px;
+    padding-block: 4rem;
+    line-height: 1.7;
+  }
+  h2 {
+    margin-top: 2rem;
+  }
+  a {
+    text-decoration: underline;
+  }
+</style>

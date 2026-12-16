@@ -1,0 +1,67 @@
+---
+import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
+
+const metadata = {
+  title: "DeskDeck Terms of Service",
+  meta: [{ name: "description", content: "Terms for using DeskDeck and its licensing services." }],
+  links: [{ rel: "canonical", href: "https://ajigu.com/deskdeck/terms/" }],
+  structuredData: [],
+};
+---
+
+<SiteLayout {metadata} locale="en" product="deskdeck">
+  <main class="studio-shell policy">
+    <a href="/deskdeck/">Back to DeskDeck</a>
+    <h1>DeskDeck Terms of Service</h1>
+    <p>
+      Last updated: <time datetime="2026-12-16">December 16, 2026</time>
+    </p>
+    <p>
+      These terms apply to DeskDeck, a macOS desktop organization app provided by ajigu, and its
+      related licensing services. By using DeskDeck, you agree to these terms.
+    </p>
+    <h2>Using DeskDeck</h2>
+    <p>
+      You may use DeskDeck in accordance with the license offered with your copy. Do not misuse the
+      service, interfere with its operation, or circumvent its licensing controls. You are
+      responsible for maintaining backups of your files and for the permissions you grant the app.
+    </p>
+    <h2>Purchases and licensing</h2>
+    <p>
+      Where a paid license is offered, the applicable price, currency, license conditions, and any
+      recurring charges will be presented before purchase. Purchases processed by Creem are also
+      subject to Creem’s buyer terms and checkout information. License activation may require an
+      internet connection and is subject to the device limits disclosed with the license.
+    </p>
+    <h2>Refunds and support</h2>
+    <p>
+      For purchase, license, or refund questions, contact{" "}
+      <a href="mailto:support@ajigu.com">support@ajigu.com</a>. Any applicable refund rights under
+      consumer law remain unaffected. For Creem purchases, the terms and refund process presented by
+      Creem also apply.
+    </p>
+    <h2>Availability and responsibility</h2>
+    <p>
+      We may update DeskDeck or its services. To the extent permitted by law, DeskDeck is provided
+      as available, without guarantees that it will be uninterrupted or error-free. Nothing in these
+      terms limits rights or remedies that cannot be excluded under applicable law.
+    </p>
+    <p>
+      For information about data handling, see our <a href="/deskdeck/privacy/">Privacy Policy</a>.
+    </p>
+  </main>
+</SiteLayout>
+
+<style>
+  .policy {
+    max-width: 800px;
+    padding-block: 4rem;
+    line-height: 1.7;
+  }
+  h2 {
+    margin-top: 2rem;
+  }
+  a {
+    text-decoration: underline;
+  }
+</style>
