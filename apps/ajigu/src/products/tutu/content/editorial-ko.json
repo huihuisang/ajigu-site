@@ -31,6 +31,16 @@
         "title": "어떤 편집 모드를 쓰면 될까요?",
         "paragraphs": [
           "배경에 자연스럽게 섞이도록 행인이나 글자를 지울 때는 지우기를 사용합니다. 이름이나 번호를 읽지 못하게 하려면 모자이크 모드에서 불투명하게 가립니다. 사진 전체에 소유자 표시를 넣을 때는 워터마크, 특정 곳을 가리킬 때는 주석을 사용합니다. 모드를 바꿀 때 초안 삭제 안내가 나오면 남길 결과를 먼저 저장하거나 공유합니다."
+        ],
+        "links": [
+          {
+            "title": "iPhone 스크린샷에 주석 달기",
+            "href": "/tutu/guides/annotate-screenshot-iphone/ko/"
+          },
+          {
+            "title": "오류 신고용 iPhone 스크린샷에 주석 달기",
+            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/ko/"
+          }
         ]
       },
       {

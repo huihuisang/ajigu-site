@@ -22,3 +22,5 @@ updated: "2026-12-09"
 现有工具里，[WidgetWall 的商店条目](https://apps.apple.com/us/app/widgetwall/id1618466427?mt=12)列有秒表、计时器和付费的日期倒计时。先看自己需要的那一张卡属于哪个方案，再确认其他窗口打开时是否看得见。
 
 只需要几分钟后的提醒，可以用 [Mac 时钟里的计时器](https://support.apple.com/zh-cn/guide/clock-mac/apdw3d5aebf9/mac)。需要调整桌面布局时，可以看[怎么添加桌面小组件](/moodsk/zh-hans/tutorials/add-widgets-to-mac-desktop/)。
+
+如果还在搭配壁纸和文件夹图标，可以先看 [Mac 桌面布置指南](/moodsk/zh-hans/tutorials/customize-mac-desktop/)。

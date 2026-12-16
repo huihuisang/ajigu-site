@@ -22,3 +22,5 @@ If you need to start and stop a timer on the desktop, check whether your tool ha
 For an existing alternative, the [WidgetWall listing](https://apps.apple.com/us/app/widgetwall/id1618466427?mt=12) describes separate stopwatch and timer cards as well as a paid date countdown. Check the tier for the one card you need and see how it behaves when your other windows are open.
 
 If you only need an alarm after a fixed number of minutes, the [Mac Clock timer](https://support.apple.com/guide/clock-mac/apdw3d5aebf9/mac) is enough. For more placement options, see [how to add desktop widgets](/moodsk/tutorials/add-widgets-to-mac-desktop/).
+
+If you’re choosing wallpaper and folder icons alongside widgets, start with the [Mac desktop customization guide](/moodsk/tutorials/customize-mac-desktop/).

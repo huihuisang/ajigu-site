@@ -22,3 +22,5 @@ updated: "2026-12-10"
 기존 대안의 경우 [WidgetWall 목록](https://apps.apple.com/us/app/widgetwall/id1618466427?mt=12)에는 별도의 스톱워치 및 타이머 카드와 유료 날짜 카운트다운이 설명되어 있습니다. 필요한 카드 1개의 등급을 확인하고 다른 창이 열려 있을 때 카드가 어떻게 작동하는지 확인하세요.
 
 고정된 시간(분) 이후에만 알람이 필요한 경우 [Mac 시계 타이머](https://support.apple.com/ko-kr/guide/clock-mac/apdw3d5aebf9/mac)로 충분합니다. 더 많은 배치 옵션을 보려면 [데스크탑 위젯 추가 방법](/moodsk/ko/tutorials/add-widgets-to-mac-desktop/)을 참조하세요.
+
+위젯과 함께 배경화면과 폴더 아이콘도 고르고 있다면 [Mac 데스크탑 꾸미기 가이드](/moodsk/ko/tutorials/customize-mac-desktop/)부터 살펴보세요.

@@ -22,3 +22,5 @@ Control キーを押しながらデスクトップをクリックし、**ウィ�
 既存の代替案については、[WidgetWall リスト](https://apps.apple.com/us/app/widgetwall/id1618466427?mt=12) に個別のストップウォッチ カードとタイマー カード、および有料日付のカウントダウンが記載されています。必要な 1 枚のカードの層を確認し、他のウィンドウが開いているときにカードがどのように動作するかを確認してください。
 
 一定の分数が経過した後にのみアラームが必要な場合は、[Mac Clock timer](https://support.apple.com/ja-jp/guide/clock-mac/apdw3d5aebf9/mac) で十分です。その他の配置オプションについては、[デスクトップ ウィジェットを追加する方法](/moodsk/ja/tutorials/add-widgets-to-mac-desktop/) を参照してください。
+
+壁紙やフォルダアイコンもウィジェットと一緒に選ぶなら、[Macのデスクトップをカスタマイズするガイド](/moodsk/ja/tutorials/customize-mac-desktop/)を参照してください。

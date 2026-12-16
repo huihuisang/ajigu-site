@@ -31,6 +31,16 @@
         "title": "写真に合わせてモードを選ぶ",
         "paragraphs": [
           "背景になじませたい物や文字は消去、読めないようにしたい名前や番号はモザイクの不透明な塗りつぶしが向いています。作者名を繰り返し入れるなら透かし、相手に操作箇所を示すなら注釈を選びます。編集中の内容を破棄する確認が出たら、残したい編集を先に保存または共有します。"
+        ],
+        "links": [
+          {
+            "title": "iPhoneでスクリーンショットに注釈を入れる",
+            "href": "/tutu/guides/annotate-screenshot-iphone/ja/"
+          },
+          {
+            "title": "不具合報告用のiPhoneスクリーンショットに注釈を入れる",
+            "href": "/tutu/guides/annotate-iphone-screenshots-for-bug-reports/ja/"
+          }
         ]
       },
       {
