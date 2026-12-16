@@ -1,4 +1,5 @@
 import { StudioSignature } from "./StudioSignature";
+import { FooterIconPlay } from "./FooterIconPlay";
 import type { Link } from "../models";
 
 export function SiteFooter({
@@ -6,14 +7,23 @@ export function SiteFooter({
   links,
   copyright,
   signatureLabel = "Say hello to ajigu",
+  locale,
+  appIds,
 }: {
   name?: string;
   links: Link[];
   copyright?: string;
   signatureLabel?: string;
+  locale?: string;
+  appIds?: string[];
 }) {
   return (
     <footer className="site-footer">
+      {locale && (
+        <div className="studio-shell">
+          <FooterIconPlay locale={locale} appIds={appIds} />
+        </div>
+      )}
       <div className="studio-shell footer-inner">
         <div className="footer-signature">
           <p>{copyright || `© 2026 ${name}`}</p>

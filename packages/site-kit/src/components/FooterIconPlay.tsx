@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { normalizeLocale } from "../copy";
 
-const icons = [
+const appIcons = [
   "dailyapod",
   "tutu",
   "moodsk",
@@ -12,6 +12,81 @@ const icons = [
   "walkbox",
   "nameplate",
 ];
+const featureItems: Record<string, { symbol: string; color: string }[]> = {
+  dailyapod: [
+    { symbol: "🌌", color: "#44396b" },
+    { symbol: "📅", color: "#5a426f" },
+    { symbol: "🔭", color: "#34587c" },
+    { symbol: "🪐", color: "#5a4b86" },
+    { symbol: "🧭", color: "#39566c" },
+    { symbol: "⭐", color: "#82643e" },
+    { symbol: "🖼️", color: "#596b83" },
+  ],
+  tutu: [
+    { symbol: "🖼️", color: "#7793bd" },
+    { symbol: "🪄", color: "#ad8fb9" },
+    { symbol: "✨", color: "#b18caa" },
+    { symbol: "✂️", color: "#99b7bb" },
+    { symbol: "🖌️", color: "#c88f87" },
+    { symbol: "🧩", color: "#93a3c0" },
+  ],
+  moodsk: [
+    { symbol: "🗂️", color: "#789bca" },
+    { symbol: "🎨", color: "#c497b9" },
+    { symbol: "🖥️", color: "#789eb5" },
+    { symbol: "🫧", color: "#95b7d0" },
+    { symbol: "☁️", color: "#a0a7cb" },
+    { symbol: "🌈", color: "#c0a0c5" },
+  ],
+  gosleep: [
+    { symbol: "🌙", color: "#6d6495" },
+    { symbol: "🛏️", color: "#8193ad" },
+    { symbol: "🎙️", color: "#8d80a8" },
+    { symbol: "💤", color: "#778fb1" },
+    { symbol: "🔊", color: "#9b88a7" },
+    { symbol: "📊", color: "#8696b1" },
+  ],
+  typenote: [
+    { symbol: "⌨️", color: "#bd8f62" },
+    { symbol: "🎹", color: "#a9a0af" },
+    { symbol: "🎵", color: "#d5a36d" },
+    { symbol: "🎸", color: "#c99573" },
+    { symbol: "🥁", color: "#bf8f88" },
+    { symbol: "🌊", color: "#7ea7ba" },
+  ],
+  loglift: [
+    { symbol: "🎬", color: "#6b778c" },
+    { symbol: "🎞️", color: "#8a7a92" },
+    { symbol: "🎨", color: "#be8f8a" },
+    { symbol: "📹", color: "#718b9c" },
+    { symbol: "🖥️", color: "#819bab" },
+    { symbol: "🎛️", color: "#9c8c9c" },
+  ],
+  deskdeck: [
+    { symbol: "🖥️", color: "#7999bd" },
+    { symbol: "🗂️", color: "#82a7c7" },
+    { symbol: "🎨", color: "#b799b7" },
+    { symbol: "✍️", color: "#b99a85" },
+    { symbol: "📁", color: "#85a5c4" },
+    { symbol: "🔄", color: "#8ea4bd" },
+  ],
+  walkbox: [
+    { symbol: "🚶", color: "#91ad88" },
+    { symbol: "🗺️", color: "#a1b79b" },
+    { symbol: "📍", color: "#c68e80" },
+    { symbol: "🧭", color: "#8fa9ae" },
+    { symbol: "🌳", color: "#86ab8f" },
+    { symbol: "🧾", color: "#c8ad89" },
+  ],
+  nameplate: [
+    { symbol: "🏷️", color: "#c4a27d" },
+    { symbol: "🎨", color: "#be9bb7" },
+    { symbol: "🖨️", color: "#9da9bc" },
+    { symbol: "✍️", color: "#c3a091" },
+    { symbol: "📐", color: "#b7a681" },
+    { symbol: "📄", color: "#a2b3b5" },
+  ],
+};
 const labels = {
   en: ["A little collection of our apps", "Hold to gather · move to scatter", "Shuffle icons"],
   "zh-Hans": ["我们的小小应用集合", "按住聚拢 · 移动拨开", "拨动图标"],
@@ -20,6 +95,16 @@ const labels = {
   ko: ["우리의 작은 앱 모음", "길게 눌러 모으고 · 움직여 흩뜨리기", "아이콘 흔들기"],
   de: ["Eine kleine Sammlung unserer Apps", "Gedrückt halten zum Sammeln", "Symbole bewegen"],
   fr: ["Une petite collection de nos apps", "Maintenir pour rassembler", "Déplacer les icônes"],
+};
+
+const featureLabels = {
+  en: "Explore app features",
+  "zh-Hans": "探索应用功能",
+  "zh-Hant": "探索應用功能",
+  ja: "アプリの機能を探る",
+  ko: "앱 기능 살펴보기",
+  de: "App-Funktionen entdecken",
+  fr: "Découvrir les fonctions de l’app",
 };
 
 type Particle = {
@@ -33,7 +118,18 @@ type Particle = {
   icon: number;
 };
 
-export function FooterIconPlay({ locale }: { locale: string }) {
+export function FooterIconPlay({
+  locale,
+  productId,
+  appIds = appIcons,
+}: {
+  locale: string;
+  productId?: string;
+  appIds?: string[];
+}) {
+  const features = productId ? featureItems[productId] : undefined;
+  const uniqueAppIcons = [...new Set(appIds)];
+  const itemCount = features?.length ?? uniqueAppIcons.length;
   const surface = useRef<HTMLCanvasElement>(null);
   const stir = useRef<() => void>(() => {});
   const copy = labels[normalizeLocale(locale)];
@@ -44,7 +140,7 @@ export function FooterIconPlay({ locale }: { locale: string }) {
     const context = canvas.getContext("2d");
     if (!context) return;
     const media = matchMedia("(prefers-reduced-motion: reduce)");
-    const images = icons.map((id) => {
+    const images = (features ? [] : uniqueAppIcons).map((id) => {
       const image = new Image();
       image.src = `/studio/icons/${id}.webp`;
       return image;
@@ -64,32 +160,49 @@ export function FooterIconPlay({ locale }: { locale: string }) {
       context.clearRect(0, 0, width, height);
       for (const particle of particles) {
         const image = images[particle.icon];
-        if (!image.complete || !image.naturalWidth) continue;
+        const feature = features?.[particle.icon];
+        if (!feature && (!image?.complete || !image.naturalWidth)) continue;
         context.save();
         context.translate(particle.x, particle.y);
         context.rotate(particle.angle);
-        context.shadowColor = "rgba(27, 30, 46, .18)";
-        context.shadowBlur = 7;
-        context.shadowOffsetY = 3;
+        const radius = particle.radius;
+        const side = radius * 2;
+        const corner = radius * 0.46;
+        context.shadowColor = "rgba(27, 30, 46, .24)";
+        context.shadowBlur = 9;
+        context.shadowOffsetY = 5;
         context.beginPath();
-        context.roundRect(
-          -particle.radius,
-          -particle.radius,
-          particle.radius * 2,
-          particle.radius * 2,
-          particle.radius * 0.46,
-        );
-        context.fillStyle = "#fff";
+        context.roundRect(-radius, -radius + 4, side, side - 1, corner);
+        context.fillStyle = feature?.color || "#777b8b";
         context.fill();
         context.shadowColor = "transparent";
+        context.beginPath();
+        context.roundRect(-radius, -radius, side, side - 3, corner);
+        const face = context.createLinearGradient(0, -radius, 0, radius);
+        face.addColorStop(0, feature?.color || "#ffffff");
+        face.addColorStop(1, feature?.color || "#d9dbe2");
+        context.fillStyle = face;
+        context.fill();
+        context.save();
         context.clip();
-        context.drawImage(
-          image,
-          -particle.radius,
-          -particle.radius,
-          particle.radius * 2,
-          particle.radius * 2,
-        );
+        if (feature) {
+          const shine = context.createLinearGradient(0, -radius, 0, radius);
+          shine.addColorStop(0, "rgba(255,255,255,.40)");
+          shine.addColorStop(0.55, "rgba(255,255,255,.06)");
+          shine.addColorStop(1, "rgba(0,0,0,.12)");
+          context.fillStyle = shine;
+          context.fillRect(-radius, -radius, side, side);
+          context.font = `${Math.round(radius * 1.18)}px system-ui`;
+          context.textAlign = "center";
+          context.textBaseline = "middle";
+          context.fillText(feature.symbol, 0, -1);
+        } else {
+          context.drawImage(image, -radius + 2, -radius + 2, side - 4, side - 7);
+        }
+        context.restore();
+        context.strokeStyle = "rgba(255,255,255,.5)";
+        context.lineWidth = 1;
+        context.stroke();
         context.restore();
       }
     };
@@ -102,10 +215,10 @@ export function FooterIconPlay({ locale }: { locale: string }) {
       canvas.width = Math.round(width * density);
       canvas.height = Math.round(height * density);
       context.setTransform(density, 0, 0, density, 0, 0);
-      const size = Math.max(15, Math.min(24, width / 24));
-      const count = width < 500 ? 18 : 32;
+      const size = Math.max(21, Math.min(32, width / 13));
+      const count = itemCount;
       particles = Array.from({ length: count }, (_, index) => {
-        const columns = Math.floor(width / (size * 2.15));
+        const columns = Math.min(count, Math.max(1, Math.floor(width / (size * 2.15))));
         const x =
           width / 2 +
           ((index % columns) - (columns - 1) / 2) * size * 2.05 +
@@ -121,7 +234,7 @@ export function FooterIconPlay({ locale }: { locale: string }) {
           radius: size * (index % 5 === 0 ? 0.85 : 1),
           angle: (((index * 17) % 13) - 6) / 35,
           spin: 0,
-          icon: index % icons.length,
+          icon: index,
         };
       });
       paint();
@@ -283,23 +396,38 @@ export function FooterIconPlay({ locale }: { locale: string }) {
       canvas.removeEventListener("pointerleave", clearPointer);
       stir.current = () => {};
     };
-  }, []);
+  }, [productId, appIds]);
 
   return (
-    <section className="footer-icon-play" aria-label={copy[0]}>
+    <section
+      className="footer-icon-play"
+      aria-label={productId ? featureLabels[normalizeLocale(locale)] : copy[0]}
+      data-product={productId || "ajigu"}
+      data-item-count={itemCount}
+    >
       <noscript>
         <style>{".footer-icon-canvas,.footer-icon-controls{display:none!important}"}</style>
         <div className="footer-icon-fallback" aria-hidden="true">
-          {icons.map((id) => (
-            <img
-              key={id}
-              src={`/studio/icons/${id}.webp`}
-              alt=""
-              width="40"
-              height="40"
-              loading="lazy"
-            />
-          ))}
+          {features
+            ? features.map((item) => (
+                <span
+                  key={item.symbol}
+                  className="footer-feature-fallback"
+                  style={{ background: item.color }}
+                >
+                  {item.symbol}
+                </span>
+              ))
+            : uniqueAppIcons.map((id) => (
+                <img
+                  key={id}
+                  src={`/studio/icons/${id}.webp`}
+                  alt=""
+                  width="40"
+                  height="40"
+                  loading="lazy"
+                />
+              ))}
         </div>
       </noscript>
       <canvas ref={surface} className="footer-icon-canvas" aria-hidden="true" />

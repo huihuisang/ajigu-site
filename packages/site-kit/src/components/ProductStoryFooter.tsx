@@ -144,7 +144,7 @@ export function ProductStoryFooter({
             </div>
           </div>
         </div>
-        {landing && <FooterIconPlay locale={locale} />}
+        {landing && <FooterIconPlay locale={locale} productId={id} />}
         <div className="story-footer-bottom">
           <div className="footer-signature">
             <p>{copyright || `© 2026 ${name}`}</p>

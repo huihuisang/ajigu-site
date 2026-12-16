@@ -5,13 +5,26 @@ import { startPreview } from "../scripts/preview-workspace.mjs";
 const preview = await startPreview({ ports: { ajigu: 0 }, quiet: true });
 const browser = await chromium.launch({ channel: process.env.CI ? undefined : "chrome" });
 try {
-  for (const route of ["/dailyapod/", "/nameplate/about/zh-hans/", "/typenote/", "/tutu/"]) {
+  for (const route of [
+    "/",
+    "/dailyapod/",
+    "/nameplate/about/zh-hans/",
+    "/typenote/",
+    "/tutu/",
+    "/moodsk/",
+    "/gosleep/",
+    "/loglift/",
+    "/deskdeck/",
+    "/walkbox/",
+  ]) {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
     const errors = [];
     page.on("pageerror", (error) => errors.push(error.message));
     await page.goto(preview.origins.ajigu + route);
     const canvas = page.locator(".footer-icon-canvas");
     assert.equal(await canvas.count(), 1, route);
+    const count = Number(await page.locator(".footer-icon-play").getAttribute("data-item-count"));
+    assert.equal(count, route === "/" ? 9 : route === "/dailyapod/" ? 7 : 6, route);
     await canvas.scrollIntoViewIfNeeded();
     await page.waitForFunction(() => {
       const canvas = document.querySelector(".footer-icon-canvas");
@@ -58,11 +71,17 @@ try {
     viewport: { width: 320, height: 844 },
   });
   await noScript.goto(preview.origins.ajigu + "/dailyapod/");
+  assert.equal(await noScript.locator(".footer-icon-fallback span").count(), 7);
+  await noScript.goto(preview.origins.ajigu + "/");
   assert.equal(await noScript.locator(".footer-icon-fallback img").count(), 9);
+  const iconSources = await noScript
+    .locator(".footer-icon-fallback img")
+    .evaluateAll((items) => items.map((item) => item.getAttribute("src")));
+  assert.equal(new Set(iconSources).size, iconSources.length);
   assert.equal(await noScript.locator(".footer-icon-controls").isVisible(), false);
   await noScript.close();
   console.log(
-    "Footer icons passed: four products, interaction, responsive layout and reduced motion.",
+    "Footer icons passed: the homepage and nine products, interaction, responsive layout and reduced motion.",
   );
 } finally {
   await browser.close();
