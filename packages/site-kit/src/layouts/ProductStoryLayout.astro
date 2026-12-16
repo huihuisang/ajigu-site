@@ -65,7 +65,7 @@ const navigation = [
     productLinks={navigation}
     productAction={{
       href: "#download",
-      label: product.id === "nameplate" ? nav.openEditor : copy.getApp,
+      label: product.id === "nameplate" ? (locale.startsWith("zh") ? "打开" : "Open") : copy.getApp,
     }}
     name={product.name}
     icon={product.icon}
