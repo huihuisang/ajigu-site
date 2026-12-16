@@ -1,4 +1,5 @@
 ---
+import ProductFilm from "@ajigu/site-kit/layouts/ProductFilm.astro";
 import ProductLanding from "@ajigu/site-kit/layouts/ProductLanding.astro";
 import { productGuides } from "../../content/product-guides";
 import { storyProducts } from "../../content/story-products";
@@ -17,6 +18,28 @@ const { page } = Astro.props;
   catalog={productGuides("deskdeck", page.locale)}
   platforms={storyProducts.deskdeck[1]}
 >
+  <div slot="hero-art" id="film">
+    <ProductFilm
+      src="/studio/media/deskdeck/switch"
+      title={page.showcaseTitle}
+      cues={page.cues}
+      hero
+    />
+  </div>
+  <div slot="feature-tour" class="film-tour">
+    {page.sections[0].items?.map((item, index) => (
+      <article>
+        <div>
+          <h3>{item.title}</h3>
+          <div class="prose" set:html={item.body} />
+        </div>
+        <ProductFilm
+          src={"/studio/media/deskdeck/" + ["styles", "search", "bind"][index]}
+          title={item.title}
+        />
+      </article>
+    ))}
+  </div>
   <div slot="workflow-media" class="deskdeck-spaces">
     {page.spaces.map((space) => (
       <figure>
@@ -28,6 +51,40 @@ const { page } = Astro.props;
 </ProductLanding>
 
 <style>
+  #film {
+    width: 100%;
+    scroll-margin-top: 100px;
+  }
+  .film-tour {
+    display: grid;
+    gap: clamp(40px, 7vw, 96px);
+  }
+  article {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: clamp(20px, 5vw, 72px);
+    align-items: center;
+  }
+  h3 {
+    font-size: clamp(24px, 3vw, 40px);
+    line-height: 1.2;
+    text-wrap: balance;
+    margin: 0 0 16px;
+  }
+  @media (min-width: 768px) {
+    article:nth-child(even) {
+      grid-template-columns: 3fr 2fr;
+    }
+    article:nth-child(even) > div {
+      grid-area: 1/2;
+    }
+  }
+  @media (max-width: 767px) {
+    article {
+      grid-template-columns: 1fr;
+    }
+  }
+
   .deskdeck-spaces {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));

@@ -101,5 +101,109 @@
     "height": 1080,
     "bytes": 92218,
     "sha256": "f45b718f8ea8936df4d110379a9838a34f5c6a7d1c302a146daa8875db45434d"
+  },
+  "deskdeck/bind-square.mp4": {
+    "width": 900,
+    "height": 900,
+    "bytes": 533552,
+    "sha256": "d22a8b5a33d8fd460a3faf996cd39d40b037fdf5fb4d6ca562c97639771b4f0f",
+    "duration": 6
+  },
+  "deskdeck/bind-square.webp": {
+    "width": 900,
+    "height": 900,
+    "bytes": 41664,
+    "sha256": "64d34871cd56249efb4734de90f2a8bd4b5d06dcd3f18b5b2ac3d3b36bfb992e"
+  },
+  "deskdeck/bind.mp4": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 858614,
+    "sha256": "1e294fa60b90a03b05c21051c21a7ce7ddc6a4d273c6c251c6c24b9b7f698f34",
+    "duration": 6
+  },
+  "deskdeck/bind.webp": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 56394,
+    "sha256": "add052a2eded0a395b95f99ad2e1e653b866596ec6c7e320f07c285395c2eff6"
+  },
+  "deskdeck/search-square.mp4": {
+    "width": 900,
+    "height": 900,
+    "bytes": 301130,
+    "sha256": "2b78e84a50ce831b379caafe4380b6d5052d20a021dc75c205fb2b88137849b9",
+    "duration": 6
+  },
+  "deskdeck/search-square.webp": {
+    "width": 900,
+    "height": 900,
+    "bytes": 30140,
+    "sha256": "a7939462019a30ba1ef688ba273752eeaa7486d79cb4d05202347f7f46bc9fbe"
+  },
+  "deskdeck/search.mp4": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 363098,
+    "sha256": "7d82a544ac1f3575ee69cbae1b51cd9bc7b6b020414e8e7f1647ae6f74470f77",
+    "duration": 6
+  },
+  "deskdeck/search.webp": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 40688,
+    "sha256": "c64df1a2955da3d906aa641d596c1dad9bed8287d661cb6f9c7121863ee693d4"
+  },
+  "deskdeck/styles-square.mp4": {
+    "width": 900,
+    "height": 900,
+    "bytes": 433808,
+    "sha256": "53ef23c6d0bcef812de6c271010ec7feb7cb8fa90bb94f3765ff12a35ea331c1",
+    "duration": 6
+  },
+  "deskdeck/styles-square.webp": {
+    "width": 900,
+    "height": 900,
+    "bytes": 97404,
+    "sha256": "4b4d0a0c3adcfcb740323e0bd4c2873e99c0fd9666a3029dc6a412208d2281a6"
+  },
+  "deskdeck/styles.mp4": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 696684,
+    "sha256": "b40d986b2645dc0c474606e5f2e24d5ce16cb166e9e88d5f75c2aa329f1a6ee3",
+    "duration": 6
+  },
+  "deskdeck/styles.webp": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 113300,
+    "sha256": "fb52f3fb07ac4f2ae228899ad265ad989478c772ee565e37bbad4e44c94c83c6"
+  },
+  "deskdeck/switch-square.mp4": {
+    "width": 900,
+    "height": 900,
+    "bytes": 1750724,
+    "sha256": "db6dc93c0d8de0ff33adb88af67063842b7e7ca90fb13b5e0fe659e7de7ffc49",
+    "duration": 20
+  },
+  "deskdeck/switch-square.webp": {
+    "width": 900,
+    "height": 900,
+    "bytes": 79682,
+    "sha256": "1a03556d455989536ffbd488234e0752468e6c594c8f09bbedd36d7128f36e77"
+  },
+  "deskdeck/switch.mp4": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 2347338,
+    "sha256": "008a72ebadef09141d0783750de5158e9f16495da42331fc8667304d243d7f9a",
+    "duration": 20
+  },
+  "deskdeck/switch.webp": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 84598,
+    "sha256": "a25092fd8959fc6dcd607561bb31b56c7594373e4464c42015259e021dd6c3f5"
   }
 }

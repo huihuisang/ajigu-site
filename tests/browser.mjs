@@ -353,6 +353,7 @@ try {
     }
   }
   const products = ["moodsk", "gosleep", "dailyapod", "tutu"];
+  await page.emulateMedia({ reducedMotion: "reduce" });
   for (const detail of deskdeckPages) {
     const home = detail.route.slice("/deskdeck".length);
     await page.goto(preview.origins.ajigu + home);
@@ -360,6 +361,20 @@ try {
     await page.waitForURL(preview.origins.ajigu + detail.route);
     await expect(page.locator("html")).toHaveAttribute("lang", detail.locale);
     await expect(page.locator("#showcase img")).toHaveCount(2);
+    await expect(page.locator(".product-film video[controls][muted][playsinline]")).toHaveCount(4);
+    const film = page.locator("#film video");
+    await expect(film).toHaveAccessibleName(detail.showcaseTitle);
+    await film.scrollIntoViewIfNeeded();
+    await expect(film).toHaveJSProperty("paused", true);
+    if (await film.evaluate((v) => Boolean(v.canPlayType('video/mp4; codecs="avc1.640028"')))) {
+      await film.evaluate(async (v) => {
+        await v.play();
+        v.pause();
+        v.currentTime = 12;
+      });
+      await expect(page.locator("#film figcaption")).toHaveText(detail.cues[2].text);
+      await expect(film).toHaveJSProperty("paused", true);
+    }
     await expect(page.locator("#download a").first()).toHaveAttribute("href", home + "contact/");
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       "href",
@@ -370,6 +385,7 @@ try {
     await page.locator("#download a").first().click();
     await page.waitForURL(preview.origins.ajigu + home + "contact/");
   }
+  await page.emulateMedia({ reducedMotion: "no-preference" });
   for (const detail of logliftPages) {
     const homeRoute = detail.route.slice("/loglift".length);
     await page.goto(preview.origins.ajigu + homeRoute, { waitUntil: "networkidle" });

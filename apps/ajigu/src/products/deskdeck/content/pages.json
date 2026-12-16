@@ -3,19 +3,19 @@
     "route": "/deskdeck/",
     "locale": "en",
     "metadata": {
-      "title": "DeskDeck — A Mac desktop for each project",
+      "title": "DeskDeck — Switch projects. Switch desktops.",
       "meta": [
         {
           "name": "description",
-          "content": "Keep design files on one desktop and drafts on another. Switch spaces to bring back the files, wallpaper and icon positions you left there."
+          "content": "Done with the cover? Switch to Writing in DeskDeck. Your Mac shows just the draft and outline. Come back to Design and every file is right where you left it."
         },
         {
           "property": "og:title",
-          "content": "DeskDeck — A Mac desktop for each project"
+          "content": "DeskDeck — Switch projects. Switch desktops."
         },
         {
           "property": "og:description",
-          "content": "Keep design files on one desktop and drafts on another. Switch spaces to bring back the files, wallpaper and icon positions you left there."
+          "content": "Done with the cover? Switch to Writing in DeskDeck. Your Mac shows just the draft and outline. Come back to Design and every file is right where you left it."
         },
         {
           "property": "og:url",
@@ -108,20 +108,20 @@
       }
     ],
     "heading": "DeskDeck",
-    "claim": "A Mac desktop for each project",
-    "intro": "Keep design files on one desktop and drafts on another. Switch spaces to bring back the files, wallpaper and icon positions you left there.",
+    "claim": "Switch projects. Switch desktops.",
+    "intro": "Done with the cover? Switch to Writing in DeskDeck. Your Mac shows just the draft and outline. Come back to Design and every file is right where you left it.",
     "actions": [
       {
         "href": "/contact/",
         "label": "Ask about the release"
       },
       {
-        "href": "#showcase",
-        "label": "See how it works"
+        "href": "#film",
+        "label": "Watch the 20-second demo"
       }
     ],
-    "note": "Mac app preview with sample files and a Simplified Chinese interface.",
-    "showcaseTitle": "From design to writing",
+    "note": "DeskDeck hides inactive files in place on your Mac. It doesn’t move them to another folder.",
+    "showcaseTitle": "One article, two desktops",
     "mainId": "main",
     "spaces": [
       {
@@ -138,19 +138,19 @@
     "sections": [
       {
         "id": "features",
-        "title": "What changes with a space?",
+        "title": "Make the desktop fit the task",
         "items": [
           {
-            "title": "Separate files",
-            "body": "<p>Each space has its own set of desktop files. Switch back to pick up your project where you left it.</p>"
+            "title": "Same files, three looks",
+            "body": "<p>Try Sunset, Blue and Forest. Watch the four icons change position with the wallpaper.</p>"
           },
           {
-            "title": "Shared files across styles",
-            "body": "<p>Try a new wallpaper or rearrange your icons without creating another set of files.</p>"
+            "title": "Jump back by name",
+            "body": "<p>Press ⌘K in DeskDeck, type Design and press Return to bring back the selected style.</p>"
           },
           {
-            "title": "Quick Switch",
-            "body": "<p>Press Command–K in DeskDeck to find a space or style by name and preview it.</p>"
+            "title": "Pair Design with Desktop 1",
+            "body": "<p>On Desktop 1, choose Design and click Bind Desktop. DeskDeck follows when you return to that macOS desktop.</p>"
           }
         ]
       },
@@ -211,25 +211,43 @@
         "href": "/deskdeck/terms/",
         "label": "Terms of Service"
       }
+    ],
+    "cues": [
+      {
+        "start": 0,
+        "text": "Four files for the cover."
+      },
+      {
+        "start": 6,
+        "text": "Choose Writing. Just the draft and outline remain."
+      },
+      {
+        "start": 11.5,
+        "text": "Press ⌘K in DeskDeck and type Design."
+      },
+      {
+        "start": 15,
+        "text": "Press Return. All four files are back in place."
+      }
     ]
   },
   {
     "route": "/deskdeck/zh-hans/",
     "locale": "zh-Hans",
     "metadata": {
-      "title": "DeskDeck — 每个项目，都有自己的 Mac 桌面",
+      "title": "DeskDeck — 换个项目，换张桌面。",
       "meta": [
         {
           "name": "description",
-          "content": "设计稿放在一个桌面，文章草稿放在另一个。切回项目时，文件、壁纸和图标位置一起恢复。"
+          "content": "封面做完，切到 DeskDeck 的写作空间，Mac 桌面上只留大纲和初稿。想改封面？切回来，草图和素材还在原位。"
         },
         {
           "property": "og:title",
-          "content": "DeskDeck — 每个项目，都有自己的 Mac 桌面"
+          "content": "DeskDeck — 换个项目，换张桌面。"
         },
         {
           "property": "og:description",
-          "content": "设计稿放在一个桌面，文章草稿放在另一个。切回项目时，文件、壁纸和图标位置一起恢复。"
+          "content": "封面做完，切到 DeskDeck 的写作空间，Mac 桌面上只留大纲和初稿。想改封面？切回来，草图和素材还在原位。"
         },
         {
           "property": "og:url",
@@ -322,20 +340,20 @@
       }
     ],
     "heading": "DeskDeck",
-    "claim": "每个项目，都有自己的 Mac 桌面",
-    "intro": "设计稿放在一个桌面，文章草稿放在另一个。切回项目时，文件、壁纸和图标位置一起恢复。",
+    "claim": "换个项目，换张桌面。",
+    "intro": "封面做完，切到 DeskDeck 的写作空间，Mac 桌面上只留大纲和初稿。想改封面？切回来，草图和素材还在原位。",
     "actions": [
       {
         "href": "/zh-hans/contact/",
         "label": "咨询发布进展"
       },
       {
-        "href": "#showcase",
-        "label": "查看使用示例"
+        "href": "#film",
+        "label": "看 20 秒演示"
       }
     ],
-    "note": "Mac 应用实机界面，使用示例文件。",
-    "showcaseTitle": "从设计切换到写作",
+    "note": "文件一直留在 Mac 原来的位置。DeskDeck 只隐藏其他空间的桌面文件，不会把它们移到别的文件夹。",
+    "showcaseTitle": "一篇文章，两张桌面",
     "mainId": "main",
     "spaces": [
       {
@@ -352,19 +370,19 @@
     "sections": [
       {
         "id": "features",
-        "title": "切换空间时，哪些内容会变？",
+        "title": "把桌面调成你顺手的样子",
         "items": [
           {
-            "title": "按空间分开文件",
-            "body": "<p>每个空间都有自己的桌面文件。切回设计空间，就能接着处理之前的设计稿。</p>"
+            "title": "同一组文件，三种摆法",
+            "body": "<p>从落日切到雪山，再换成森林。看这四个图标，位置跟着壁纸一起变。</p>"
           },
           {
-            "title": "同一空间，多种样式",
-            "body": "<p>只想换张壁纸或调整图标位置时，新建样式就好。不同样式共用同一批桌面文件。</p>"
+            "title": "想回哪个空间，输入名字就行",
+            "body": "<p>在 DeskDeck 按 ⌘K，输入 Design，选好样式后按回车，就能接着改封面。</p>"
           },
           {
-            "title": "快速切换",
-            "body": "<p>在 DeskDeck 中按下 ⌘ K，输入空间或样式名称，切换前先看看桌面预览。</p>"
+            "title": "把设计空间绑定到桌面 1",
+            "body": "<p>在 macOS 桌面 1 选中 Design，点“绑定桌面”。下次切回桌面 1，DeskDeck 会跟着切回设计空间。</p>"
           }
         ]
       },
@@ -425,25 +443,43 @@
         "href": "/deskdeck/terms/",
         "label": "服务条款"
       }
+    ],
+    "cues": [
+      {
+        "start": 0,
+        "text": "做封面时，桌面上有四份素材。"
+      },
+      {
+        "start": 6,
+        "text": "切到 Writing，只留下初稿和大纲。"
+      },
+      {
+        "start": 11.5,
+        "text": "在 DeskDeck 按 ⌘K，输入 Design。"
+      },
+      {
+        "start": 15,
+        "text": "按下回车，四份素材回到原位。"
+      }
     ]
   },
   {
     "route": "/deskdeck/zh-hant/",
     "locale": "zh-Hant",
     "metadata": {
-      "title": "DeskDeck — 每個專案，都有自己的 Mac 桌面",
+      "title": "DeskDeck — 換個專案，換張桌面。",
       "meta": [
         {
           "name": "description",
-          "content": "設計稿放在一個桌面，文章草稿放在另一個。切回專案時，檔案、桌布和圖示位置會一起還原。"
+          "content": "封面做好了，切到 DeskDeck 的寫作空間，Mac 桌面只留下大綱和初稿。想改封面？切回來，草圖和素材都在原位。"
         },
         {
           "property": "og:title",
-          "content": "DeskDeck — 每個專案，都有自己的 Mac 桌面"
+          "content": "DeskDeck — 換個專案，換張桌面。"
         },
         {
           "property": "og:description",
-          "content": "設計稿放在一個桌面，文章草稿放在另一個。切回專案時，檔案、桌布和圖示位置會一起還原。"
+          "content": "封面做好了，切到 DeskDeck 的寫作空間，Mac 桌面只留下大綱和初稿。想改封面？切回來，草圖和素材都在原位。"
         },
         {
           "property": "og:url",
@@ -536,20 +572,20 @@
       }
     ],
     "heading": "DeskDeck",
-    "claim": "每個專案，都有自己的 Mac 桌面",
-    "intro": "設計稿放在一個桌面，文章草稿放在另一個。切回專案時，檔案、桌布和圖示位置會一起還原。",
+    "claim": "換個專案，換張桌面。",
+    "intro": "封面做好了，切到 DeskDeck 的寫作空間，Mac 桌面只留下大綱和初稿。想改封面？切回來，草圖和素材都在原位。",
     "actions": [
       {
         "href": "/zh-hant/contact/",
         "label": "詢問發佈進度"
       },
       {
-        "href": "#showcase",
-        "label": "查看使用範例"
+        "href": "#film",
+        "label": "看 20 秒示範"
       }
     ],
-    "note": "Mac 應用程式畫面，使用範例檔案與簡體中文介面。",
-    "showcaseTitle": "從設計切換到寫作",
+    "note": "檔案一直留在 Mac 原來的位置。DeskDeck 只會隱藏其他空間的桌面檔案，不會將它們移到別的資料夾。",
+    "showcaseTitle": "一篇文章，兩張桌面",
     "mainId": "main",
     "spaces": [
       {
@@ -566,19 +602,19 @@
     "sections": [
       {
         "id": "features",
-        "title": "切換空間時，哪些內容會改變？",
+        "title": "讓桌面配合你的工作習慣",
         "items": [
           {
-            "title": "依空間分開檔案",
-            "body": "<p>每個空間都有自己的桌面檔案。切回設計空間，就能繼續處理之前的設計稿。</p>"
+            "title": "同一組檔案，三種排列",
+            "body": "<p>從夕陽切到雪山，再換成森林。看看這四個圖示，位置跟著桌布一起變。</p>"
           },
           {
-            "title": "同一空間，多種樣式",
-            "body": "<p>只想換張桌布或調整圖示位置時，新增樣式即可。不同樣式共用同一批桌面檔案。</p>"
+            "title": "輸入名稱，回到設計空間",
+            "body": "<p>在 DeskDeck 按 ⌘K，輸入 Design，選好樣式後按 Return，就能繼續改封面。</p>"
           },
           {
-            "title": "快速切換",
-            "body": "<p>在 DeskDeck 中按下 ⌘ K，輸入空間或樣式名稱，切換前先預覽桌面。</p>"
+            "title": "將設計空間綁定到桌面 1",
+            "body": "<p>在 macOS 桌面 1 選取 Design，點選「綁定桌面」。下次切回桌面 1，DeskDeck 會跟著切回設計空間。</p>"
           }
         ]
       },
@@ -639,25 +675,43 @@
         "href": "/deskdeck/terms/",
         "label": "服務條款"
       }
+    ],
+    "cues": [
+      {
+        "start": 0,
+        "text": "做封面時，桌面上有四份素材。"
+      },
+      {
+        "start": 6,
+        "text": "切到 Writing，只留下初稿和大綱。"
+      },
+      {
+        "start": 11.5,
+        "text": "在 DeskDeck 按 ⌘K，輸入 Design。"
+      },
+      {
+        "start": 15,
+        "text": "按下 Return，四份素材回到原位。"
+      }
     ]
   },
   {
     "route": "/deskdeck/ja/",
     "locale": "ja",
     "metadata": {
-      "title": "DeskDeck — 作業ごとに、Mac のデスクトップを使い分ける",
+      "title": "DeskDeck — 作業ごとに、デスクトップを。",
       "meta": [
         {
           "name": "description",
-          "content": "デザインの資料と執筆中の原稿を別々のスペースに。切り替えると、ファイルも壁紙もアイコンの位置も元に戻ります。"
+          "content": "表紙ができたら、DeskDeck で Writing に切り替えましょう。Mac に残るのは構成案と下書きだけ。Design に戻れば、素材は元の位置に並んでいます。"
         },
         {
           "property": "og:title",
-          "content": "DeskDeck — 作業ごとに、Mac のデスクトップを使い分ける"
+          "content": "DeskDeck — 作業ごとに、デスクトップを。"
         },
         {
           "property": "og:description",
-          "content": "デザインの資料と執筆中の原稿を別々のスペースに。切り替えると、ファイルも壁紙もアイコンの位置も元に戻ります。"
+          "content": "表紙ができたら、DeskDeck で Writing に切り替えましょう。Mac に残るのは構成案と下書きだけ。Design に戻れば、素材は元の位置に並んでいます。"
         },
         {
           "property": "og:url",
@@ -750,20 +804,20 @@
       }
     ],
     "heading": "DeskDeck",
-    "claim": "作業ごとに、Mac のデスクトップを使い分ける",
-    "intro": "デザインの資料と執筆中の原稿を別々のスペースに。切り替えると、ファイルも壁紙もアイコンの位置も元に戻ります。",
+    "claim": "作業ごとに、デスクトップを。",
+    "intro": "表紙ができたら、DeskDeck で Writing に切り替えましょう。Mac に残るのは構成案と下書きだけ。Design に戻れば、素材は元の位置に並んでいます。",
     "actions": [
       {
         "href": "/ja/contact/",
         "label": "公開予定を問い合わせる"
       },
       {
-        "href": "#showcase",
-        "label": "使い方を見る"
+        "href": "#film",
+        "label": "20秒のデモを見る"
       }
     ],
-    "note": "サンプルファイルを使った Mac 版の画面です。表示言語は簡体字中国語です。",
-    "showcaseTitle": "デザインから執筆へ",
+    "note": "DeskDeck はほかのスペースのファイルを非表示にします。Mac 上の保存場所は変わりません。",
+    "showcaseTitle": "1本の記事に、2つのデスクトップ",
     "mainId": "main",
     "spaces": [
       {
@@ -780,19 +834,19 @@
     "sections": [
       {
         "id": "features",
-        "title": "スペースを切り替えると何が変わる？",
+        "title": "作業に合わせて使い分ける",
         "items": [
           {
-            "title": "ファイルを作業別に管理",
-            "body": "<p>スペースごとに別のファイルを表示します。デザイン用に戻れば、すぐに前の作業を再開できます。</p>"
+            "title": "同じファイルで3つのスタイル",
+            "body": "<p>夕焼け、雪山、森。壁紙と一緒に4つのアイコンの配置も変わります。</p>"
           },
           {
-            "title": "同じファイルで複数のスタイル",
-            "body": "<p>壁紙やアイコンの配置だけを変えたいときは、スタイルを追加します。同じスペース内のファイルは共通です。</p>"
+            "title": "名前でスペースに戻る",
+            "body": "<p>DeskDeck で ⌘K を押して Design と入力。スタイルを選んで Return を押すと、表紙の作業に戻れます。</p>"
           },
           {
-            "title": "クイック切り替え",
-            "body": "<p>DeskDeck で ⌘ K を押し、スペースやスタイルの名前を検索すると、切り替える前にプレビューを確認できます。</p>"
+            "title": "Design をデスクトップ1に紐づける",
+            "body": "<p>macOS のデスクトップ1で Design を選び、Bind Desktop をクリック。次にデスクトップ1に戻ると、DeskDeck も Design に切り替わります。</p>"
           }
         ]
       },
@@ -853,25 +907,43 @@
         "href": "/deskdeck/terms/",
         "label": "利用規約"
       }
+    ],
+    "cues": [
+      {
+        "start": 0,
+        "text": "表紙に使うファイルは4つ。"
+      },
+      {
+        "start": 6,
+        "text": "Writing に切り替えると、下書きと構成案だけに。"
+      },
+      {
+        "start": 11.5,
+        "text": "DeskDeck で ⌘K を押し、Design と入力。"
+      },
+      {
+        "start": 15,
+        "text": "Return を押すと、4つのファイルが元の位置に。"
+      }
     ]
   },
   {
     "route": "/deskdeck/ko/",
     "locale": "ko",
     "metadata": {
-      "title": "DeskDeck — 프로젝트마다 다른 Mac 데스크탑",
+      "title": "DeskDeck — 작업마다 다른 데스크탑",
       "meta": [
         {
           "name": "description",
-          "content": "디자인 자료와 원고를 각각 다른 공간에 두세요. 공간을 전환하면 파일과 배경화면, 아이콘 위치가 함께 돌아옵니다."
+          "content": "표지 작업을 마쳤다면 DeskDeck에서 Writing으로 전환하세요. Mac에는 초안과 개요만 보입니다. Design으로 돌아오면 표지 자료가 제자리에 있습니다."
         },
         {
           "property": "og:title",
-          "content": "DeskDeck — 프로젝트마다 다른 Mac 데스크탑"
+          "content": "DeskDeck — 작업마다 다른 데스크탑"
         },
         {
           "property": "og:description",
-          "content": "디자인 자료와 원고를 각각 다른 공간에 두세요. 공간을 전환하면 파일과 배경화면, 아이콘 위치가 함께 돌아옵니다."
+          "content": "표지 작업을 마쳤다면 DeskDeck에서 Writing으로 전환하세요. Mac에는 초안과 개요만 보입니다. Design으로 돌아오면 표지 자료가 제자리에 있습니다."
         },
         {
           "property": "og:url",
@@ -964,20 +1036,20 @@
       }
     ],
     "heading": "DeskDeck",
-    "claim": "프로젝트마다 다른 Mac 데스크탑",
-    "intro": "디자인 자료와 원고를 각각 다른 공간에 두세요. 공간을 전환하면 파일과 배경화면, 아이콘 위치가 함께 돌아옵니다.",
+    "claim": "작업마다 다른 데스크탑",
+    "intro": "표지 작업을 마쳤다면 DeskDeck에서 Writing으로 전환하세요. Mac에는 초안과 개요만 보입니다. Design으로 돌아오면 표지 자료가 제자리에 있습니다.",
     "actions": [
       {
         "href": "/ko/contact/",
         "label": "출시 일정 문의"
       },
       {
-        "href": "#showcase",
-        "label": "사용 예시 보기"
+        "href": "#film",
+        "label": "20초 데모 보기"
       }
     ],
-    "note": "예시 파일을 사용한 Mac 앱 화면입니다. 인터페이스는 중국어 간체로 표시됩니다.",
-    "showcaseTitle": "디자인에서 글쓰기로",
+    "note": "DeskDeck은 다른 공간의 파일을 숨기기만 합니다. Mac에 저장된 파일 위치는 그대로 유지됩니다.",
+    "showcaseTitle": "글 한 편에 데스크탑 두 개",
     "mainId": "main",
     "spaces": [
       {
@@ -994,19 +1066,19 @@
     "sections": [
       {
         "id": "features",
-        "title": "공간을 바꾸면 무엇이 달라지나요?",
+        "title": "작업에 맞춰 데스크탑을 설정하세요",
         "items": [
           {
-            "title": "공간별 파일 관리",
-            "body": "<p>공간마다 다른 데스크탑 파일을 표시합니다. 디자인 공간으로 돌아가면 하던 작업을 이어갈 수 있습니다.</p>"
+            "title": "같은 파일로 세 가지 스타일",
+            "body": "<p>노을에서 설산으로, 다시 숲으로 바꿔 보세요. 배경화면에 따라 아이콘 네 개의 위치도 달라집니다.</p>"
           },
           {
-            "title": "같은 파일에 여러 스타일 적용",
-            "body": "<p>배경화면이나 아이콘 배치만 바꾸려면 스타일을 추가하세요. 같은 공간의 스타일은 파일을 공유합니다.</p>"
+            "title": "이름으로 바로 돌아가기",
+            "body": "<p>DeskDeck에서 ⌘K를 누르고 Design을 입력하세요. 스타일을 선택하고 Return을 누르면 표지 작업을 이어갈 수 있습니다.</p>"
           },
           {
-            "title": "빠른 전환",
-            "body": "<p>DeskDeck에서 ⌘ K를 누르고 공간이나 스타일 이름을 검색하면 전환 전에 데스크탑을 미리 볼 수 있습니다.</p>"
+            "title": "Design을 데스크탑 1에 연결하기",
+            "body": "<p>macOS 데스크탑 1에서 Design을 선택하고 Bind Desktop을 클릭하세요. 데스크탑 1로 돌아오면 DeskDeck도 Design으로 전환됩니다.</p>"
           }
         ]
       },
@@ -1066,6 +1138,24 @@
       {
         "href": "/deskdeck/terms/",
         "label": "서비스 약관"
+      }
+    ],
+    "cues": [
+      {
+        "start": 0,
+        "text": "표지에 쓸 파일 네 개가 보입니다."
+      },
+      {
+        "start": 6,
+        "text": "Writing으로 바꾸면 초안과 개요만 남습니다."
+      },
+      {
+        "start": 11.5,
+        "text": "DeskDeck에서 ⌘K를 누르고 Design을 입력하세요."
+      },
+      {
+        "start": 15,
+        "text": "Return을 누르면 파일 네 개가 제자리에 나타납니다."
       }
     ]
   }

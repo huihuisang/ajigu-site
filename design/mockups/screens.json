@@ -306,5 +306,18 @@
       "capture": "Native DesktopSpaceMenu with isolated sample data, DeskDeck 0.1.0 (6) Debug, commit 0e52ac3, 2026-12-15. NSHostingView bitmap capture in a temporary test build using bundled onboarding wallpapers.",
       "sourceSHA256": "55d6da6555c829a81f24aa177955e040b3802d8e6382f44fd7535ab7f7876831"
     }
+  },
+  "design/mockups/screens/deskdeck-pair.webp": {
+    "sha256": "eedaa43e7ba8db79e7bcb8781665328d16cbe07f457b84b7d1fcc5d478270ce6",
+    "size": [
+      1314,
+      816
+    ],
+    "product": "deskdeck",
+    "proof": {
+      "capture": "Side-by-side crops from DeskDeck DesktopSpaceMenu, Design and Writing with isolated sample data, 2026-12-16.",
+      "sourceSHA256": "9ea23db6adb722c288a79db76b75b299de56b70716907d77e996757a4c4299c7",
+      "writingSHA256": "d2714a8b748d68d0a7b632ff4250c9278b3d486b6104b66fcf5394c7944ef533"
+    }
   }
 }
