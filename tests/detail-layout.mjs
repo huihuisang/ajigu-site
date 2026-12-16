@@ -1,3 +1,4 @@
+import { visitProduct } from "./product-navigation.mjs";
 import assert from "node:assert/strict";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -171,7 +172,7 @@ try {
   for (const entry of cases) {
     for (const width of [1440, 1024, 768, 640, 390, 320]) {
       await page.setViewportSize({ width, height: 960 });
-      await page.goto(preview.origins[entry.site] + entry.route, { waitUntil: "networkidle" });
+      await visitProduct(page, preview.origins[entry.site], entry.route);
       assert.equal(
         await page.locator("html").getAttribute("lang"),
         entry.language,

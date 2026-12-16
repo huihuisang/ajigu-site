@@ -1,3 +1,4 @@
+import { visitProduct } from "./product-navigation.mjs";
 import assert from "node:assert/strict";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -93,9 +94,7 @@ try {
     for (const width of [1440, 768, 390]) {
       if (process.env.STUDIO_TRACE) console.log(`Checking ${entry.site}${entry.route} @ ${width}`);
       await page.setViewportSize({ width, height: width === 390 ? 844 : 960 });
-      const response = await page.goto(preview.origins[entry.site] + entry.route, {
-        waitUntil: "networkidle",
-      });
+      const response = await visitProduct(page, preview.origins[entry.site], entry.route);
       assert.equal(response.status(), 200);
       const galleryPage = (await page.locator(".studio-gallery").count()) > 0;
       const tutuPage = entry.site === "tutu";
@@ -615,7 +614,7 @@ try {
   await page.locator("[data-note-input]").fill("hello");
   assert.equal(await page.locator("[data-note-output]").textContent(), "音符 5");
   const sound = page.locator("[data-sound]");
-  assert.equal(await sound.getAttribute("aria-pressed"), "false");
+  await expect(sound).toHaveAttribute("aria-pressed", "false");
   await sound.click();
   await page.waitForFunction(
     () => document.querySelector("[data-sound]").getAttribute("aria-pressed") === "true",
@@ -623,7 +622,7 @@ try {
   await page.evaluate(() =>
     dispatchEvent(new PageTransitionEvent("pagehide", { persisted: true })),
   );
-  assert.equal(await sound.getAttribute("aria-pressed"), "false");
+  await expect(sound).toHaveAttribute("aria-pressed", "false");
   await sound.click();
   await page.waitForFunction(
     () => document.querySelector("[data-sound]").getAttribute("aria-pressed") === "true",
