@@ -201,6 +201,27 @@ try {
     await all.click();
     await page.waitForURL(target);
     destinations.add(target);
+    if (entry.id === "dailyapod") {
+      const expectedCovers = {
+        "what-is-apod": "/studio/screens/dailyapod-home.webp",
+        "nasa-picture-on-my-birthday": "/dailyapod/assets/guide-covers/hubble-birthday.webp",
+        "apod-widget-iphone": "/dailyapod/assets/img/shot3.jpg",
+        "find-apod-by-date": "/dailyapod/assets/guide-covers/date-picker.webp",
+      };
+      const cards = await page.locator(".story-guide-card").all();
+      assert.equal(cards.length, 4, target);
+      for (const card of cards) {
+        const href = await card.locator("h2 a").getAttribute("href");
+        const image = card.locator(".dailyapod-guide-cover img");
+        assert.equal(await image.getAttribute("src"), expectedCovers[href.split("/")[3]], href);
+        assert.ok(
+          (await card.locator(".dailyapod-guide-cover-mark span").textContent()).trim(),
+          href,
+        );
+        await image.scrollIntoViewIfNeeded();
+        await image.evaluate((item) => item.decode());
+      }
+    }
     if (entry.id === "tutu") {
       const guideLocale = entry.locale === "zh-Hant" ? "zh-Hans" : entry.locale;
       const expected = tutuAlternates();
@@ -334,7 +355,7 @@ try {
           .children()
           .toArray()
           .map((element) => (element.tagName === "article" ? "article" : $(element).attr("id"))),
-        ["article", "related", "download"],
+        ["article", "download", "related"],
         href,
       );
       assert.equal(archive.find("#related > header a").attr("href"), new URL(target).pathname);
@@ -357,6 +378,21 @@ try {
         )
       ) {
         assert.equal(archive.find(".guide-article-cover").length, 0, href);
+      }
+      if (
+        /^\/dailyapod\/guides\/(?:what-is-apod|nasa-picture-on-my-birthday|find-apod-by-date|apod-widget-iphone)\//.test(
+          pathname,
+        )
+      ) {
+        const figure = archive.find(".guide-article-body figure");
+        assert.equal(figure.length, 1, href);
+        assert.ok(figure.find("img").attr("alt"), href);
+        assert.ok(figure.find("figcaption").text().trim(), href);
+        assert.equal(
+          figure.closest("section").attr("id"),
+          pathname.includes("what-is-apod") ? "section-1" : "section-2",
+          href,
+        );
       }
       if (pathname === "/dailyapod/guides/nasa-picture-on-my-birthday/") {
         const title = "NASA APOD on Your Birthday: Find the Picture by Date";
@@ -531,11 +567,13 @@ try {
       assert.equal(
         await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),
         false,
+        `${route}: viewport overflow`,
       );
       await page.setViewportSize({ width: 1440, height: 1000 });
       assert.equal(
         await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),
         false,
+        `${route}: viewport overflow`,
       );
       if (topic.shot === "mosaic" && locale === "zh-Hans") {
         await page

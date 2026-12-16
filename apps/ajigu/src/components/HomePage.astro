@@ -77,6 +77,12 @@ const products = page.products.toSorted(
     </section>
   </main>
   <div id="contact">
-    <SiteFooter signatureLabel={copy.signatureLabel} client:load links={page.contactLinks} />
+    <SiteFooter
+      appIds={products.map(({ id }) => id)}
+      signatureLabel={copy.signatureLabel}
+      client:load
+      links={page.contactLinks}
+      locale={page.locale}
+    />
   </div>
 </SiteLayout>

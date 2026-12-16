@@ -95,7 +95,7 @@ const inspect = (page) =>
   });
 try {
   for (const entry of cases) {
-    for (const width of [390, 1440]) {
+    for (const width of [320, 390, 1440]) {
       const context = await browser.newContext({
         viewport: { width, height: 960 },
         reducedMotion: "reduce",
@@ -128,12 +128,28 @@ try {
           await page.getByRole("button", { name: "Language", exact: true }).click();
           await page.getByRole("menu").waitFor({ state: "visible" });
           await page.keyboard.press("Escape");
-        } else if (width === 390) {
+        } else if (width <= 390) {
           await page.locator(".story-nav-menu").click();
           await page.getByRole("menu").waitFor({ state: "visible" });
           await page.keyboard.press("Escape");
         }
         const after = await inspect(page);
+        if (after.story) {
+          const homeLink = page.locator(".studio-home-shortcut");
+          assert.equal(await homeLink.count(), 1, entry.route);
+          assert.ok(await homeLink.isVisible(), entry.route);
+          const homeHref = await homeLink.getAttribute("href");
+          assert.ok(
+            ["/?lang=en", "/zh-hans/", "/zh-hant/", "/ja/", "/ko/"].includes(homeHref),
+            entry.route,
+          );
+          const bounds = await page.evaluate(() => {
+            const brand = document.querySelector(".studio-product-brand").getBoundingClientRect();
+            const menu = document.querySelector(".story-nav-menu").getBoundingClientRect();
+            return { brandRight: brand.right, menuLeft: menu.left, menuVisible: menu.width > 0 };
+          });
+          if (bounds.menuVisible) assert.ok(bounds.brandRight <= bounds.menuLeft + 1, entry.route);
+        }
         assert.equal(after.overflow, false);
         if (after.story) {
           assert.equal(after.trigger, null);

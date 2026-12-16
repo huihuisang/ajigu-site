@@ -3,6 +3,8 @@ import { ArrowRight } from "@ajigu/ui/icons";
 import { LinkButton } from "@ajigu/ui/components/link-button";
 import { GuideCards } from "@ajigu/site-kit/components/GuideCards";
 import { normalizeLocale } from "@ajigu/site-kit/copy";
+import { productReviews } from "../content/store-reviews";
+import { productSource, type StoryProduct } from "../content/story-products";
 import { getStoryCopy } from "@ajigu/site-kit/story-copy";
 import type { GuideCatalog, GuideEntry, Link, ProductIdentity } from "@ajigu/site-kit/models";
 
@@ -17,7 +19,6 @@ interface Props {
   cover?: string;
   byline?: string;
   updated?: string;
-  closingTitle?: string;
   closingNote?: string;
   action: Link;
 }
@@ -32,7 +33,6 @@ const {
   cover,
   byline,
   updated,
-  closingTitle,
   closingNote,
   action,
 } = Astro.props;
@@ -95,6 +95,19 @@ const labels = {
     download: `Télécharger ${product.name}`,
   },
 }[normalizeLocale(locale)];
+const ratingLabels = {
+  en: ["US App Store ratings", "as of Dec 3, 2026"],
+  "zh-Hans": ["美国区 App Store 评分", "截至 2026 年 12 月 3 日"],
+  "zh-Hant": ["美國區 App Store 評分", "截至 2026 年 12 月 3 日"],
+  ja: ["米国 App Store の評価", "2026年12月3日時点"],
+  ko: ["미국 App Store 평가", "2026년 12월 3일 기준"],
+  de: ["Bewertungen im US App Store", "Stand: 3. Dezember 2026"],
+  fr: ["Notes sur l’App Store américain", "au 3 décembre 2026"],
+}[normalizeLocale(locale)];
+const rating =
+  product.id === "dailyapod" || product.id === "gosleep" ? productReviews[product.id] : undefined;
+const subtitle = productSource(product.id as StoryProduct, locale).intro;
+const storeLabel = action.href.includes("apps.apple.com") ? "APP STORE" : "ajigu";
 const cards = new Map(catalog.entries.map((entry) => [entry.href, entry]));
 const picks = [
   ...new Set([...related, ...catalog.featured.map(({ href }) => href), ...cards.keys()]),
@@ -161,6 +174,31 @@ const date =
     </div>
   </article>
 
+  <section class="guide-download" id="download" aria-labelledby="guide-download">
+    <div class="guide-download-identity">
+      <img src={product.icon} width="76" height="76" alt="" loading="lazy" />
+      <div>
+        <p class="guide-download-label">{storeLabel}</p>
+        <h2 id="guide-download">{product.name}</h2>
+        <p>{subtitle}</p>
+      </div>
+    </div>
+    <div class="guide-download-bottom">
+      {rating && (
+        <a class="guide-download-rating" href={rating.href}>
+          <span aria-hidden="true">★★★★★</span>
+          <strong>{rating.score.toFixed(1)} / 5</strong>
+          <span>
+            {rating.count} · {ratingLabels[0]}
+          </span>
+          <small>{ratingLabels[1]}</small>
+        </a>
+      )}
+      <LinkButton {...action} />
+    </div>
+    {closingNote && <p class="guide-download-note">{closingNote}</p>}
+  </section>
+
   <section id="related" class="guide-article-related" aria-labelledby="more-guides">
     <header>
       <h2 id="more-guides">{labels.more}</h2>
@@ -170,16 +208,6 @@ const date =
       </a>
     </header>
     {picks.length > 0 && <GuideCards {catalog} entries={picks} />}
-  </section>
-
-  <section class="story-download" id="download" aria-labelledby="guide-download">
-    <header class="story-section-heading">
-      <h2 id="guide-download">
-        {closingTitle || (product.id === "nameplate" ? product.name : labels.download)}
-      </h2>
-      {closingNote && <p>{closingNote}</p>}
-    </header>
-    <LinkButton {...action} />
   </section>
 </main>
 
@@ -276,9 +304,100 @@ const date =
     border-radius: var(--radius-control);
   }
 
+  .guide-article-body :global(.dailyapod-guide-image img) {
+    max-width: min(100%, 332px);
+  }
+
   .guide-article-body :global(figcaption) {
     color: var(--muted-foreground);
     font-size: 0.9em;
+  }
+
+  .guide-download {
+    min-width: 0;
+    width: min(100%, 760px);
+    margin-inline: auto;
+    padding: clamp(24px, 5vw, 38px);
+    border: 1px solid #d9dce6;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #f8f7fb, #edf0f8);
+    box-shadow: 0 12px 36px #1d234010;
+  }
+
+  .guide-download-identity {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .guide-download-identity > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .guide-download-identity img {
+    flex: 0 0 76px;
+    border-radius: 18px;
+    box-shadow: 0 5px 16px #20233e25;
+  }
+  .guide-download-identity h2 {
+    color: var(--ink-heading);
+    font-size: 1.7rem;
+    line-height: 1.2;
+  }
+  .guide-download-identity p:not(.guide-download-label) {
+    margin-top: 4px;
+    color: var(--ink-secondary);
+  }
+  .guide-download-label {
+    color: #555d75;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+  }
+  .guide-download-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 26px;
+    padding-top: 22px;
+    border-top: 1px solid #d5d9e4;
+  }
+  .guide-download-bottom > :global(a[data-slot="button"]) {
+    max-width: 100%;
+    flex-shrink: 1;
+    white-space: normal;
+    text-align: center;
+  }
+  .guide-download-rating {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 3px 9px;
+    color: #40475e;
+    font-size: 0.85rem;
+    text-decoration: none;
+  }
+  .guide-download-rating > span:first-child {
+    color: #aa741b;
+    letter-spacing: 0.1em;
+  }
+  .guide-download-rating > span:nth-child(3),
+  .guide-download-rating small {
+    grid-column: 1 / -1;
+  }
+  .guide-download-rating small {
+    color: #5c6373;
+  }
+  .guide-download-note {
+    margin-top: 15px;
+    color: var(--ink-secondary);
+    font-size: 0.85rem;
+  }
+  @media (max-width: 480px) {
+    .guide-download-bottom > :global(a[data-slot="button"]) {
+      width: 100%;
+      justify-content: center;
+    }
   }
 
   .guide-article-related {

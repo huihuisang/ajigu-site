@@ -65,13 +65,11 @@ export const guideDirectories = storyProductIds.flatMap((id) =>
   guideLanguages(id).map(({ code: locale, href }) => ({ id, locale, href })),
 );
 
-const archiveCovers = {
-  dailyapod: [
-    "/studio/screens/dailyapod-home.webp",
-    "/studio/screens/dailyapod-discover.webp",
-    "/studio/screens/dailyapod-sky.webp",
-    "/studio/screens/dailyapod-search.webp",
-  ],
+const dailyapodCovers: Record<string, string> = {
+  "what-is-apod": "/studio/screens/dailyapod-home.webp",
+  "nasa-picture-on-my-birthday": "/dailyapod/assets/guide-covers/hubble-birthday.webp",
+  "apod-widget-iphone": "/dailyapod/assets/img/shot3.jpg",
+  "find-apod-by-date": "/dailyapod/assets/guide-covers/date-picker.webp",
 };
 const readingTime = (body: string, locale: string) => {
   const countsCharacters = /^(zh|ja)/.test(locale);
@@ -374,7 +372,10 @@ export function productGuides(id: StoryProduct, requestedLocale: string): GuideC
           : {}),
         category: copy.category,
         index: number(index),
-        cover: id === "moodsk" ? moodskCover(articleSlug(target)) : archiveCovers.dailyapod[index],
+        cover:
+          id === "moodsk"
+            ? moodskCover(articleSlug(target))
+            : dailyapodCovers[target.split("/")[3]],
         time: readingTime(mainText(load(archivedGuideHTML(target))), locale),
       };
     });

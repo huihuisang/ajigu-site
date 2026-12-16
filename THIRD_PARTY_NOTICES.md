@@ -19,6 +19,14 @@ product artwork remains in packages/site-kit/media; the local Moodsk renderer
 and its artwork remain in apps/moodsk/public.
 Moodsk guide cover illustrations combine original artwork with Lucide icons
 already covered by the project’s runtime notices.
+DailyApod guide cover backgrounds are AI-generated illustrations; their app
+screens show the actual Hubble birthday and date picker interfaces captured from
+the app, plus its existing APOD and Home Screen widget imagery. The Hubble image
+shown in the birthday screen is Mystic Mountain, credited to NASA, ESA and the
+M. Livio and the Hubble 20th Anniversary Team (STScI), as credited by
+https://science.nasa.gov/image-detail/hubble-mystic-mountains-visible-light/.
+The date-picker background shows Webb’s First Deep Field, credited to NASA, ESA,
+CSA and STScI. The widget cover reuses the existing DailyApod website image.
 The TUTU guide artwork under `guide-editorial/2026-12-06/`,
 `guide-editorial/2026-12-07/`, `guide-editorial/2026-12-10/`,
 `guide-editorial/2026-12-11/`, `guide-editorial/2026-12-12/`,

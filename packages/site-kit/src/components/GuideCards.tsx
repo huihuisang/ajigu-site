@@ -1,4 +1,5 @@
 import type { GuideCatalog, GuideEntry } from "../models";
+import { normalizeLocale } from "../copy";
 
 export function GuideCards({
   catalog,
@@ -20,17 +21,72 @@ export function GuideCards({
       {entries.map((entry) => {
         const dateTime = entry.updated ?? catalog.published;
         const date = entry.updated ? formatDate.format(new Date(entry.updated)) : catalog.date;
+        const dailyapod = entry.href.startsWith("/dailyapod/guides/");
+        const slug = entry.href.split("/")[3];
+        const coverTitles: Record<string, Record<string, string>> = {
+          en: {
+            "what-is-apod": "The daily universe",
+            "nasa-picture-on-my-birthday": "Hubble birthday",
+            "apod-widget-iphone": "The universe on your Home Screen",
+            "find-apod-by-date": "Explore by date",
+          },
+          "zh-Hans": {
+            "what-is-apod": "每天一张宇宙图",
+            "nasa-picture-on-my-birthday": "哈勃与生日",
+            "apod-widget-iphone": "把宇宙放上桌面",
+            "find-apod-by-date": "按日期探索",
+          },
+          "zh-Hant": {
+            "what-is-apod": "每天一張宇宙圖",
+            "nasa-picture-on-my-birthday": "哈伯與生日",
+            "apod-widget-iphone": "把宇宙放上主畫面",
+            "find-apod-by-date": "按日期探索",
+          },
+          ja: {
+            "what-is-apod": "毎日の宇宙",
+            "nasa-picture-on-my-birthday": "ハッブルと誕生日",
+            "apod-widget-iphone": "ホーム画面に宇宙を",
+            "find-apod-by-date": "日付から探す",
+          },
+          ko: {
+            "what-is-apod": "매일 만나는 우주",
+            "nasa-picture-on-my-birthday": "허블과 생일",
+            "apod-widget-iphone": "홈 화면 속 우주",
+            "find-apod-by-date": "날짜로 탐색하기",
+          },
+        };
+        const coverTitle = (coverTitles[normalizeLocale(catalog.language)] || coverTitles.en)[slug];
         return (
           <li key={entry.href}>
             <article className="story-guide-card">
-              <img
-                src={entry.cover}
-                alt=""
-                width="640"
-                height="360"
-                loading="lazy"
-                decoding="async"
-              />
+              {dailyapod ? (
+                <div
+                  className={`dailyapod-guide-cover dailyapod-guide-cover--${slug}`}
+                  aria-hidden="true"
+                >
+                  <div className="dailyapod-guide-cover-mark">
+                    <small>DAILYAPOD · {entry.index}</small>
+                    <span>{coverTitle}</span>
+                  </div>
+                  <img
+                    src={entry.cover}
+                    alt=""
+                    width="332"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              ) : (
+                <img
+                  src={entry.cover}
+                  alt=""
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              )}
               <div className="story-guide-info">
                 <p className="story-meta">
                   {entry.index} · {entry.category}

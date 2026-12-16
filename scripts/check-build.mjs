@@ -259,6 +259,22 @@ export async function checkBuild() {
           const expected = guideArchiveContent(original);
           const normalize = (text) => text.replace(/\s+/g, "");
           const body = transformed(".guide-article-body");
+          const archiveOnly = body.clone();
+          const addedFigures = archiveOnly.find("figure.dailyapod-guide-image");
+          if (site === "dailyapod") {
+            assert.equal(addedFigures.length, 1, `${file}: expected one app screenshot`);
+            const image = addedFigures.find("img");
+            const widget = file.includes("apod-widget-iphone/");
+            assert.equal(
+              image.attr("src"),
+              widget ? "/dailyapod/assets/img/shot3.jpg" : "/studio/screens/dailyapod-home.webp",
+              file,
+            );
+            assert.ok(image.attr("alt") && addedFigures.find("figcaption").text().trim(), file);
+            addedFigures.remove();
+          } else {
+            assert.equal(addedFigures.length, 0, file);
+          }
           const route = `/${site}/${file.replace(/index\.html$/, "")}`;
           assert.equal(
             transformed(".guide-article-reading h1").text(),
@@ -281,7 +297,7 @@ export async function checkBuild() {
             assert.equal(transformed('.guide-article-intro a[href="#section-2"]').length, 1);
           }
           assert.equal(
-            normalize(body.text()),
+            normalize(archiveOnly.text()),
             normalize(migrateText(expected.bodyText, site)),
             `${site}: changed guide body ${file}`,
           );
@@ -294,7 +310,7 @@ export async function checkBuild() {
               );
           const archiveBody = load(`<div id="article">${expected.body}</div>`);
           assert.deepEqual(
-            attachments(transformed, body),
+            attachments(transformed, archiveOnly),
             attachments(archiveBody, archiveBody("#article")).map((href) => migrateURL(href, site)),
             `${site}: guide media ${file}`,
           );
@@ -304,7 +320,7 @@ export async function checkBuild() {
               .map((_, anchor) => $(anchor).attr("href"))
               .get();
           assert.deepEqual(
-            links(transformed, body),
+            links(transformed, archiveOnly),
             links(archiveBody, archiveBody("#article")).map((href) => migrateURL(href, site)),
             `${site}: guide body links ${file}`,
           );
