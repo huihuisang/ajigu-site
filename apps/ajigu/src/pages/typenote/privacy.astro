@@ -1,0 +1,44 @@
+---
+import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
+const metadata = {
+  title: "TypeNote Privacy Policy",
+  meta: [{ name: "description", content: "How TypeNote uses keyboard input and app data." }],
+  links: [{ rel: "canonical", href: "https://ajigu.com/typenote/privacy/" }],
+  structuredData: [],
+};
+---
+
+<SiteLayout {metadata} locale="en" product="typenote">
+  <main class="studio-shell policy">
+    <a href="/typenote/">Back to TypeNote</a>
+    <h1>TypeNote Privacy Policy</h1>
+    <p>Last updated: December 16, 2026</p>
+    <p>
+      TypeNote is a macOS app by ajigu. With your permission, it uses macOS Input Monitoring to
+      detect keyboard events for its musical keyboard features. Keyboard input is processed on your
+      Mac; you can revoke this permission in macOS Privacy &amp; Security settings.
+    </p>
+    <p>
+      App preferences and score data are stored on your Mac. TypeNote checks an update feed hosted
+      on GitHub; GitHub receives the technical information needed to deliver that request. Links
+      opened in your browser are subject to the destination’s privacy practices.
+    </p>
+    <p>
+      Contact <a href="mailto:support@ajigu.com">support@ajigu.com</a> with privacy questions or
+      requests. If you contact us, we use the information you provide to respond.
+    </p>
+    <p>
+      <a href="/terms/">Terms of Service</a>
+    </p>
+  </main>
+</SiteLayout>
+<style>
+  .policy {
+    max-width: 800px;
+    padding-block: 4rem;
+    line-height: 1.7;
+  }
+  a {
+    text-decoration: underline;
+  }
+</style>

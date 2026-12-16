@@ -1,0 +1,45 @@
+---
+import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
+const metadata = {
+  title: "Nameplate Privacy Policy",
+  meta: [{ name: "description", content: "How the Nameplate website handles information." }],
+  links: [{ rel: "canonical", href: "https://ajigu.com/nameplate/privacy/" }],
+  structuredData: [],
+};
+---
+
+<SiteLayout {metadata} locale="en" product="nameplate">
+  <main class="studio-shell policy">
+    <a href="/nameplate/">Back to Nameplate</a>
+    <h1>Nameplate Privacy Policy</h1>
+    <p>Last updated: December 16, 2026</p>
+    <p>
+      Nameplate is a browser-based nameplate editor by ajigu. Your browser processes the text and
+      settings you enter to render and export your design. The editor can store your language
+      preference in browser local storage; you can clear it using your browser settings.
+    </p>
+    <p>
+      When you visit the website, hosting and service providers may process technical information,
+      such as IP addresses and request logs, to deliver and secure the site. Third-party
+      destinations you choose to visit have their own privacy practices.
+    </p>
+    <p>
+      If you contact <a href="mailto:support@ajigu.com">support@ajigu.com</a>, we use the
+      information you provide to answer your request. Contact us there with privacy questions or
+      requests.
+    </p>
+    <p>
+      <a href="/terms/">Terms of Service</a>
+    </p>
+  </main>
+</SiteLayout>
+<style>
+  .policy {
+    max-width: 800px;
+    padding-block: 4rem;
+    line-height: 1.7;
+  }
+  a {
+    text-decoration: underline;
+  }
+</style>

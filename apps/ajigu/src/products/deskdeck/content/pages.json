@@ -202,6 +202,14 @@
       {
         "href": "/contact/",
         "label": "Support"
+      },
+      {
+        "href": "/deskdeck/privacy/",
+        "label": "Privacy Policy"
+      },
+      {
+        "href": "/deskdeck/terms/",
+        "label": "Terms of Service"
       }
     ]
   },
@@ -408,6 +416,14 @@
       {
         "href": "/zh-hans/contact/",
         "label": "联系支持"
+      },
+      {
+        "href": "/deskdeck/privacy/",
+        "label": "隐私政策"
+      },
+      {
+        "href": "/deskdeck/terms/",
+        "label": "服务条款"
       }
     ]
   },
@@ -614,6 +630,14 @@
       {
         "href": "/zh-hant/contact/",
         "label": "聯絡支援"
+      },
+      {
+        "href": "/deskdeck/privacy/",
+        "label": "隱私政策"
+      },
+      {
+        "href": "/deskdeck/terms/",
+        "label": "服務條款"
       }
     ]
   },
@@ -820,6 +844,14 @@
       {
         "href": "/ja/contact/",
         "label": "お問い合わせ"
+      },
+      {
+        "href": "/deskdeck/privacy/",
+        "label": "プライバシーポリシー"
+      },
+      {
+        "href": "/deskdeck/terms/",
+        "label": "利用規約"
       }
     ]
   },
@@ -1026,6 +1058,14 @@
       {
         "href": "/ko/contact/",
         "label": "문의하기"
+      },
+      {
+        "href": "/deskdeck/privacy/",
+        "label": "개인정보 처리방침"
+      },
+      {
+        "href": "/deskdeck/terms/",
+        "label": "서비스 약관"
       }
     ]
   }

@@ -24,6 +24,27 @@ interface Props {
   copyright?: string;
   links?: Link[];
 }
+const legalLabels: Record<string, [string, string]> = {
+  en: ["Privacy Policy", "Terms of Service"],
+  "en-US": ["Privacy Policy", "Terms of Service"],
+  "en-GB": ["Privacy Policy", "Terms of Service"],
+  "zh-Hans": ["隐私政策", "服务条款"],
+  "zh-Hant": ["隱私政策", "服務條款"],
+  ja: ["プライバシーポリシー", "利用規約"],
+  ko: ["개인정보 처리방침", "서비스 약관"],
+  de: ["Datenschutz", "Nutzungsbedingungen"],
+  fr: ["Confidentialité", "Conditions d’utilisation"],
+};
+
+// Product policies must describe the corresponding product's actual data practices.
+const productPrivacy: Record<string, string> = {
+  dailyapod: "https://huisang.notion.site/Privacy-Policy-3174c763eda14336852f7cd94efaa514?pvs=4",
+  tutu: "https://huisang.notion.site/Privacy-Policy-3174c763eda14336852f7cd94efaa514?pvs=4",
+  loglift: "https://github.com/huihuisang/DJI-LogLift/blob/master/docs/PRIVACY.md",
+  typenote: "/typenote/privacy/",
+  nameplate: "/nameplate/privacy/",
+};
+
 export function ProductStoryFooter({
   id,
   name,
@@ -52,7 +73,20 @@ export function ProductStoryFooter({
       href !== helpHref &&
       index === links.findIndex((link) => link.href === href),
   );
-  const legalLinks = resourceLinks.filter((link) => /(?:privacy|licens|stdeula)/i.test(link.href));
+  const [privacyLabel, termsLabel] = legalLabels[locale] || legalLabels.en;
+  const isLegal = (href: string) => /(?:privacy|licens|stdeula|terms)/i.test(href);
+  const legalLinks = resourceLinks.filter((link) => isLegal(link.href));
+  const privacyHref = productPrivacy[id];
+  if (privacyHref && !legalLinks.some((link) => /privacy/i.test(link.href))) {
+    legalLinks.push({ href: privacyHref, label: privacyLabel });
+  }
+  if (!legalLinks.some((link) => /(?:terms|stdeula)/i.test(link.href))) {
+    const href =
+      id === "tutu"
+        ? "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+        : "/terms/";
+    legalLinks.push({ href, label: termsLabel });
+  }
   return (
     <footer className="site-footer story-footer">
       <div className="studio-shell footer-inner">
