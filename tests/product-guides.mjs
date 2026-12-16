@@ -197,6 +197,27 @@ try {
     await all.click();
     await page.waitForURL(target);
     destinations.add(target);
+    if (entry.id === "dailyapod") {
+      const expectedCovers = {
+        "what-is-apod": "/studio/screens/dailyapod-home.webp",
+        "nasa-picture-on-my-birthday": "/dailyapod/assets/guide-covers/hubble-birthday.webp",
+        "apod-widget-iphone": "/dailyapod/assets/img/shot3.jpg",
+        "find-apod-by-date": "/dailyapod/assets/guide-covers/date-picker.webp",
+      };
+      const cards = await page.locator(".story-guide-card").all();
+      assert.equal(cards.length, 4, target);
+      for (const card of cards) {
+        const href = await card.locator("h2 a").getAttribute("href");
+        const image = card.locator(".dailyapod-guide-cover img");
+        assert.equal(await image.getAttribute("src"), expectedCovers[href.split("/")[3]], href);
+        assert.ok(
+          (await card.locator(".dailyapod-guide-cover-mark span").textContent()).trim(),
+          href,
+        );
+        await image.scrollIntoViewIfNeeded();
+        await image.evaluate((item) => item.decode());
+      }
+    }
     if (entry.id === "tutu") {
       const guideLocale = entry.locale === "zh-Hant" ? "zh-Hans" : entry.locale;
       const expected = tutuAlternates();

@@ -1,5 +1,5 @@
 import type { GuideCatalog, GuideEntry } from "../models";
-import { CalendarDays, Gift, LayoutGrid, Orbit } from "@ajigu/ui/icons";
+import { normalizeLocale } from "../copy";
 
 export function GuideCards({
   catalog,
@@ -23,13 +23,39 @@ export function GuideCards({
         const date = entry.updated ? formatDate.format(new Date(entry.updated)) : catalog.date;
         const dailyapod = entry.href.startsWith("/dailyapod/guides/");
         const slug = entry.href.split("/")[3];
-        const symbols = {
-          "what-is-apod": Orbit,
-          "nasa-picture-on-my-birthday": Gift,
-          "apod-widget-iphone": LayoutGrid,
-          "find-apod-by-date": CalendarDays,
+        const coverTitles: Record<string, Record<string, string>> = {
+          en: {
+            "what-is-apod": "The daily universe",
+            "nasa-picture-on-my-birthday": "Hubble birthday",
+            "apod-widget-iphone": "The universe on your Home Screen",
+            "find-apod-by-date": "Explore by date",
+          },
+          "zh-Hans": {
+            "what-is-apod": "每天一张宇宙图",
+            "nasa-picture-on-my-birthday": "哈勃与生日",
+            "apod-widget-iphone": "把宇宙放上桌面",
+            "find-apod-by-date": "按日期探索",
+          },
+          "zh-Hant": {
+            "what-is-apod": "每天一張宇宙圖",
+            "nasa-picture-on-my-birthday": "哈伯與生日",
+            "apod-widget-iphone": "把宇宙放上主畫面",
+            "find-apod-by-date": "按日期探索",
+          },
+          ja: {
+            "what-is-apod": "毎日の宇宙",
+            "nasa-picture-on-my-birthday": "ハッブルと誕生日",
+            "apod-widget-iphone": "ホーム画面に宇宙を",
+            "find-apod-by-date": "日付から探す",
+          },
+          ko: {
+            "what-is-apod": "매일 만나는 우주",
+            "nasa-picture-on-my-birthday": "허블과 생일",
+            "apod-widget-iphone": "홈 화면 속 우주",
+            "find-apod-by-date": "날짜로 탐색하기",
+          },
         };
-        const CoverIcon = symbols[slug as keyof typeof symbols] || Orbit;
+        const coverTitle = (coverTitles[normalizeLocale(catalog.language)] || coverTitles.en)[slug];
         return (
           <li key={entry.href}>
             <article className="story-guide-card">
@@ -39,8 +65,8 @@ export function GuideCards({
                   aria-hidden="true"
                 >
                   <div className="dailyapod-guide-cover-mark">
-                    <CoverIcon size={58} strokeWidth={1.3} />
-                    <small>DAILYAPOD</small>
+                    <small>DAILYAPOD · {entry.index}</small>
+                    <span>{coverTitle}</span>
                   </div>
                   <img
                     src={entry.cover}

@@ -67,9 +67,9 @@ export const guideDirectories = storyProductIds.flatMap((id) =>
 
 const dailyapodCovers: Record<string, string> = {
   "what-is-apod": "/studio/screens/dailyapod-home.webp",
-  "nasa-picture-on-my-birthday": "/studio/screens/dailyapod-home.webp",
+  "nasa-picture-on-my-birthday": "/dailyapod/assets/guide-covers/hubble-birthday.webp",
   "apod-widget-iphone": "/dailyapod/assets/img/shot3.jpg",
-  "find-apod-by-date": "/studio/screens/dailyapod-home.webp",
+  "find-apod-by-date": "/dailyapod/assets/guide-covers/date-picker.webp",
 };
 const readingTime = (body: string, locale: string) => {
   const countsCharacters = /^(zh|ja)/.test(locale);
