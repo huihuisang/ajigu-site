@@ -309,6 +309,54 @@
   background: var(--surface-paper);
 }
 
+.dailyapod-guide-cover {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: radial-gradient(ellipse at 75% 35%, #414166, #141629 68%);
+}
+
+.dailyapod-guide-cover--nasa-picture-on-my-birthday {
+  background: radial-gradient(ellipse at 75% 35%, #755270, #231b35 68%);
+}
+.dailyapod-guide-cover--apod-widget-iphone {
+  background: radial-gradient(ellipse at 75% 35%, #4e5d62, #192a30 68%);
+}
+.dailyapod-guide-cover--find-apod-by-date {
+  background: radial-gradient(ellipse at 75% 35%, #544d79, #1d1c37 68%);
+}
+.dailyapod-guide-cover-mark {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  color: #fff;
+}
+.dailyapod-guide-cover-mark svg {
+  width: clamp(2.5rem, 5vw, 4rem);
+  height: auto;
+}
+.dailyapod-guide-cover-mark small {
+  font: 600 0.6rem/1 sans-serif;
+  letter-spacing: 0.18em;
+  opacity: 0.75;
+}
+.dailyapod-guide-cover img {
+  align-self: flex-start;
+  width: 35%;
+  height: auto;
+  margin-top: 8%;
+  border: 4px solid #ffffffd9;
+  border-radius: 13px;
+  box-shadow: 0 8px 28px #0008;
+}
+.dailyapod-guide-cover--apod-widget-iphone img {
+  width: 36%;
+  margin-top: -12%;
+}
+
 .story-guide-info {
   display: flex;
   flex: 1;

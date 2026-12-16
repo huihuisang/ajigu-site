@@ -13,6 +13,10 @@ export {
   Pause,
   ArrowLeft,
   ArrowRight,
+  CalendarDays,
+  Gift,
+  LayoutGrid,
+  Orbit,
 } from "lucide-react";
 
 export function GitHubIcon(props: ComponentProps<"svg">) {

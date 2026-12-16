@@ -3,6 +3,7 @@ import { ArrowRight } from "@ajigu/ui/icons";
 import { LinkButton } from "@ajigu/ui/components/link-button";
 import { GuideCards } from "@ajigu/site-kit/components/GuideCards";
 import { normalizeLocale } from "@ajigu/site-kit/copy";
+import { productReviews } from "../content/store-reviews";
 import { getStoryCopy } from "@ajigu/site-kit/story-copy";
 import type { GuideCatalog, GuideEntry, Link, ProductIdentity } from "@ajigu/site-kit/models";
 
@@ -95,6 +96,38 @@ const labels = {
     download: `Télécharger ${product.name}`,
   },
 }[normalizeLocale(locale)];
+const dailyapodCopy = {
+  en: {
+    subtitle: "A little closer to the universe, every day.",
+    rating: "US App Store ratings",
+    snapshot: "as of Dec 3, 2026",
+  },
+  "zh-Hans": {
+    subtitle: "每天一张天文图，离宇宙更近一点。",
+    rating: "美国区 App Store 评分",
+    snapshot: "截至 2026 年 12 月 3 日",
+  },
+  "zh-Hant": {
+    subtitle: "每天一張天文圖，離宇宙更近一點。",
+    rating: "美國區 App Store 評分",
+    snapshot: "截至 2026 年 12 月 3 日",
+  },
+  ja: {
+    subtitle: "毎日の天文写真で、宇宙をもっと身近に。",
+    rating: "米国 App Store の評価",
+    snapshot: "2026年12月3日時点",
+  },
+  ko: {
+    subtitle: "매일 만나는 천문 사진으로 우주에 한 걸음 더 가까이.",
+    rating: "미국 App Store 평가",
+    snapshot: "2026년 12월 3일 기준",
+  },
+}[locale] || {
+  subtitle: "A little closer to the universe, every day.",
+  rating: "US App Store ratings",
+  snapshot: "as of Dec 3, 2026",
+};
+const dailyapodRating = productReviews.dailyapod;
 const cards = new Map(catalog.entries.map((entry) => [entry.href, entry]));
 const picks = [
   ...new Set([...related, ...catalog.featured.map(({ href }) => href), ...cards.keys()]),
@@ -161,6 +194,31 @@ const date =
     </div>
   </article>
 
+  {product.id === "dailyapod" && (
+    <section class="dailyapod-download" id="download" aria-labelledby="guide-download">
+      <div class="dailyapod-download-identity">
+        <img src={product.icon} width="76" height="76" alt="" loading="lazy" />
+        <div>
+          <p class="dailyapod-download-label">APP STORE</p>
+          <h2 id="guide-download">DailyApod</h2>
+          <p>{dailyapodCopy.subtitle}</p>
+        </div>
+      </div>
+      <div class="dailyapod-download-bottom">
+        <a class="dailyapod-download-rating" href={dailyapodRating.href}>
+          <span aria-hidden="true">★★★★★</span>
+          <strong>{dailyapodRating.score.toFixed(1)} / 5</strong>
+          <span>
+            {dailyapodRating.count} · {dailyapodCopy.rating}
+          </span>
+          <small>{dailyapodCopy.snapshot}</small>
+        </a>
+        <LinkButton {...action} />
+      </div>
+      {closingNote && <p class="dailyapod-download-note">{closingNote}</p>}
+    </section>
+  )}
+
   <section id="related" class="guide-article-related" aria-labelledby="more-guides">
     <header>
       <h2 id="more-guides">{labels.more}</h2>
@@ -172,15 +230,17 @@ const date =
     {picks.length > 0 && <GuideCards {catalog} entries={picks} />}
   </section>
 
-  <section class="story-download" id="download" aria-labelledby="guide-download">
-    <header class="story-section-heading">
-      <h2 id="guide-download">
-        {closingTitle || (product.id === "nameplate" ? product.name : labels.download)}
-      </h2>
-      {closingNote && <p>{closingNote}</p>}
-    </header>
-    <LinkButton {...action} />
-  </section>
+  {product.id !== "dailyapod" && (
+    <section class="story-download" id="download" aria-labelledby="guide-download">
+      <header class="story-section-heading">
+        <h2 id="guide-download">
+          {closingTitle || (product.id === "nameplate" ? product.name : labels.download)}
+        </h2>
+        {closingNote && <p>{closingNote}</p>}
+      </header>
+      <LinkButton {...action} />
+    </section>
+  )}
 </main>
 
 <style>
@@ -283,6 +343,82 @@ const date =
   .guide-article-body :global(figcaption) {
     color: var(--muted-foreground);
     font-size: 0.9em;
+  }
+
+  .dailyapod-download {
+    width: min(100%, 760px);
+    margin-inline: auto;
+    padding: clamp(24px, 5vw, 38px);
+    border: 1px solid #d9dce6;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #f8f7fb, #edf0f8);
+    box-shadow: 0 12px 36px #1d234010;
+  }
+
+  .dailyapod-download-identity {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .dailyapod-download-identity img {
+    flex: 0 0 76px;
+    border-radius: 18px;
+    box-shadow: 0 5px 16px #20233e25;
+  }
+  .dailyapod-download-identity h2 {
+    color: var(--ink-heading);
+    font-size: 1.7rem;
+    line-height: 1.2;
+  }
+  .dailyapod-download-identity p:not(.dailyapod-download-label) {
+    margin-top: 4px;
+    color: var(--ink-secondary);
+  }
+  .dailyapod-download-label {
+    color: #555d75;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+  }
+  .dailyapod-download-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 26px;
+    padding-top: 22px;
+    border-top: 1px solid #d5d9e4;
+  }
+  .dailyapod-download-rating {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 3px 9px;
+    color: #40475e;
+    font-size: 0.85rem;
+    text-decoration: none;
+  }
+  .dailyapod-download-rating > span:first-child {
+    color: #aa741b;
+    letter-spacing: 0.1em;
+  }
+  .dailyapod-download-rating > span:nth-child(3),
+  .dailyapod-download-rating small {
+    grid-column: 1 / -1;
+  }
+  .dailyapod-download-rating small {
+    color: #5c6373;
+  }
+  .dailyapod-download-note {
+    margin-top: 15px;
+    color: var(--ink-secondary);
+    font-size: 0.85rem;
+  }
+  @media (max-width: 480px) {
+    .dailyapod-download-bottom > :global(a[data-slot="button"]) {
+      width: 100%;
+      justify-content: center;
+    }
   }
 
   .guide-article-related {

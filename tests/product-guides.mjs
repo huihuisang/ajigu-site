@@ -326,7 +326,9 @@ try {
           .children()
           .toArray()
           .map((element) => (element.tagName === "article" ? "article" : $(element).attr("id"))),
-        ["article", "related", "download"],
+        pathname.startsWith("/dailyapod/guides/")
+          ? ["article", "download", "related"]
+          : ["article", "related", "download"],
         href,
       );
       assert.equal(archive.find("#related > header a").attr("href"), new URL(target).pathname);
