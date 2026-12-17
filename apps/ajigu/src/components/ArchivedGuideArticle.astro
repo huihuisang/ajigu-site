@@ -151,6 +151,30 @@ if (id === "dailyapod") {
   );
   figure.append(article("<figcaption></figcaption>").text(caption));
   section.append(figure);
+  if (guide.href.includes("/nasa-picture-on-my-birthday/")) {
+    const hubbleCaptions: Record<string, string> = {
+      en: "DailyApod’s Hubble Birthday feature lets you choose a month and day to explore Hubble observations from different years.",
+      "zh-Hans": "DailyApod 的哈勃生日功能可按月日查看不同年份的哈勃观测图。",
+      "zh-Hant": "DailyApod 的哈勃生日功能可按月日查看不同年份的哈勃觀測影像。",
+      ja: "DailyApodのハッブル誕生日機能では、月日を選んで異なる年の観測画像を見られます。",
+      ko: "DailyApod의 허블 생일 기능에서 월과 일을 선택해 서로 다른 해의 허블 관측 이미지를 볼 수 있습니다.",
+    };
+    const imageLocale = locale in hubbleCaptions ? locale : "en";
+    const hubbleCaption = hubbleCaptions[imageLocale];
+    const hubbleFigure = article('<figure class="dailyapod-hubble-image"></figure>');
+    hubbleFigure.append(
+      article("<img>").attr({
+        src: `/dailyapod/assets/guide-covers/hubble-article-${imageLocale.toLowerCase()}.webp`,
+        alt: hubbleCaption,
+        loading: "lazy",
+        decoding: "async",
+        width: "720",
+        height: "1565",
+      }),
+    );
+    hubbleFigure.append(article("<figcaption></figcaption>").text(hubbleCaption));
+    article("#section-4").first().append(hubbleFigure);
+  }
   body = article.html();
 }
 const related = archive.related.map((href) => new URL(migrateURL(href, id), origin).pathname);
