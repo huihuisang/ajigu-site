@@ -356,6 +356,12 @@
 .dailyapod-guide-cover--find-apod-by-date img {
   object-position: center 53%;
 }
+.dailyapod-guide-cover--apod-iphone-wallpaper img {
+  object-position: center 75%;
+}
+.dailyapod-guide-cover--apod-image-copyright img {
+  object-position: center 69%;
+}
 
 .story-guide-info {
   display: flex;

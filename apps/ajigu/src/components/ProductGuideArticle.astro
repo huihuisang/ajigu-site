@@ -82,7 +82,7 @@ const metadata = resourceMetadata({
     guide={entry}
     {contents}
     related={markdown?.frontmatter.related?.map((slug) => `${catalog.href}${slug}/`)}
-    cover={markdown ? undefined : guide.cover}
+    cover={markdown || id === "dailyapod" ? undefined : guide.cover}
     action={source.action}
     updated={guide.updated}
   >

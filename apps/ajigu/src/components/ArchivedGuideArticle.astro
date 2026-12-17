@@ -13,6 +13,7 @@ import { productSource, storyProduct } from "../content/story-products";
 import { resourceMetadata } from "../content/resource-meta";
 import { tutuGuideLanguages } from "../products/tutu/content/editorials";
 import GuideArticleLayout from "./GuideArticleLayout.astro";
+import { guideAdditions } from "../content/dailyapod-extra-guides";
 import {
   birthdayGuideDescription,
   birthdayGuideIntro,
@@ -174,6 +175,19 @@ if (id === "dailyapod") {
     );
     hubbleFigure.append(article("<figcaption></figcaption>").text(hubbleCaption));
     article("#section-4").first().append(hubbleFigure);
+  }
+  const additionKey = guide.href.includes("/nasa-picture-on-my-birthday/")
+    ? "birthday"
+    : guide.href.includes("/apod-widget-iphone/")
+      ? "widget"
+      : undefined;
+  if (additionKey) {
+    const extra = article('<div class="dailyapod-guide-additions"></div>');
+    for (const [heading, text] of (guideAdditions[locale] || guideAdditions.en)[additionKey]) {
+      extra.append(article("<h3></h3>").text(heading));
+      extra.append(article("<p></p>").text(text));
+    }
+    article(additionKey === "birthday" ? "#section-3" : "#section-5").append(extra);
   }
   body = article.html();
 }

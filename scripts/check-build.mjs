@@ -249,9 +249,9 @@ export async function checkBuild() {
               description,
             }));
           const publishedEntries = guideEntries(transformed);
-          // Moodsk keeps the archived entries first and appends its Markdown guides.
+          // These products keep archived entries first and append new guides.
           const retainedEntries =
-            site === "moodsk"
+            site === "moodsk" || site === "dailyapod"
               ? publishedEntries.slice(0, archivedEntries.length)
               : publishedEntries;
           assert.deepEqual(retainedEntries, [...archivedEntries, ...editorialEntries], file);
@@ -262,6 +262,7 @@ export async function checkBuild() {
           const archiveOnly = body.clone();
           const addedFigures = archiveOnly.find("figure.dailyapod-guide-image");
           const hubbleFigures = archiveOnly.find("figure.dailyapod-hubble-image");
+          const additions = archiveOnly.find(".dailyapod-guide-additions");
           if (site === "dailyapod") {
             assert.equal(addedFigures.length, 1, `${file}: expected one app screenshot`);
             const image = addedFigures.find("img");
@@ -274,6 +275,11 @@ export async function checkBuild() {
             assert.ok(image.attr("alt") && addedFigures.find("figcaption").text().trim(), file);
             addedFigures.remove();
             const birthday = file.includes("nasa-picture-on-my-birthday/");
+            assert.equal(additions.length, birthday || widget ? 1 : 0, file);
+            if (birthday || widget) {
+              assert.equal(additions.find("h3").length, 2, file);
+              additions.remove();
+            }
             assert.equal(hubbleFigures.length, birthday ? 1 : 0, file);
             if (birthday) {
               assert.equal(hubbleFigures.closest("section").attr("id"), "section-4", file);
@@ -292,6 +298,7 @@ export async function checkBuild() {
           } else {
             assert.equal(addedFigures.length, 0, file);
             assert.equal(hubbleFigures.length, 0, file);
+            assert.equal(additions.length, 0, file);
           }
           const route = `/${site}/${file.replace(/index\.html$/, "")}`;
           assert.equal(

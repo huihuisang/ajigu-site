@@ -207,9 +207,11 @@ try {
         "nasa-picture-on-my-birthday": "/dailyapod/assets/guide-covers/hubble-birthday.webp",
         "apod-widget-iphone": "/dailyapod/assets/img/shot3.jpg",
         "find-apod-by-date": "/dailyapod/assets/guide-covers/date-picker.webp",
+        "apod-iphone-wallpaper": `/dailyapod/assets/guides/share-${entry.locale.toLowerCase()}.webp`,
+        "apod-image-copyright": `/dailyapod/assets/guides/credit-${entry.locale.toLowerCase()}.webp`,
       };
       const cards = await page.locator(".story-guide-card").all();
-      assert.equal(cards.length, 4, target);
+      assert.equal(cards.length, 6, target);
       for (const card of cards) {
         const href = await card.locator("h2 a").getAttribute("href");
         const image = card.locator(".dailyapod-guide-cover img");
@@ -316,6 +318,26 @@ try {
       const pathname = new URL(href).pathname;
       const archive = $("main.guide-article-page");
       assert.equal(archive.length, 1, href);
+      if (/\/dailyapod\/guides\/(?:apod-iphone-wallpaper|apod-image-copyright)\//.test(pathname)) {
+        assert.ok(sitemap.has(`https://ajigu.com${pathname}`), href);
+        assert.equal(archive.find(".workflow-steps li").length, 4, href);
+        assert.ok(
+          archive.find('.workflow-steps img[alt][src^="/dailyapod/assets/guides/"]').length,
+          href,
+        );
+        assert.equal(
+          $('link[rel="alternate"][hreflang]:not([hreflang="x-default"])').length,
+          5,
+          href,
+        );
+        const screenshot = archive.find(".workflow-steps img").first().attr("src");
+        const kind = pathname.includes("apod-iphone-wallpaper") ? "share" : "credit";
+        assert.equal(
+          screenshot,
+          `/dailyapod/assets/guides/${kind}-${$("html").attr("lang").toLowerCase()}.webp`,
+          href,
+        );
+      }
       if (entry.id === "moodsk") {
         const slug = pathname.split("/").at(-2);
         const canonical = `https://ajigu.com${pathname}`;
@@ -401,6 +423,15 @@ try {
             hubble.find("img").attr("alt") && hubble.find("figcaption").text().trim(),
             href,
           );
+        }
+        if (
+          pathname.includes("nasa-picture-on-my-birthday") ||
+          pathname.includes("apod-widget-iphone")
+        ) {
+          const section = pathname.includes("nasa-picture-on-my-birthday")
+            ? "#section-3"
+            : "#section-5";
+          assert.equal(archive.find(`${section} .dailyapod-guide-additions h3`).length, 2, href);
         }
       }
       if (pathname === "/dailyapod/guides/nasa-picture-on-my-birthday/") {
