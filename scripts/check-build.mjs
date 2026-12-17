@@ -261,6 +261,7 @@ export async function checkBuild() {
           const body = transformed(".guide-article-body");
           const archiveOnly = body.clone();
           const addedFigures = archiveOnly.find("figure.dailyapod-guide-image");
+          const hubbleFigures = archiveOnly.find("figure.dailyapod-hubble-image");
           if (site === "dailyapod") {
             assert.equal(addedFigures.length, 1, `${file}: expected one app screenshot`);
             const image = addedFigures.find("img");
@@ -272,8 +273,25 @@ export async function checkBuild() {
             );
             assert.ok(image.attr("alt") && addedFigures.find("figcaption").text().trim(), file);
             addedFigures.remove();
+            const birthday = file.includes("nasa-picture-on-my-birthday/");
+            assert.equal(hubbleFigures.length, birthday ? 1 : 0, file);
+            if (birthday) {
+              assert.equal(hubbleFigures.closest("section").attr("id"), "section-4", file);
+              assert.match(
+                hubbleFigures.find("img").attr("src"),
+                /\/hubble-article-[\w-]+\.webp$/,
+                file,
+              );
+              assert.ok(
+                hubbleFigures.find("img").attr("alt") &&
+                  hubbleFigures.find("figcaption").text().trim(),
+                file,
+              );
+              hubbleFigures.remove();
+            }
           } else {
             assert.equal(addedFigures.length, 0, file);
+            assert.equal(hubbleFigures.length, 0, file);
           }
           const route = `/${site}/${file.replace(/index\.html$/, "")}`;
           assert.equal(

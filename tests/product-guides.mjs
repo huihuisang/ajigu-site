@@ -376,7 +376,7 @@ try {
           pathname,
         )
       ) {
-        const figure = archive.find(".guide-article-body figure");
+        const figure = archive.find(".guide-article-body figure.dailyapod-guide-image");
         assert.equal(figure.length, 1, href);
         assert.ok(figure.find("img").attr("alt"), href);
         assert.ok(figure.find("figcaption").text().trim(), href);
@@ -385,6 +385,15 @@ try {
           pathname.includes("what-is-apod") ? "section-1" : "section-2",
           href,
         );
+        if (pathname.includes("nasa-picture-on-my-birthday")) {
+          const hubble = archive.find("#section-4 figure.dailyapod-hubble-image");
+          assert.equal(hubble.length, 1, href);
+          assert.match(hubble.find("img").attr("src"), /\/hubble-article-[\w-]+\.webp$/, href);
+          assert.ok(
+            hubble.find("img").attr("alt") && hubble.find("figcaption").text().trim(),
+            href,
+          );
+        }
       }
       if (pathname === "/dailyapod/guides/nasa-picture-on-my-birthday/") {
         const title = "NASA APOD on Your Birthday: Find the Picture by Date";
