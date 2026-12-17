@@ -51,6 +51,9 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
     "/typenote/guides/keyboard-sounds-not-working/",
     ...tutuGuides.flat(),
     ...moodskGuides.flat(),
+    ...["apod-iphone-wallpaper", "apod-image-copyright"].flatMap((slug) =>
+      ["", "zh-hans/", "zh-hant/", "ja/", "ko/"].map((locale) => `/dailyapod/guides/${slug}/${locale}`)
+    ),
   ];
   assert.deepEqual(urls.sort(), expectedRoutes.map((route) => domain + route).sort());
   for (const page of generated) {

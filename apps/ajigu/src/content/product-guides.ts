@@ -8,6 +8,7 @@ import type { GuideCatalog, GuideEntry, LanguageLink } from "@ajigu/site-kit/mod
 import { productSource, storyProductIds, storyProducts, type StoryProduct } from "./story-products";
 import { tutuGuides } from "../products/tutu/content/guides";
 import { tutuEditorialRoutes, tutuGuideLocales } from "../products/tutu/content/editorials";
+import { extraGuides } from "./dailyapod-extra-guides";
 import { gosleepGuides } from "../products/gosleep/content/guides";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
@@ -189,6 +190,47 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
       locale,
     ),
   });
+  if (id === "dailyapod") {
+    const localGuides = extraGuides[locale as keyof typeof extraGuides] || extraGuides.en;
+    const imageDescriptions: Record<string, [string, string]> = {
+      en: ["DailyApod picture sharing screen", "DailyApod image with its creator credit"],
+      "zh-Hans": ["DailyApod 图片分享界面", "DailyApod 图片及其创作者署名"],
+      "zh-Hant": ["DailyApod 圖片分享畫面", "DailyApod 圖片及其創作者署名"],
+      ja: ["DailyApodの画像共有画面", "DailyApodの画像と制作者のクレジット"],
+      ko: ["DailyApod 이미지 공유 화면", "DailyApod 이미지와 제작자 출처"],
+    };
+    return localGuides.map(({ slug, title, description, steps }, index) => ({
+      ...item(
+        slug,
+        title,
+        description,
+        steps.map(([heading, text], stepIndex) => ({
+          title: heading,
+          body: text,
+          ...(stepIndex === 0
+            ? {
+                image:
+                  slug === "apod-iphone-wallpaper"
+                    ? `/dailyapod/assets/guides/share-${locale.toLowerCase()}.webp`
+                    : `/dailyapod/assets/guides/credit-${locale.toLowerCase()}.webp`,
+                alt: (imageDescriptions[locale] || imageDescriptions.en)[
+                  slug === "apod-iphone-wallpaper" ? 0 : 1
+                ],
+              }
+            : {}),
+        })),
+        slug === "apod-iphone-wallpaper"
+          ? `/dailyapod/assets/guides/share-${locale.toLowerCase()}.webp`
+          : `/dailyapod/assets/guides/credit-${locale.toLowerCase()}.webp`,
+        slug === "apod-iphone-wallpaper"
+          ? '<p><a href="https://support.apple.com/en-us/102638">Apple: Change your iPhone wallpaper</a></p>'
+          : '<p><a href="https://science.nasa.gov/apod/apod-about/">NASA: About APOD</a> · <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/">NASA: Images and media guidelines</a></p>',
+      ),
+      slug,
+      index: number(index),
+      updated: "2026-12-17",
+    }));
+  }
   if (id === "moodsk") {
     const directory = `/${locale.toLowerCase()}/`;
     const archiveOrder = (file: string) => {
