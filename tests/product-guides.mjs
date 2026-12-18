@@ -272,7 +272,7 @@ try {
     }
     if (entry.id === "tutu") {
       const guideLocale = entry.locale === "zh-Hant" ? "zh-Hans" : entry.locale;
-      assert.equal(links.length, 24, target);
+      assert.equal(links.length, Object.keys(topics).length, target);
       for (const slug of [
         bugReportSlug,
         locationSlug,
@@ -576,7 +576,7 @@ try {
         if (!topic.illustration)
           assert.match(
             await article.locator(".editorial-meta").textContent(),
-            /1\.0\.5.*Premium/s,
+            /1\.1\.2.*Premium/s,
             route,
           );
         if (topic.shot)

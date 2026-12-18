@@ -44,8 +44,11 @@ const featured = [1, 3, 5];
 const topics = [1, 2, 3, 4, 5, 6];
 
 export const tutuGuideVersions = {
-  ja: "TUTUはiOS 17以降に対応。2026年12月3日確認のApp Store版（1.0.5）では、写真の物や文字を消せます。モザイク、透かし、注釈、切り抜き、ステッカーは開発版の手順です。編集は無料で試せます。写真ライブラリへの保存にはPremiumが必要です。",
-  ko: "TUTU는 iOS 17 이상에서 사용할 수 있습니다. 2026년 12월 3일 확인한 App Store 버전(1.0.5)은 사진 속 물체와 글자 지우기를 지원합니다. 모자이크, 워터마크, 주석, 누끼, 스티커는 개발 버전 기준입니다. 편집은 무료로 체험할 수 있으며 사진 보관함에 저장하려면 Premium이 필요합니다.",
+  en: "The TUTU examples show the iPhone editor. TUTU 1.1.2 for iPhone requires iOS 17 or later. You can try editing for free. Saving edits to Photos on iPhone or exporting them on Mac requires Premium.",
+  "zh-Hans":
+    "TUTU 素材展示 iPhone 编辑器。iPhone 版 TUTU 1.1.2 需要 iOS 17 或更新版本。可以免费试用编辑功能。在 iPhone 上保存到「照片」或在 Mac 上导出编辑图需要 Premium。",
+  ja: "TUTUの画面例はiPhone版です。iPhone版TUTU 1.1.2はiOS 17以降に対応し、編集は無料で試せます。iPhoneで写真ライブラリに保存する場合や、Macで書き出す場合はPremiumが必要です。",
+  ko: "TUTU 예시 화면은 iPhone 편집기입니다. iPhone용 TUTU 1.1.2는 iOS 17 이상이 필요하며 편집은 무료로 체험할 수 있습니다. iPhone 사진 앱에 저장하거나 Mac에서 내보내려면 Premium이 필요합니다.",
 };
 
 export function tutuGuides(locale: string) {
@@ -110,7 +113,7 @@ export function tutuGuides(locale: string) {
     href: tutuGuideDirectoryPath(language),
     title: localized ? editor[language].heading : $("main h1").text(),
     description: localized ? story[language].guideIntro : $("main .lead").text(),
-    version: localized ? tutuGuideVersions[language] : $("main .version").text(),
+    version: tutuGuideVersions[language],
     entries,
     featured: featured.map((i) => entries[i]),
     topics: topics.map((i) => entries[i]),
