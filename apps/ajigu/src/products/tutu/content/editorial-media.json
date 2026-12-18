@@ -271,8 +271,12 @@
   },
   "hide-qr-code-on-ticket-screenshot-iphone": {
     "updated": "2026-12-18",
-    "shot": "mosaic",
+    "cover": "/tutu/assets/guide-editorial/2026-12-11/plate.webp",
+    "screenshot": "/tutu/assets/guide-editorial/2026-12-11/plate.webp",
     "video": false,
+    "illustration": true,
+    "width": 1536,
+    "height": 1024,
     "related": [
       "blur-part-of-picture-iphone",
       "hide-license-plate-iphone-photo",
