@@ -2469,8 +2469,8 @@
         "text": "Save the image and reopen it in Preview. Zoom in around the edges of the rectangle and check that no text remains. Attach only that image. If your source is a PDF, work from an image of the page so you aren't sharing the underlying PDF content."
       }
     ],
-    "imageAlt": "Example of a selected area covered in a TUTU screenshot edit",
-    "mediaNote": "This example shows the coverage to check. The Mac Preview toolbar is described in the steps.",
+    "imageAlt": "TUTU example showing a license plate pixelated",
+    "mediaNote": "This iPhone example shows pixelation on a license plate. For a Mac screenshot with private text, use a solid cover as described above.",
     "sections": [
       {
         "id": "troubleshooting",
@@ -2573,8 +2573,8 @@
         "text": "Save the image, reopen it and zoom in at all four corners of each cover. If even one edge of the pattern shows, enlarge the cover or remove the whole ticket panel. When choosing an attachment, pick the edited copy and check the share preview."
       }
     ],
-    "imageAlt": "Example of covering private information in an image",
-    "mediaNote": "This example shows an opaque cover. For a ticket, cover every code and its surrounding blank margin.",
+    "imageAlt": "Illustration of a solid rectangle over a license plate",
+    "mediaNote": "The illustration shows an opaque rectangle. On a ticket, cover every code and its blank border in the same way.",
     "sections": [
       {
         "id": "troubleshooting",
