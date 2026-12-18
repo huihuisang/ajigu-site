@@ -152,6 +152,14 @@
             "href": "/tutu/guides/getting-started/#revert-photo-keep-both-versions"
           }
         ]
+      },
+      {
+        "id": "remove-a-green-lens-flare-dot",
+        "title": "How to remove a green lens flare dot from an iPhone photo",
+        "paragraphs": [
+          "For one small green dot near a bright light, duplicate the photo and zoom in. In Apple Photos, tap Edit → Clean Up on a supported iPhone. Brush just over the dot, including its faint rim. For example, on a sunset shot, stop the brush before it touches the horizon. In TUTU, use a small brush in Remove and compare with the original. Saving the edited photo to Photos requires TUTU Premium.",
+          "Undo if the repair bends a roofline or leaves a bright ring. Try a smaller selection or crop an edge flare away. A broad streak across a face or blown-out lettering may have lost detail that an edit cannot restore. If you can retake the photo, slightly change the angle and check where the spot moves before shooting again. Confirm the edit at full size and at normal viewing size."
+        ]
       }
     ],
     "questions": [
@@ -365,14 +373,12 @@
         "id": "hide-a-ticket-qr-code",
         "title": "How to cover a ticket’s QR code or barcode before sharing a screenshot",
         "paragraphs": [
-          "For a public post, crop the code out of a copy or cover the entire code with a fully opaque shape, including the edges and surrounding blank border. In Photos, open Markup, add a filled rectangle, and size it with a margin. Do the same for each QR code or barcode on the page.",
-          "Check the rest of the ticket before saving. In a concert confirmation, the event name may be all you want to show. Crop or cover the order number, the letters or digits printed below a barcode, and the ticket holder’s details wherever they repeat.",
-          "Open the exact file you intend to post and zoom in. If any pattern or characters are still visible, expand the cover or crop the entire ticket panel out and use the event graphic instead. The share copy is for showing the event. To send a valid ticket to someone else, use the issuer’s official transfer option where available."
+          "For a public post, crop the code out of a copy or cover the entire code with a fully opaque shape, including the edges and surrounding blank border. In Photos, open Markup, add a filled rectangle, and size it with a margin. Do the same for each QR code or barcode on the page."
         ],
         "links": [
           {
-            "title": "Cover private text in a screenshot",
-            "href": "/tutu/guides/blur-part-of-picture-iphone/#redact-email-address"
+            "title": "How to hide a ticket QR code in an iPhone screenshot",
+            "href": "/tutu/guides/hide-qr-code-on-ticket-screenshot-iphone/"
           }
         ]
       },
@@ -2010,6 +2016,218 @@
       {
         "title": "Duplicate a PDF in Preview",
         "href": "https://support.apple.com/en-gb/guide/iphone/iph0bd249ff4/27/ios/27"
+      }
+    ]
+  },
+  "remove-objects-from-photo-mac": {
+    "title": "How to remove objects from a photo on Mac",
+    "description": "Remove a distraction with Apple Photos Clean Up, retouch a small spot, or edit a Finder image with TUTU. Check the saved copy for seams.",
+    "intro": [
+      "In Photos on a Mac that supports Apple Intelligence, open the picture, click Edit, then choose Clean Up (under Tools if your toolbar groups editing tools). For a small dust spot, try Retouch. For an image already in Finder, you can open it in TUTU directly."
+    ],
+    "steps": [
+      {
+        "title": "Keep an original copy",
+        "text": "Duplicate the photo if you want to compare two library items side by side. For a Finder file, keep the original in place and give the edited export a different filename."
+      },
+      {
+        "title": "Select the distraction",
+        "text": "Zoom in and click, brush or circle the item in Clean Up. For a cup on a shelf, select the cup first and follow the shelf edge across the repaired area. Treat its shadow separately if it still draws attention."
+      },
+      {
+        "title": "Check and export",
+        "text": "Undo and use a smaller selection if the shelf bends or the texture repeats. Click Done in Photos. If you need an attachment, export the edited photo and open that file before sharing."
+      }
+    ],
+    "imageAlt": "Example of comparing a photo before and after object removal",
+    "mediaNote": "This TUTU example illustrates what to check in a repaired area. The Photos controls are described in the steps.",
+    "sections": [
+      {
+        "id": "troubleshooting",
+        "title": "If Clean Up is unavailable",
+        "paragraphs": [
+          "Check Apple's hardware, software and language requirements. On Intel Macs, where available, use Edit → Adjust → Retouch for small spots. For a larger item, crop if it's near the frame edge or try dragging the file into TUTU, marking the item in Remove and exporting from the share menu. TUTU Premium is required for export."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can I use this on video?",
+        "text": "These steps are for still images. Export a still frame first when you only need one edited image."
+      },
+      {
+        "title": "What if two objects touch?",
+        "text": "Try removing the smaller one first. Check the shared edge before selecting the next object."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Remove distractions and retouch photos on Mac",
+        "href": "https://support.apple.com/guide/photos/remove-distractions-and-imperfections-pht5c38b77c5/mac"
+      },
+      {
+        "title": "Requirements for Clean Up",
+        "href": "https://support.apple.com/en-us/121429"
+      },
+      {
+        "title": "App Store",
+        "href": "https://apps.apple.com/us/app/id6480340301?platform=mac"
+      }
+    ]
+  },
+  "blur-part-of-screenshot-mac": {
+    "title": "How to blur or cover part of a screenshot on Mac",
+    "description": "Pixelate a small area with TUTU or use a solid rectangle in Preview. Reopen the exported screenshot and check every hidden detail.",
+    "intro": [
+      "Use a solid filled rectangle in Preview to hide private text on a Mac screenshot. If you want the area to look blurred or pixelated, open the image in TUTU and select the area in Mosaic. For details such as account numbers, choose a solid cover."
+    ],
+    "steps": [
+      {
+        "title": "Make a share copy",
+        "text": "In Finder, duplicate the PNG. Open the copy in Preview and show the Markup toolbar. If the sensitive area is at the edge, use Rectangular Selection and crop to the part you want to keep."
+      },
+      {
+        "title": "Cover the entire detail",
+        "text": "Choose Shapes, insert a rectangle and set its fill to a solid color. Expand it beyond the ends of the text. For a screenshot of a settings window, check both the account label and the email address if it appears again below."
+      },
+      {
+        "title": "Save and reopen the file",
+        "text": "Save the image and reopen it in Preview. Zoom in around the edges of the rectangle and check that no text remains. Attach only that image. If your source is a PDF, work from an image of the page so you aren't sharing the underlying PDF content."
+      }
+    ],
+    "imageAlt": "Example of a selected area covered in a TUTU screenshot edit",
+    "mediaNote": "This example shows the coverage to check. The Mac Preview toolbar is described in the steps.",
+    "sections": [
+      {
+        "id": "troubleshooting",
+        "title": "When you want a mosaic effect",
+        "paragraphs": [
+          "Drag the screenshot into TUTU, open Mosaic and mark the area. Pixelation works for softening a distracting background face. For sensitive text, switch to the solid cover and recheck the export. Exporting edited images from TUTU on Mac requires Premium."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Can I use a translucent highlight?",
+        "text": "Use a solid fill for anything private. If you can see the shapes of letters through the fill, increase coverage or crop out the area."
+      },
+      {
+        "title": "Can I edit the rectangle later?",
+        "text": "Keep a copy of the source image. Preview flattens the annotation when you save an image, so return to the source if you need to reposition it."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Annotate an image in Preview",
+        "href": "https://support.apple.com/guide/preview/annotate-an-image-prvw1501/mac"
+      },
+      {
+        "title": "App Store",
+        "href": "https://apps.apple.com/us/app/id6480340301?platform=mac"
+      }
+    ]
+  },
+  "remove-background-from-image-mac": {
+    "title": "How to remove an image background and save a transparent PNG on Mac",
+    "description": "Cut out a subject using Finder or Preview, then check whether the saved PNG still has transparency when placed on a colored background.",
+    "intro": [
+      "Start with Finder → Quick Actions → Remove Background if that action appears for your image. Preview can also remove the background. Save or keep the result as PNG and test it on a colored surface before using it in another document."
+    ],
+    "steps": [
+      {
+        "title": "Keep the source image",
+        "text": "In Finder, save a copy of the original if you plan to edit it in Preview. Control-click the image and check Quick Actions for Remove Background. Open the resulting file to see what the automatic selection kept."
+      },
+      {
+        "title": "Refine difficult edges",
+        "text": "If the automatic tool removes part of the subject, undo or start from the original. In Preview, use Remove Background where available. On versions with Instant Alpha in the Markup toolbar, drag over a plain background to select similar colors and delete the selection. Use smaller passes if the selection reaches into the subject."
+      },
+      {
+        "title": "Verify transparency in the exported file",
+        "text": "Keep the PNG, or choose File → Export → PNG and keep Alpha enabled if shown. Insert the file on a colored slide. For example, a product shot should show the slide color between the handle and the body. A white block there means that part of the background is still in the image."
+      }
+    ],
+    "imageAlt": "Example of a subject separated from its background",
+    "mediaNote": "This iPhone cutout example shows the edges to inspect. The Mac Finder and Preview steps are described above.",
+    "sections": [
+      {
+        "id": "troubleshooting",
+        "title": "When automatic cutout misses fine details",
+        "paragraphs": [
+          "Fur, holes and pale edges against a similar color often need another pass. Use a fresh source with stronger contrast if possible, or keep the original scene if the outline matters more than transparency. If the photo is on your iPhone, the related guide covers lifting a subject from Photos and checking its edges."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Why did the transparent area turn white?",
+        "text": "Reopen the PNG and test it in another app. Some viewers display transparency as white. Exporting as JPEG or pasting into an app that flattens the image can replace transparency with a solid background."
+      },
+      {
+        "title": "Can I replace the background with a color?",
+        "text": "Place the transparent PNG over a colored shape in your layout app, then export a separate copy if you want the color baked in."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Remove a background in Preview",
+        "href": "https://support.apple.com/guide/preview/remove-a-background-or-extract-an-image-prvw15636/mac"
+      },
+      {
+        "title": "Use Finder Quick Actions",
+        "href": "https://support.apple.com/guide/mac-help/perform-quick-actions-in-the-finder-on-mac-mchl97ff9142/mac"
+      }
+    ]
+  },
+  "hide-qr-code-on-ticket-screenshot-iphone": {
+    "title": "How to hide a ticket QR code in an iPhone screenshot",
+    "description": "Crop out or fully cover ticket QR codes and barcodes on iPhone, then check the exact screenshot before posting or attaching it.",
+    "intro": [
+      "Crop the entire code out of a copy, or cover the full code and its blank border with an opaque rectangle in iPhone Markup. Reopen the image you plan to post and check for a second code, printed ticket numbers and personal details."
+    ],
+    "steps": [
+      {
+        "title": "Make a copy to share",
+        "text": "In Photos, duplicate the screenshot using the More menu. Open the copy and tap Edit. Crop if the code is in a separate panel and the event title remains visible."
+      },
+      {
+        "title": "Use an opaque shape if you need the full layout",
+        "text": "In Markup, add a rectangle from Add Shapes and choose a solid fill. Cover the full pattern and the surrounding blank margin. For a concert ticket, also check for small barcodes, numbers beneath them and names elsewhere in the image."
+      },
+      {
+        "title": "Inspect the exact attachment",
+        "text": "Save the image, reopen it and zoom in at all four corners of each cover. If even one edge of the pattern shows, enlarge the cover or remove the whole ticket panel. When choosing an attachment, pick the edited copy and check the share preview."
+      }
+    ],
+    "imageAlt": "Example of covering private information in an image",
+    "mediaNote": "This example shows an opaque cover. For a ticket, cover every code and its surrounding blank margin.",
+    "sections": [
+      {
+        "id": "troubleshooting",
+        "title": "When more than one item needs covering",
+        "paragraphs": [
+          "In TUTU, select Solid Cover in Mosaic and mark each area separately. Check the exported result again. Saving edited photos from TUTU to Photos requires Premium. If you only want to tell friends where you went, a screenshot of the public event listing is a simple fallback."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "How do I give someone the usable ticket?",
+        "text": "Use the issuer’s official transfer feature where available. The covered screenshot is a copy to show the event without the scannable credential."
+      },
+      {
+        "title": "Is a quick scan enough to check the edit?",
+        "text": "A scanner can miss a visible code because of focus or lighting. Zoom in on the final file and confirm that the entire pattern is gone or covered."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Add shapes with Markup",
+        "href": "https://support.apple.com/guide/iphone/add-text-shapes-stickers-and-more-iphcdb1d0bc7/ios"
+      },
+      {
+        "title": "App Store",
+        "href": "https://apps.apple.com/us/app/id6480340301"
       }
     ]
   }

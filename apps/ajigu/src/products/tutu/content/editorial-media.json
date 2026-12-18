@@ -1,12 +1,13 @@
 {
   "remove-objects-from-photos-iphone": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-18",
     "shot": "erase",
     "video": true,
     "related": [
       "remove-text-from-picture-iphone",
       "blur-part-of-picture-iphone",
-      "put-two-photos-side-by-side-iphone"
+      "put-two-photos-side-by-side-iphone",
+      "remove-objects-from-photo-mac"
     ]
   },
   "remove-text-from-picture-iphone": {
@@ -16,14 +17,15 @@
     "related": ["remove-objects-from-photos-iphone", "blur-part-of-picture-iphone"]
   },
   "blur-part-of-picture-iphone": {
-    "updated": "2026-12-11",
+    "updated": "2026-12-18",
     "shot": "mosaic",
     "video": true,
     "related": [
       "hide-license-plate-iphone-photo",
       "remove-location-from-iphone-photos-before-sharing",
       "remove-text-from-picture-iphone",
-      "annotate-screenshot-iphone"
+      "annotate-screenshot-iphone",
+      "blur-part-of-screenshot-mac"
     ]
   },
   "watermark-photos-iphone": {
@@ -64,7 +66,7 @@
     "updated": "2026-12-09"
   },
   "extract-subject-from-photo-iphone": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-18",
     "cover": "/tutu/assets/feature-previews/subject-cutout-cover.webp",
     "screenshot": "/tutu/assets/feature-previews/subject-cutout.webp",
     "video": false,
@@ -73,7 +75,8 @@
     "related": [
       "iphone-copy-subject-not-working",
       "make-sticker-from-photo-iphone",
-      "remove-objects-from-photos-iphone"
+      "remove-objects-from-photos-iphone",
+      "remove-background-from-image-mac"
     ]
   },
   "make-sticker-from-photo-iphone": {
@@ -235,6 +238,45 @@
       "combine-iphone-screenshots-into-one-pdf",
       "annotate-screenshot-iphone",
       "compress-iphone-photo-for-upload"
+    ]
+  },
+  "remove-objects-from-photo-mac": {
+    "updated": "2026-12-18",
+    "shot": "erase",
+    "video": false,
+    "related": [
+      "remove-objects-from-photos-iphone",
+      "remove-text-from-picture-iphone",
+      "blur-part-of-screenshot-mac"
+    ]
+  },
+  "blur-part-of-screenshot-mac": {
+    "updated": "2026-12-18",
+    "shot": "mosaic",
+    "video": false,
+    "related": [
+      "blur-part-of-picture-iphone",
+      "hide-qr-code-on-ticket-screenshot-iphone",
+      "remove-objects-from-photo-mac"
+    ]
+  },
+  "remove-background-from-image-mac": {
+    "updated": "2026-12-18",
+    "cover": "/tutu/assets/feature-previews/subject-cutout-cover.webp",
+    "screenshot": "/tutu/assets/feature-previews/subject-cutout.webp",
+    "video": false,
+    "width": 900,
+    "height": 1000,
+    "related": ["extract-subject-from-photo-iphone", "make-sticker-from-photo-iphone"]
+  },
+  "hide-qr-code-on-ticket-screenshot-iphone": {
+    "updated": "2026-12-18",
+    "shot": "mosaic",
+    "video": false,
+    "related": [
+      "blur-part-of-picture-iphone",
+      "hide-license-plate-iphone-photo",
+      "annotate-screenshot-iphone"
     ]
   }
 }
