@@ -42,8 +42,8 @@ const metadata = {
         : entry,
     ),
   meta: page.metadata.meta.map((tag) => {
-    if (tag.property === "og:title") return { ...tag, content: title };
-    if (tag.name === "description" || tag.property === "og:description") {
+    if (tag.property === "og:title" || tag.name === "twitter:title") return { ...tag, content: title };
+    if (tag.name === "description" || tag.property === "og:description" || tag.name === "twitter:description") {
       return { ...tag, content: copy.intro };
     }
     return tag;
@@ -83,6 +83,7 @@ const features = featureItems.map(([title, image], i) => ({
       name="TUTU"
       heading={copy.heroHeading}
       intro={copy.intro}
+      note={copy.heroNote}
       hasGallery
     >
       <Fragment slot="actions">

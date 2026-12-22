@@ -50,7 +50,9 @@
       }
     },
     "demoIntro": "Step through six scenes to explore icons, wallpapers, widgets and cursor effects.",
-    "guideIntro": "See how to customise your desktop, change folder icons and organise them by colour."
+    "guideIntro": "See how to customise your desktop, change folder icons and organise them by colour.",
+    "seoTitle": "Mac folder icons and desktop themes",
+    "heroNote": "Free to download. Built-in colour icons and Soap Bubbles are free; editor output requires All Access."
   },
   "zh-Hans": {
     "heading": "给 Mac 桌面换个样子",
@@ -103,7 +105,9 @@
       }
     },
     "demoIntro": "在六个互动场景里体验图标、壁纸、小组件和光标特效。",
-    "guideIntro": "跟着教程布置桌面、更换文件夹图标，再用颜色区分常用文件夹。"
+    "guideIntro": "跟着教程布置桌面、更换文件夹图标，再用颜色区分常用文件夹。",
+    "seoTitle": "Mac 文件夹图标与桌面美化",
+    "heroNote": "免费下载。内置颜色图标和泡泡光标免费使用；编辑器输出需要 All Access。"
   },
   "ja": {
     "heading": "Mac のデスクトップを、自分らしく",
@@ -156,7 +160,9 @@
       }
     },
     "demoIntro": "6 つのシーンでアイコン、壁紙、ウィジェット、カーソルエフェクトを体験できます。",
-    "guideIntro": "壁紙やウィジェットの設定、フォルダアイコンの変更と色分けをガイドで紹介します。"
+    "guideIntro": "壁紙やウィジェットの設定、フォルダアイコンの変更と色分けをガイドで紹介します。",
+    "seoTitle": "Mac のフォルダアイコンとデスクトップテーマ",
+    "heroNote": "無料でダウンロード。内蔵カラーアイコンとシャボン玉は無料で使用でき、エディタの出力には All Access が必要です。"
   },
   "ko": {
     "heading": "Mac 데스크탑을 내 취향대로",
@@ -209,6 +215,8 @@
       }
     },
     "demoIntro": "여섯 가지 장면에서 아이콘, 배경화면, 위젯, 커서 효과를 체험해 보세요.",
-    "guideIntro": "배경화면과 위젯 설정, 폴더 아이콘 변경과 색상 구분 방법을 알아보세요."
+    "guideIntro": "배경화면과 위젯 설정, 폴더 아이콘 변경과 색상 구분 방법을 알아보세요.",
+    "seoTitle": "Mac 폴더 아이콘과 데스크탑 테마",
+    "heroNote": "무료 다운로드. 내장 색상 아이콘과 비눗방울은 무료이며 편집기 내보내기에는 All Access가 필요합니다."
   }
 }

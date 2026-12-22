@@ -56,7 +56,7 @@ const details = page.sections
     return section;
   });
 
-const title = `${copy.heading} | Moodsk`;
+const title = `${copy.seoTitle} | Moodsk`;
 const metadata = {
   ...page.metadata,
   title,
@@ -107,6 +107,7 @@ const metadata = {
       name={identity.name}
       heading={copy.heading}
       intro={copy.intro}
+      note={copy.heroNote}
       hasGallery
     >
       <Fragment slot="actions">
