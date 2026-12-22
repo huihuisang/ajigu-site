@@ -1,7 +1,7 @@
 {
   "en": {
-    "heroHeading": "Remove objects, blur, annotate, and watermark photos",
-    "intro": "Erase photobombers and unwanted text, hide names or faces, point out details with arrows, or add your signature. Edit on your iPhone, iPad, or Mac.",
+    "heroHeading": "Remove unwanted objects from photos",
+    "intro": "Mark people, objects, or unwanted text in a photo and let on-device AI fill the selected area. Edit on iPhone, iPad, or Mac.",
     "workflowHeading": "How to remove objects from a photo",
     "demoHeading": "Before and after object removal",
     "featuresHeading": "Photo eraser tools",
@@ -20,20 +20,21 @@
     "watermark": "Add text watermarks to photos",
     "annotate": "Add arrows and numbers to screenshots",
     "cutout": "Extract a subject or make a photo sticker",
-    "tour": "Watch app preview",
-    "galleryHeading": "Photo cleanup, privacy blur, markup, and watermarks",
-    "galleryNote": "The screenshots show the newer editor. The current App Store release supports object and text removal.",
+    "tour": "Watch development preview",
+    "galleryHeading": "Development editor preview: blur, markup, and watermarks",
+    "galleryNote": "The App Store release supports object removal. The other tools shown here are from a development build.",
     "note": "Requires iOS or iPadOS 17+, or macOS 14.3+. Try editing for free. Saving to Photos requires Premium.",
     "modeAlt": {
       "remove": "TUTU removes a traffic cone from a seaside street",
       "blur": "TUTU pixelates the number on a sample car's license plate",
       "annotate": "A red circle and arrow mark a blue door handle"
     },
-    "workflowAction": "See the object removal steps"
+    "workflowAction": "See the object removal steps",
+    "heroNote": "Free to try editing; saving requires Premium. Preview images show development features not in the current App Store release."
   },
   "zh-Hans": {
-    "heroHeading": "消除照片里的杂物，打码、标注和加水印",
-    "intro": "去掉路人和多余文字，遮住截图里的姓名和号码，用箭头标出重点，或给样片加署名。支持 iPhone、iPad 和 Mac，在设备上完成编辑。",
+    "heroHeading": "消除照片里的路人和杂物",
+    "intro": "圈选照片中的路人、杂物或多余文字，让设备端 AI 填补选中区域。支持 iPhone、iPad 和 Mac。",
     "workflowHeading": "如何消除照片里的路人和杂物",
     "demoHeading": "照片消除前后对比",
     "featuresHeading": "照片消除工具",
@@ -52,20 +53,21 @@
     "watermark": "给照片加文字水印",
     "annotate": "给截图加箭头与序号",
     "cutout": "抠出照片主体或制作贴纸",
-    "tour": "观看 App 预览",
-    "galleryHeading": "消除、打码、标注和水印",
-    "galleryNote": "截图展示新版编辑器。App Store 当前版本支持物体和文字消除。",
+    "tour": "观看开发版预览",
+    "galleryHeading": "开发版编辑器预览：打码、标注和水印",
+    "galleryNote": "App Store 当前版本支持物体消除。这里展示的其他工具来自开发版。",
     "note": "适用 iOS 或 iPadOS 17 及以上、macOS 14.3 及以上。可免费试用编辑，保存到相册需要 Premium。",
     "modeAlt": {
       "remove": "TUTU 消除海边街景里的交通路锥",
       "blur": "TUTU 给示例汽车的车牌号码打码",
       "annotate": "红色圆圈和箭头标出蓝色门上的把手"
     },
-    "workflowAction": "查看消除步骤"
+    "workflowAction": "查看消除步骤",
+    "heroNote": "免费试用编辑，保存需 Premium。预览图包含当前 App Store 版本尚未提供的开发版功能。"
   },
   "zh-Hant": {
-    "heroHeading": "移除照片雜物、遮蔽隱私、標註及加浮水印",
-    "intro": "移除路人與多餘文字，遮住截圖裡的姓名和號碼，用箭頭標出重點，或為樣片加上署名。支援 iPhone、iPad 和 Mac，在裝置上完成編輯。",
+    "heroHeading": "移除照片裡的路人和雜物",
+    "intro": "圈選照片中的路人、雜物或多餘文字，讓裝置端 AI 填補選取的區域。支援 iPhone、iPad 和 Mac。",
     "workflowHeading": "如何移除照片裡的路人和雜物",
     "demoHeading": "照片移除前後對比",
     "featuresHeading": "照片消除工具",
@@ -84,20 +86,21 @@
     "watermark": "為照片加上文字浮水印",
     "annotate": "在截圖加上箭頭與序號",
     "cutout": "擷取照片主體或製作貼圖",
-    "tour": "觀看 App 預覽",
-    "galleryHeading": "移除、遮蔽、標註和浮水印",
-    "galleryNote": "截圖呈現新版編輯器。App Store 目前版本支援移除物件和文字。",
+    "tour": "觀看開發版預覽",
+    "galleryHeading": "開發版編輯器預覽：遮蔽、標註和浮水印",
+    "galleryNote": "App Store 目前版本支援移除物件。這裡展示的其他工具來自開發版。",
     "note": "適用 iOS 或 iPadOS 17 及以上、macOS 14.3 及以上。可免費試用編輯，儲存至相簿需要 Premium。",
     "modeAlt": {
       "remove": "TUTU 移除海邊街景裡的交通錐",
       "blur": "TUTU 用馬賽克遮蔽範例車牌號碼",
       "annotate": "紅色圓圈和箭頭標出藍色門上的把手"
     },
-    "workflowAction": "查看移除步驟"
+    "workflowAction": "查看移除步驟",
+    "heroNote": "可免費試用編輯，儲存需要 Premium。預覽圖包含目前 App Store 版本尚未提供的開發版功能。"
   },
   "ja": {
-    "heroHeading": "写真の不要物の消去、ぼかし、注釈、透かし",
-    "intro": "写り込んだ人物や文字を消し、名前や顔を隠し、矢印で見てほしい箇所を示したり、写真に署名を入れたりできます。iPhone・iPad・Macの端末上で編集できます。",
+    "heroHeading": "写真の人物や不要な物を消去",
+    "intro": "写真に写り込んだ人物や物、不要な文字を選ぶと、端末上の AI が選択範囲を補完します。iPhone・iPad・Mac に対応。",
     "workflowHeading": "写真から不要な人物や物を消す方法",
     "demoHeading": "消去前と消去後を比較",
     "featuresHeading": "写真の消去ツール",
@@ -116,20 +119,21 @@
     "watermark": "写真に文字の透かしを入れる",
     "annotate": "スクリーンショットに矢印や番号を追加",
     "cutout": "被写体を切り抜く・写真のステッカーを作る",
-    "tour": "アプリプレビューを見る",
-    "galleryHeading": "写り込みの消去・ぼかし・注釈・透かし",
-    "galleryNote": "スクリーンショットは新しいエディタの画面です。現在のApp Store版は物や文字の消去に対応しています。",
+    "tour": "開発版のプレビューを見る",
+    "galleryHeading": "開発版エディタのプレビュー：ぼかし・注釈・透かし",
+    "galleryNote": "現在の App Store 版は不要物の消去に対応しています。ここに表示されるその他のツールは開発版の機能です。",
     "note": "iOS・iPadOS 17以降、macOS 14.3以降に対応。編集は無料で試せます。写真ライブラリへの保存にはPremiumが必要です。",
     "modeAlt": {
       "remove": "TUTUで海沿いの通りからカラーコーンを消去",
       "blur": "見本の車のナンバープレートをモザイク処理",
       "annotate": "赤い丸と矢印で青いドアの取っ手を示す"
     },
-    "workflowAction": "消去の手順を見る"
+    "workflowAction": "消去の手順を見る",
+    "heroNote": "編集は無料で試せます。保存には Premium が必要です。プレビューには現在の App Store 版にない開発版の機能が含まれます。"
   },
   "ko": {
-    "heroHeading": "사진 속 물체 지우기, 모자이크, 주석, 워터마크",
-    "intro": "사진에 찍힌 행인과 글자를 지우고, 이름이나 얼굴을 가리고, 화살표로 강조하거나 사진에 서명을 넣으세요. iPhone, iPad 및 Mac에서 기기 내 편집을 지원합니다.",
+    "heroHeading": "사진 속 사람과 물체 지우기",
+    "intro": "사진에서 사람, 물체 또는 불필요한 글자를 선택하면 기기 내 AI가 선택 영역을 채웁니다. iPhone, iPad, Mac을 지원합니다.",
     "workflowHeading": "사진에서 사람과 물체를 지우는 방법",
     "demoHeading": "사진 속 물체를 지우기 전후 비교",
     "featuresHeading": "사진 지우기 도구",
@@ -148,15 +152,16 @@
     "watermark": "사진에 텍스트 워터마크 넣기",
     "annotate": "스크린샷에 화살표와 번호 넣기",
     "cutout": "피사체 추출 및 사진 스티커 만들기",
-    "tour": "앱 미리보기",
-    "galleryHeading": "사진 지우기, 개인정보 가리기, 주석, 워터마크",
-    "galleryNote": "스크린샷은 새 편집기 화면입니다. 현재 App Store 버전은 물체와 글자 지우기를 지원합니다.",
+    "tour": "개발 버전 미리보기",
+    "galleryHeading": "개발 버전 편집기 미리보기: 모자이크, 주석, 워터마크",
+    "galleryNote": "현재 App Store 버전은 물체 지우기를 지원합니다. 여기에 표시된 다른 도구는 개발 버전 기능입니다.",
     "note": "iOS 또는 iPadOS 17 이상, macOS 14.3 이상이 필요합니다. 편집은 무료로 체험할 수 있으며 사진 보관함에 저장하려면 Premium이 필요합니다.",
     "modeAlt": {
       "remove": "TUTU로 바닷가 거리의 교통안전 고깔을 지운 화면",
       "blur": "TUTU로 예시 차량의 번호판에 모자이크를 씌운 화면",
       "annotate": "빨간 원과 화살표로 파란 문 손잡이를 표시한 화면"
     },
-    "workflowAction": "물체 지우는 방법 보기"
+    "workflowAction": "물체 지우는 방법 보기",
+    "heroNote": "편집은 무료로 체험할 수 있으며 저장에는 Premium이 필요합니다. 미리보기에는 현재 App Store 버전에 없는 개발 기능이 포함됩니다."
   }
 }

@@ -55,7 +55,7 @@
         "art": "tutu-before.png",
         "icon": "tutu-icon.png",
         "platform": "iPhone · iPad · Mac",
-        "description": "Remove objects, blur, annotate, and watermark photos"
+        "description": "Remove unwanted objects from photos. Preview includes development features."
       },
       {
         "id": "nameplate",
@@ -316,7 +316,7 @@
         "art": "tutu-before.png",
         "icon": "tutu-icon.png",
         "platform": "iPhone · iPad · Mac",
-        "description": "消除照片里的杂物，打码、标注和加水印"
+        "description": "消除照片里的路人和杂物。预览包含开发版功能。"
       },
       {
         "id": "nameplate",
@@ -555,7 +555,7 @@
         "art": "tutu-before.png",
         "icon": "tutu-icon.png",
         "platform": "iPhone · iPad · Mac",
-        "description": "移除照片雜物、遮蔽隱私、標註及加浮水印"
+        "description": "移除照片裡的路人和雜物。預覽包含開發版功能。"
       },
       {
         "id": "nameplate",
@@ -794,7 +794,7 @@
         "art": "tutu-before.png",
         "icon": "tutu-icon.png",
         "platform": "iPhone · iPad · Mac",
-        "description": "写真の不要物の消去、ぼかし、注釈、透かし"
+        "description": "写真の人物や不要物を消去。プレビューには開発版の機能を含みます。"
       },
       {
         "id": "nameplate",
@@ -1033,7 +1033,7 @@
         "art": "tutu-before.png",
         "icon": "tutu-icon.png",
         "platform": "iPhone · iPad · Mac",
-        "description": "사진 속 물체 지우기, 모자이크, 주석, 워터마크"
+        "description": "사진 속 사람과 물체 지우기. 미리보기에는 개발 기능이 포함됩니다."
       },
       {
         "id": "nameplate",
