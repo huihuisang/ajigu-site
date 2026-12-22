@@ -165,7 +165,7 @@ try {
         const tutu = page.locator('[data-product-id="tutu"]');
         await expect(tutu).toHaveAttribute("href", `https://ajigu.com/tutu${entry.route}`);
         await expect(tutu.locator(".gallery-platform")).toHaveText("iPhone · iPad · Mac");
-        await expect(tutu.locator('[data-slot="card-description"]')).toHaveText(
+        await expect(tutu.locator('[data-slot="card-description"]')).toContainText(
           tutuCopy[entry.language].heroHeading,
         );
         const mediaLocale = entry.language === "en" ? "en-US" : entry.language;
@@ -250,14 +250,10 @@ try {
       }
       if (tutuPage) {
         const heading = await page.locator("main h1").textContent();
-        const editorModes = {
-          en: /Remove objects.*blur.*annotate.*watermark/,
-          "zh-Hans": /消除.*打码.*标注.*水印/,
-          "zh-Hant": /移除.*遮蔽.*標註.*浮水印/,
-          ja: /消去.*ぼかし.*注釈.*透かし/,
-          ko: /지우기.*모자이크.*주석.*워터마크/,
-        };
-        assert.match(heading, editorModes[entry.language]);
+        assert.equal(heading, tutuCopy[entry.language].heroHeading);
+        await expect(page.locator("#hero .product-note")).toHaveText(
+          tutuCopy[entry.language].heroNote,
+        );
         assert.doesNotMatch(heading, /iPhone|iPad|Mac/i);
         assert.match(await page.locator("#hero .product-intro").textContent(), /iPhone.*iPad.*Mac/);
         assert.equal(await page.title(), `${heading} | TUTU`);
@@ -266,7 +262,7 @@ try {
           await page
             .locator("#hero .product-heading > *")
             .evaluateAll((nodes) => nodes.map((el) => el.tagName)),
-          ["H1", "P", "DIV", "A"],
+          ["H1", "P", "DIV", "A", "P"],
         );
         assert.equal(await page.locator(".product-art h2,.product-art a").count(), 0);
         assert.equal(await page.locator("#features h3").count(), 8);
