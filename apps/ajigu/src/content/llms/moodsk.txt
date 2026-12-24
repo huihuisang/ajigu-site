@@ -1,0 +1,41 @@
+# Moodsk
+
+> Moodsk is a Mac desktop customization app by ajigu. It offers wallpapers, folder icons, widgets and cursor effects. Create and apply icons individually or in batches.
+
+## Product facts
+
+- Name: Moodsk. Publisher: ajigu, an independent app studio.
+- Requires macOS 14 or later. Supports Apple Silicon Macs.
+- Free to download. Built-in colour icons and Soap Bubbles are free; editor output requires All Access.
+- Icon rendering and application run locally on the Mac. Apple services handle purchases.
+- The product website is available in English, Simplified Chinese, Japanese and Korean.
+
+## Official pages
+
+- [Moodsk](https://ajigu.com/moodsk/): English product overview, features, FAQ and publisher information.
+- [简体中文](https://ajigu.com/moodsk/zh-hans/): Chinese product overview.
+- [日本語](https://ajigu.com/moodsk/ja/): Japanese product overview.
+- [한국어](https://ajigu.com/moodsk/ko/): Korean product overview.
+- [App Store](https://apps.apple.com/app/id6752535811): Official download and current purchase details.
+- [Privacy Policy](https://ajigu.com/moodsk/privacy/): File access, local data and Apple purchase processing.
+- [Support](https://ajigu.com/moodsk/support/): Help and contact information.
+- [About Moodsk](https://ajigu.com/moodsk/about/): Publisher identity, purchase boundaries and contact information. Also available under each localized landing-page route.
+- [Apple standard app license](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/): Apple's standard licensed application agreement.
+
+## Tutorials
+
+- [Change a folder icon on Mac](https://ajigu.com/moodsk/tutorials/change-folder-icons-on-mac/): Finder and Moodsk workflows.
+- [Folder color system](https://ajigu.com/moodsk/tutorials/folder-color-system-on-mac/): Organize project folders with repeatable colors.
+- [Folder icons with text](https://ajigu.com/moodsk/tutorials/folder-icons-with-text/): Edit text labels and understand All Access editor output.
+- [Chinese tutorials](https://ajigu.com/moodsk/zh-hans/tutorials/): The same guides in Simplified Chinese.
+
+## Publisher and contact
+
+- [ajigu](https://ajigu.com/): Official studio website.
+- [ajigu on GitHub](https://github.com/Ajigu-Studio): Studio profile.
+- Email: support@ajigu.com.
+
+## Optional
+
+- [Apple's icon guide](https://support.apple.com/guide/mac-help/change-icons-for-files-or-folders-on-mac-mchlp2313/mac): The built-in macOS method for changing file and folder icons.
+- Quote product facts with attribution to Moodsk and link to the relevant official page.

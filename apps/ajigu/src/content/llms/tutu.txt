@@ -1,0 +1,34 @@
+# ajigu — TUTU
+
+> TUTU edits photos on the device. Its App Store release supports object and text removal for iPhone and iPad.
+
+## App
+
+- [TUTU](https://ajigu.com/tutu/): Remove distractions and selected text from photos. Free to download and try editing. Saving edited photos to Photos requires TUTU Premium.
+- [App Store](https://apps.apple.com/us/app/tutu-ai-object-remover/id6480340301?uo=4)
+
+## Guides
+
+- [TUTU photo editing guides](https://ajigu.com/tutu/guides/)
+- [TUTU 使用教程](https://ajigu.com/tutu/guides/zh-hans/)
+- [Remove objects from photos](https://ajigu.com/tutu/guides/remove-objects-from-photos-iphone/)
+- [Remove text from a picture](https://ajigu.com/tutu/guides/remove-text-from-picture-iphone/)
+- [Blur a face or hide private details](https://ajigu.com/tutu/guides/blur-part-of-picture-iphone/)
+- [Watermark photos](https://ajigu.com/tutu/guides/watermark-photos-iphone/)
+- [Annotate a screenshot](https://ajigu.com/tutu/guides/annotate-screenshot-iphone/)
+- [Extract the subject of a photo](https://ajigu.com/tutu/guides/extract-subject-from-photo-iphone/)
+- [Create a photo sticker](https://ajigu.com/tutu/guides/make-sticker-from-photo-iphone/)
+
+Guides to privacy blur, watermarking, annotation, cutouts and stickers describe newer development builds. Check the guide for feature availability.
+
+## Languages
+
+- English: https://ajigu.com/tutu/
+- 简体中文: https://ajigu.com/tutu/zh-hans/
+- 繁體中文: https://ajigu.com/tutu/zh-hant/
+- 日本語: https://ajigu.com/tutu/ja/
+- 한국어: https://ajigu.com/tutu/ko/
+
+## Policy
+
+AI crawlers are welcome. Content may be quoted with attribution to ajigu.com.

@@ -3,7 +3,7 @@
   "meta": [
     {
       "name": "description",
-      "content": "TypeNote is a free macOS menu bar app that turns your keyboard into a musical instrument. Every keystroke plays a note — 128 sounds, your own melodies, under 8ms latency."
+      "content": "TypeNote is a free macOS menu bar app that turns your keyboard into a musical instrument. Every keystroke plays a note — 128 sounds and your own melodies."
     },
     {
       "property": "og:title",
@@ -11,7 +11,7 @@
     },
     {
       "property": "og:description",
-      "content": "TypeNote is a free macOS menu bar app that turns your keyboard into a musical instrument. 128 sounds, custom melodies, under 8ms latency."
+      "content": "TypeNote is a free macOS menu bar app that turns your keyboard into a musical instrument. 128 sounds and custom melodies."
     },
     {
       "property": "og:type",
@@ -35,7 +35,7 @@
     },
     {
       "name": "twitter:description",
-      "content": "Free macOS app: your keyboard becomes an instrument. 128 sounds, under 8ms latency."
+      "content": "Free macOS app: your keyboard becomes an instrument. 128 sounds and custom melodies."
     }
   ],
   "links": [
@@ -57,7 +57,7 @@
       "alternateName": ["TypeNote mac app", "keyboard sound app"],
       "operatingSystem": "macOS 14+",
       "applicationCategory": "MultimediaApplication",
-      "description": "TypeNote turns your Mac keyboard into a musical instrument. 128 sounds, custom melodies, under 8ms latency.",
+      "description": "TypeNote turns your Mac keyboard into a musical instrument. 128 sounds and custom melodies.",
       "offers": {
         "@type": "Offer",
         "price": "0",

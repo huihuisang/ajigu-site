@@ -1,0 +1,8 @@
+# TypeNote
+
+> TypeNote is a free macOS menu bar app that plays notes as you type.
+
+Use numbered notation, MusicXML or MIDI and choose General MIDI instrument sounds. The app is open source; keyboard monitoring requires system permission.
+
+- [Product overview](https://ajigu.com/typenote/)
+- [ajigu](https://ajigu.com/)

@@ -10,6 +10,7 @@ import { tutuGuides } from "../products/tutu/content/guides";
 import { tutuEditorialRoutes, tutuGuideLocales } from "../products/tutu/content/editorials";
 import { extraGuides } from "./dailyapod-extra-guides";
 import { gosleepGuides } from "../products/gosleep/content/guides";
+import { correctTypeNoteGuide } from "./typenote-guide-presentation";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
 import deskdeck from "../products/deskdeck/content/pages.json";
@@ -28,7 +29,10 @@ const docs = import.meta.glob<string>(
     query: "?raw",
   },
 );
-export const archivedGuideHTML = (path: string) => docs[`../../public${path}index.html`];
+export const archivedGuideHTML = (path: string) => {
+  const html = docs[`../../public${path}index.html`];
+  return html && correctTypeNoteGuide(path, html);
+};
 const languagesById: Record<StoryProduct, string[]> = {
   tutu: Object.keys(tutuGuideLocales),
   moodsk: ["en", "zh-Hans", "ja", "ko"],

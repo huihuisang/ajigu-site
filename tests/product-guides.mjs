@@ -318,6 +318,23 @@ try {
       const pathname = new URL(href).pathname;
       const archive = $("main.guide-article-page");
       assert.equal(archive.length, 1, href);
+      if (/^\/typenote\/guides\/keyboard-sounds\//.test(pathname)) {
+        const publicText = [
+          archive.text(),
+          $('meta[name="description"]').attr("content"),
+          $('meta[property="og:description"]').attr("content"),
+          ...$('script[type="application/ld+json"]')
+            .map((_, script) => $(script).text())
+            .get(),
+        ].join(" ");
+        assert.doesNotMatch(publicText, /8\s*(?:ms|milliseconds|毫秒)/i, href);
+        assert.doesNotMatch(
+          publicText,
+          /smart mute keeps it quiet|智能静音会在你开会|スマートミュートで通話/i,
+          href,
+        );
+        assert.match(publicText, /response varies|响应会因|応答はデバイス/i, href);
+      }
       if (/\/dailyapod\/guides\/(?:apod-iphone-wallpaper|apod-image-copyright)\//.test(pathname)) {
         assert.ok(sitemap.has(`https://ajigu.com${pathname}`), href);
         assert.equal(archive.find(".workflow-steps li").length, 4, href);

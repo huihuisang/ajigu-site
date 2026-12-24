@@ -2,16 +2,18 @@
 
 > ajigu is an indie studio making small, private, delightful apps.
 
-## Apps
+## Apps and tools
 
-- [LogLift](https://ajigu.com/loglift/): macOS app for local batch conversion of supported DJI Log footage to Rec.709. Choose a matching camera and recording profile, compare synchronized previews, and export HEVC Main10. Version 0.1.0 Preview requires macOS 14 or later. Independent project, not affiliated with DJI.
-- [Nameplate Studio](https://ajigu.com/nameplate/): Free browser tool for printable folded desk nameplates. Edit text and image layers, preview the folded card in 3D, export PNG, and generate batches from CSV or Excel. Files are processed locally. [Simplified Chinese](https://ajigu.com/nameplate/zh-hans/).
-- [Go Sleep](https://gosleep.ajigu.com/): iPhone sleep sound tracker. Organizes likely snoring, possible sleep talking, and cough-like sounds into clear night reports, Snore Load trends, and shareable Sound Matches. Free with Pro upgrade.
-- [TypeNote](https://typenote.ajigu.com/): Free macOS menu bar app that turns your keyboard into a musical instrument. 128 instrument sounds, play melodies by typing (Jianpu/MusicXML/MIDI), under 8ms latency, open source.
-- [DailyApod](https://dailyapod.ajigu.com/): iPhone app for NASA Astronomy Picture of the Day (APOD). Browse the archive since 1995, search, favourites with iCloud sync, home screen widgets and caption translation. Free with Pro upgrade.
-- [Moodsk](https://ajigu.com/moodsk/): Mac desktop customization for macOS 14 or later. Match wallpapers and folder icons, add desktop widgets, and use cursor effects. Free to download with free folder colors and Soap Bubbles. All Access unlocks editor output and the full catalog. [Desktop customization guide](https://ajigu.com/moodsk/tutorials/customize-mac-desktop/).
-- [TUTU](https://ajigu.com/tutu/): On-device photo editing for iPhone and iPad. The App Store release removes objects and text from photos. The [TUTU guides](https://ajigu.com/tutu/guides/) also cover newer editor features, including privacy blur, watermarks, annotation and subject cutouts. Saving edited photos to Photos in the App Store release requires Premium.
+- [LogLift](https://ajigu.com/loglift/): A macOS app for local batch conversion of supported DJI Log footage to Rec.709. Choose a matching camera and recording profile, compare previews, and export HEVC Main10. The published macOS release is 0.1.1 and requires macOS 14 or later. It is an independent project and is not affiliated with DJI.
+- [Nameplate Studio](https://ajigu.com/nameplate/): A free browser tool for folded desk nameplates. Edit text and images, preview the folded card in 3D, and export a single PNG or a ZIP of PNGs from a CSV or Excel list. PDF export is not supported. [Product overview](https://ajigu.com/nameplate/about/).
+- [Go Sleep](https://ajigu.com/gosleep/): An iPhone sleep sound tracker that organizes possible snoring, sleep talking, and cough-like sounds into night reports. Listen to recorded clips and review trends. Not a medical diagnosis. Free to download with a Pro upgrade.
+- [TypeNote](https://ajigu.com/typenote/): A free macOS menu bar app that plays notes as you type. Use numbered notation, MusicXML or MIDI, and choose General MIDI instrument sounds.
+- [DailyApod](https://ajigu.com/dailyapod/): An independent app for NASA Astronomy Picture of the Day. Browse by date, search and save favourites, and add daily, random or favourite pictures to Home Screen widgets. Free to download with a Pro upgrade.
+- [Moodsk](https://ajigu.com/moodsk/): Mac desktop customization with wallpapers, folder icons, widgets and cursor effects. Free to download; some features require All Access. [Desktop customization guide](https://ajigu.com/moodsk/tutorials/customize-mac-desktop/).
+- [TUTU](https://ajigu.com/tutu/): On-device photo editing for iPhone and iPad. The App Store release removes objects and text from photos. The [guides](https://ajigu.com/tutu/guides/) also describe newer editor features; check each guide for availability. Saving edited photos to Photos in the App Store release requires Premium.
+- [DeskDeck](https://ajigu.com/deskdeck/): A Mac app for associating Mission Control desktops with desktop files, icons and wallpapers. A public download is not currently available.
+- [走走看](https://ajigu.com/walkbox/): An iPhone walking app that chooses a nearby mystery destination. Choose a distance or time and place type, then discover the destination on arrival. Currently in TestFlight beta.
 
 ## Policy
 
-AI crawlers are welcome. Content may be quoted with attribution to the respective site.
+Content may be quoted with attribution to the respective site.

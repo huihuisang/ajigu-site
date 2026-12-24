@@ -11,7 +11,7 @@
         },
         {
           "name": "description",
-          "content": "DailyApod brings NASA's Astronomy Picture of the Day to your iPhone—browse cosmic wonders, search the archive, collect favourites, and glaze your home screen with widgets."
+          "content": "DailyApod is an independent app for NASA’s Astronomy Picture of the Day. Browse the archive by date, search and save favourites, and add daily, random or favourite pictures to your Home Screen."
         },
         {
           "property": "og:title",
@@ -19,7 +19,7 @@
         },
         {
           "property": "og:description",
-          "content": "NASA's Astronomy Picture of the Day, beautifully on your iPhone. Browse, search, collect, and widget-ify the cosmos."
+          "content": "DailyApod is an independent app for NASA’s Astronomy Picture of the Day. Browse the archive by date, search and save favourites, and add daily, random or favourite pictures to your Home Screen."
         },
         {
           "property": "og:image",
@@ -90,7 +90,7 @@
           "alternateName": ["DailyApod - Astronomy Picture", "NASA APOD app", "APOD viewer"],
           "operatingSystem": "iOS, iPadOS, macOS, visionOS",
           "applicationCategory": "MultimediaApplication",
-          "description": "NASA's Astronomy Picture of the Day, beautifully on your iPhone. Browse, search, collect, and widget-ify the cosmos.",
+          "description": "DailyApod is an independent app for NASA’s Astronomy Picture of the Day. Browse the archive by date, search and save favourites, and add daily, random or favourite pictures to your Home Screen.",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -138,7 +138,7 @@
               "name": "What about my privacy?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "DailyApod collects no personal data. Favourites sync via your own iCloud account, and translation happens on device."
+                "text": "DailyApod collects no personal data. Favourites sync through your own iCloud account. Translation options vary by platform and language, and may use online services."
               }
             }
           ]
@@ -174,7 +174,7 @@
     ],
     "heading": "DailyApod",
     "claim": "The universe, one picture a day.",
-    "intro": "Every day since 1995, NASA publishes one breathtaking image of the cosmos. DailyApod brings that archive—over 10,000 pictures and counting—to your pocket, beautifully.",
+    "intro": "DailyApod is an independent app for NASA’s Astronomy Picture of the Day. Browse the archive by date, search and save favourites, and add daily, random or favourite pictures to your Home Screen.",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/dailyapod-astronomy-picture/id1573247808",
@@ -187,7 +187,7 @@
         "external": false
       }
     ],
-    "note": "Free download · iPhone, iPad, Mac & Vision Pro · No data collected",
+    "note": "Free download · iPhone, iPad, Mac & Vision Pro",
     "sections": [
       {
         "id": "features",
@@ -204,15 +204,15 @@
           },
           {
             "title": "Home screen widgets",
-            "body": "<p>Glance at today&#x27;s picture from your home screen with widgets in every size. The universe, always in view.</p>"
+            "body": "<p>Choose a daily, random or favourites widget to see astronomy pictures on your Home Screen.</p>"
           },
           {
             "title": "Favourites & iCloud sync",
             "body": "<p>Collect the pictures you love. Favourites sync across your devices with iCloud, privately.</p>"
           },
           {
-            "title": "Translate any caption",
-            "body": "<p>Captions arrive in English from NASA. Translate them into your language with a tap, on device. </p>"
+            "title": "Translate descriptions",
+            "body": "<p>Read supported APOD descriptions in another language. Availability and translation options vary by device, system version and language.</p>"
           },
           {
             "title": "Popular pictures",
@@ -239,7 +239,7 @@
           },
           {
             "question": "What about my privacy?",
-            "answer": "<p>DailyApod collects no personal data. Favourites sync via your own iCloud account, and translation happens on device.</p>"
+            "answer": "<p>DailyApod collects no personal data. Favourites sync through your own iCloud account. Translation options vary by platform and language, and may use online services.</p>"
           }
         ]
       },
@@ -350,7 +350,7 @@
         },
         {
           "name": "description",
-          "content": "DailyApod 把 NASA 每日天文图装进你的 iPhone——浏览宇宙奇观、搜索档案、收藏最爱，还有桌面小组件。"
+          "content": "DailyApod 是一款独立的 NASA 每日天文图应用。按日期浏览档案、搜索并收藏图片，还可以在主屏幕小组件中查看每日、随机或收藏的图片。"
         },
         {
           "property": "og:title",
@@ -358,7 +358,7 @@
         },
         {
           "property": "og:description",
-          "content": "NASA 每日天文图，优雅地呈现在你的 iPhone 上。浏览、搜索、收藏，把宇宙装进小组件。"
+          "content": "DailyApod 是一款独立的 NASA 每日天文图应用。按日期浏览档案、搜索并收藏图片，还可以在主屏幕小组件中查看每日、随机或收藏的图片。"
         },
         {
           "property": "og:image",
@@ -429,7 +429,7 @@
           "alternateName": ["每日天文图 app", "APOD app", "NASA 天文图片"],
           "operatingSystem": "iOS, iPadOS, macOS, visionOS",
           "applicationCategory": "MultimediaApplication",
-          "description": "NASA 每日天文图（APOD），优雅地呈现在你的 iPhone 上。浏览、搜索、收藏，把宇宙装进小组件。",
+          "description": "DailyApod 是一款独立的 NASA 每日天文图应用。按日期浏览档案、搜索并收藏图片，还可以在主屏幕小组件中查看每日、随机或收藏的图片。",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -477,7 +477,7 @@
               "name": "隐私方面呢？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "DailyApod 不收集任何个人数据。收藏通过你自己的 iCloud 账号同步，翻译在设备上完成。"
+                "text": "DailyApod 不收集任何个人数据。收藏通过你自己的 iCloud 账号同步。翻译方式因平台和语言而异，可能使用在线服务。"
               }
             }
           ]
@@ -513,7 +513,7 @@
     ],
     "heading": "DailyApod",
     "claim": "宇宙， 每天一张照片。",
-    "intro": "自 1995 年起，NASA 每天发布一张令人惊叹的宇宙影像。DailyApod 把这座超过一万张照片的档案库，优雅地装进你的口袋。",
+    "intro": "DailyApod 是一款独立的 NASA 每日天文图应用。按日期浏览档案、搜索并收藏图片，还可以在主屏幕小组件中查看每日、随机或收藏的图片。",
     "actions": [
       {
         "href": "https://apps.apple.com/cn/app/dailyapod-%E6%AF%8F%E6%97%A5%E5%A4%A9%E6%96%87%E5%9B%BE%E5%83%8F/id1573247808",
@@ -526,7 +526,7 @@
         "external": false
       }
     ],
-    "note": "免费下载 · 支持 iPhone、iPad、Mac 和 Vision Pro · 不收集任何数据",
+    "note": "免费下载 · 支持 iPhone、iPad、Mac 和 Vision Pro",
     "sections": [
       {
         "id": "features",
@@ -543,7 +543,7 @@
           },
           {
             "title": "桌面小组件",
-            "body": "<p>各种尺寸的小组件，让你在主屏幕一眼看到今日图片。宇宙，常在眼前。</p>"
+            "body": "<p>选择每日、随机或收藏小组件，在主屏幕查看天文图片。</p>"
           },
           {
             "title": "收藏与 iCloud 同步",
@@ -551,7 +551,7 @@
           },
           {
             "title": "说明文字翻译",
-            "body": "<p>NASA 的说明文字是英文的。轻轻一点，在设备上翻译成你的语言。</p>"
+            "body": "<p>在支持的情况下，用其他语言阅读 APOD 说明。可用语言和翻译方式因设备及系统版本而异。</p>"
           },
           {
             "title": "热门图片",
@@ -578,7 +578,7 @@
           },
           {
             "question": "隐私方面呢？",
-            "answer": "<p>DailyApod 不收集任何个人数据。收藏通过你自己的 iCloud 账号同步，翻译在设备上完成。</p>"
+            "answer": "<p>DailyApod 不收集任何个人数据。收藏通过你自己的 iCloud 账号同步。翻译方式因平台和语言而异，可能使用在线服务。</p>"
           }
         ]
       },
@@ -689,7 +689,7 @@
         },
         {
           "name": "description",
-          "content": "DailyApod 把 NASA 每日天文圖裝進你的 iPhone——瀏覽宇宙奇觀、搜尋檔案、收藏最愛，還有桌面小工具。"
+          "content": "DailyApod 是一款獨立的 NASA 每日天文圖 App。按日期瀏覽檔案、搜尋並收藏圖片，也能在主畫面小工具中查看每日、隨機或收藏的圖片。"
         },
         {
           "property": "og:title",
@@ -697,7 +697,7 @@
         },
         {
           "property": "og:description",
-          "content": "NASA 每日天文圖，優雅地呈現在你的 iPhone 上。瀏覽、搜尋、收藏，把宇宙裝進小工具。"
+          "content": "DailyApod 是一款獨立的 NASA 每日天文圖 App。按日期瀏覽檔案、搜尋並收藏圖片，也能在主畫面小工具中查看每日、隨機或收藏的圖片。"
         },
         {
           "property": "og:image",
@@ -768,7 +768,7 @@
           "alternateName": ["每日天文圖 app", "APOD app", "NASA 天文圖片"],
           "operatingSystem": "iOS, iPadOS, macOS, visionOS",
           "applicationCategory": "MultimediaApplication",
-          "description": "NASA 每日天文圖（APOD），優雅地呈現在你的 iPhone 上。瀏覽、搜尋、收藏，把宇宙裝進小工具。",
+          "description": "DailyApod 是一款獨立的 NASA 每日天文圖 App。按日期瀏覽檔案、搜尋並收藏圖片，也能在主畫面小工具中查看每日、隨機或收藏的圖片。",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -816,7 +816,7 @@
               "name": "隱私方面呢？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "DailyApod 不收集任何個人資料。收藏透過你自己的 iCloud 帳號同步，翻譯在裝置上完成。"
+                "text": "DailyApod 不收集任何個人資料。收藏透過你自己的 iCloud 帳號同步。翻譯方式因平台和語言而異，可能使用線上服務。"
               }
             }
           ]
@@ -852,7 +852,7 @@
     ],
     "heading": "DailyApod",
     "claim": "宇宙， 每天一張照片。",
-    "intro": "自 1995 年起，NASA 每天發布一張令人驚嘆的宇宙影像。DailyApod 把這座超過一萬張照片的檔案庫，優雅地裝進你的口袋。",
+    "intro": "DailyApod 是一款獨立的 NASA 每日天文圖 App。按日期瀏覽檔案、搜尋並收藏圖片，也能在主畫面小工具中查看每日、隨機或收藏的圖片。",
     "actions": [
       {
         "href": "https://apps.apple.com/tw/app/dailyapod-%E6%AF%8F%E6%97%A5%E5%A4%A9%E6%96%87%E5%9C%96%E5%83%8F/id1573247808",
@@ -865,7 +865,7 @@
         "external": false
       }
     ],
-    "note": "免費下載 · 支援 iPhone、iPad、Mac 和 Vision Pro · 不收集任何資料",
+    "note": "免費下載 · 支援 iPhone、iPad、Mac 和 Vision Pro",
     "sections": [
       {
         "id": "features",
@@ -882,7 +882,7 @@
           },
           {
             "title": "桌面小工具",
-            "body": "<p>各種尺寸的小工具，讓你在主畫面一眼看到今日圖片。宇宙，常在眼前。</p>"
+            "body": "<p>選擇每日、隨機或收藏小工具，在主畫面查看天文圖片。</p>"
           },
           {
             "title": "收藏與 iCloud 同步",
@@ -890,7 +890,7 @@
           },
           {
             "title": "說明文字翻譯",
-            "body": "<p>NASA 的說明文字是英文的。輕輕一點，在裝置上翻譯成你的語言。</p>"
+            "body": "<p>在支援的情況下，以其他語言閱讀 APOD 說明。可用語言與翻譯方式因裝置及系統版本而異。</p>"
           },
           {
             "title": "熱門圖片",
@@ -917,7 +917,7 @@
           },
           {
             "question": "隱私方面呢？",
-            "answer": "<p>DailyApod 不收集任何個人資料。收藏透過你自己的 iCloud 帳號同步，翻譯在裝置上完成。</p>"
+            "answer": "<p>DailyApod 不收集任何個人資料。收藏透過你自己的 iCloud 帳號同步。翻譯方式因平台和語言而異，可能使用線上服務。</p>"
           }
         ]
       },
@@ -1028,7 +1028,7 @@
         },
         {
           "name": "description",
-          "content": "DailyApod は NASA の每日天文写真を iPhone にもたらします。宇宙の驚異を閲覧、検索、お気に入り収集、ホーム画面ウィジェット。"
+          "content": "DailyApod は NASA の Astronomy Picture of the Day を楽しむ独立したアプリです。日付でアーカイブを見たり、検索・お気に入り登録をしたり、今日・ランダム・お気に入りの画像をウィジェットに表示できます。"
         },
         {
           "property": "og:title",
@@ -1036,7 +1036,7 @@
         },
         {
           "property": "og:description",
-          "content": "NASA の每日天文写真を、美しく iPhone へ。閲覧、検索、収集、ウィジェットで宇宙を身近に。"
+          "content": "DailyApod は NASA の Astronomy Picture of the Day を楽しむ独立したアプリです。日付でアーカイブを見たり、検索・お気に入り登録をしたり、今日・ランダム・お気に入りの画像をウィジェットに表示できます。"
         },
         {
           "property": "og:image",
@@ -1107,7 +1107,7 @@
           "alternateName": ["天文写真アプリ", "APOD アプリ", "NASA 写真"],
           "operatingSystem": "iOS, iPadOS, macOS, visionOS",
           "applicationCategory": "MultimediaApplication",
-          "description": "NASA の毎日の天文写真（APOD）を、美しく iPhone へ。閲覧、検索、お気に入り、ウィジェット対応。",
+          "description": "DailyApod は NASA の Astronomy Picture of the Day を楽しむ独立したアプリです。日付でアーカイブを見たり、検索・お気に入り登録をしたり、今日・ランダム・お気に入りの画像をウィジェットに表示できます。",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -1155,7 +1155,7 @@
               "name": "プライバシーは？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "DailyApod は個人データを収集しません。お気に入りはあなた自身の iCloud アカウントで同期し、翻訳はデバイス上で行われます。"
+                "text": "DailyApod は個人データを収集しません。お気に入りはご自身の iCloud アカウントで同期されます。翻訳方法はプラットフォームや言語によって異なり、オンラインサービスを使用する場合があります。"
               }
             }
           ]
@@ -1191,7 +1191,7 @@
     ],
     "heading": "DailyApod",
     "claim": "宇宙を、 1日1枚。",
-    "intro": "1995年から毎日、NASA は息をのむような宇宙の映像を1枚ずつ発表しています。DailyApod はその1万枚を超えるアーカイブを、美しくポケットにお届けします。",
+    "intro": "DailyApod は NASA の Astronomy Picture of the Day を楽しむ独立したアプリです。日付でアーカイブを見たり、検索・お気に入り登録をしたり、今日・ランダム・お気に入りの画像をウィジェットに表示できます。",
     "actions": [
       {
         "href": "https://apps.apple.com/jp/app/dailyapod-%E4%BB%8A%E6%97%A5%E3%81%AE%E5%AE%87%E5%AE%99/id1573247808",
@@ -1204,7 +1204,7 @@
         "external": false
       }
     ],
-    "note": "無料ダウンロード · iPhone、iPad、Mac、Vision Pro 対応 · データ収集なし",
+    "note": "無料ダウンロード · iPhone、iPad、Mac、Vision Pro 対応",
     "sections": [
       {
         "id": "features",
@@ -1221,7 +1221,7 @@
           },
           {
             "title": "ホーム画面ウィジェット",
-            "body": "<p>あらゆるサイズのウィジェットで、今日の写真をホーム画面からひと目で。宇宙を、いつも視界に。</p>"
+            "body": "<p>今日・ランダム・お気に入りのウィジェットから選び、ホーム画面で天文画像を楽しめます。</p>"
           },
           {
             "title": "お気に入りと iCloud 同期",
@@ -1229,7 +1229,7 @@
           },
           {
             "title": "キャプションを翻訳",
-            "body": "<p>NASA のキャプションは英語。ワンタップで、デバイス上であなたの言語に翻訳できます。</p>"
+            "body": "<p>対応している場合、APOD の説明を別の言語で読めます。利用できる言語や翻訳方法は、デバイスとシステムのバージョンによって異なります。</p>"
           },
           {
             "title": "人気の写真",
@@ -1256,7 +1256,7 @@
           },
           {
             "question": "プライバシーは？",
-            "answer": "<p>DailyApod は個人データを収集しません。お気に入りはあなた自身の iCloud アカウントで同期し、翻訳はデバイス上で行われます。</p>"
+            "answer": "<p>DailyApod は個人データを収集しません。お気に入りはご自身の iCloud アカウントで同期されます。翻訳方法はプラットフォームや言語によって異なり、オンラインサービスを使用する場合があります。</p>"
           }
         ]
       },
@@ -1367,7 +1367,7 @@
         },
         {
           "name": "description",
-          "content": "NASA 천문 사진(APOD)을 iPhone에서 우아하게. 둘러보고, 검색하고, 즐겨찾기에 담고, 위젯으로 우주를 확인하세요."
+          "content": "DailyApod는 NASA의 오늘의 천문 사진을 감상하는 독립 앱입니다. 날짜별로 기록을 둘러보고 검색과 즐겨찾기를 이용하며, 오늘·무작위·즐겨찾기 이미지를 홈 화면 위젯에 표시할 수 있습니다."
         },
         {
           "property": "og:title",
@@ -1375,7 +1375,7 @@
         },
         {
           "property": "og:description",
-          "content": "NASA 천문 사진을 iPhone에서 우아하게. 둘러보고, 검색하고, 즐겨찾기에 담고, 위젯으로 우주를 확인하세요."
+          "content": "DailyApod는 NASA의 오늘의 천문 사진을 감상하는 독립 앱입니다. 날짜별로 기록을 둘러보고 검색과 즐겨찾기를 이용하며, 오늘·무작위·즐겨찾기 이미지를 홈 화면 위젯에 표시할 수 있습니다."
         },
         {
           "property": "og:image",
@@ -1446,7 +1446,7 @@
           "alternateName": ["천문 사진 앱", "APOD app", "NASA APOD"],
           "operatingSystem": "iOS, iPadOS, macOS, visionOS",
           "applicationCategory": "MultimediaApplication",
-          "description": "NASA 천문 사진(APOD)을 iPhone에서 우아하게. 둘러보고, 검색하고, 즐겨찾기에 담고, 위젯으로 우주를 확인하세요.",
+          "description": "DailyApod는 NASA의 오늘의 천문 사진을 감상하는 독립 앱입니다. 날짜별로 기록을 둘러보고 검색과 즐겨찾기를 이용하며, 오늘·무작위·즐겨찾기 이미지를 홈 화면 위젯에 표시할 수 있습니다.",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -1494,7 +1494,7 @@
               "name": "개인정보는요?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "DailyApod는 개인 데이터를 수집하지 않습니다. 즐겨찾기는 자신의 iCloud로 동기화되고 번역은 기기에서 이루어집니다."
+                "text": "DailyApod는 개인 데이터를 수집하지 않습니다. 즐겨찾기는 자신의 iCloud 계정으로 동기화됩니다. 번역 방식은 플랫폼과 언어에 따라 다르며 온라인 서비스를 이용할 수 있습니다."
               }
             }
           ]
@@ -1530,7 +1530,7 @@
     ],
     "heading": "DailyApod",
     "claim": "우주, 하루에 한 장의 사진.",
-    "intro": "1995년부터 NASA는 매일 숨막히는 우주 사진 한 장을 공개합니다. DailyApod는 1만 장이 넘는 이 아카이브를 우아하게 당신의 주머니에 담습니다.",
+    "intro": "DailyApod는 NASA의 오늘의 천문 사진을 감상하는 독립 앱입니다. 날짜별로 기록을 둘러보고 검색과 즐겨찾기를 이용하며, 오늘·무작위·즐겨찾기 이미지를 홈 화면 위젯에 표시할 수 있습니다.",
     "actions": [
       {
         "href": "https://apps.apple.com/kr/app/dailyapod-%EC%98%A4%EB%8A%98%EC%9D%98-%EC%9A%B0%EC%A3%BC/id1573247808",
@@ -1543,7 +1543,7 @@
         "external": false
       }
     ],
-    "note": "무료 다운로드 · iPhone, iPad, Mac, Vision Pro 지원 · 데이터 수집 없음",
+    "note": "무료 다운로드 · iPhone, iPad, Mac, Vision Pro 지원",
     "sections": [
       {
         "id": "features",
@@ -1560,7 +1560,7 @@
           },
           {
             "title": "홈 화면 위젯",
-            "body": "<p>다양한 크기의 위젯으로 홈 화면에서 오늘의 사진을 한눈에. 우주가 늘 시야 안에 있습니다.</p>"
+            "body": "<p>오늘의 사진, 무작위 사진 또는 즐겨찾기 위젯을 골라 홈 화면에서 천문 이미지를 볼 수 있습니다.</p>"
           },
           {
             "title": "즐겨찾기와 iCloud 동기화",
@@ -1568,7 +1568,7 @@
           },
           {
             "title": "설명 번역",
-            "body": "<p>NASA의 설명은 영어로 제공됩니다. 한 번의 탭으로 기기에서 번역하세요.</p>"
+            "body": "<p>지원되는 경우 APOD 설명을 다른 언어로 읽을 수 있습니다. 사용 가능한 언어와 번역 방식은 기기와 시스템 버전에 따라 다릅니다.</p>"
           },
           {
             "title": "인기 사진",
@@ -1595,7 +1595,7 @@
           },
           {
             "question": "개인정보는요?",
-            "answer": "<p>DailyApod는 개인 데이터를 수집하지 않습니다. 즐겨찾기는 자신의 iCloud로 동기화되고 번역은 기기에서 이루어집니다.</p>"
+            "answer": "<p>DailyApod는 개인 데이터를 수집하지 않습니다. 즐겨찾기는 자신의 iCloud 계정으로 동기화됩니다. 번역 방식은 플랫폼과 언어에 따라 다르며 온라인 서비스를 이용할 수 있습니다.</p>"
           }
         ]
       },

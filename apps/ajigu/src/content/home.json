@@ -19,7 +19,7 @@
         "art": "moodsk.jpg",
         "icon": "moodsk-icon.jpg",
         "platform": "macOS",
-        "description": "Make your desktop feel like you."
+        "description": "Mac wallpapers, folder icons and desktop widgets."
       },
       {
         "id": "loglift",
@@ -28,7 +28,7 @@
         "art": "loglift-home.webp",
         "icon": "loglift.webp",
         "platform": "macOS",
-        "description": "Convert DJI Log footage to Rec.709 on your Mac."
+        "description": "Convert supported DJI Log footage to Rec.709 on Mac."
       },
       {
         "id": "gosleep",
@@ -37,7 +37,7 @@
         "art": "gosleep.png",
         "icon": "gosleep-icon.png",
         "platform": "iPhone",
-        "description": "Record snoring and sleep talking on your iPhone."
+        "description": "Replay possible snoring and sleep talking on iPhone."
       },
       {
         "id": "dailyapod",
@@ -46,7 +46,7 @@
         "art": "dailyapod.jpg",
         "icon": "dailyapod-icon.png",
         "platform": "iPhone",
-        "description": "A small discovery, every day."
+        "description": "NASA astronomy pictures, archives and widgets."
       },
       {
         "id": "tutu",
@@ -64,7 +64,7 @@
         "art": "",
         "icon": "nameplate-icon.webp",
         "platform": "Web",
-        "description": "A thoughtful place for every name."
+        "description": "Make printable folded name cards in your browser."
       },
       {
         "id": "walkbox",
@@ -73,7 +73,7 @@
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
         "platform": "iPhone",
-        "description": "Follow the route. Find out where it leads when you arrive."
+        "description": "A surprise walking destination. TestFlight beta."
       },
       {
         "id": "deskdeck",
@@ -82,7 +82,7 @@
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
-        "description": "Swipe between Mac desktops to switch files, icons and wallpaper."
+        "description": "Switch Mac desktop files and wallpapers. Not yet available."
       }
     ],
     "about": "An independent studio making simple, useful apps for Mac, iPhone and the web. Carefully made for everyday life, with a little room for play.",
@@ -280,7 +280,7 @@
         "art": "moodsk.jpg",
         "icon": "moodsk-icon.jpg",
         "platform": "macOS",
-        "description": "让桌面，成为你的样子。"
+        "description": "Mac 壁纸、文件夹图标与桌面小组件。"
       },
       {
         "id": "loglift",
@@ -289,7 +289,7 @@
         "art": "loglift-home.webp",
         "icon": "loglift.webp",
         "platform": "macOS",
-        "description": "在 Mac 上批量将 DJI Log 视频转换为 Rec.709。"
+        "description": "在 Mac 上批量将受支持的 DJI Log 视频转为 Rec.709。"
       },
       {
         "id": "gosleep",
@@ -298,7 +298,7 @@
         "art": "gosleep.png",
         "icon": "gosleep-icon.png",
         "platform": "iPhone",
-        "description": "用 iPhone 记录鼾声和梦话，醒来后回放。"
+        "description": "用 iPhone 回放疑似鼾声和梦话。"
       },
       {
         "id": "dailyapod",
@@ -307,7 +307,7 @@
         "art": "dailyapod.jpg",
         "icon": "dailyapod-icon.png",
         "platform": "iPhone",
-        "description": "每天，发现一点宇宙。"
+        "description": "NASA 天文图片、历史档案与小组件。"
       },
       {
         "id": "tutu",
@@ -325,7 +325,7 @@
         "art": "",
         "icon": "nameplate-icon.webp",
         "platform": "Web",
-        "description": "一张桌牌，认真介绍你。"
+        "description": "在浏览器里制作可打印的折叠桌牌。"
       },
       {
         "id": "walkbox",
@@ -334,7 +334,7 @@
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
         "platform": "iPhone",
-        "description": "跟着路线散步，到了再揭晓目的地。"
+        "description": "散步目的地到达才揭晓，TestFlight 测试中。"
       },
       {
         "id": "deskdeck",
@@ -343,7 +343,7 @@
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
-        "description": "左右轻扫切换 Mac 桌面，文件、图标和壁纸一起换。"
+        "description": "切换 Mac 桌面文件与壁纸，尚未开放下载。"
       }
     ],
     "about": "啊叽咕是一个独立应用工作室，为 Mac、iPhone 和网页制作简洁、实用的小工具。认真打磨日常细节，也给好用留一点玩心。",
@@ -519,7 +519,7 @@
         "art": "moodsk.jpg",
         "icon": "moodsk-icon.jpg",
         "platform": "macOS",
-        "description": "讓桌面，成為你的樣子。"
+        "description": "Mac 桌布、資料夾圖像與桌面小工具。"
       },
       {
         "id": "loglift",
@@ -528,7 +528,7 @@
         "art": "loglift-home.webp",
         "icon": "loglift.webp",
         "platform": "macOS",
-        "description": "在 Mac 上批次將 DJI Log 影片轉換為 Rec.709。"
+        "description": "在 Mac 上批次將受支援的 DJI Log 影片轉為 Rec.709。"
       },
       {
         "id": "gosleep",
@@ -537,7 +537,7 @@
         "art": "gosleep.png",
         "icon": "gosleep-icon.png",
         "platform": "iPhone",
-        "description": "用 iPhone 記錄鼾聲與夢話，醒來後回聽。"
+        "description": "用 iPhone 回聽疑似鼾聲與夢話。"
       },
       {
         "id": "dailyapod",
@@ -546,7 +546,7 @@
         "art": "dailyapod.jpg",
         "icon": "dailyapod-icon.png",
         "platform": "iPhone",
-        "description": "每天，發現一點宇宙。"
+        "description": "NASA 天文圖片、歷史檔案與小工具。"
       },
       {
         "id": "tutu",
@@ -564,7 +564,7 @@
         "art": "",
         "icon": "nameplate-icon.webp",
         "platform": "Web",
-        "description": "一張桌牌，認真介紹你。"
+        "description": "在瀏覽器製作可列印的折疊桌牌。"
       },
       {
         "id": "walkbox",
@@ -573,7 +573,7 @@
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
         "platform": "iPhone",
-        "description": "跟著路線散步，抵達後再揭曉目的地。"
+        "description": "散步目的地抵達才揭曉，TestFlight 測試中。"
       },
       {
         "id": "deskdeck",
@@ -582,7 +582,7 @@
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
-        "description": "左右滑動切換 Mac 桌面，檔案、圖像和桌布一起換。"
+        "description": "切換 Mac 桌面檔案與桌布，尚未開放下載。"
       }
     ],
     "about": "啊嘰咕是一個獨立應用工作室，為 Mac、iPhone 和網頁製作簡潔、實用的小工具。認真打磨日常細節，也給好用留一點玩心。",
@@ -758,7 +758,7 @@
         "art": "moodsk.jpg",
         "icon": "moodsk-icon.jpg",
         "platform": "macOS",
-        "description": "デスクトップを、自分らしく。"
+        "description": "Mac の壁紙、フォルダアイコン、ウィジェット。"
       },
       {
         "id": "loglift",
@@ -767,7 +767,7 @@
         "art": "loglift-home.webp",
         "icon": "loglift.webp",
         "platform": "macOS",
-        "description": "Mac で DJI Log 動画を Rec.709 に一括変換。"
+        "description": "対応する DJI Log 映像を Mac で Rec.709 に一括変換。"
       },
       {
         "id": "gosleep",
@@ -776,7 +776,7 @@
         "art": "gosleep.png",
         "icon": "gosleep-icon.png",
         "platform": "iPhone",
-        "description": "iPhoneでいびき・寝言を録音して、朝に聞き返す。"
+        "description": "iPhone でいびきや寝言らしき音を聞き返す。"
       },
       {
         "id": "dailyapod",
@@ -785,7 +785,7 @@
         "art": "dailyapod.jpg",
         "icon": "dailyapod-icon.png",
         "platform": "iPhone",
-        "description": "毎日、宇宙を少し発見。"
+        "description": "NASA の天文画像、アーカイブ、ウィジェット。"
       },
       {
         "id": "tutu",
@@ -803,7 +803,7 @@
         "art": "",
         "icon": "nameplate-icon.webp",
         "platform": "Web",
-        "description": "名前を、ていねいに紹介。"
+        "description": "ブラウザで印刷用の折りたたみ名札を作成。"
       },
       {
         "id": "walkbox",
@@ -812,7 +812,7 @@
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
         "platform": "iPhone",
-        "description": "案内に沿って散歩。行き先は着いてからのお楽しみ。"
+        "description": "行き先は到着してから。TestFlight ベータ版。"
       },
       {
         "id": "deskdeck",
@@ -821,7 +821,7 @@
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
-        "description": "スワイプで Mac のファイルも壁紙も一緒に切り替え。"
+        "description": "Mac のデスクトップファイルと壁紙を切り替え。未公開。"
       }
     ],
     "about": "Mac、iPhone、Web のために、シンプルで役立つアプリをつくる独立スタジオです。毎日の小さな使いやすさに、少しの遊び心を。",
@@ -997,7 +997,7 @@
         "art": "moodsk.jpg",
         "icon": "moodsk-icon.jpg",
         "platform": "macOS",
-        "description": "나만의 데스크탑을 만들어 보세요."
+        "description": "Mac 배경화면, 폴더 아이콘과 데스크탑 위젯."
       },
       {
         "id": "loglift",
@@ -1006,7 +1006,7 @@
         "art": "loglift-home.webp",
         "icon": "loglift.webp",
         "platform": "macOS",
-        "description": "Mac에서 DJI Log 영상을 Rec.709로 일괄 변환하세요."
+        "description": "지원되는 DJI Log 영상을 Mac에서 Rec.709로 일괄 변환."
       },
       {
         "id": "gosleep",
@@ -1015,7 +1015,7 @@
         "art": "gosleep.png",
         "icon": "gosleep-icon.png",
         "platform": "iPhone",
-        "description": "iPhone으로 코골이·잠꼬대를 녹음하고 다시 들어보세요."
+        "description": "iPhone에서 코골이·잠꼬대로 추정되는 소리 다시 듣기."
       },
       {
         "id": "dailyapod",
@@ -1024,7 +1024,7 @@
         "art": "dailyapod.jpg",
         "icon": "dailyapod-icon.png",
         "platform": "iPhone",
-        "description": "매일 만나는 작은 우주."
+        "description": "NASA 천문 이미지와 기록, 홈 화면 위젯."
       },
       {
         "id": "tutu",
@@ -1042,7 +1042,7 @@
         "art": "",
         "icon": "nameplate-icon.webp",
         "platform": "Web",
-        "description": "이름을 정성스럽게 소개하세요."
+        "description": "브라우저에서 인쇄할 접이식 이름표 만들기."
       },
       {
         "id": "walkbox",
@@ -1051,7 +1051,7 @@
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
         "platform": "iPhone",
-        "description": "안내를 따라 걷고, 도착한 뒤에 목적지를 확인하세요."
+        "description": "도착하면 밝혀지는 산책 목적지. TestFlight 베타."
       },
       {
         "id": "deskdeck",
@@ -1060,7 +1060,7 @@
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
-        "description": "Mac 데스크탑을 쓸어넘겨 파일과 배경화면을 함께 바꾸세요."
+        "description": "Mac 데스크탑 파일과 배경화면 전환. 아직 다운로드할 수 없음."
       }
     ],
     "about": "Mac, iPhone, 웹을 위한 간결하고 유용한 앱을 만드는 독립 스튜디오입니다. 일상의 작은 디테일에 정성과 즐거움을 담습니다.",

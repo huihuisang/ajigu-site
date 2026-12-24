@@ -1,7 +1,7 @@
 {
   "en": {
     "heroHeading": "Remove unwanted objects from photos",
-    "intro": "Mark people, objects, or unwanted text in a photo and let on-device AI fill the selected area. Edit on iPhone, iPad, or Mac.",
+    "intro": "TUTU removes people, objects and unwanted text from photos using on-device AI. Select an area to fill it in on your iPhone, iPad or Mac.",
     "workflowHeading": "How to remove objects from a photo",
     "demoHeading": "Before and after object removal",
     "featuresHeading": "Photo eraser tools",
@@ -34,7 +34,7 @@
   },
   "zh-Hans": {
     "heroHeading": "消除照片里的路人和杂物",
-    "intro": "圈选照片中的路人、杂物或多余文字，让设备端 AI 填补选中区域。支持 iPhone、iPad 和 Mac。",
+    "intro": "TUTU 使用设备端 AI 消除照片中的路人、杂物和多余文字。在 iPhone、iPad 或 Mac 上选中区域后即可填补。",
     "workflowHeading": "如何消除照片里的路人和杂物",
     "demoHeading": "照片消除前后对比",
     "featuresHeading": "照片消除工具",
@@ -67,7 +67,7 @@
   },
   "zh-Hant": {
     "heroHeading": "移除照片裡的路人和雜物",
-    "intro": "圈選照片中的路人、雜物或多餘文字，讓裝置端 AI 填補選取的區域。支援 iPhone、iPad 和 Mac。",
+    "intro": "TUTU 使用裝置端 AI 移除照片中的路人、雜物和多餘文字。在 iPhone、iPad 或 Mac 上選取區域後即可填補。",
     "workflowHeading": "如何移除照片裡的路人和雜物",
     "demoHeading": "照片移除前後對比",
     "featuresHeading": "照片消除工具",
@@ -100,7 +100,7 @@
   },
   "ja": {
     "heroHeading": "写真の人物や不要な物を消去",
-    "intro": "写真に写り込んだ人物や物、不要な文字を選ぶと、端末上の AI が選択範囲を補完します。iPhone・iPad・Mac に対応。",
+    "intro": "TUTU は端末上の AI で写真に写り込んだ人物や物、不要な文字を消去します。iPhone・iPad・Mac で範囲を選び、背景を補完できます。",
     "workflowHeading": "写真から不要な人物や物を消す方法",
     "demoHeading": "消去前と消去後を比較",
     "featuresHeading": "写真の消去ツール",
@@ -133,7 +133,7 @@
   },
   "ko": {
     "heroHeading": "사진 속 사람과 물체 지우기",
-    "intro": "사진에서 사람, 물체 또는 불필요한 글자를 선택하면 기기 내 AI가 선택 영역을 채웁니다. iPhone, iPad, Mac을 지원합니다.",
+    "intro": "TUTU는 기기 내 AI로 사진 속 사람과 물체, 불필요한 글자를 지웁니다. iPhone, iPad 또는 Mac에서 영역을 선택해 채울 수 있습니다.",
     "workflowHeading": "사진에서 사람과 물체를 지우는 방법",
     "demoHeading": "사진 속 물체를 지우기 전후 비교",
     "featuresHeading": "사진 지우기 도구",

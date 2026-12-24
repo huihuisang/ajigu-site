@@ -21,6 +21,7 @@ import {
 import { files } from "./site-output.mjs";
 import { migrateText } from "../packages/site-kit/config/urls.mjs";
 import { experiments } from "../apps/ajigu/src/content/experiments.ts";
+import { correctTypeNoteGuide } from "../apps/ajigu/src/content/typenote-guide-presentation.ts";
 import tutuEn from "../apps/ajigu/src/products/tutu/content/editorial-en.json" with { type: "json" };
 import tutuZh from "../apps/ajigu/src/products/tutu/content/editorial-zh-hans.json" with { type: "json" };
 
@@ -207,7 +208,9 @@ export async function checkBuild() {
     for (const file of await files(source)) {
       await access(path.join(locations.site, site, file));
       if (file.endsWith(".html")) {
-        const original = load(await readFile(path.join(source, file), "utf8"));
+        const originalHTML = await readFile(path.join(source, file), "utf8");
+        const route = `/${site}/${file.replace(/index\.html$/, "")}`;
+        const original = load(correctTypeNoteGuide(route, originalHTML));
         const transformed = load(await readFile(path.join(locations.site, site, file), "utf8"));
         original("script,style").remove();
         transformed("script,style").remove();

@@ -1,0 +1,10 @@
+# Go Sleep
+
+> Go Sleep is an iPhone sleep sound tracker by ajigu.
+
+The app organizes possible snoring, sleep talking and cough-like sounds into night reports. Listen to recorded clips and review trends. Results are not a medical diagnosis. Free to download with a Pro upgrade.
+
+- [Product overview](https://ajigu.com/gosleep/)
+- [Sleep guides](https://ajigu.com/gosleep/guides/)
+- [App Store](https://apps.apple.com/us/app/go-sleep-snore-tracker/id6799618137)
+- [ajigu](https://ajigu.com/)

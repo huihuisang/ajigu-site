@@ -1,0 +1,10 @@
+# DailyApod
+
+> DailyApod is an independent app for NASA Astronomy Picture of the Day.
+
+Browse the archive by date, search and save favourites, and add daily, random or favourite pictures to Home Screen widgets. Favourites can sync through iCloud. The app is free to download with a Pro upgrade.
+
+- [Product overview](https://ajigu.com/dailyapod/)
+- [简体中文](https://ajigu.com/dailyapod/zh-hans/)
+- [App Store](https://apps.apple.com/app/id1573247808)
+- [ajigu](https://ajigu.com/)

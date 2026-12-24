@@ -94,7 +94,7 @@
       }
     ],
     "claim": "A little place for your name.",
-    "intro": "Create folded desk nameplates in your browser. Edit names, choose a template, preview in 3D and export printable PNG cards. Batch import CSV or Excel files.",
+    "intro": "Nameplate Studio is a free browser tool for printable folded name tents and desk nameplates. Import a CSV or Excel list, preview each design in 3D and export PNG cards for meetings, classrooms or events.",
     "featureTitle": "A little place for your name.",
     "features": [
       {
@@ -164,6 +164,14 @@
       {
         "question": "Which files work for batch creation?",
         "answer": "Import CSV or Excel files. Download the sample list in the editor to see the expected format."
+      },
+      {
+        "question": "Can I make name tents from a spreadsheet?",
+        "answer": "Yes. Import a CSV or Excel file, match its columns to text layers and export a ZIP containing one PNG card per row. Preview a card before printing the batch."
+      },
+      {
+        "question": "Does Nameplate Studio export PDF or set the paper size?",
+        "answer": "No. A single card downloads as a PNG; a batch downloads as a ZIP of PNGs. Choose the print size in your printing software and test one card before printing the rest."
       }
     ],
     "footerLinks": [
@@ -269,7 +277,7 @@
       }
     ],
     "claim": "一张桌牌，认真介绍你。",
-    "intro": "输入名字，自定义样式，预览折叠效果，导出适合打印的桌牌。支持 CSV 和 Excel 批量制作，文件留在浏览器里。",
+    "intro": "铭牌工作室是一款免费的浏览器桌牌制作工具，可制作适合会议、课堂和活动的折叠桌牌。支持导入 CSV 或 Excel 名单、3D 预览并导出可打印的 PNG。",
     "featureTitle": "一张桌牌，认真介绍你。",
     "features": [
       {
@@ -339,6 +347,14 @@
       {
         "question": "批量制作支持什么文件？",
         "answer": "支持 CSV 和 Excel。可在编辑器内下载名单示例，填写后导入。"
+      },
+      {
+        "question": "可以从电子表格批量制作桌牌吗？",
+        "answer": "可以。导入 CSV 或 Excel 文件，将表格列绑定到文字图层，然后导出 ZIP 压缩包；每一行对应一张 PNG 桌牌。批量打印前请先预览并试打一张。"
+      },
+      {
+        "question": "支持导出 PDF 或设置纸张的实际尺寸吗？",
+        "answer": "暂不支持。单张导出为 PNG，批量导出为包含 PNG 的 ZIP。请在打印软件中选择合适的打印尺寸，并先试打一张。"
       }
     ],
     "footerLinks": [

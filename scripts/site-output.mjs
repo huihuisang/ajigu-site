@@ -134,6 +134,15 @@ export async function writeRedirects(root, output, revision) {
     );
   }
 }
+
+// New-site product facts are maintained separately from the frozen legacy assets.
+export async function writeProductLLMDocuments(root, directory) {
+  for (const site of Object.keys(legacySites)) {
+    const source = path.join(root, "apps/ajigu/src/content/llms", `${site}.txt`);
+    await cp(source, path.join(directory, site, "llms.txt"));
+  }
+}
+
 export async function transformPublic(root, directory) {
   const allURLs = [];
   const robotRules = [];
@@ -176,4 +185,5 @@ export async function transformPublic(root, directory) {
   await writeFile(robots, (await readFile(robots, "utf8")) + "\n" + robotRules.join("\n\n") + "\n");
   const llms = path.join(directory, "llms.txt");
   await writeFile(llms, migrateText(await readFile(llms, "utf8"), "ajigu"));
+  await writeProductLLMDocuments(root, directory);
 }
