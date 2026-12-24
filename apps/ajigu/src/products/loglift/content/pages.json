@@ -85,11 +85,11 @@
           "name": "LogLift",
           "applicationCategory": "MultimediaApplication",
           "operatingSystem": "macOS 14 or later",
-          "softwareVersion": "0.1.1",
+          "softwareVersion": "0.1.3",
           "description": "Convert supported DJI Log footage to Rec.709 on your Mac. Choose a camera profile, compare synchronized previews, and batch export HEVC Main10. Requires macOS 14 or later.",
           "inLanguage": ["en", "zh-Hans", "ja", "ko"],
           "url": "https://ajigu.com/loglift/",
-          "downloadUrl": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+          "downloadUrl": "https://apps.apple.com/app/id6830011580",
           "image": "https://ajigu.com/gallery/loglift-mockup.webp"
         },
         {
@@ -126,7 +126,7 @@
               "name": "What version and languages are available?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The download is 0.1.1 for macOS 14 or later, with Apple Silicon and Intel binaries. The app provides English, Simplified Chinese, Japanese, and Korean. The app still needs clean-system and Intel hardware acceptance testing."
+                "text": "LogLift is available on the Mac App Store for macOS 14 or later. The app provides English, Simplified Chinese, Japanese, and Korean. Clean-system and Intel hardware acceptance testing remains pending."
               }
             }
           ]
@@ -165,8 +165,8 @@
     "intro": "Choose the matching camera and recording profile, compare the result, and export a batch. Video processing stays on your Mac.",
     "actions": [
       {
-        "label": "Download",
-        "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+        "label": "Download on the Mac App Store",
+        "href": "https://apps.apple.com/app/id6830011580",
         "external": true
       },
       {
@@ -175,7 +175,7 @@
         "external": true
       }
     ],
-    "note": "0.1.1 · macOS 14 or later · Universal build. Independent project; not affiliated with or endorsed by DJI.",
+    "note": "Available on the Mac App Store · macOS 14 or later. Independent project; not affiliated with or endorsed by DJI.",
     "showcaseTitle": "Import, compare, then export",
     "previewAlt": "LogLift demonstration of importing footage, comparing original and Rec.709, playback and completed export",
     "previewCaption": "A 24.5-second recording of the real app: import footage, compare the original and Rec.709, preview playback, and export. The interface and video labels are in Simplified Chinese.",
@@ -240,18 +240,18 @@
           },
           {
             "question": "What version and languages are available?",
-            "answer": "<p>The download is 0.1.1 for macOS 14 or later, with Apple Silicon and Intel binaries. The app provides English, Simplified Chinese, Japanese, and Korean. The app still needs clean-system and Intel hardware acceptance testing.</p>"
+            "answer": "<p>LogLift is available on the Mac App Store for macOS 14 or later. The app provides English, Simplified Chinese, Japanese, and Korean. Clean-system and Intel hardware acceptance testing remains pending.</p>"
           }
         ]
       },
       {
         "id": "download",
         "title": "Download LogLift",
-        "body": "<p>Open the release page for the disk image, installation steps, checksums, and known limits.</p>",
+        "body": "<p>Get LogLift on the Mac App Store.</p>",
         "links": [
           {
-            "label": "Download",
-            "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+            "label": "Download on the Mac App Store",
+            "href": "https://apps.apple.com/app/id6830011580",
             "external": true
           }
         ]
@@ -259,7 +259,7 @@
     ],
     "footerLinks": [
       {
-        "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+        "href": "https://github.com/huihuisang/DJI-LogLift/releases",
         "label": "Release notes"
       },
       {
@@ -378,11 +378,11 @@
           "name": "LogLift",
           "applicationCategory": "MultimediaApplication",
           "operatingSystem": "macOS 14 or later",
-          "softwareVersion": "0.1.1",
+          "softwareVersion": "0.1.3",
           "description": "在 Mac 上将支持的 DJI Log 素材转为 Rec.709。选择相机与录制模式，同步对比转换效果，批量导出 HEVC Main10。支持 macOS 14 及以上版本。",
           "inLanguage": ["en", "zh-Hans", "ja", "ko"],
           "url": "https://ajigu.com/loglift/zh-hans/",
-          "downloadUrl": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+          "downloadUrl": "https://apps.apple.com/app/id6830011580",
           "image": "https://ajigu.com/gallery/loglift-mockup.webp"
         },
         {
@@ -419,7 +419,7 @@
               "name": "目前提供什么版本和语言？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "下载为 macOS 14 及以上版本使用的 0.1.1，包含 Apple Silicon 和 Intel 二进制文件。应用支持英语、简体中文、日语和韩语；全新系统与 Intel 实机验收仍待完成。"
+                "text": "LogLift 已在 Mac App Store 上架，需要 macOS 14 及以上版本。应用支持英语、简体中文、日语和韩语；全新系统与 Intel 实机验收仍待完成。"
               }
             }
           ]
@@ -458,8 +458,8 @@
     "intro": "选好对应的相机与录制模式，对比转换效果，再批量导出。视频处理始终在你的 Mac 上完成。",
     "actions": [
       {
-        "label": "下载",
-        "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+        "label": "在 Mac App Store 下载",
+        "href": "https://apps.apple.com/app/id6830011580",
         "external": true
       },
       {
@@ -468,7 +468,7 @@
         "external": true
       }
     ],
-    "note": "0.1.1 · macOS 14 及以上 · 通用构建。独立项目，与 DJI 无隶属或背书关系。",
+    "note": "现已登陆 Mac App Store · 需要 macOS 14 及以上版本。独立项目，与 DJI 无隶属或背书关系。",
     "showcaseTitle": "导入、对比，再导出",
     "previewAlt": "LogLift 核心功能演示：导入素材、原片与 Rec.709 对比、播放预览和完成导出",
     "previewCaption": "24.5 秒真实应用演示：导入素材、拖动滑杆对比原片与 Rec.709、播放预览，再完成导出。视频界面与字幕为简体中文。",
@@ -533,18 +533,18 @@
           },
           {
             "question": "目前提供什么版本和语言？",
-            "answer": "<p>下载为 macOS 14 及以上版本使用的 0.1.1，包含 Apple Silicon 和 Intel 二进制文件。应用支持英语、简体中文、日语和韩语；全新系统与 Intel 实机验收仍待完成。</p>"
+            "answer": "<p>LogLift 已在 Mac App Store 上架，需要 macOS 14 及以上版本。应用支持英语、简体中文、日语和韩语；全新系统与 Intel 实机验收仍待完成。</p>"
           }
         ]
       },
       {
         "id": "download",
         "title": "下载 LogLift",
-        "body": "<p>前往发布页获取磁盘映像、安装步骤、校验值与当前版本的已知限制。</p>",
+        "body": "<p>前往 Mac App Store 获取 LogLift。</p>",
         "links": [
           {
-            "label": "下载",
-            "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+            "label": "在 Mac App Store 下载",
+            "href": "https://apps.apple.com/app/id6830011580",
             "external": true
           }
         ]
@@ -552,7 +552,7 @@
     ],
     "footerLinks": [
       {
-        "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+        "href": "https://github.com/huihuisang/DJI-LogLift/releases",
         "label": "发布说明"
       },
       {
@@ -671,11 +671,11 @@
           "name": "LogLift",
           "applicationCategory": "MultimediaApplication",
           "operatingSystem": "macOS 14 or later",
-          "softwareVersion": "0.1.1",
+          "softwareVersion": "0.1.3",
           "description": "在 Mac 上將支援的 DJI Log 素材轉為 Rec.709。選擇相機與錄製模式，同步比較轉換效果，批次輸出 HEVC Main10。適用 macOS 14 以上版本。",
           "inLanguage": ["en", "zh-Hans", "ja", "ko"],
           "url": "https://ajigu.com/loglift/zh-hant/",
-          "downloadUrl": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+          "downloadUrl": "https://apps.apple.com/app/id6830011580",
           "image": "https://ajigu.com/gallery/loglift-mockup.webp"
         },
         {
@@ -712,7 +712,7 @@
               "name": "目前提供什麼版本和語言？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "下載為 macOS 14 以上版本使用的 0.1.1，包含 Apple Silicon 和 Intel 執行檔。應用程式支援英語、簡體中文、日語和韓語；全新系統與 Intel 實機驗收仍待完成。"
+                "text": "LogLift 已在 Mac App Store 上架，需要 macOS 14 以上版本。應用程式支援英語、簡體中文、日語和韓語；全新系統與 Intel 實機驗收仍待完成。"
               }
             }
           ]
@@ -751,8 +751,8 @@
     "intro": "選好對應的相機與錄製模式，比較轉換效果，再批次輸出。影片處理始終在你的 Mac 上完成。",
     "actions": [
       {
-        "label": "下載",
-        "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+        "label": "在 Mac App Store 下載",
+        "href": "https://apps.apple.com/app/id6830011580",
         "external": true
       },
       {
@@ -761,7 +761,7 @@
         "external": true
       }
     ],
-    "note": "0.1.1 · macOS 14 以上 · 通用組建。獨立專案，與 DJI 無隸屬或背書關係。",
+    "note": "現已登陸 Mac App Store · 需要 macOS 14 以上版本。獨立專案，與 DJI 無隸屬或背書關係。",
     "showcaseTitle": "匯入、比較，再輸出",
     "previewAlt": "LogLift 核心功能示範：匯入素材、原片與 Rec.709 比較、播放預覽和完成輸出",
     "previewCaption": "24.5 秒真實應用程式示範：匯入素材、拖動滑桿比較原片與 Rec.709、播放預覽，再完成輸出。影片介面與字幕為簡體中文。",
@@ -826,18 +826,18 @@
           },
           {
             "question": "目前提供什麼版本和語言？",
-            "answer": "<p>下載為 macOS 14 以上版本使用的 0.1.1，包含 Apple Silicon 和 Intel 執行檔。應用程式支援英語、簡體中文、日語和韓語；全新系統與 Intel 實機驗收仍待完成。</p>"
+            "answer": "<p>LogLift 已在 Mac App Store 上架，需要 macOS 14 以上版本。應用程式支援英語、簡體中文、日語和韓語；全新系統與 Intel 實機驗收仍待完成。</p>"
           }
         ]
       },
       {
         "id": "download",
         "title": "下載 LogLift",
-        "body": "<p>前往發佈頁取得磁碟映像、安裝步驟、校驗值與目前版本的已知限制。</p>",
+        "body": "<p>前往 Mac App Store 取得 LogLift。</p>",
         "links": [
           {
-            "label": "下載",
-            "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+            "label": "在 Mac App Store 下載",
+            "href": "https://apps.apple.com/app/id6830011580",
             "external": true
           }
         ]
@@ -845,7 +845,7 @@
     ],
     "footerLinks": [
       {
-        "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+        "href": "https://github.com/huihuisang/DJI-LogLift/releases",
         "label": "發佈說明"
       },
       {
@@ -964,11 +964,11 @@
           "name": "LogLift",
           "applicationCategory": "MultimediaApplication",
           "operatingSystem": "macOS 14 or later",
-          "softwareVersion": "0.1.1",
+          "softwareVersion": "0.1.3",
           "description": "対応するDJI Log映像をMac内でRec.709に変換。カメラと記録プロファイルを選び、同期プレビューで比較してHEVC Main10で一括書き出し。macOS 14以降に対応。",
           "inLanguage": ["en", "zh-Hans", "ja", "ko"],
           "url": "https://ajigu.com/loglift/ja/",
-          "downloadUrl": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+          "downloadUrl": "https://apps.apple.com/app/id6830011580",
           "image": "https://ajigu.com/gallery/loglift-mockup.webp"
         },
         {
@@ -1005,7 +1005,7 @@
               "name": "バージョンと言語は？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "macOS 14以降向けの0.1.1で、Apple SiliconとIntelのバイナリを含みます。アプリは英語、簡体字中国語、日本語、韓国語に対応します。クリーンなシステムとIntel実機での受け入れテストは未完了です。"
+                "text": "LogLiftはMac App Storeで配信中です。macOS 14以降が必要で、英語、簡体字中国語、日本語、韓国語に対応します。クリーンなシステムとIntel実機での受け入れテストは未完了です。"
               }
             }
           ]
@@ -1044,8 +1044,8 @@
     "intro": "撮影に使ったカメラと記録プロファイルを選び、変換結果を比較して一括書き出し。映像処理はMac内で完結します。",
     "actions": [
       {
-        "label": "ダウンロード",
-        "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+        "label": "Mac App Storeでダウンロード",
+        "href": "https://apps.apple.com/app/id6830011580",
         "external": true
       },
       {
@@ -1054,7 +1054,7 @@
         "external": true
       }
     ],
-    "note": "0.1.1 · macOS 14以降 · ユニバーサルビルド。DJIとは提携していない独立プロジェクトです。",
+    "note": "Mac App Storeで配信中 · macOS 14以降。DJIとは提携していない独立プロジェクトです。",
     "showcaseTitle": "読み込み、比較、書き出し",
     "previewAlt": "素材の読み込み、元映像とRec.709の比較、再生と書き出し完了を紹介するLogLiftデモ",
     "previewCaption": "実際のアプリを収録した24.5秒のデモです。素材の読み込み、元映像とRec.709のスライド比較、プレビュー再生、書き出し完了を紹介します。映像内のUIと字幕は簡体字中国語です。",
@@ -1119,18 +1119,18 @@
           },
           {
             "question": "バージョンと言語は？",
-            "answer": "<p>macOS 14以降向けの0.1.1で、Apple SiliconとIntelのバイナリを含みます。アプリは英語、簡体字中国語、日本語、韓国語に対応します。クリーンなシステムとIntel実機での受け入れテストは未完了です。</p>"
+            "answer": "<p>LogLiftはMac App Storeで配信中です。macOS 14以降が必要で、英語、簡体字中国語、日本語、韓国語に対応します。クリーンなシステムとIntel実機での受け入れテストは未完了です。</p>"
           }
         ]
       },
       {
         "id": "download",
         "title": "LogLiftをダウンロード",
-        "body": "<p>リリースページでディスクイメージ、インストール手順、チェックサム、既知の制限を確認できます。</p>",
+        "body": "<p>Mac App StoreでLogLiftを入手できます。</p>",
         "links": [
           {
-            "label": "ダウンロード",
-            "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+            "label": "Mac App Storeでダウンロード",
+            "href": "https://apps.apple.com/app/id6830011580",
             "external": true
           }
         ]
@@ -1138,7 +1138,7 @@
     ],
     "footerLinks": [
       {
-        "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+        "href": "https://github.com/huihuisang/DJI-LogLift/releases",
         "label": "リリースノート"
       },
       {
@@ -1257,11 +1257,11 @@
           "name": "LogLift",
           "applicationCategory": "MultimediaApplication",
           "operatingSystem": "macOS 14 or later",
-          "softwareVersion": "0.1.1",
+          "softwareVersion": "0.1.3",
           "description": "지원되는 DJI Log 영상을 Mac에서 Rec.709로 변환하세요. 카메라와 녹화 프로파일을 선택하고 동기화된 미리보기로 비교한 뒤 HEVC Main10으로 일괄 내보냅니다. macOS 14 이상을 지원합니다.",
           "inLanguage": ["en", "zh-Hans", "ja", "ko"],
           "url": "https://ajigu.com/loglift/ko/",
-          "downloadUrl": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+          "downloadUrl": "https://apps.apple.com/app/id6830011580",
           "image": "https://ajigu.com/gallery/loglift-mockup.webp"
         },
         {
@@ -1298,7 +1298,7 @@
               "name": "어떤 버전과 언어가 제공되나요?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "macOS 14 이상용 0.1.1 버전으로 Apple Silicon과 Intel 바이너리가 포함됩니다. 앱은 영어, 중국어 간체, 일본어, 한국어를 지원합니다. 새 시스템과 Intel 실제 기기의 인수 테스트는 아직 완료되지 않았습니다."
+                "text": "LogLift는 Mac App Store에서 제공되며 macOS 14 이상이 필요합니다. 영어, 중국어 간체, 일본어, 한국어를 지원합니다. 새 시스템과 Intel 실제 기기의 인수 테스트는 아직 완료되지 않았습니다."
               }
             }
           ]
@@ -1337,8 +1337,8 @@
     "intro": "촬영에 사용한 카메라와 녹화 프로파일을 선택하고 결과를 비교한 뒤 일괄 내보내세요. 영상 처리는 Mac 안에서 이루어집니다.",
     "actions": [
       {
-        "label": "다운로드",
-        "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+        "label": "Mac App Store에서 다운로드",
+        "href": "https://apps.apple.com/app/id6830011580",
         "external": true
       },
       {
@@ -1347,7 +1347,7 @@
         "external": true
       }
     ],
-    "note": "0.1.1 · macOS 14 이상 · 유니버설 빌드. DJI와 제휴하거나 보증받지 않은 독립 프로젝트입니다.",
+    "note": "Mac App Store에서 이용 가능 · macOS 14 이상. DJI와 제휴하거나 보증받지 않은 독립 프로젝트입니다.",
     "showcaseTitle": "가져오기, 비교, 내보내기",
     "previewAlt": "영상 가져오기, 원본과 Rec.709 비교, 재생과 내보내기 완료를 보여 주는 LogLift 데모",
     "previewCaption": "실제 앱을 녹화한 24.5초 데모입니다. 영상 가져오기, 원본과 Rec.709 슬라이더 비교, 미리보기 재생과 내보내기 완료를 보여 줍니다. 영상의 UI와 자막은 중국어 간체입니다.",
@@ -1412,18 +1412,18 @@
           },
           {
             "question": "어떤 버전과 언어가 제공되나요?",
-            "answer": "<p>macOS 14 이상용 0.1.1 버전으로 Apple Silicon과 Intel 바이너리가 포함됩니다. 앱은 영어, 중국어 간체, 일본어, 한국어를 지원합니다. 새 시스템과 Intel 실제 기기의 인수 테스트는 아직 완료되지 않았습니다.</p>"
+            "answer": "<p>LogLift는 Mac App Store에서 제공되며 macOS 14 이상이 필요합니다. 영어, 중국어 간체, 일본어, 한국어를 지원합니다. 새 시스템과 Intel 실제 기기의 인수 테스트는 아직 완료되지 않았습니다.</p>"
           }
         ]
       },
       {
         "id": "download",
         "title": "LogLift 다운로드",
-        "body": "<p>릴리스 페이지에서 디스크 이미지, 설치 방법, 체크섬과 알려진 제한 사항을 확인하세요.</p>",
+        "body": "<p>Mac App Store에서 LogLift를 다운로드하세요.</p>",
         "links": [
           {
-            "label": "다운로드",
-            "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+            "label": "Mac App Store에서 다운로드",
+            "href": "https://apps.apple.com/app/id6830011580",
             "external": true
           }
         ]
@@ -1431,7 +1431,7 @@
     ],
     "footerLinks": [
       {
-        "href": "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+        "href": "https://github.com/huihuisang/DJI-LogLift/releases",
         "label": "릴리스 노트"
       },
       {

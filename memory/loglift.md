@@ -1,7 +1,7 @@
 # LogLift gallery entry
 
 - LogLift is a macOS app that converts supported DJI Log footage to Rec.709 locally.
-- All five studio homepage locales list LogLift after Moodsk. Cards link to matching `/loglift/` detail routes. The detail download remains the published v0.1.1 release: https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1.
+- All five studio homepage locales list LogLift after Moodsk. Cards link to matching `/loglift/` detail routes. The detail download now points to the Mac App Store: https://apps.apple.com/app/id6830011580. Version 0.1.3 was live on 2026-12-24.
 - The gallery and detail hero use the real native camera-selection home from installed version 0.1.0 (1), captured without changing the running app. The full Simplified Chinese, Dark window is contained in the shared MacBook Pro template. Source evidence is in `design/mockups/screens.json`; the detail shows the same capture without the frame and explains its language.
 - Product pages pass fully namespaced data directly to `ProductLanding.astro`. Keep LogLift out of `legacySites`: it has no historical domain, import contract, or redirect output. Shared screenshot staging already publishes `/studio/screens/loglift-home.webp`.
 - Describe capabilities verified in the published release. macOS 14+, local processing, supported 3D technical transforms, synchronized preview and HEVC Main10 batch export are documented in the public release source. Keep platform test limits explicit; do not imply verified camera color accuracy.
