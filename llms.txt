@@ -4,7 +4,7 @@
 
 ## Apps and tools
 
-- [LogLift](https://ajigu.com/loglift/): A macOS app for local batch conversion of supported DJI Log footage to Rec.709. Choose a matching camera and recording profile, compare previews, and export HEVC Main10. The published macOS release is 0.1.1 and requires macOS 14 or later. It is an independent project and is not affiliated with DJI.
+- [LogLift](https://ajigu.com/loglift/): A macOS app for local batch conversion of supported DJI Log footage to Rec.709. Choose a matching camera and recording profile, compare previews, and export HEVC Main10. Available on the Mac App Store at https://apps.apple.com/app/id6830011580; requires macOS 14 or later. It is an independent project and is not affiliated with DJI.
 - [Nameplate Studio](https://ajigu.com/nameplate/): A free browser tool for folded desk nameplates. Edit text and images, preview the folded card in 3D, and export a single PNG or a ZIP of PNGs from a CSV or Excel list. PDF export is not supported. [Product overview](https://ajigu.com/nameplate/about/).
 - [Go Sleep](https://ajigu.com/gosleep/): An iPhone sleep sound tracker that organizes possible snoring, sleep talking, and cough-like sounds into night reports. Listen to recorded clips and review trends. Not a medical diagnosis. Free to download with a Pro upgrade.
 - [TypeNote](https://ajigu.com/typenote/): A free macOS menu bar app that plays notes as you type. Use numbered notation, MusicXML or MIDI, and choose General MIDI instrument sounds.

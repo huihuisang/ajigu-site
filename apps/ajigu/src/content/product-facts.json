@@ -52,12 +52,13 @@
   "loglift": {
     "releaseDate": "2026-10-31",
     "pricing": "free",
-    "checkedAt": "2026-11-02",
+    "checkedAt": "2026-12-24",
     "sources": [
       "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.0",
-      "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1"
+      "https://github.com/huihuisang/DJI-LogLift/releases/tag/v0.1.1",
+      "https://apps.apple.com/app/id6830011580"
     ],
-    "note": "First public GitHub release date. The current release can be downloaded without payment; project-owned materials use PolyForm Noncommercial."
+    "note": "First public GitHub release date. LogLift is available free on the Mac App Store; project-owned materials use PolyForm Noncommercial."
   },
   "nameplate": {
     "releaseDate": "2026-09-04",
