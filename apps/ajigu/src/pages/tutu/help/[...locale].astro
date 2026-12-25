@@ -17,6 +17,13 @@ export function getStaticPaths() {
 const { page } = Astro.props;
 const locale = page.locale as keyof typeof story;
 const copy = story[locale];
+const shortcutLabel = {
+  en: "Shortcuts and URL Scheme",
+  "zh-Hans": "快捷指令与 URL Scheme",
+  "zh-Hant": "捷徑與 URL Scheme",
+  ja: "ショートカットと URL スキーム",
+  ko: "단축어와 URL 스킴",
+}[locale];
 const suffix = locale === "en" ? "" : `${locale.toLowerCase()}/`;
 const route = `/tutu/help/${suffix}`;
 const guides = tutuGuideDirectoryPath(locale);
@@ -48,6 +55,12 @@ const metadata = resourceMetadata({
       <h2>{editor[locale].heading}</h2>
       <p>
         <a href={guides}>{copy.allGuides} →</a>
+      </p>
+    </div>
+    <div class="story-topic-panel">
+      <h2>{shortcutLabel}</h2>
+      <p>
+        <a href={`/tutu/shortcuts/${suffix}`}>{shortcutLabel} →</a>
       </p>
     </div>
     <Faq client:load title={editor[locale].faqHeading} questions={faq.questions || []} />
