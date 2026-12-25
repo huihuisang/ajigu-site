@@ -13,7 +13,7 @@
     "hero": {
       "badge": "Free for macOS",
       "title": "Your keyboard still types.<br>It just sounds different now.",
-      "sub": "TypeNote lives in your menu bar and changes what your keyboard sounds like. Piano, ocean waves, or something you've never tried — 128 sounds, one for every mood.",
+      "sub": "Play piano notes as you type on your Mac. Choose a score and each keystroke plays its next note; TypeNote lives in your menu bar with 128 instrument sounds.",
       "cta1": "Download Free",
       "cta2": "See how it works"
     },
@@ -65,13 +65,13 @@
     },
     "privacy": {
       "title": "Private by design.",
-      "sub": "TypeNote never collects your data. Everything stays on your Mac.",
+      "sub": "Your keyboard input and scores are processed on your Mac. Checking for updates uses the internet.",
       "p1_h": "No data collected",
       "p1_p": "TypeNote captures no personal data, telemetry, or usage statistics. Not now, not ever.",
       "p2_h": "No tracking or analytics",
-      "p2_p": "TypeNote collects no analytics, telemetry, or personal data. The only outbound request is a periodic update check via Sparkle — no account, no tracking.",
+      "p2_p": "TypeNote checks for updates through Sparkle; that check connects to the internet. No account is required.",
       "p3_h": "All processing on-device",
-      "p3_p": "Audio synthesis, score parsing, and key detection all happen entirely on your Mac using native macOS APIs. Nothing leaves your device."
+      "p3_p": "Audio synthesis, score parsing, and key detection happen on your Mac. Sparkle connects to the internet when checking for updates."
     },
     "shots": {
       "heading": "See it in action."
@@ -99,7 +99,7 @@
     "hero": {
       "badge": "macOS 免费",
       "title": "键盘还是那个键盘，<br>只是声音换了。",
-      "sub": "TypeNote 挂在菜单栏里，不打扰你，只是把键盘的声音换掉了。钢琴、海浪，或者你一直没试过的什么——128 种音色，随时换个心情。",
+      "sub": "在 Mac 上打字时弹出钢琴音符：选一首乐谱，每次按键按顺序播放下一个音符。TypeNote 常驻菜单栏，提供 128 种音色。",
       "cta1": "免费下载",
       "cta2": "了解更多"
     },
@@ -151,13 +151,13 @@
     },
     "privacy": {
       "title": "隐私，从设计层面保障。",
-      "sub": "TypeNote 从不采集你的数据。一切都留在你的 Mac 上。",
+      "sub": "按键和乐谱在你的 Mac 上处理；检查更新需要联网。",
       "p1_h": "零数据采集",
       "p1_p": "TypeNote 不收集任何个人数据、遥测信息或使用统计。现在不会，永远不会。",
       "p2_h": "零追踪，零分析",
-      "p2_p": "TypeNote 不收集任何分析数据、遥测或个人信息。唯一的外联请求是通过 Sparkle 定期检查更新——无账号，无追踪。",
+      "p2_p": "TypeNote 通过 Sparkle 检查更新，检查时会连接网络，无需账号。",
       "p3_h": "设备本地处理",
-      "p3_p": "音频合成、乐谱解析、按键检测全部在设备上完成，使用原生 macOS API，数据不离机。"
+      "p3_p": "音频合成、乐谱解析和按键检测都在 Mac 上完成；Sparkle 检查更新时会连接网络。"
     },
     "shots": {
       "heading": "一睹为快。"
@@ -185,7 +185,7 @@
     "hero": {
       "badge": "macOS 無料",
       "title": "キーボードはそのまま。<br>音だけが変わる。",
-      "sub": "TypeNote はメニューバーに常駐して、キーボードの音を静かに変えます。ピアノ、波の音、試したことのない何か——128種のサウンドで、気分に合った音を。",
+      "sub": "Mac で入力しながらピアノの音を鳴らせます。楽譜を選ぶと、キーを押すたび次の音符を順番に再生。TypeNote はメニューバーに常駐し、128 種の音色を備えています。",
       "cta1": "無料ダウンロード",
       "cta2": "使い方を見る"
     },
@@ -237,13 +237,13 @@
     },
     "privacy": {
       "title": "プライバシーは、設計の核心に。",
-      "sub": "TypeNote はあなたのデータを一切収集しません。すべてあなたの Mac の中で完結します。",
+      "sub": "キー入力と楽譜は Mac 上で処理されます。アップデート確認にはネット接続が必要です。",
       "p1_h": "データ収集ゼロ",
       "p1_p": "個人データ、テレメトリ、使用統計は一切収集しません。今も、これからも。",
       "p2_h": "追跡・分析ゼロ",
-      "p2_p": "TypeNote は分析データ、テレメトリ、個人情報を一切収集しません。唯一の外部通信は Sparkle によるアップデート確認のみ — アカウント不要、追跡なし。",
+      "p2_p": "TypeNote は Sparkle を使って更新を確認します。確認時にはネットワークに接続しますが、アカウントは不要です。",
       "p3_h": "すべてデバイス内で処理",
-      "p3_p": "音声合成、楽譜解析、キー検出はすべてデバイス上で処理されます。ネイティブ macOS API のみ使用。データは外に出ません。"
+      "p3_p": "音声合成、楽譜解析、キー検出は Mac 上で行われます。Sparkle による更新確認時はネットワークに接続します。"
     },
     "shots": {
       "heading": "実際の動作を見てみよう。"
@@ -271,7 +271,7 @@
     "hero": {
       "badge": "macOS 免費",
       "title": "鍵盤還是那個鍵盤，<br>只是聲音換了。",
-      "sub": "TypeNote 掛在選單列裡，不打擾你，只是把鍵盤的聲音換掉了。鋼琴、海浪，或者你一直沒試過的什麼——128 種音色，隨時換個心情。",
+      "sub": "在 Mac 上打字時彈出鋼琴音符：選一首樂譜，每次按鍵依序播放下一個音符。TypeNote 常駐選單列，提供 128 種音色。",
       "cta1": "免費下載",
       "cta2": "瞭解更多"
     },
@@ -323,13 +323,13 @@
     },
     "privacy": {
       "title": "隱私，從設計層面保障。",
-      "sub": "TypeNote 從不採集你的資料。一切都留在你的 Mac 上。",
+      "sub": "按鍵與樂譜在你的 Mac 上處理；檢查更新需要連線。",
       "p1_h": "零資料採集",
       "p1_p": "TypeNote 不收集任何個人資料、遙測資訊或使用統計。現在不會，永遠不會。",
       "p2_h": "零追蹤，零分析",
-      "p2_p": "TypeNote 不收集任何分析資料、遙測或個人資訊。唯一的外聯請求是透過 Sparkle 定期檢查更新——無帳號，無追蹤。",
+      "p2_p": "TypeNote 透過 Sparkle 檢查更新，檢查時會連接網路，無需帳號。",
       "p3_h": "裝置本機處理",
-      "p3_p": "音訊合成、樂譜解析、按鍵偵測全部在裝置上完成，使用原生 macOS API，資料不離機。"
+      "p3_p": "音訊合成、樂譜解析與按鍵偵測都在 Mac 上完成；Sparkle 檢查更新時會連接網路。"
     },
     "shots": {
       "heading": "先睹為快。"
@@ -357,7 +357,7 @@
     "hero": {
       "badge": "macOS 무료",
       "title": "키보드는 그대로,<br>소리만 달라집니다.",
-      "sub": "TypeNote는 메뉴 막대에 상주하며 키보드 소리를 조용히 바꿔줍니다. 피아노, 파도 소리, 아직 시도해 보지 않은 무언가까지——128가지 사운드로 기분에 맞는 소리를.",
+      "sub": "Mac에서 입력할 때 피아노 음을 연주하세요. 악보를 고르면 키를 누를 때마다 다음 음이 순서대로 재생됩니다. TypeNote는 메뉴 막대에 상주하며 128가지 악기 소리를 제공합니다.",
       "cta1": "무료 다운로드",
       "cta2": "사용 방법 보기"
     },
@@ -409,13 +409,13 @@
     },
     "privacy": {
       "title": "프라이버시, 설계에서 시작합니다.",
-      "sub": "TypeNote는 데이터를 수집하지 않습니다. 모든 것은 당신의 Mac 안에 머뭅니다.",
+      "sub": "키 입력과 악보는 Mac에서 처리됩니다. 업데이트 확인에는 인터넷 연결이 필요합니다.",
       "p1_h": "데이터 수집 제로",
       "p1_p": "개인 데이터, 텔레메트리, 사용 통계를 수집하지 않습니다. 지금도, 앞으로도.",
       "p2_h": "추적·분석 제로",
-      "p2_p": "TypeNote는 분석 데이터, 텔레메트리, 개인 정보를 수집하지 않습니다. 유일한 외부 통신은 Sparkle을 통한 주기적 업데이트 확인뿐——계정 없음, 추적 없음.",
+      "p2_p": "TypeNote는 Sparkle로 업데이트를 확인하며, 확인할 때 인터넷에 연결합니다. 계정은 필요하지 않습니다.",
       "p3_h": "모든 처리는 온디바이스에서",
-      "p3_p": "오디오 합성, 악보 파싱, 키 감지는 모두 네이티브 macOS API로 기기에서 처리됩니다. 데이터는 기기를 떠나지 않습니다."
+      "p3_p": "오디오 합성, 악보 분석, 키 감지는 Mac에서 이뤄집니다. Sparkle로 업데이트를 확인할 때는 인터넷에 연결합니다."
     },
     "shots": {
       "heading": "직접 보세요."

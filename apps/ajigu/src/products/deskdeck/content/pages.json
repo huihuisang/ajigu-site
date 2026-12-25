@@ -163,6 +163,14 @@
             "answer": "<p>Binding needs a single set of Spaces. Use one display or displays that share Spaces. Full-screen apps can’t be bound.</p>"
           },
           {
+            "question": "What happens to my Desktop files when I switch?",
+            "answer": "<p>During normal switching, inactive managed files and folders stay at their Desktop paths and are hidden in place. Switch back to their space to show them again. Open windows are not hidden.</p>"
+          },
+          {
+            "question": "What permissions does DeskDeck need?",
+            "answer": "<p>Select your Desktop folder to grant access. Finder Automation is used to restore icon positions and view settings; some Mission Control features also need Accessibility permission.</p>"
+          },
+          {
             "question": "When can I download DeskDeck?",
             "answer": "<p>The public download is not available yet. Contact us for release information.</p>"
           }
@@ -489,6 +497,14 @@
           {
             "question": "外接显示器也能绑定 Mission Control 吗？",
             "answer": "<p>绑定需要一套共用的系统桌面。单显示器或多台显示器共用一组空间时可以绑定。全屏应用所在的空间不支持绑定。</p>"
+          },
+          {
+            "question": "切换桌面时文件会怎样？",
+            "answer": "<p>正常切换时，非当前空间的受管理文件和文件夹会留在桌面原路径并就地隐藏；切回对应空间后可再次显示。已打开的窗口不会随之隐藏。</p>"
+          },
+          {
+            "question": "DeskDeck 需要哪些权限？",
+            "answer": "<p>选择桌面文件夹以授权访问。恢复图标位置和显示设置需要 Finder 自动化；部分 Mission Control 功能还需要辅助功能权限。</p>"
           },
           {
             "question": "现在可以下载 DeskDeck 吗？",
@@ -819,6 +835,14 @@
             "answer": "<p>綁定需要一組共用的系統桌面。單一顯示器或多台顯示器共用一組空間時可以綁定。全螢幕 App 所在的空間不支援綁定。</p>"
           },
           {
+            "question": "切換桌面時檔案會如何處理？",
+            "answer": "<p>正常切換時，非目前空間的受管理檔案和資料夾會保留在桌面原路徑並就地隱藏；切回對應空間後可再次顯示。已開啟的視窗不會隨之隱藏。</p>"
+          },
+          {
+            "question": "DeskDeck 需要哪些權限？",
+            "answer": "<p>選擇桌面資料夾以授權存取。還原圖示位置和顯示設定需要 Finder 自動化；部分 Mission Control 功能還需要輔助使用權限。</p>"
+          },
+          {
             "question": "現在可以下載 DeskDeck 嗎？",
             "answer": "<p>目前尚未開放公開下載。如需瞭解發佈進度，請聯絡我們。</p>"
           }
@@ -1147,6 +1171,14 @@
             "answer": "<p>1台のディスプレイ、または複数台で操作スペースを共有している場合に紐づけられます。フルスクリーンのアプリには対応していません。</p>"
           },
           {
+            "question": "デスクトップを切り替えるとファイルはどうなりますか？",
+            "answer": "<p>通常の切り替えでは、使用していないスペースの管理対象ファイルとフォルダはデスクトップ上の元の場所に残り、非表示になります。元のスペースに戻ると再び表示できます。開いているウインドウは非表示になりません。</p>"
+          },
+          {
+            "question": "DeskDeck にはどの権限が必要ですか？",
+            "answer": "<p>アクセスを許可するデスクトップフォルダを選びます。アイコンの位置と表示設定の復元には Finder のオートメーションが必要です。Mission Control の一部の機能にはアクセシビリティ権限も必要です。</p>"
+          },
+          {
             "question": "今すぐダウンロードできますか？",
             "answer": "<p>一般向けダウンロードはまだ開始していません。公開予定についてはお問い合わせください。</p>"
           }
@@ -1473,6 +1505,14 @@
           {
             "question": "여러 디스플레이에서도 연결할 수 있나요?",
             "answer": "<p>디스플레이가 하나이거나 여러 디스플레이에서 Spaces를 공유할 때 연결할 수 있습니다. 전체 화면 앱에는 연결할 수 없습니다.</p>"
+          },
+          {
+            "question": "데스크탑을 전환하면 파일은 어떻게 되나요?",
+            "answer": "<p>일반적인 전환에서는 현재 공간에 속하지 않은 관리 파일과 폴더가 데스크탑의 원래 경로에 그대로 숨겨집니다. 해당 공간으로 돌아가면 다시 표시할 수 있습니다. 열려 있는 윈도우는 숨겨지지 않습니다.</p>"
+          },
+          {
+            "question": "DeskDeck에 어떤 권한이 필요한가요?",
+            "answer": "<p>접근을 허용할 데스크탑 폴더를 선택합니다. 아이콘 위치와 보기 설정을 복원하려면 Finder 자동화 권한이 필요하며, 일부 Mission Control 기능에는 손쉬운 사용 권한도 필요합니다.</p>"
           },
           {
             "question": "지금 다운로드할 수 있나요?",

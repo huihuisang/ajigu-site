@@ -9,10 +9,10 @@
 - [Go Sleep](https://ajigu.com/gosleep/): An iPhone sleep sound tracker that organizes possible snoring, sleep talking, and cough-like sounds into night reports. Listen to recorded clips and review trends. Not a medical diagnosis. Free to download with a Pro upgrade.
 - [TypeNote](https://ajigu.com/typenote/): A free macOS menu bar app that plays notes as you type. Use numbered notation, MusicXML or MIDI, and choose General MIDI instrument sounds.
 - [DailyApod](https://ajigu.com/dailyapod/): An independent app for NASA Astronomy Picture of the Day. Browse by date, search and save favourites, and add daily, random or favourite pictures to Home Screen widgets. Free to download with a Pro upgrade.
-- [Moodsk](https://ajigu.com/moodsk/): Mac desktop customization with wallpapers, folder icons, widgets and cursor effects. Free to download; some features require All Access. [Desktop customization guide](https://ajigu.com/moodsk/tutorials/customize-mac-desktop/).
-- [TUTU](https://ajigu.com/tutu/): On-device photo editing for iPhone and iPad. The App Store release removes objects and text from photos. The [guides](https://ajigu.com/tutu/guides/) also describe newer editor features; check each guide for availability. Saving edited photos to Photos in the App Store release requires Premium.
+- [Moodsk](https://ajigu.com/moodsk/): Mac desktop customization with wallpapers, folder icons, widgets and cursor effects. Version 1.4.0 adds a Pomodoro timer and interactive desktop scenes. Free to download; some features require All Access. [Desktop customization guide](https://ajigu.com/moodsk/tutorials/customize-mac-desktop/).
+- [TUTU](https://ajigu.com/tutu/): On-device photo editing for iPhone and iPad. The App Store release removes objects and text from photos; version 1.1.3 adds a freehand brush for covering private details with repeated stars or emoji. The [guides](https://ajigu.com/tutu/guides/) also describe development features; check each guide for availability. Saving edited photos to Photos in the App Store release requires Premium.
 - [DeskDeck](https://ajigu.com/deskdeck/): A Mac app for associating Mission Control desktops with desktop files, icons and wallpapers. A public download is not currently available.
-- [走走看](https://ajigu.com/walkbox/): An iPhone walking app that chooses a nearby mystery destination. Choose a distance or time and place type, then discover the destination on arrival. Currently in TestFlight beta.
+- [走走看](https://ajigu.com/walkbox/): An iPhone walking app that chooses a nearby mystery destination. Choose a walking distance and place type, then discover the destination on arrival. Currently in TestFlight beta.
 
 ## Policy
 

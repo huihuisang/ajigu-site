@@ -7,7 +7,7 @@
       "meta": [
         {
           "name": "description",
-          "content": "走走看 is an iPhone walking app that chooses a nearby mystery destination. Pick a distance or time and place type, follow directions, and discover the destination on arrival. Available in TestFlight beta."
+          "content": "走走看 is an iPhone walking app that chooses a nearby mystery destination. Pick a distance and place type, follow directions, and discover the destination on arrival. Available in TestFlight beta."
         },
         {
           "property": "og:title",
@@ -15,7 +15,7 @@
         },
         {
           "property": "og:description",
-          "content": "走走看 is an iPhone walking app that chooses a nearby mystery destination. Pick a distance or time and place type, follow directions, and discover the destination on arrival. Available in TestFlight beta."
+          "content": "走走看 is an iPhone walking app that chooses a nearby mystery destination. Pick a distance and place type, follow directions, and discover the destination on arrival. Available in TestFlight beta."
         },
         {
           "property": "og:url",
@@ -109,7 +109,7 @@
     ],
     "heading": "走走看",
     "claim": "A surprise at the end of every walk.",
-    "intro": "走走看 is an iPhone walking app that chooses a nearby mystery destination. Pick a distance or time and place type, follow directions, and discover the destination on arrival. Available in TestFlight beta.",
+    "intro": "走走看 is an iPhone walking app that chooses a nearby mystery destination. Pick a distance and place type, follow directions, and discover the destination on arrival. Available in TestFlight beta.",
     "actions": [
       {
         "href": "https://testflight.apple.com/join/9XMxmAP6",
@@ -127,7 +127,7 @@
     ],
     "note": "iPhone · iOS 17 or later · App Store release pending",
     "showcaseTitle": "From setting out to arriving",
-    "previewCaption": "iPhone simulator screenshots using a sample route. The app interface is in Simplified Chinese.",
+    "previewCaption": "iPhone simulator screenshots from the development version using a sample route. The TestFlight build may differ. The app interface shown is in Simplified Chinese.",
     "mainId": "main",
     "steps": [
       {
@@ -155,8 +155,8 @@
         "title": "More ways to explore",
         "items": [
           {
-            "title": "Choose how to explore",
-            "body": "<p>Choose walking, cycling, an electric bike or a car. Search for a specific place, or let the app pick a surprise destination.</p>"
+            "title": "Choose a surprise destination",
+            "body": "<p>Choose a walking distance and the kind of place you would like to find.</p>"
           },
           {
             "title": "Revisit your walks",
@@ -168,6 +168,10 @@
         "id": "faq",
         "title": "Frequently asked questions",
         "questions": [
+          {
+            "question": "How do I choose a surprise destination?",
+            "answer": "<p>Pick a walking distance and a place type. The app looks for a nearby destination and plans a route; available results depend on map data and route availability.</p>"
+          },
           {
             "question": "What can I see before arriving at a surprise destination?",
             "answer": "<p>Follow directions and see the remaining distance. The destination name appears on your receipt when you arrive.</p>"
@@ -194,7 +198,7 @@
       "meta": [
         {
           "name": "description",
-          "content": "走走看是一款 iPhone 惊喜散步应用。选好距离或时间和地点类型，跟着路线走，到达后才揭晓附近目的地。目前可通过 TestFlight 参与测试。"
+          "content": "走走看是一款 iPhone 惊喜散步应用。选好距离和地点类型，跟着路线走，到达后才揭晓附近目的地。目前可通过 TestFlight 参与测试。"
         },
         {
           "property": "og:title",
@@ -202,7 +206,7 @@
         },
         {
           "property": "og:description",
-          "content": "走走看是一款 iPhone 惊喜散步应用。选好距离或时间和地点类型，跟着路线走，到达后才揭晓附近目的地。目前可通过 TestFlight 参与测试。"
+          "content": "走走看是一款 iPhone 惊喜散步应用。选好距离和地点类型，跟着路线走，到达后才揭晓附近目的地。目前可通过 TestFlight 参与测试。"
         },
         {
           "property": "og:url",
@@ -296,7 +300,7 @@
     ],
     "heading": "走走看",
     "claim": "散个步，到了再开盲盒。",
-    "intro": "走走看是一款 iPhone 惊喜散步应用。选好距离或时间和地点类型，跟着路线走，到达后才揭晓附近目的地。目前可通过 TestFlight 参与测试。",
+    "intro": "走走看是一款 iPhone 惊喜散步应用。选好距离和地点类型，跟着路线走，到达后才揭晓附近目的地。目前可通过 TestFlight 参与测试。",
     "actions": [
       {
         "href": "https://testflight.apple.com/join/9XMxmAP6",
@@ -314,7 +318,7 @@
     ],
     "note": "iPhone · 需要 iOS 17 或更新版本 · 正式版尚未上架",
     "showcaseTitle": "从出发到揭晓",
-    "previewCaption": "画面截自 iPhone 模拟器，使用示例路线和地点。",
+    "previewCaption": "画面截自开发版 iPhone 模拟器，使用示例路线和地点；TestFlight 版本可能有所不同。",
     "mainId": "main",
     "steps": [
       {
@@ -342,8 +346,8 @@
         "title": "散步还能怎么玩？",
         "items": [
           {
-            "title": "选一种出行方式",
-            "body": "<p>选择步行、自行车、电动车或汽车；可以搜索指定地点，也可以随机寻找惊喜目的地。</p>"
+            "title": "选择惊喜目的地",
+            "body": "<p>选好步行距离和想遇见的地点类型，再出发探索。</p>"
           },
           {
             "title": "把走过的地方留下",
@@ -355,6 +359,10 @@
         "id": "faq",
         "title": "常见问题",
         "questions": [
+          {
+            "question": "怎么选择随机目的地？",
+            "answer": "<p>选择步行距离和地点类型。应用会查找附近目的地并规划路线；可选结果受地图数据和路线可用性影响。</p>"
+          },
           {
             "question": "随机目的地到达前能看到什么？",
             "answer": "<p>途中可以查看转向提示和剩余距离。到达后，小票上会显示地点名称。</p>"
@@ -381,7 +389,7 @@
       "meta": [
         {
           "name": "description",
-          "content": "走走看是一款 iPhone 驚喜散步 App。選好距離或時間和地點類型，跟著路線走，抵達後才揭曉附近目的地。目前可透過 TestFlight 參與測試。"
+          "content": "走走看是一款 iPhone 驚喜散步 App。選好距離和地點類型，跟著路線走，抵達後才揭曉附近目的地。目前可透過 TestFlight 參與測試。"
         },
         {
           "property": "og:title",
@@ -389,7 +397,7 @@
         },
         {
           "property": "og:description",
-          "content": "走走看是一款 iPhone 驚喜散步 App。選好距離或時間和地點類型，跟著路線走，抵達後才揭曉附近目的地。目前可透過 TestFlight 參與測試。"
+          "content": "走走看是一款 iPhone 驚喜散步 App。選好距離和地點類型，跟著路線走，抵達後才揭曉附近目的地。目前可透過 TestFlight 參與測試。"
         },
         {
           "property": "og:url",
@@ -483,7 +491,7 @@
     ],
     "heading": "走走看",
     "claim": "散個步，到了再開盲盒。",
-    "intro": "走走看是一款 iPhone 驚喜散步 App。選好距離或時間和地點類型，跟著路線走，抵達後才揭曉附近目的地。目前可透過 TestFlight 參與測試。",
+    "intro": "走走看是一款 iPhone 驚喜散步 App。選好距離和地點類型，跟著路線走，抵達後才揭曉附近目的地。目前可透過 TestFlight 參與測試。",
     "actions": [
       {
         "href": "https://testflight.apple.com/join/9XMxmAP6",
@@ -501,7 +509,7 @@
     ],
     "note": "iPhone · 需要 iOS 17 或更新版本 · 正式版尚未上架",
     "showcaseTitle": "從出發到揭曉",
-    "previewCaption": "畫面擷取自 iPhone 模擬器，使用範例路線與地點。App 介面為簡體中文。",
+    "previewCaption": "畫面擷取自開發版 iPhone 模擬器，使用範例路線與地點；TestFlight 版本可能不同。App 介面為簡體中文。",
     "mainId": "main",
     "steps": [
       {
@@ -529,8 +537,8 @@
         "title": "散步還能怎麼玩？",
         "items": [
           {
-            "title": "選擇出行方式",
-            "body": "<p>選擇步行、自行車、電動車或汽車；可以搜尋指定地點，也可以隨機尋找驚喜目的地。</p>"
+            "title": "選擇驚喜目的地",
+            "body": "<p>選好步行距離和想遇見的地點類型，再出發探索。</p>"
           },
           {
             "title": "記下走過的地方",
@@ -542,6 +550,10 @@
         "id": "faq",
         "title": "常見問題",
         "questions": [
+          {
+            "question": "如何選擇隨機目的地？",
+            "answer": "<p>選擇步行距離和地點類型。App 會尋找附近目的地並規劃路線；可選結果受地圖資料和路線可用性影響。</p>"
+          },
           {
             "question": "隨機目的地抵達前能看到什麼？",
             "answer": "<p>途中可以查看轉向提示和剩餘距離。抵達後，小票上會顯示地點名稱。</p>"
@@ -568,7 +580,7 @@
       "meta": [
         {
           "name": "description",
-          "content": "走走看は、近くの行き先を到着まで伏せて案内する iPhone 散歩アプリです。距離や時間、場所の種類を選んで歩きます。現在 TestFlight でベータテストに参加できます。"
+          "content": "走走看は、近くの行き先を到着まで伏せて案内する iPhone 散歩アプリです。距離と場所の種類を選んで歩きます。現在 TestFlight でベータテストに参加できます。"
         },
         {
           "property": "og:title",
@@ -576,7 +588,7 @@
         },
         {
           "property": "og:description",
-          "content": "走走看は、近くの行き先を到着まで伏せて案内する iPhone 散歩アプリです。距離や時間、場所の種類を選んで歩きます。現在 TestFlight でベータテストに参加できます。"
+          "content": "走走看は、近くの行き先を到着まで伏せて案内する iPhone 散歩アプリです。距離と場所の種類を選んで歩きます。現在 TestFlight でベータテストに参加できます。"
         },
         {
           "property": "og:url",
@@ -670,7 +682,7 @@
     ],
     "heading": "走走看",
     "claim": "行き先は、着いてからのお楽しみ。",
-    "intro": "走走看は、近くの行き先を到着まで伏せて案内する iPhone 散歩アプリです。距離や時間、場所の種類を選んで歩きます。現在 TestFlight でベータテストに参加できます。",
+    "intro": "走走看は、近くの行き先を到着まで伏せて案内する iPhone 散歩アプリです。距離と場所の種類を選んで歩きます。現在 TestFlight でベータテストに参加できます。",
     "actions": [
       {
         "href": "https://testflight.apple.com/join/9XMxmAP6",
@@ -688,7 +700,7 @@
     ],
     "note": "iPhone · iOS 17以降 · App Store正式版は未配信",
     "showcaseTitle": "出発から行き先がわかるまで",
-    "previewCaption": "iPhoneシミュレータでサンプルの経路と場所を使って撮影しました。アプリの表示は簡体字中国語です。",
+    "previewCaption": "開発版を iPhone シミュレータで撮影したサンプルの経路と場所です。TestFlight 版とは異なる場合があります。アプリの表示は簡体字中国語です。",
     "mainId": "main",
     "steps": [
       {
@@ -716,8 +728,8 @@
         "title": "散歩の楽しみ方",
         "items": [
           {
-            "title": "移動手段を選ぶ",
-            "body": "<p>徒歩、自転車、電動バイク、車から選べます。行き先を検索することも、おまかせで探すこともできます。</p>"
+            "title": "おまかせの行き先を選ぶ",
+            "body": "<p>歩く距離と、出会いたい場所の種類を選びます。</p>"
           },
           {
             "title": "散歩を振り返る",
@@ -729,6 +741,10 @@
         "id": "faq",
         "title": "よくある質問",
         "questions": [
+          {
+            "question": "おまかせの行き先はどうやって選びますか？",
+            "answer": "<p>歩く距離と場所の種類を選ぶと、近くの候補を探して経路を案内します。候補は地図データや経路の利用状況によって異なります。</p>"
+          },
           {
             "question": "おまかせの行き先に到着する前に何が見えますか？",
             "answer": "<p>途中は曲がる方向と残りの距離がわかります。場所の名前は到着後にレシートに表示されます。</p>"
@@ -755,7 +771,7 @@
       "meta": [
         {
           "name": "description",
-          "content": "走走看은 근처의 목적지를 골라 도착할 때 공개하는 iPhone 산책 앱입니다. 거리나 시간과 장소 유형을 선택하고 길을 따라가세요. 현재 TestFlight 베타로 참여할 수 있습니다."
+          "content": "走走看은 근처의 목적지를 골라 도착할 때 공개하는 iPhone 산책 앱입니다. 거리와 장소 유형을 선택하고 길을 따라가세요. 현재 TestFlight 베타로 참여할 수 있습니다."
         },
         {
           "property": "og:title",
@@ -763,7 +779,7 @@
         },
         {
           "property": "og:description",
-          "content": "走走看은 근처의 목적지를 골라 도착할 때 공개하는 iPhone 산책 앱입니다. 거리나 시간과 장소 유형을 선택하고 길을 따라가세요. 현재 TestFlight 베타로 참여할 수 있습니다."
+          "content": "走走看은 근처의 목적지를 골라 도착할 때 공개하는 iPhone 산책 앱입니다. 거리와 장소 유형을 선택하고 길을 따라가세요. 현재 TestFlight 베타로 참여할 수 있습니다."
         },
         {
           "property": "og:url",
@@ -857,7 +873,7 @@
     ],
     "heading": "走走看",
     "claim": "목적지는 도착할 때까지 비밀.",
-    "intro": "走走看은 근처의 목적지를 골라 도착할 때 공개하는 iPhone 산책 앱입니다. 거리나 시간과 장소 유형을 선택하고 길을 따라가세요. 현재 TestFlight 베타로 참여할 수 있습니다.",
+    "intro": "走走看은 근처의 목적지를 골라 도착할 때 공개하는 iPhone 산책 앱입니다. 거리와 장소 유형을 선택하고 길을 따라가세요. 현재 TestFlight 베타로 참여할 수 있습니다.",
     "actions": [
       {
         "href": "https://testflight.apple.com/join/9XMxmAP6",
@@ -875,7 +891,7 @@
     ],
     "note": "iPhone · iOS 17 이상 · App Store 정식 출시 전",
     "showcaseTitle": "출발부터 목적지 공개까지",
-    "previewCaption": "iPhone 시뮬레이터에서 예시 경로와 장소를 사용해 촬영했습니다. 앱 화면은 중국어 간체입니다.",
+    "previewCaption": "개발 버전을 iPhone 시뮬레이터에서 예시 경로와 장소로 촬영했습니다. TestFlight 버전과 다를 수 있으며 앱 화면은 중국어 간체입니다.",
     "mainId": "main",
     "steps": [
       {
@@ -903,8 +919,8 @@
         "title": "산책을 즐기는 방법",
         "items": [
           {
-            "title": "이동 수단 선택하기",
-            "body": "<p>도보, 자전거, 전동 이륜차 또는 자동차를 선택하세요. 장소를 직접 검색하거나 목적지를 무작위로 찾을 수 있습니다.</p>"
+            "title": "무작위 목적지 고르기",
+            "body": "<p>걷고 싶은 거리와 만나고 싶은 장소 유형을 선택하세요.</p>"
           },
           {
             "title": "지난 산책 돌아보기",
@@ -916,6 +932,10 @@
         "id": "faq",
         "title": "자주 묻는 질문",
         "questions": [
+          {
+            "question": "무작위 목적지는 어떻게 고르나요?",
+            "answer": "<p>걷는 거리와 장소 유형을 선택하면 근처 목적지를 찾아 경로를 계획합니다. 결과는 지도 데이터와 경로 이용 가능 여부에 따라 달라집니다.</p>"
+          },
           {
             "question": "무작위 목적지에 도착하기 전에는 무엇을 볼 수 있나요?",
             "answer": "<p>걷는 동안 방향 안내와 남은 거리를 확인할 수 있습니다. 장소 이름은 도착 후 영수증에 표시됩니다.</p>"

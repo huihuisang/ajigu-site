@@ -73,7 +73,7 @@
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
         "platform": "iPhone",
-        "description": "A surprise walking destination. TestFlight beta."
+        "description": "Mystery walks in TestFlight. Development preview shown."
       },
       {
         "id": "deskdeck",
@@ -334,7 +334,7 @@
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
         "platform": "iPhone",
-        "description": "散步目的地到达才揭晓，TestFlight 测试中。"
+        "description": "散步目的地到达才揭晓。TestFlight 测试，画面为开发版。"
       },
       {
         "id": "deskdeck",
@@ -573,7 +573,7 @@
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
         "platform": "iPhone",
-        "description": "散步目的地抵達才揭曉，TestFlight 測試中。"
+        "description": "散步目的地抵達才揭曉。TestFlight 測試，畫面為開發版。"
       },
       {
         "id": "deskdeck",
@@ -812,7 +812,7 @@
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
         "platform": "iPhone",
-        "description": "行き先は到着してから。TestFlight ベータ版。"
+        "description": "行き先は到着してから。TestFlight ベータ版、画像は開発版。"
       },
       {
         "id": "deskdeck",
@@ -1051,7 +1051,7 @@
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
         "platform": "iPhone",
-        "description": "도착하면 밝혀지는 산책 목적지. TestFlight 베타."
+        "description": "도착하면 밝혀지는 산책 목적지. TestFlight 베타, 화면은 개발 버전."
       },
       {
         "id": "deskdeck",

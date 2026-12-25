@@ -8,6 +8,7 @@
 - Requires macOS 14 or later. Supports Apple Silicon Macs.
 - Free to download. Built-in colour icons and Soap Bubbles are free; editor output requires All Access.
 - Icon rendering and application run locally on the Mac. Apple services handle purchases.
+- Version 1.4.0 adds a desktop Pomodoro timer and interactive scenes with snow, visitors, fog and an aquarium. It also includes desktop decoration styles and music controls; weather and music may require network access or system permissions.
 - The product website is available in English, Simplified Chinese, Japanese and Korean.
 
 ## Official pages

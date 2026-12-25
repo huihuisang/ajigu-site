@@ -2,6 +2,8 @@
 
 > TUTU edits photos on the device. Its App Store release supports object and text removal for iPhone and iPad.
 
+Version 1.1.3 also adds a freehand brush for covering private details, with adjustable width and repeating stars or emoji. The editor previews on the product page show a development build; other tools vary by version.
+
 ## App
 
 - [TUTU](https://ajigu.com/tutu/): Remove distractions and selected text from photos. Free to download and try editing. Saving edited photos to Photos requires TUTU Premium.
@@ -19,7 +21,7 @@
 - [Extract the subject of a photo](https://ajigu.com/tutu/guides/extract-subject-from-photo-iphone/)
 - [Create a photo sticker](https://ajigu.com/tutu/guides/make-sticker-from-photo-iphone/)
 
-Guides to privacy blur, watermarking, annotation, cutouts and stickers describe newer development builds. Check the guide for feature availability.
+Guides to privacy blur, watermarking, annotation, cutouts and stickers may describe tools in newer development builds beyond the released freehand brush. Check the guide for feature availability.
 
 ## Languages
 

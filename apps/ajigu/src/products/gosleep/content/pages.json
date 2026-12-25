@@ -135,7 +135,7 @@
               "name": "How do I know if I snore at night?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Place your iPhone beside the bed and start Go Sleep. It saves only likely snoring events as short clips you can replay in the morning."
+                "text": "Place your iPhone beside the bed with its microphone uncovered and start a session before sleep. In the morning, end the session and replay available clips by sound category. A missing clip does not prove the room was silent."
               }
             },
             {
@@ -143,7 +143,7 @@
               "name": "Can it record sleep talking?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Speech-like sounds that may be sleep talking are detected on device and labelled separately from snores and coughs."
+                "text": "Go Sleep detects speech-like sounds that may be sleep talking and labels them separately from snoring and cough-like sounds. It does not transcribe speech or identify who spoke."
               }
             },
             {
@@ -151,7 +151,7 @@
               "name": "Will it fill my phone with audio files?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No. Silence is never intentionally stored—only short clips of detected events, and you can delete everything in-app."
+                "text": "Silence is not intentionally stored. The app saves short clips of detected events, which use device storage and can be deleted in the app. Recordings stay on your iPhone unless you enable private iCloud Sync; public sharing is an explicit choice."
               }
             },
             {
@@ -160,6 +160,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "No. Snore Load and nightly trends are wellness information, not a medical diagnosis."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is free and what does Pro add?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Basic recording and private iCloud Sync are free. Go Sleep Pro adds deeper insights, full report history, and longer clip retention; prices and terms appear before purchase."
               }
             }
           ]
@@ -289,19 +297,23 @@
         "questions": [
           {
             "question": "How do I know if I snore at night?",
-            "answer": "<p>Place your iPhone beside the bed and start Go Sleep. It saves only likely snoring events as short clips you can replay in the morning.</p>"
+            "answer": "<p>Place your iPhone beside the bed with its microphone uncovered and start a session before sleep. In the morning, end the session and replay available clips by sound category. A missing clip does not prove the room was silent.</p>"
           },
           {
             "question": "Can it record sleep talking?",
-            "answer": "<p>Yes. Speech-like sounds that may be sleep talking are detected on device and labelled separately from snores and coughs.</p>"
+            "answer": "<p>Go Sleep detects speech-like sounds that may be sleep talking and labels them separately from snoring and cough-like sounds. It does not transcribe speech or identify who spoke.</p>"
           },
           {
             "question": "Will it fill my phone with audio files?",
-            "answer": "<p>No. Silence is never intentionally stored—only short clips of detected events, and you can delete everything in-app.</p>"
+            "answer": "<p>Silence is not intentionally stored. The app saves short clips of detected events, which use device storage and can be deleted in the app. Recordings stay on your iPhone unless you enable private iCloud Sync; public sharing is an explicit choice.</p>"
           },
           {
             "question": "Is Go Sleep a medical device?",
             "answer": "<p>No. Snore Load and nightly trends are wellness information, not a medical diagnosis.</p>"
+          },
+          {
+            "question": "What is free and what does Pro add?",
+            "answer": "<p>Basic recording and private iCloud Sync are free. Go Sleep Pro adds deeper insights, full report history, and longer clip retention; prices and terms appear before purchase.</p>"
           }
         ]
       },
@@ -481,7 +493,7 @@
               "name": "How do I know if I snore at night?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Place your iPhone beside the bed and start Go Sleep. It saves only likely snoring events as short clips you can replay in the morning."
+                "text": "Place your iPhone beside the bed with its microphone uncovered and start a session before sleep. In the morning, end the session and replay available clips by sound category. A missing clip does not prove the room was silent."
               }
             },
             {
@@ -489,7 +501,7 @@
               "name": "Can it record sleep talking?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Speech-like sounds that may be sleep talking are detected on device and labelled separately from snores and coughs."
+                "text": "Go Sleep detects speech-like sounds that may be sleep talking and labels them separately from snoring and cough-like sounds. It does not transcribe speech or identify who spoke."
               }
             },
             {
@@ -497,7 +509,7 @@
               "name": "Will it fill my phone with audio files?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No. Silence is never intentionally stored—only short clips of detected events, and you can delete everything in-app."
+                "text": "Silence is not intentionally stored. The app saves short clips of detected events, which use device storage and can be deleted in the app. Recordings stay on your iPhone unless you enable private iCloud Sync; public sharing is an explicit choice."
               }
             },
             {
@@ -506,6 +518,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "No. Snore Load and nightly trends are wellness information, not a medical diagnosis."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is free and what does Pro add?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Basic recording and private iCloud Sync are free. Go Sleep Pro adds deeper insights, full report history, and longer clip retention; prices and terms appear before purchase."
               }
             }
           ]
@@ -635,19 +655,23 @@
         "questions": [
           {
             "question": "How do I know if I snore at night?",
-            "answer": "<p>Place your iPhone beside the bed and start Go Sleep. It saves only likely snoring events as short clips you can replay in the morning.</p>"
+            "answer": "<p>Place your iPhone beside the bed with its microphone uncovered and start a session before sleep. In the morning, end the session and replay available clips by sound category. A missing clip does not prove the room was silent.</p>"
           },
           {
             "question": "Can it record sleep talking?",
-            "answer": "<p>Yes. Speech-like sounds that may be sleep talking are detected on device and labelled separately from snores and coughs.</p>"
+            "answer": "<p>Go Sleep detects speech-like sounds that may be sleep talking and labels them separately from snoring and cough-like sounds. It does not transcribe speech or identify who spoke.</p>"
           },
           {
             "question": "Will it fill my phone with audio files?",
-            "answer": "<p>No. Silence is never intentionally stored—only short clips of detected events, and you can delete everything in-app.</p>"
+            "answer": "<p>Silence is not intentionally stored. The app saves short clips of detected events, which use device storage and can be deleted in the app. Recordings stay on your iPhone unless you enable private iCloud Sync; public sharing is an explicit choice.</p>"
           },
           {
             "question": "Is Go Sleep a medical device?",
             "answer": "<p>No. Snore Load and nightly trends are wellness information, not a medical diagnosis.</p>"
+          },
+          {
+            "question": "What is free and what does Pro add?",
+            "answer": "<p>Basic recording and private iCloud Sync are free. Go Sleep Pro adds deeper insights, full report history, and longer clip retention; prices and terms appear before purchase.</p>"
           }
         ]
       },
@@ -827,7 +851,7 @@
               "name": "怎么知道自己晚上打不打呼噜？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "把 iPhone 放在床边运行睡好。它只把疑似鼾声保存成短片段，早上回放就能确认。"
+                "text": "睡前把 iPhone 放在床边、保持麦克风无遮挡，并开始录音。早晨结束录音后，可按声音类别回放现有片段；没有片段不代表房间一定安静。"
               }
             },
             {
@@ -835,7 +859,7 @@
               "name": "能录到梦话吗？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "可以。疑似梦话的类语音声音会在设备上单独识别，与鼾声、咳嗽分开标记。"
+                "text": "Go Sleep 会在设备上检测可能是梦话的类语音声音，并与疑似鼾声、类咳嗽声分开标记；它不会转写语音或识别说话的人。"
               }
             },
             {
@@ -843,7 +867,7 @@
               "name": "会存一大堆音频文件吗？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "不会。静音不会被刻意保存，只有检测到事件的短片段，并且可以在 app 内全部删除。"
+                "text": "静音不会被刻意保存。检测到的事件会保存为短片段，占用设备空间，可在应用内删除。录音保留在 iPhone 上，除非你开启私有 iCloud 同步；公开分享需要你主动选择。"
               }
             },
             {
@@ -852,6 +876,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "不是。Snore Load 与夜间趋势属于健康参考信息，不构成医疗诊断。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "免费版和 Pro 有什么区别？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "基础录音和私有 iCloud 同步免费。Go Sleep Pro 提供更深入的洞察、完整报告历史和更长的片段保留时间；购买前会显示价格和条款。"
               }
             }
           ]
@@ -976,19 +1008,23 @@
         "questions": [
           {
             "question": "怎么知道自己晚上打不打呼噜？",
-            "answer": "<p>把 iPhone 放在床边运行睡好。它只把疑似鼾声保存成短片段，早上回放就能确认。</p>"
+            "answer": "<p>睡前把 iPhone 放在床边、保持麦克风无遮挡，并开始录音。早晨结束录音后，可按声音类别回放现有片段；没有片段不代表房间一定安静。</p>"
           },
           {
             "question": "能录到梦话吗？",
-            "answer": "<p>可以。疑似梦话的类语音声音会在设备上单独识别，与鼾声、咳嗽分开标记。</p>"
+            "answer": "<p>Go Sleep 会在设备上检测可能是梦话的类语音声音，并与疑似鼾声、类咳嗽声分开标记；它不会转写语音或识别说话的人。</p>"
           },
           {
             "question": "会存一大堆音频文件吗？",
-            "answer": "<p>不会。静音不会被刻意保存，只有检测到事件的短片段，并且可以在 app 内全部删除。</p>"
+            "answer": "<p>静音不会被刻意保存。检测到的事件会保存为短片段，占用设备空间，可在应用内删除。录音保留在 iPhone 上，除非你开启私有 iCloud 同步；公开分享需要你主动选择。</p>"
           },
           {
             "question": "睡好是医疗器械吗？",
             "answer": "<p>不是。Snore Load 与夜间趋势属于健康参考信息，不构成医疗诊断。</p>"
+          },
+          {
+            "question": "免费版和 Pro 有什么区别？",
+            "answer": "<p>基础录音和私有 iCloud 同步免费。Go Sleep Pro 提供更深入的洞察、完整报告历史和更长的片段保留时间；购买前会显示价格和条款。</p>"
           }
         ]
       },
@@ -1168,7 +1204,7 @@
               "name": "怎麼知道自己晚上打不打呼？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "把 iPhone 放在床邊執行睡好。它只把疑似鼾聲儲存成短片段，早上回放就能確認。"
+                "text": "睡前把 iPhone 放在床邊、保持麥克風不受遮擋，並開始錄音。早晨結束錄音後，可按聲音類別回放現有片段；沒有片段不代表房間一定安靜。"
               }
             },
             {
@@ -1176,7 +1212,7 @@
               "name": "能錄到夢話嗎？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "可以。疑似夢話的類語音聲音會在裝置上單獨辨識，與鼾聲、咳嗽分開標記。"
+                "text": "Go Sleep 會在裝置上偵測可能是夢話的類語音聲音，並與疑似鼾聲、類咳嗽聲分開標記；它不會轉寫語音或辨識說話的人。"
               }
             },
             {
@@ -1184,7 +1220,7 @@
               "name": "會存一大堆音訊檔案嗎？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "不會。靜音不會被刻意保存，只有偵測到事件的短片段，並且可以在 app 內全部刪除。"
+                "text": "靜音不會被刻意保存。偵測到的事件會儲存為短片段，佔用裝置空間，可在應用程式內刪除。錄音保留在 iPhone 上，除非你開啟私有 iCloud 同步；公開分享需要你主動選擇。"
               }
             },
             {
@@ -1193,6 +1229,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "不是。Snore Load 與夜間趨勢屬於健康參考資訊，不構成醫療診斷。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "免費版和 Pro 有什麼差別？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "基本錄音和私有 iCloud 同步免費。Go Sleep Pro 提供更深入的洞察、完整報告歷史和較長的片段保留時間；購買前會顯示價格和條款。"
               }
             }
           ]
@@ -1317,19 +1361,23 @@
         "questions": [
           {
             "question": "怎麼知道自己晚上打不打呼？",
-            "answer": "<p>把 iPhone 放在床邊執行睡好。它只把疑似鼾聲儲存成短片段，早上回放就能確認。</p>"
+            "answer": "<p>睡前把 iPhone 放在床邊、保持麥克風不受遮擋，並開始錄音。早晨結束錄音後，可按聲音類別回放現有片段；沒有片段不代表房間一定安靜。</p>"
           },
           {
             "question": "能錄到夢話嗎？",
-            "answer": "<p>可以。疑似夢話的類語音聲音會在裝置上單獨辨識，與鼾聲、咳嗽分開標記。</p>"
+            "answer": "<p>Go Sleep 會在裝置上偵測可能是夢話的類語音聲音，並與疑似鼾聲、類咳嗽聲分開標記；它不會轉寫語音或辨識說話的人。</p>"
           },
           {
             "question": "會存一大堆音訊檔案嗎？",
-            "answer": "<p>不會。靜音不會被刻意保存，只有偵測到事件的短片段，並且可以在 app 內全部刪除。</p>"
+            "answer": "<p>靜音不會被刻意保存。偵測到的事件會儲存為短片段，佔用裝置空間，可在應用程式內刪除。錄音保留在 iPhone 上，除非你開啟私有 iCloud 同步；公開分享需要你主動選擇。</p>"
           },
           {
             "question": "睡好是醫療器材嗎？",
             "answer": "<p>不是。Snore Load 與夜間趨勢屬於健康參考資訊，不構成醫療診斷。</p>"
+          },
+          {
+            "question": "免費版和 Pro 有什麼差別？",
+            "answer": "<p>基本錄音和私有 iCloud 同步免費。Go Sleep Pro 提供更深入的洞察、完整報告歷史和較長的片段保留時間；購買前會顯示價格和條款。</p>"
           }
         ]
       },
@@ -1509,7 +1557,7 @@
               "name": "夜にいびきをかいているか知りたい",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "iPhone をベッドサイドに置いてぐっすりを起動。いびきの可能性が高い場面だけを短いクリップとして保存するので、朝に再生して確認できます。"
+                "text": "就寝前に iPhone をベッドのそばに置き、マイクをふさがずに録音を開始します。朝に録音を終了し、保存されたクリップを音の種類ごとに再生できます。クリップがないことは、部屋が静かだった証明にはなりません。"
               }
             },
             {
@@ -1517,7 +1565,7 @@
               "name": "寝言も録音できますか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "できます。寝言の可能性がある音声のような音はデバイス上で検出され、いびきや咳とは別にラベル付けされます。"
+                "text": "Go Sleep は寝言の可能性がある声のような音をデバイス上で検出し、いびきや咳のような音と分けて表示します。音声の文字起こしや話者の識別は行いません。"
               }
             },
             {
@@ -1525,7 +1573,7 @@
               "name": "音声ファイルで一杯になりますか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "なりません。無音は意図的に保存されず、検出したイベントの短いクリップだけ。アプリ内ですべて削除できます。"
+                "text": "無音は意図的に保存されません。検出したイベントの短いクリップは端末の容量を使い、アプリ内で削除できます。録音は非公開の iCloud 同期を有効にしない限り iPhone に保存され、公開共有は自分で選んだ場合のみ行われます。"
               }
             },
             {
@@ -1534,6 +1582,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "いいえ。Snore Load や夜の傾向はウェルネス情報であり、医療診断ではありません。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "無料版と Pro の違いは？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "基本の録音と非公開の iCloud 同期は無料です。Go Sleep Pro では、より詳しい分析、すべてのレポート履歴、より長いクリップ保存期間を利用できます。価格と条件は購入前に表示されます。"
               }
             }
           ]
@@ -1663,19 +1719,23 @@
         "questions": [
           {
             "question": "夜にいびきをかいているか知りたい",
-            "answer": "<p>iPhone をベッドサイドに置いてぐっすりを起動。いびきの可能性が高い場面だけを短いクリップとして保存するので、朝に再生して確認できます。</p>"
+            "answer": "<p>就寝前に iPhone をベッドのそばに置き、マイクをふさがずに録音を開始します。朝に録音を終了し、保存されたクリップを音の種類ごとに再生できます。クリップがないことは、部屋が静かだった証明にはなりません。</p>"
           },
           {
             "question": "寝言も録音できますか？",
-            "answer": "<p>できます。寝言の可能性がある音声のような音はデバイス上で検出され、いびきや咳とは別にラベル付けされます。</p>"
+            "answer": "<p>Go Sleep は寝言の可能性がある声のような音をデバイス上で検出し、いびきや咳のような音と分けて表示します。音声の文字起こしや話者の識別は行いません。</p>"
           },
           {
             "question": "音声ファイルで一杯になりますか？",
-            "answer": "<p>なりません。無音は意図的に保存されず、検出したイベントの短いクリップだけ。アプリ内ですべて削除できます。</p>"
+            "answer": "<p>無音は意図的に保存されません。検出したイベントの短いクリップは端末の容量を使い、アプリ内で削除できます。録音は非公開の iCloud 同期を有効にしない限り iPhone に保存され、公開共有は自分で選んだ場合のみ行われます。</p>"
           },
           {
             "question": "ぐっすりは医療機器ですか？",
             "answer": "<p>いいえ。Snore Load や夜の傾向はウェルネス情報であり、医療診断ではありません。</p>"
+          },
+          {
+            "question": "無料版と Pro の違いは？",
+            "answer": "<p>基本の録音と非公開の iCloud 同期は無料です。Go Sleep Pro では、より詳しい分析、すべてのレポート履歴、より長いクリップ保存期間を利用できます。価格と条件は購入前に表示されます。</p>"
           }
         ]
       },
@@ -1855,7 +1915,7 @@
               "name": "밤에 코골이 하는지 어떻게 알 수 있나요?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "iPhone을 침대 옆에 두고 잘자를 실행하세요. 코골이 가능성이 높은 순간만 짧은 클립으로 저장되어 아침에 재생해 확인할 수 있습니다."
+                "text": "잠들기 전 iPhone을 침대 옆에 두고 마이크가 가려지지 않게 한 뒤 녹음을 시작하세요. 아침에 녹음을 종료한 후 저장된 클립을 소리 유형별로 재생할 수 있습니다. 클립이 없다고 해서 방이 조용했다는 뜻은 아닙니다."
               }
             },
             {
@@ -1863,7 +1923,7 @@
               "name": "몸말도 녹음되나요?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "네. 수면 중 발화 가능성이 있는 음성 유사 소리는 기기에서 감지되어 코골이·기침과 별도로 표시됩니다."
+                "text": "Go Sleep은 잠꼬대일 수 있는 음성 유사 소리를 기기에서 감지하고 코골이와 기침 유사 소리와 구분합니다. 음성을 문자로 옮기거나 말한 사람을 식별하지는 않습니다."
               }
             },
             {
@@ -1871,7 +1931,7 @@
               "name": "오디오 파일로 가득 차나요?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "아니요. 무음은 의도적으로 저장되지 않고, 감지된 이벤트의 짧은 클립만 남습니다. 앱에서 모두 삭제할 수 있습니다."
+                "text": "무음은 의도적으로 저장하지 않습니다. 감지된 이벤트의 짧은 클립은 기기 저장 공간을 사용하며 앱에서 삭제할 수 있습니다. 비공개 iCloud 동기화를 켜지 않으면 녹음은 iPhone에 남고, 공개 공유는 직접 선택해야 합니다."
               }
             },
             {
@@ -1880,6 +1940,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "아니요. Snore Load와 밤 추세는 웰니스 정보이며 의료 진단이 아닙니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "무료 기능과 Pro의 차이는 무엇인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "기본 녹음과 비공개 iCloud 동기화는 무료입니다. Go Sleep Pro는 더 깊은 분석, 전체 보고서 기록과 더 긴 클립 보관 기간을 제공합니다. 가격과 조건은 구매 전에 표시됩니다."
               }
             }
           ]
@@ -2004,19 +2072,23 @@
         "questions": [
           {
             "question": "밤에 코골이 하는지 어떻게 알 수 있나요?",
-            "answer": "<p>iPhone을 침대 옆에 두고 잘자를 실행하세요. 코골이 가능성이 높은 순간만 짧은 클립으로 저장되어 아침에 재생해 확인할 수 있습니다.</p>"
+            "answer": "<p>잠들기 전 iPhone을 침대 옆에 두고 마이크가 가려지지 않게 한 뒤 녹음을 시작하세요. 아침에 녹음을 종료한 후 저장된 클립을 소리 유형별로 재생할 수 있습니다. 클립이 없다고 해서 방이 조용했다는 뜻은 아닙니다.</p>"
           },
           {
             "question": "몸말도 녹음되나요?",
-            "answer": "<p>네. 수면 중 발화 가능성이 있는 음성 유사 소리는 기기에서 감지되어 코골이·기침과 별도로 표시됩니다.</p>"
+            "answer": "<p>Go Sleep은 잠꼬대일 수 있는 음성 유사 소리를 기기에서 감지하고 코골이와 기침 유사 소리와 구분합니다. 음성을 문자로 옮기거나 말한 사람을 식별하지는 않습니다.</p>"
           },
           {
             "question": "오디오 파일로 가득 차나요?",
-            "answer": "<p>아니요. 무음은 의도적으로 저장되지 않고, 감지된 이벤트의 짧은 클립만 남습니다. 앱에서 모두 삭제할 수 있습니다.</p>"
+            "answer": "<p>무음은 의도적으로 저장하지 않습니다. 감지된 이벤트의 짧은 클립은 기기 저장 공간을 사용하며 앱에서 삭제할 수 있습니다. 비공개 iCloud 동기화를 켜지 않으면 녹음은 iPhone에 남고, 공개 공유는 직접 선택해야 합니다.</p>"
           },
           {
             "question": "잘자는 의료 기기인가요?",
             "answer": "<p>아니요. Snore Load와 밤 추세는 웰니스 정보이며 의료 진단이 아닙니다.</p>"
+          },
+          {
+            "question": "무료 기능과 Pro의 차이는 무엇인가요?",
+            "answer": "<p>기본 녹음과 비공개 iCloud 동기화는 무료입니다. Go Sleep Pro는 더 깊은 분석, 전체 보고서 기록과 더 긴 클립 보관 기간을 제공합니다. 가격과 조건은 구매 전에 표시됩니다.</p>"
           }
         ]
       },
@@ -2196,7 +2268,7 @@
               "name": "Wie finde ich heraus, ob ich nachts schnarche?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Platziere dein iPhone am Bett und starte Go Sleep. Nur wahrscheinliche Schnarchereignisse werden als kurze Clips gespeichert, die du morgens ansehen kannst."
+                "text": "Lege dein iPhone vor dem Schlafen neben das Bett, halte das Mikrofon frei und starte eine Aufnahme. Beende sie am Morgen und spiele verfügbare Clips nach Geräuschtyp ab. Fehlende Clips beweisen nicht, dass es still war."
               }
             },
             {
@@ -2204,7 +2276,7 @@
               "name": "Kann es Schlafgespräch aufnehmen?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Sprachähnliche Geräusche, die mögliches Schlafgespräch sein könnten, werden auf dem Gerät erkannt und getrennt von Schnarchen und Husten markiert."
+                "text": "Go Sleep erkennt sprachähnliche Geräusche, die Schlafgespräche sein könnten, auf dem Gerät und kennzeichnet sie getrennt von Schnarchen und hustenähnlichen Geräuschen. Sprache wird nicht transkribiert und Sprechende werden nicht identifiziert."
               }
             },
             {
@@ -2212,7 +2284,7 @@
               "name": "Füllt es mein Handy mit Audiodateien?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nein. Stille wird nie absichtlich gespeichert—nur kurze Clips erkannter Ereignisse, und du kannst alles in der App löschen."
+                "text": "Stille wird nicht absichtlich gespeichert. Kurze Clips erkannter Ereignisse belegen Gerätespeicher und können in der App gelöscht werden. Aufnahmen bleiben auf dem iPhone, sofern du nicht die private iCloud-Synchronisierung aktivierst; öffentliches Teilen ist deine ausdrückliche Entscheidung."
               }
             },
             {
@@ -2221,6 +2293,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Nein. Snore Load und nächtliche Trends sind Wellness-Informationen, keine medizinische Diagnose."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Was ist kostenlos und was bietet Pro?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Die grundlegende Aufnahme und die private iCloud-Synchronisierung sind kostenlos. Go Sleep Pro bietet tiefergehende Einblicke, den vollständigen Berichtsverlauf und eine längere Aufbewahrung von Clips. Preis und Bedingungen werden vor dem Kauf angezeigt."
               }
             }
           ]
@@ -2350,19 +2430,23 @@
         "questions": [
           {
             "question": "Wie finde ich heraus, ob ich nachts schnarche?",
-            "answer": "<p>Platziere dein iPhone am Bett und starte Go Sleep. Nur wahrscheinliche Schnarchereignisse werden als kurze Clips gespeichert, die du morgens ansehen kannst.</p>"
+            "answer": "<p>Lege dein iPhone vor dem Schlafen neben das Bett, halte das Mikrofon frei und starte eine Aufnahme. Beende sie am Morgen und spiele verfügbare Clips nach Geräuschtyp ab. Fehlende Clips beweisen nicht, dass es still war.</p>"
           },
           {
             "question": "Kann es Schlafgespräch aufnehmen?",
-            "answer": "<p>Ja. Sprachähnliche Geräusche, die mögliches Schlafgespräch sein könnten, werden auf dem Gerät erkannt und getrennt von Schnarchen und Husten markiert.</p>"
+            "answer": "<p>Go Sleep erkennt sprachähnliche Geräusche, die Schlafgespräche sein könnten, auf dem Gerät und kennzeichnet sie getrennt von Schnarchen und hustenähnlichen Geräuschen. Sprache wird nicht transkribiert und Sprechende werden nicht identifiziert.</p>"
           },
           {
             "question": "Füllt es mein Handy mit Audiodateien?",
-            "answer": "<p>Nein. Stille wird nie absichtlich gespeichert—nur kurze Clips erkannter Ereignisse, und du kannst alles in der App löschen.</p>"
+            "answer": "<p>Stille wird nicht absichtlich gespeichert. Kurze Clips erkannter Ereignisse belegen Gerätespeicher und können in der App gelöscht werden. Aufnahmen bleiben auf dem iPhone, sofern du nicht die private iCloud-Synchronisierung aktivierst; öffentliches Teilen ist deine ausdrückliche Entscheidung.</p>"
           },
           {
             "question": "Ist Go Sleep ein Medizinprodukt?",
             "answer": "<p>Nein. Snore Load und nächtliche Trends sind Wellness-Informationen, keine medizinische Diagnose.</p>"
+          },
+          {
+            "question": "Was ist kostenlos und was bietet Pro?",
+            "answer": "<p>Die grundlegende Aufnahme und die private iCloud-Synchronisierung sind kostenlos. Go Sleep Pro bietet tiefergehende Einblicke, den vollständigen Berichtsverlauf und eine längere Aufbewahrung von Clips. Preis und Bedingungen werden vor dem Kauf angezeigt.</p>"
           }
         ]
       },
@@ -2542,7 +2626,7 @@
               "name": "Comment savoir si je ronfle la nuit ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Placez votre iPhone près du lit et lancez Go Sleep. Seuls les ronflements probables sont enregistrés en courts clips à réécouter le matin."
+                "text": "Avant de dormir, placez votre iPhone près du lit, sans couvrir son microphone, et démarrez une session. Le matin, terminez la session et réécoutez les clips disponibles par type de son. Une absence de clip ne prouve pas que la pièce était silencieuse."
               }
             },
             {
@@ -2550,7 +2634,7 @@
               "name": "Peut-il enregistrer les discours nocturnes ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Oui. Les sons semblables à la parole, possibles somniloquies, sont détectés sur l’appareil et étiquetés séparément des ronflements et de la toux."
+                "text": "Go Sleep détecte sur l’appareil les sons ressemblant à de possibles paroles nocturnes et les classe séparément des ronflements et sons semblables à la toux. Il ne transcrit pas les paroles et n’identifie pas la personne qui parle."
               }
             },
             {
@@ -2558,7 +2642,7 @@
               "name": "Va-t-il remplir mon téléphone de fichiers audio ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Non. Les silences ne sont jamais stockés intentionnellement—seulement de courts clips des événements détectés, supprimables dans l’app."
+                "text": "Le silence n’est pas stocké intentionnellement. Les courts clips des événements détectés occupent de l’espace sur l’appareil et peuvent être supprimés dans l’app. Les enregistrements restent sur l’iPhone sauf si vous activez la synchronisation iCloud privée ; le partage public est un choix explicite."
               }
             },
             {
@@ -2567,6 +2651,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Non. Le Snore Load et les tendances nocturnes sont des informations bien-être, pas un diagnostic médical."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Qu’est-ce qui est gratuit et que comprend Pro ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "L’enregistrement de base et la synchronisation iCloud privée sont gratuits. Go Sleep Pro ajoute des analyses approfondies, l’historique complet des rapports et une conservation plus longue des clips. Le prix et les conditions sont affichés avant l’achat."
               }
             }
           ]
@@ -2696,19 +2788,23 @@
         "questions": [
           {
             "question": "Comment savoir si je ronfle la nuit ?",
-            "answer": "<p>Placez votre iPhone près du lit et lancez Go Sleep. Seuls les ronflements probables sont enregistrés en courts clips à réécouter le matin.</p>"
+            "answer": "<p>Avant de dormir, placez votre iPhone près du lit, sans couvrir son microphone, et démarrez une session. Le matin, terminez la session et réécoutez les clips disponibles par type de son. Une absence de clip ne prouve pas que la pièce était silencieuse.</p>"
           },
           {
             "question": "Peut-il enregistrer les discours nocturnes ?",
-            "answer": "<p>Oui. Les sons semblables à la parole, possibles somniloquies, sont détectés sur l’appareil et étiquetés séparément des ronflements et de la toux.</p>"
+            "answer": "<p>Go Sleep détecte sur l’appareil les sons ressemblant à de possibles paroles nocturnes et les classe séparément des ronflements et sons semblables à la toux. Il ne transcrit pas les paroles et n’identifie pas la personne qui parle.</p>"
           },
           {
             "question": "Va-t-il remplir mon téléphone de fichiers audio ?",
-            "answer": "<p>Non. Les silences ne sont jamais stockés intentionnellement—seulement de courts clips des événements détectés, supprimables dans l’app.</p>"
+            "answer": "<p>Le silence n’est pas stocké intentionnellement. Les courts clips des événements détectés occupent de l’espace sur l’appareil et peuvent être supprimés dans l’app. Les enregistrements restent sur l’iPhone sauf si vous activez la synchronisation iCloud privée ; le partage public est un choix explicite.</p>"
           },
           {
             "question": "Go Sleep est-il un dispositif médical ?",
             "answer": "<p>Non. Le Snore Load et les tendances nocturnes sont des informations bien-être, pas un diagnostic médical.</p>"
+          },
+          {
+            "question": "Qu’est-ce qui est gratuit et que comprend Pro ?",
+            "answer": "<p>L’enregistrement de base et la synchronisation iCloud privée sont gratuits. Go Sleep Pro ajoute des analyses approfondies, l’historique complet des rapports et une conservation plus longue des clips. Le prix et les conditions sont affichés avant l’achat.</p>"
           }
         ]
       },

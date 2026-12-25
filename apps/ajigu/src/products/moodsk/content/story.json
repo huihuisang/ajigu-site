@@ -52,7 +52,8 @@
     "demoIntro": "Step through six scenes to explore icons, wallpapers, widgets and cursor effects.",
     "guideIntro": "See how to customise your desktop, change folder icons and organise them by colour.",
     "seoTitle": "Mac folder icons and desktop themes",
-    "heroNote": "Free to download. Built-in colour icons and Soap Bubbles are free; editor output requires All Access."
+    "heroNote": "Free to download. Built-in colour icons and Soap Bubbles are free; editor output requires All Access.",
+    "releaseHighlights": "Moodsk 1.4.0 adds a desktop Pomodoro timer and interactive scenes with snow, visitors, fog and an aquarium. Personalise desktop decorations and use music controls; weather and music may need network access or system permissions."
   },
   "zh-Hans": {
     "heading": "给 Mac 桌面换个样子",
@@ -107,7 +108,8 @@
     "demoIntro": "在六个互动场景里体验图标、壁纸、小组件和光标特效。",
     "guideIntro": "跟着教程布置桌面、更换文件夹图标，再用颜色区分常用文件夹。",
     "seoTitle": "Mac 文件夹图标与桌面美化",
-    "heroNote": "免费下载。内置颜色图标和泡泡光标免费使用；编辑器输出需要 All Access。"
+    "heroNote": "免费下载。内置颜色图标和泡泡光标免费使用；编辑器输出需要 All Access。",
+    "releaseHighlights": "Moodsk 1.4.0 新增桌面番茄钟，以及雪景、访客、雾和水族箱等互动场景。还可以调整桌面装饰样式和使用音乐控制；天气与音乐功能可能需要联网或系统权限。"
   },
   "ja": {
     "heading": "Mac のデスクトップを、自分らしく",
@@ -162,7 +164,8 @@
     "demoIntro": "6 つのシーンでアイコン、壁紙、ウィジェット、カーソルエフェクトを体験できます。",
     "guideIntro": "壁紙やウィジェットの設定、フォルダアイコンの変更と色分けをガイドで紹介します。",
     "seoTitle": "Mac のフォルダアイコンとデスクトップテーマ",
-    "heroNote": "無料でダウンロード。内蔵カラーアイコンとシャボン玉は無料で使用でき、エディタの出力には All Access が必要です。"
+    "heroNote": "無料でダウンロード。内蔵カラーアイコンとシャボン玉は無料で使用でき、エディタの出力には All Access が必要です。",
+    "releaseHighlights": "Moodsk 1.4.0 では、デスクトップのポモドーロタイマーと、雪・訪問者・霧・水族館のインタラクティブなシーンが追加されました。デスクトップ装飾のスタイル変更や音楽操作にも対応。天気や音楽にはネットワーク接続やシステムの許可が必要な場合があります。"
   },
   "ko": {
     "heading": "Mac 데스크탑을 내 취향대로",
@@ -217,6 +220,7 @@
     "demoIntro": "여섯 가지 장면에서 아이콘, 배경화면, 위젯, 커서 효과를 체험해 보세요.",
     "guideIntro": "배경화면과 위젯 설정, 폴더 아이콘 변경과 색상 구분 방법을 알아보세요.",
     "seoTitle": "Mac 폴더 아이콘과 데스크탑 테마",
-    "heroNote": "무료 다운로드. 내장 색상 아이콘과 비눗방울은 무료이며 편집기 내보내기에는 All Access가 필요합니다."
+    "heroNote": "무료 다운로드. 내장 색상 아이콘과 비눗방울은 무료이며 편집기 내보내기에는 All Access가 필요합니다.",
+    "releaseHighlights": "Moodsk 1.4.0에는 데스크탑 뽀모도로 타이머와 눈, 방문자, 안개, 수족관이 있는 인터랙티브 장면이 추가되었습니다. 데스크탑 장식 스타일을 바꾸고 음악을 제어할 수도 있습니다. 날씨와 음악에는 네트워크 연결이나 시스템 권한이 필요할 수 있습니다."
   }
 }

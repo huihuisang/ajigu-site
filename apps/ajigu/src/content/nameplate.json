@@ -103,7 +103,7 @@
       },
       {
         "title": "One desk or a whole room",
-        "body": "Create one card or import a CSV or Excel list for a group."
+        "body": "Import a CSV or Excel list, match columns to text layers and download one PNG per row in a ZIP."
       },
       {
         "title": "Print, fold and take your seat",
@@ -148,18 +148,18 @@
       },
       {
         "title": "Preview, then export",
-        "body": "Create one card or import a CSV or Excel list for a group."
+        "body": "For a batch, open Batch export, import a CSV or Excel list and bind its columns to text layers. Preview a card, then download a ZIP with one PNG per row."
       },
       {
         "title": "Print and fold",
-        "body": "Export a PNG, then follow the printing and folding guide in the editor."
+        "body": "Open the PNG in your printing software, select a size that fits the paper and test one card. Trim the edge and fold between the two mirrored panels."
       }
     ],
     "faqTitle": "Questions, answered.",
     "questions": [
       {
         "question": "Do I need to upload a guest list?",
-        "answer": "No. Editing, previews and exports happen in your browser."
+        "answer": "No. Names, spreadsheets, images and uploaded fonts are processed in your browser. The site and font resources may still need an internet connection."
       },
       {
         "question": "Which files work for batch creation?",
@@ -167,11 +167,11 @@
       },
       {
         "question": "Can I make name tents from a spreadsheet?",
-        "answer": "Yes. Import a CSV or Excel file, match its columns to text layers and export a ZIP containing one PNG card per row. Preview a card before printing the batch."
+        "answer": "Yes. Open Batch export, import a CSV or Excel file and bind its columns to text layers. Preview a card, then download a ZIP containing one PNG per row."
       },
       {
         "question": "Does Nameplate Studio export PDF or set the paper size?",
-        "answer": "No. A single card downloads as a PNG; a batch downloads as a ZIP of PNGs. Choose the print size in your printing software and test one card before printing the rest."
+        "answer": "No. A single card downloads as a PNG; a batch downloads as a ZIP of PNGs. Choose the paper and print size in your printing software, test one card, then trim and fold it between the mirrored panels."
       }
     ],
     "footerLinks": [
@@ -286,7 +286,7 @@
       },
       {
         "title": "一张到一整场，都能做",
-        "body": "从一张桌牌开始，也支持 CSV 和 Excel 名单批量制作。"
+        "body": "导入 CSV 或 Excel，将表格列绑定到文字图层，下载每行一张 PNG 的 ZIP。"
       },
       {
         "title": "打印、折叠，摆上桌",
@@ -331,18 +331,18 @@
       },
       {
         "title": "预览，然后导出",
-        "body": "从一张桌牌开始，也支持 CSV 和 Excel 名单批量制作。"
+        "body": "批量制作时，展开「批量导出」，导入 CSV 或 Excel 名单并将列绑定到文字图层。预览后下载 ZIP，每行对应一张 PNG。"
       },
       {
         "title": "打印并折叠",
-        "body": "导出 PNG 文件，根据编辑器中的打印和折叠说明完成制作。"
+        "body": "在打印软件中打开 PNG，选择适合纸张的尺寸并先试打一张；裁去外边缘，再在两面文字之间折叠。"
       }
     ],
     "faqTitle": "常见问题",
     "questions": [
       {
         "question": "需要上传名单吗？",
-        "answer": "不需要。编辑、预览和导出都在浏览器内完成。"
+        "answer": "不需要。姓名、表格、图片和上传的字体都在浏览器内处理；网站和字体资源仍可能需要联网。"
       },
       {
         "question": "批量制作支持什么文件？",
@@ -350,11 +350,11 @@
       },
       {
         "question": "可以从电子表格批量制作桌牌吗？",
-        "answer": "可以。导入 CSV 或 Excel 文件，将表格列绑定到文字图层，然后导出 ZIP 压缩包；每一行对应一张 PNG 桌牌。批量打印前请先预览并试打一张。"
+        "answer": "可以。展开「批量导出」，导入 CSV 或 Excel 文件并将表格列绑定到文字图层；预览后下载 ZIP，每行对应一张 PNG。"
       },
       {
         "question": "支持导出 PDF 或设置纸张的实际尺寸吗？",
-        "answer": "暂不支持。单张导出为 PNG，批量导出为包含 PNG 的 ZIP。请在打印软件中选择合适的打印尺寸，并先试打一张。"
+        "answer": "暂不支持。单张导出为 PNG，批量导出为包含 PNG 的 ZIP。请在打印软件中选择纸张和打印尺寸，先试打一张，再裁切并沿两面文字之间折叠。"
       }
     ],
     "footerLinks": [

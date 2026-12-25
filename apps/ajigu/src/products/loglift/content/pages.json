@@ -110,7 +110,7 @@
               "name": "Does every DJI camera or Log profile work?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Only supported 3D technical Log-to-Rec.709 transforms can be selected for conversion. Choose the matching model and recording profile explicitly. HLG and PQ footage are not supported."
+                "text": "No. Choose the camera in LogLift, then select the D-Log or D-Log M profile that matches your footage. Available profiles depend on the model shown in the app; HLG and PQ footage are not supported. Compare the original and converted views, then export a short test clip before a long batch."
               }
             },
             {
@@ -232,7 +232,7 @@
           },
           {
             "question": "Does every DJI camera or Log profile work?",
-            "answer": "<p>Only supported 3D technical Log-to-Rec.709 transforms can be selected for conversion. Choose the matching model and recording profile explicitly. HLG and PQ footage are not supported.</p>"
+            "answer": "<p>No. Choose the camera in LogLift, then select the D-Log or D-Log M profile that matches your footage. Available profiles depend on the model shown in the app; HLG and PQ footage are not supported. Compare the original and converted views, then export a short test clip before a long batch.</p>"
           },
           {
             "question": "Will my original files be replaced?",
@@ -403,7 +403,7 @@
               "name": "所有 DJI 相机与 Log 模式都能用吗？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "只有支持的三维技术 Log-to-Rec.709 变换可以用于转换。请明确选择与素材对应的机型和录制模式；不支持 HLG 与 PQ 素材。"
+                "text": "不支持所有机型。先在 LogLift 中选择相机，再选择与拍摄素材一致的 D-Log 或 D-Log M 录制模式；各机型可用的模式以应用内显示为准，不支持 HLG 和 PQ 素材。长批次前先对比预览并导出一段短片测试。"
               }
             },
             {
@@ -525,7 +525,7 @@
           },
           {
             "question": "所有 DJI 相机与 Log 模式都能用吗？",
-            "answer": "<p>只有支持的三维技术 Log-to-Rec.709 变换可以用于转换。请明确选择与素材对应的机型和录制模式；不支持 HLG 与 PQ 素材。</p>"
+            "answer": "<p>不支持所有机型。先在 LogLift 中选择相机，再选择与拍摄素材一致的 D-Log 或 D-Log M 录制模式；各机型可用的模式以应用内显示为准，不支持 HLG 和 PQ 素材。长批次前先对比预览并导出一段短片测试。</p>"
           },
           {
             "question": "会覆盖原始文件吗？",
@@ -696,7 +696,7 @@
               "name": "所有 DJI 相機與 Log 模式都能使用嗎？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "只有支援的三維技術 Log-to-Rec.709 轉換可以使用。請明確選擇與素材對應的機型和錄製模式；不支援 HLG 與 PQ 素材。"
+                "text": "並非所有機型都支援。先在 LogLift 選擇相機，再選擇與拍攝素材相符的 D-Log 或 D-Log M 錄製模式；各機型可用模式以應用程式內顯示為準，不支援 HLG 和 PQ 素材。大量輸出前先比較預覽並輸出短片測試。"
               }
             },
             {
@@ -818,7 +818,7 @@
           },
           {
             "question": "所有 DJI 相機與 Log 模式都能使用嗎？",
-            "answer": "<p>只有支援的三維技術 Log-to-Rec.709 轉換可以使用。請明確選擇與素材對應的機型和錄製模式；不支援 HLG 與 PQ 素材。</p>"
+            "answer": "<p>並非所有機型都支援。先在 LogLift 選擇相機，再選擇與拍攝素材相符的 D-Log 或 D-Log M 錄製模式；各機型可用模式以應用程式內顯示為準，不支援 HLG 和 PQ 素材。大量輸出前先比較預覽並輸出短片測試。</p>"
           },
           {
             "question": "會覆寫原始檔案嗎？",
@@ -989,7 +989,7 @@
               "name": "すべてのDJIカメラやLog形式に対応しますか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "対応する3D技術Log-to-Rec.709変換のみ利用できます。素材に合うモデルと記録プロファイルを明示的に選択してください。HLGとPQ映像には対応していません。"
+                "text": "すべてには対応していません。LogLiftでカメラを選び、素材の撮影時に使用したD-LogまたはD-Log Mの記録プロファイルを選択します。利用できるプロファイルはアプリ内の機種ごとの表示を確認してください。HLGとPQ映像には対応しません。大量に書き出す前にプレビューを比較し、短いクリップで試してください。"
               }
             },
             {
@@ -1111,7 +1111,7 @@
           },
           {
             "question": "すべてのDJIカメラやLog形式に対応しますか？",
-            "answer": "<p>対応する3D技術Log-to-Rec.709変換のみ利用できます。素材に合うモデルと記録プロファイルを明示的に選択してください。HLGとPQ映像には対応していません。</p>"
+            "answer": "<p>すべてには対応していません。LogLiftでカメラを選び、素材の撮影時に使用したD-LogまたはD-Log Mの記録プロファイルを選択します。利用できるプロファイルはアプリ内の機種ごとの表示を確認してください。HLGとPQ映像には対応しません。大量に書き出す前にプレビューを比較し、短いクリップで試してください。</p>"
           },
           {
             "question": "元のファイルは上書きされますか？",
@@ -1282,7 +1282,7 @@
               "name": "모든 DJI 카메라와 Log 프로파일을 지원하나요?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "지원되는 3D 기술 Log-to-Rec.709 변환만 사용할 수 있습니다. 영상에 맞는 모델과 녹화 프로파일을 명시적으로 선택하세요. HLG와 PQ 영상은 지원하지 않습니다."
+                "text": "모든 모델을 지원하지는 않습니다. LogLift에서 카메라를 고른 뒤 촬영한 영상에 맞는 D-Log 또는 D-Log M 녹화 프로파일을 선택하세요. 모델별 사용 가능한 프로파일은 앱에서 확인할 수 있으며 HLG와 PQ 영상은 지원하지 않습니다. 긴 일괄 처리 전에 미리보기를 비교하고 짧은 클립을 내보내 테스트하세요."
               }
             },
             {
@@ -1404,7 +1404,7 @@
           },
           {
             "question": "모든 DJI 카메라와 Log 프로파일을 지원하나요?",
-            "answer": "<p>지원되는 3D 기술 Log-to-Rec.709 변환만 사용할 수 있습니다. 영상에 맞는 모델과 녹화 프로파일을 명시적으로 선택하세요. HLG와 PQ 영상은 지원하지 않습니다.</p>"
+            "answer": "<p>모든 모델을 지원하지는 않습니다. LogLift에서 카메라를 고른 뒤 촬영한 영상에 맞는 D-Log 또는 D-Log M 녹화 프로파일을 선택하세요. 모델별 사용 가능한 프로파일은 앱에서 확인할 수 있으며 HLG와 PQ 영상은 지원하지 않습니다. 긴 일괄 처리 전에 미리보기를 비교하고 짧은 클립을 내보내 테스트하세요.</p>"
           },
           {
             "question": "원본 파일을 덮어쓰나요?",
