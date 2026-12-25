@@ -1,0 +1,482 @@
+---
+import TutuSite from "../../../products/tutu/components/TutuSite.astro";
+import StoreDownload from "../../../products/tutu/components/StoreDownload.astro";
+import { resourceMetadata } from "../../../content/resource-meta";
+import pages from "../../../products/tutu/content/pages.json";
+import story from "../../../products/tutu/content/story.json";
+
+export function getStaticPaths() {
+  return pages.map((page) => ({
+    params: { locale: page.locale === "en" ? undefined : page.locale.toLowerCase() },
+    props: { page },
+  }));
+}
+const { page } = Astro.props;
+const locale = page.locale as keyof typeof story;
+const suffix = locale === "en" ? "" : `${locale.toLowerCase()}/`;
+const route = `/tutu/shortcuts/${suffix}`;
+const languages = page.languages.map((link) => ({
+  ...link,
+  href: `/tutu/shortcuts/${link.code === "en" ? "" : `${link.code.toLowerCase()}/`}`,
+}));
+const text = {
+  en: {
+    title: "Shortcuts and URL Scheme",
+    intro: "Bring an image into TUTU from Shortcuts, or open the photo picker with a link.",
+    availability: "Development build",
+    status:
+      "These features are in development. Availability in the App Store has not been confirmed.",
+    contents: "On this page",
+    links: ["Open the photo picker", "Edit an image with Shortcuts", "Good to know"],
+    scheme: "Open the photo picker",
+    schemeIntro: "Open this link on a device with a supported version of TUTU installed:",
+    schemeBody: "TUTU opens its photo picker. Choose one photo to start editing.",
+    schemeHow: "Use the link in Shortcuts",
+    schemeSteps: [
+      "Create a shortcut and add a URL action containing tutu://open.",
+      "Add Open URLs after it, then run the shortcut.",
+    ],
+    tryLink: "Open TUTU",
+    codeLabel: "URL Scheme",
+    shortcut: "Edit an image with Shortcuts",
+    shortcutIntro: "Use the TUTU action to pass one image into the editor.",
+    steps: [
+      "Open Shortcuts, then find TUTU under Apps.",
+      "Choose Edit Image. When running it on its own, select an image file and tap Done.",
+      "TUTU opens with the image. You can also add Edit Image after another action that provides an image.",
+    ],
+    firstAlt: "The TUTU Edit Image action in the Shortcuts app, shown in Chinese",
+    secondAlt: "Shortcuts asks for an image file, shown in Chinese",
+    firstCaption: "Find Edit Image under TUTU.",
+    secondCaption: "Choose an image file to open it.",
+    note: "Screenshots show the Chinese interface; system wording can vary by language and OS version.",
+    limits: "Good to know",
+    facts: [
+      "The link opens the photo picker; it does not accept image data, query parameters, or callback URLs.",
+      "The shortcut opens TUTU for manual editing. It does not automatically process, save, or return an edited image.",
+      "If a photo is already open, TUTU asks before replacing it. Cancel keeps the current photo and edits.",
+      "Directly running the action opens the Files picker. In a shortcut, an earlier action can supply the image.",
+    ],
+    download: "Get TUTU",
+    updated: "Updated December 25, 2026",
+    back: "Help center",
+  },
+  "zh-Hans": {
+    title: "快捷指令与 URL Scheme",
+    intro: "通过快捷指令把图片交给图图编辑，或用链接直接打开选图界面。",
+    availability: "开发中",
+    status: "以下功能已在开发版实现，尚未确认随 App Store 版本上线。",
+    contents: "本页内容",
+    links: ["用链接打开选图", "用快捷指令编辑图片", "使用前了解"],
+    scheme: "用链接打开选图",
+    schemeIntro: "在已安装支持此功能的图图版本的设备上，打开下面的链接：",
+    schemeBody: "图图会打开照片选择器，选择一张照片即可开始编辑。",
+    schemeHow: "在快捷指令中使用链接",
+    schemeSteps: [
+      "新建快捷指令，添加「URL」动作并填入 tutu://open。",
+      "在后面添加「打开 URL」动作，然后运行快捷指令。",
+    ],
+    tryLink: "打开图图",
+    codeLabel: "URL Scheme",
+    shortcut: "用快捷指令编辑图片",
+    shortcutIntro: "用图图的「编辑图片」动作，将一张图片送入编辑器。",
+    steps: [
+      "打开系统「快捷指令」，在「App」列表中找到 TUTU。",
+      "选择「编辑图片」。单独运行时，选择图片文件并轻点「完成」。",
+      "图图会打开这张图片。也可以将「编辑图片」放在提供图片的其他动作之后使用。",
+    ],
+    firstAlt: "快捷指令的 TUTU 页面中显示编辑图片动作",
+    secondAlt: "快捷指令要求选择一张图片文件",
+    firstCaption: "在 TUTU 下找到「编辑图片」。",
+    secondCaption: "选择图片文件后继续。",
+    note: "截图来自中文系统，按钮文字可能随系统版本变化。",
+    limits: "使用前了解",
+    facts: [
+      "这个链接只打开选图界面，不接收图片数据、查询参数或回调链接。",
+      "快捷指令会打开图图供手动编辑，不会自动处理、保存或返回编辑后的图片。",
+      "如果图图已有打开的照片，替换前会询问；选择取消会保留当前照片和编辑。",
+      "单独运行该动作时会打开「文件」选择器；也可以在快捷指令中由前一个动作提供图片。",
+    ],
+    download: "获取图图",
+    updated: "更新于 2026 年 12 月 25 日",
+    back: "帮助中心",
+  },
+  "zh-Hant": {
+    title: "捷徑與 URL Scheme",
+    intro: "透過捷徑將圖片交給 TUTU 編輯，或用連結開啟照片選擇器。",
+    availability: "開發中",
+    status: "以下功能已在開發版本實作，尚未確認隨 App Store 版本上線。",
+    contents: "本頁內容",
+    links: ["用連結選擇照片", "用捷徑編輯圖片", "使用前須知"],
+    scheme: "用連結選擇照片",
+    schemeIntro: "在已安裝支援此功能的 TUTU 版本的裝置上開啟以下連結：",
+    schemeBody: "TUTU 會開啟照片選擇器，選擇一張照片即可開始編輯。",
+    schemeHow: "在捷徑中使用連結",
+    schemeSteps: [
+      "新增捷徑，加入「URL」動作並填入 tutu://open。",
+      "在後面加入「開啟 URL」動作，然後執行捷徑。",
+    ],
+    tryLink: "開啟 TUTU",
+    codeLabel: "URL Scheme",
+    shortcut: "用捷徑編輯圖片",
+    shortcutIntro: "用 TUTU 的「編輯圖片」動作，將一張圖片送入編輯器。",
+    steps: [
+      "開啟系統「捷徑」，在 App 列表中找到 TUTU。",
+      "選擇「編輯圖片」。單獨執行時，選擇圖片檔案並點選完成。",
+      "TUTU 會開啟圖片。也可將此動作接在提供圖片的其他動作之後。",
+    ],
+    firstAlt: "捷徑中的 TUTU 編輯圖片動作，畫面為簡體中文",
+    secondAlt: "捷徑要求選擇圖片檔案，畫面為簡體中文",
+    firstCaption: "在 TUTU 下找到編輯圖片。",
+    secondCaption: "選擇圖片檔案後繼續。",
+    note: "截圖使用簡體中文介面；按鈕文字會依語言及系統版本而異。",
+    limits: "使用前須知",
+    facts: [
+      "連結只開啟照片選擇器，不接收圖片資料、查詢參數或回呼連結。",
+      "捷徑會開啟 TUTU 供手動編輯，不會自動處理、儲存或傳回圖片。",
+      "已有開啟的照片時，替換前會先詢問；取消會保留目前的照片與編輯。",
+      "單獨執行時會開啟檔案選擇器；捷徑中的前一個動作也可提供圖片。",
+    ],
+    download: "取得 TUTU",
+    updated: "更新於 2026 年 12 月 25 日",
+    back: "說明中心",
+  },
+  ja: {
+    title: "ショートカットと URL スキーム",
+    intro: "ショートカットから画像を TUTU に渡すか、リンクで写真選択画面を開けます。",
+    availability: "開発中",
+    status: "以下の機能は開発版で実装されています。App Store 版での提供は未確認です。",
+    contents: "目次",
+    links: ["リンクで写真を選ぶ", "ショートカットで画像を編集", "ご利用前に"],
+    scheme: "リンクで写真を選ぶ",
+    schemeIntro: "この機能に対応した TUTU をインストールした端末で、次のリンクを開きます。",
+    schemeBody: "TUTU の写真選択画面が開きます。写真を1枚選んで編集を始められます。",
+    schemeHow: "ショートカットでリンクを使う",
+    schemeSteps: [
+      "新規ショートカットに URL アクションを追加し、tutu://open を入力します。",
+      "その後に URL を開くアクションを追加して、ショートカットを実行します。",
+    ],
+    tryLink: "TUTU を開く",
+    codeLabel: "URL スキーム",
+    shortcut: "ショートカットで画像を編集",
+    shortcutIntro: "TUTU の画像編集アクションで、画像を1枚エディタに渡します。",
+    steps: [
+      "「ショートカット」を開き、App の一覧から TUTU を探します。",
+      "画像編集アクションを選びます。単独で実行する場合は画像ファイルを選び、完了をタップします。",
+      "TUTU で画像が開きます。画像を渡す別のアクションの後にも追加できます。",
+    ],
+    firstAlt: "ショートカットの TUTU の画像編集アクション。画面は簡体字中国語",
+    secondAlt: "画像ファイルを選ぶショートカット画面。画面は簡体字中国語",
+    firstCaption: "TUTU の画像編集アクション。",
+    secondCaption: "画像ファイルを選択します。",
+    note: "画面例は簡体字中国語です。表示は言語や OS のバージョンによって異なります。",
+    limits: "ご利用前に",
+    facts: [
+      "リンクは写真選択画面を開きます。画像データ、クエリ、コールバック URL は受け付けません。",
+      "ショートカットは手動編集のために TUTU を開きます。画像の自動処理、保存、返却は行いません。",
+      "写真を開いている場合は置き換え前に確認します。キャンセルすると現在の写真と編集内容は残ります。",
+      "単独実行ではファイル選択画面が開きます。ショートカットの前のアクションから画像を渡すこともできます。",
+    ],
+    download: "TUTU を入手",
+    updated: "2026年12月25日更新",
+    back: "ヘルプ",
+  },
+  ko: {
+    title: "단축어와 URL 스킴",
+    intro: "단축어에서 이미지를 TUTU로 보내거나 링크로 사진 선택 화면을 여세요.",
+    availability: "개발 중",
+    status:
+      "아래 기능은 개발 버전에 구현되어 있으며 App Store 출시 여부는 아직 확인되지 않았습니다.",
+    contents: "페이지 내용",
+    links: ["링크로 사진 선택", "단축어로 이미지 편집", "알아두기"],
+    scheme: "링크로 사진 선택",
+    schemeIntro: "이 기능을 지원하는 TUTU가 설치된 기기에서 아래 링크를 여세요.",
+    schemeBody: "TUTU의 사진 선택기가 열립니다. 사진 한 장을 선택해 편집을 시작하세요.",
+    schemeHow: "단축어에서 링크 사용",
+    schemeSteps: [
+      "새 단축어에 URL 동작을 추가하고 tutu://open을 입력합니다.",
+      "그 뒤에 URL 열기 동작을 추가하고 단축어를 실행합니다.",
+    ],
+    tryLink: "TUTU 열기",
+    codeLabel: "URL 스킴",
+    shortcut: "단축어로 이미지 편집",
+    shortcutIntro: "TUTU의 이미지 편집 동작으로 이미지 한 장을 편집기에 전달합니다.",
+    steps: [
+      "단축어 앱을 열고 앱 목록에서 TUTU를 찾습니다.",
+      "이미지 편집 동작을 선택합니다. 단독 실행 시 이미지 파일을 선택하고 완료를 누릅니다.",
+      "TUTU에서 이미지가 열립니다. 이미지를 제공하는 다른 동작 뒤에 추가할 수도 있습니다.",
+    ],
+    firstAlt: "단축어 앱의 TUTU 이미지 편집 동작, 중국어 화면",
+    secondAlt: "이미지 파일을 선택하는 단축어 화면, 중국어 화면",
+    firstCaption: "TUTU에서 이미지 편집 동작을 찾으세요.",
+    secondCaption: "이미지 파일을 선택하세요.",
+    note: "화면은 중국어로 표시됩니다. 버튼 문구는 언어와 OS 버전에 따라 다를 수 있습니다.",
+    limits: "알아두기",
+    facts: [
+      "링크는 사진 선택기만 엽니다. 이미지 데이터, 쿼리 매개변수 및 콜백 URL은 지원하지 않습니다.",
+      "단축어는 수동 편집을 위해 TUTU를 엽니다. 이미지를 자동으로 처리하거나 저장하거나 반환하지 않습니다.",
+      "이미 사진을 열어 둔 경우 교체 전에 확인합니다. 취소하면 현재 사진과 편집 내용이 유지됩니다.",
+      "단독 실행 시 파일 선택기가 열립니다. 단축어의 이전 동작에서 이미지를 전달할 수도 있습니다.",
+    ],
+    download: "TUTU 받기",
+    updated: "2026년 12월 25일 업데이트",
+    back: "도움말",
+  },
+}[locale];
+const copy = story[locale];
+const metadata = resourceMetadata({
+  route,
+  title: `${text.title} | TUTU`,
+  description: text.intro,
+  languages,
+});
+---
+
+<TutuSite {route} {locale} {languages} {metadata}>
+  <main class="studio-shell story-library shortcut-guide" id="main">
+    <nav class="story-breadcrumb" aria-label={text.back}>
+      <a href={`/tutu/${suffix}`}>TUTU</a>
+      <span aria-hidden="true">/</span>
+      <a href={`/tutu/help/${suffix}`}>{text.back}</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{text.title}</span>
+    </nav>
+    <header class="story-library-heading">
+      <p class="shortcut-eyebrow">
+        TUTU GUIDE <span aria-hidden="true">·</span> {text.updated}
+      </p>
+      <h1>{text.title}</h1>
+      <p>{text.intro}</p>
+    </header>
+    <aside class="shortcut-status" role="note">
+      <strong>{text.availability}</strong>
+      <span>{text.status}</span>
+    </aside>
+    <div class="shortcut-layout">
+      <article class="shortcut-content">
+        <section id="url-scheme" class="shortcut-section">
+          <div>
+            <span class="shortcut-number">01</span>
+            <h2>{text.scheme}</h2>
+          </div>
+          <p>{text.schemeIntro}</p>
+          <div class="shortcut-code">
+            <span>{text.codeLabel}</span>
+            <code>tutu://open</code>
+          </div>
+          <p>{text.schemeBody}</p>
+          <h3>{text.schemeHow}</h3>
+          <ol class="shortcut-steps">
+            {text.schemeSteps.map((step) => (
+              <li>{step}</li>
+            ))}
+          </ol>
+          <a class="shortcut-link" href="tutu://open">
+            {text.tryLink} <span aria-hidden="true">↗</span>
+          </a>
+        </section>
+        <section id="shortcuts" class="shortcut-section">
+          <div>
+            <span class="shortcut-number">02</span>
+            <h2>{text.shortcut}</h2>
+          </div>
+          <p>{text.shortcutIntro}</p>
+          <ol class="shortcut-steps">
+            {text.steps.map((step) => (
+              <li>{step}</li>
+            ))}
+          </ol>
+          <div class="shortcut-shots">
+            <figure>
+              <img
+                src="/tutu/assets/shortcuts/action-zh-hans.jpg"
+                alt={text.firstAlt}
+                width="552"
+                height="1200"
+                loading="lazy"
+              />
+              <figcaption>{text.firstCaption}</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="/tutu/assets/shortcuts/choose-zh-hans.jpg"
+                alt={text.secondAlt}
+                width="552"
+                height="1200"
+                loading="lazy"
+              />
+              <figcaption>{text.secondCaption}</figcaption>
+            </figure>
+          </div>
+          <p class="shortcut-note">{text.note}</p>
+        </section>
+        <section id="notes" class="shortcut-section">
+          <div>
+            <span class="shortcut-number">03</span>
+            <h2>{text.limits}</h2>
+          </div>
+          <ul class="shortcut-facts">
+            {text.facts.map((fact) => (
+              <li>{fact}</li>
+            ))}
+          </ul>
+        </section>
+      </article>
+      <nav class="shortcut-toc" aria-label={text.contents}>
+        <strong>{text.contents}</strong>
+        <a href="#url-scheme">{text.links[0]}</a>
+        <a href="#shortcuts">{text.links[1]}</a>
+        <a href="#notes">{text.links[2]}</a>
+      </nav>
+    </div>
+    <section class="story-download story-library-download" id="download">
+      <header class="story-section-heading">
+        <h2>{text.download}</h2>
+        <p>{copy.downloadBenefits}</p>
+      </header>
+      <StoreDownload id="shortcuts-store" label={page.actions[0].label} {copy} />
+    </section>
+  </main>
+</TutuSite>
+
+<style>
+  .shortcut-eyebrow {
+    color: var(--muted-foreground);
+    font-size: var(--type-caption);
+    letter-spacing: 0.06em;
+  }
+  .shortcut-status {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-control);
+    background: var(--surface-control);
+    color: var(--muted-foreground);
+  }
+  .shortcut-status strong {
+    color: var(--ink);
+  }
+  .shortcut-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 210px;
+    gap: clamp(2rem, 7vw, 6rem);
+    align-items: start;
+  }
+  .shortcut-content {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .shortcut-section {
+    display: grid;
+    gap: 1.25rem;
+    padding-block: 2.25rem;
+    border-top: 1px solid var(--hairline);
+  }
+  .shortcut-section > div:first-child {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+  }
+  .shortcut-number {
+    color: var(--muted-foreground);
+    font-size: var(--type-caption);
+    font-variant-numeric: tabular-nums;
+  }
+  .shortcut-section h2 {
+    margin: 0;
+  }
+  .shortcut-section p {
+    max-width: 65ch;
+    line-height: 1.8;
+  }
+  .shortcut-code {
+    display: grid;
+    gap: 0.5rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-control);
+    background: var(--surface-control);
+  }
+  .shortcut-code span {
+    color: var(--muted-foreground);
+    font-size: var(--type-caption);
+  }
+  .shortcut-code code {
+    overflow-wrap: anywhere;
+    font-size: 1.15rem;
+  }
+  .shortcut-link {
+    width: fit-content;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+  .shortcut-steps,
+  .shortcut-facts {
+    display: grid;
+    gap: 1rem;
+    padding-left: 1.5rem;
+    line-height: 1.8;
+  }
+  .shortcut-steps {
+    list-style: decimal;
+  }
+  .shortcut-facts {
+    list-style: disc;
+  }
+  .shortcut-shots {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  .shortcut-shots figure {
+    min-width: 0;
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+  }
+  .shortcut-shots img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-control);
+  }
+  .shortcut-shots figcaption,
+  .shortcut-note {
+    color: var(--muted-foreground);
+    font-size: var(--type-caption);
+  }
+  .shortcut-toc {
+    position: sticky;
+    top: 7rem;
+    display: grid;
+    gap: 0.9rem;
+    padding-top: 2.25rem;
+    font-size: var(--type-caption);
+  }
+  .shortcut-toc a {
+    color: var(--muted-foreground);
+    text-decoration: none;
+  }
+  .shortcut-toc a:hover {
+    text-decoration: underline;
+  }
+  @media (max-width: 760px) {
+    .shortcut-layout {
+      grid-template-columns: 1fr;
+    }
+    .shortcut-toc {
+      position: static;
+      grid-row: 1;
+      padding-top: 0;
+    }
+  }
+  @media (max-width: 400px) {
+    .shortcut-shots {
+      gap: 0.5rem;
+    }
+  }
+</style>

@@ -50,6 +50,7 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
     "/walkbox/privacy/",
     "/typenote/guides/keyboard-sounds-not-working/",
     ...tutuGuides.flat(),
+    ...["", "zh-hans/", "zh-hant/", "ja/", "ko/"].map((locale) => `/tutu/shortcuts/${locale}`),
     ...moodskGuides.flat(),
     ...["apod-iphone-wallpaper", "apod-image-copyright"].flatMap((slug) =>
       ["", "zh-hans/", "zh-hant/", "ja/", "ko/"].map((locale) => `/dailyapod/guides/${slug}/${locale}`)
