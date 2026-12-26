@@ -48,6 +48,7 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
       ["guides", ...tutorials.map(({ slug }) => "guides/" + slug)].map((folder) => route.replace("/deskdeck/", `/deskdeck/${folder}/`))
     ),
     "/walkbox/privacy/",
+    "/typenote/guides/keyboard-sounds-not-working/",
     ...tutuGuides.flat(),
     ...["", "zh-hans/", "zh-hant/", "ja/", "ko/"].map((locale) => `/tutu/shortcuts/${locale}`),
     ...moodskGuides.flat(),

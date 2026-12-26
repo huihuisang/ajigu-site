@@ -191,6 +191,10 @@ if (id === "dailyapod") {
   }
   body = article.html();
 }
+const typeNoteTroubleshooting =
+  guide.href === "/typenote/guides/keyboard-sounds/"
+    ? catalog.entries.find(({ href }) => href === "/typenote/guides/keyboard-sounds-not-working/")
+    : undefined;
 const related = archive.related.map((href) => new URL(migrateURL(href, id), origin).pathname);
 const helpHref = id === "tutu" ? `/tutu/help/${locale === "zh-Hans" ? "zh-hans/" : ""}` : undefined;
 const cover =
@@ -230,10 +234,20 @@ const cover =
     closingNote={archive.closingNote}
     action={source.action}
   >
-    <Fragment
-      slot="intro"
-      set:html={`${archive.intro ? `<p>${migrateText(archive.intro, id)}</p>` : ""}${archive.version ? `<p class="story-meta">${migrateText(archive.version, id)}</p>` : ""}`}
-    />
+    <Fragment slot="intro">
+      <Fragment
+        set:html={`${archive.intro ? `<p>${migrateText(archive.intro, id)}</p>` : ""}${archive.version ? `<p class="story-meta">${migrateText(archive.version, id)}</p>` : ""}`}
+      />
+      {typeNoteTroubleshooting && (
+        <p>
+          Already set up TypeNote but typing is silent? Follow the{" "}
+          <a href={typeNoteTroubleshooting.href}>
+            TypeNote keyboard sound troubleshooting checklist
+          </a>{" "}
+          before reinstalling.
+        </p>
+      )}
+    </Fragment>
     <Fragment set:html={body} />
   </GuideArticleLayout>
 </ProductStoryLayout>
