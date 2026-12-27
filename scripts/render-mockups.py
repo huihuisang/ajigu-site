@@ -4,7 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageOps
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageOps
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,6 +35,22 @@ def device_image(template, screenshot, background):
     return result.crop(result.getbbox())
 
 
+def window_image(source, inset):
+    window = Image.open(ROOT / source).convert("RGBA")
+    if inset:
+        window = ImageOps.crop(window, inset)
+    window.thumbnail((1420, 970), Image.Resampling.LANCZOS)
+    # Match the capture's rounded corners without adding a device bezel.
+    scale = 3
+    mask = Image.new("L", (window.width * scale, window.height * scale))
+    ImageDraw.Draw(mask).rounded_rectangle(
+        (0, 0, mask.width - 1, mask.height - 1), radius=mask.width * 0.024, fill=255
+    )
+    mask = mask.resize(window.size, Image.Resampling.LANCZOS)
+    window.putalpha(ImageChops.multiply(window.getchannel("A"), mask))
+    return window
+
+
 def main():
     templates = json.loads((DESIGN / "templates.json").read_text())
     products = json.loads((DESIGN / "products.json").read_text())
@@ -51,6 +67,8 @@ def main():
                 mask = Image.new("L", device.size)
                 ImageDraw.Draw(mask).rounded_rectangle((0, 0, device.width, device.height), radius=device.width * 0.22, fill=255)
                 device.putalpha(ImageChops.multiply(device.getchannel("A"), mask))
+            elif item["template"] is None:
+                device = window_image(source, item.get("windowInset", 0))
             else:
                 device = device_image(templates[item["template"]], source, item["screenBackground"])
             device.thumbnail((cell_width - (22 if count > 1 else 0), 970), Image.Resampling.LANCZOS)
@@ -59,6 +77,11 @@ def main():
         x = (SIZE[0] - sum(device.width for device in devices) - gap * (count - 1)) // 2
         for device in devices:
             y = (SIZE[1] - device.height) // 2
+            if item.get("template") is None and not item.get("artwork"):
+                shadow = Image.new("L", SIZE)
+                shadow.paste(device.getchannel("A"), (x, y + 22))
+                shadow = shadow.filter(ImageFilter.GaussianBlur(28))
+                canvas.paste((20, 23, 30, 48), (0, 0, *SIZE), shadow)
             canvas.alpha_composite(device, (x, y))
             x += device.width + gap
         filename = f"{product}-mockup.webp"

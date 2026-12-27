@@ -1,5 +1,8 @@
 # Gallery mockups
 
+Desktop previews use a single window with rounded corners and a soft shadow.
+Set `template` to `null` in `products.json` to omit device hardware. The optional
+`windowInset` excludes the thin desktop rim outside a captured window, in source pixels.
 Gallery tiles using device mockups display one complete WebP image. Device frames,
 masks and screenshots are production inputs here; they are not browser layers.
 The TUTU tile shares the localized App Store previews from its product page.
@@ -39,5 +42,5 @@ screenshot. Go Sleep and Moodsk reuse the previously verified native screenshots
 LogLift uses a lossless capture of the installed 0.1.0 (1) app's camera-selection
 home, taken on 2026-11-02 in Simplified Chinese with Dark appearance. The app was
 already running; the capture did not change its source, settings, or user data.
-Its full native window is contained in the existing MacBook Pro template. The
+Its full native window appears directly on the gallery card. The
 former icon artwork remains available as a historical input and stable public URL.

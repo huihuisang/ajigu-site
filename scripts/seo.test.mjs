@@ -44,8 +44,8 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
   const expectedRoutes = [
     ...routes,
     ...generated.map((page) => page.route),
-    ...generated.filter((page) => page.route.startsWith("/deskdeck/")).flatMap(({ route, tutorials }) =>
-      ["guides", ...tutorials.map(({ slug }) => "guides/" + slug)].map((folder) => route.replace("/deskdeck/", `/deskdeck/${folder}/`))
+    ...generated.filter((page) => page.route.startsWith("/macspacey/")).flatMap(({ route, tutorials }) =>
+      ["guides", ...tutorials.map(({ slug }) => "guides/" + slug)].map((folder) => route.replace("/macspacey/", `/macspacey/${folder}/`))
     ),
     "/walkbox/privacy/",
     "/typenote/guides/keyboard-sounds-not-working/",

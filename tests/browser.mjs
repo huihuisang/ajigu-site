@@ -354,7 +354,10 @@ try {
   const products = ["moodsk", "gosleep", "dailyapod", "tutu"];
   await page.emulateMedia({ reducedMotion: "reduce" });
   for (const detail of deskdeckPages) {
-    const home = detail.route.slice("/deskdeck".length);
+    const home = detail.route.slice("/macspacey".length);
+    const suffix = "?from=bookmark#showcase";
+    await page.goto(preview.origins.ajigu + "/deskdeck" + home + suffix, { waitUntil: "commit" });
+    await page.waitForURL(preview.origins.ajigu + detail.route + suffix);
     await page.goto(preview.origins.ajigu + home);
     const card = page.locator('[data-product-id="deskdeck"]');
     await expect(card).toHaveAccessibleName("MacSpacey");
@@ -393,7 +396,7 @@ try {
       "https://ajigu.com" + detail.route,
     );
     await page.locator("#guides .story-guide-card a").first().click();
-    await page.waitForURL(preview.origins.ajigu + "/deskdeck/guides/switch-spaces" + home);
+    await page.waitForURL(preview.origins.ajigu + "/macspacey/guides/switch-spaces" + home);
     await page.locator("#download a").first().click();
     await page.waitForURL(preview.origins.ajigu + home + "contact/");
   }

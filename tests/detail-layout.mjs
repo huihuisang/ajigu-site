@@ -126,8 +126,8 @@ async function inspect(page, entry, width) {
     "download",
   ]);
   assert.equal(metrics.modules.at(-1).closing, true);
-  if (entry.route.startsWith("/deskdeck/")) {
-    const localeRoot = entry.route.slice("/deskdeck".length);
+  if (entry.route.startsWith("/macspacey/")) {
+    const localeRoot = entry.route.slice("/macspacey".length);
     assert.equal(metrics.primaryAction, new URL("#film", page.url()).href);
     assert.equal(metrics.closingAction, new URL(localeRoot + "contact/", page.url()).href);
   } else {

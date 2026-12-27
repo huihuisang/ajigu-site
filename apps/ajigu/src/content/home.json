@@ -78,7 +78,7 @@
       {
         "id": "deskdeck",
         "name": "MacSpacey",
-        "url": "/deskdeck/",
+        "url": "/macspacey/",
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
@@ -341,7 +341,7 @@
       {
         "id": "deskdeck",
         "name": "MacSpacey",
-        "url": "/deskdeck/zh-hans/",
+        "url": "/macspacey/zh-hans/",
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
@@ -580,7 +580,7 @@
       {
         "id": "deskdeck",
         "name": "MacSpacey",
-        "url": "/deskdeck/zh-hant/",
+        "url": "/macspacey/zh-hant/",
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
@@ -819,7 +819,7 @@
       {
         "id": "deskdeck",
         "name": "MacSpacey",
-        "url": "/deskdeck/ja/",
+        "url": "/macspacey/ja/",
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",
@@ -1058,7 +1058,7 @@
       {
         "id": "deskdeck",
         "name": "MacSpacey",
-        "url": "/deskdeck/ko/",
+        "url": "/macspacey/ko/",
         "art": "deskdeck-mockup.webp",
         "icon": "deskdeck.webp",
         "platform": "macOS",

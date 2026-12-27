@@ -42,7 +42,7 @@ test("studio language clusters retain reciprocal metadata and product entries", 
       ],
     );
     const deskdeck = page.products.find((product) => product.id === "deskdeck");
-    assert.equal(deskdeck.url, `/deskdeck${page.route}`);
+    assert.equal(deskdeck.url, `/macspacey${page.route}`);
     assert.equal(deskdeck.platform, "macOS");
     assert.ok(deskdeck.description.trim());
     const loglift = page.products.find((product) => product.id === "loglift");

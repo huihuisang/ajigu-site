@@ -1,6 +1,6 @@
 [
   {
-    "route": "/deskdeck/",
+    "route": "/macspacey/",
     "locale": "en",
     "metadata": {
       "title": "MacSpacey — A Mac desktop for every task",
@@ -19,7 +19,7 @@
         },
         {
           "property": "og:url",
-          "content": "https://ajigu.com/deskdeck/"
+          "content": "https://ajigu.com/macspacey/"
         },
         {
           "property": "og:type",
@@ -45,37 +45,37 @@
         },
         {
           "rel": "canonical",
-          "href": "https://ajigu.com/deskdeck/"
+          "href": "https://ajigu.com/macspacey/"
         },
         {
           "rel": "alternate",
           "hreflang": "en",
-          "href": "https://ajigu.com/deskdeck/"
+          "href": "https://ajigu.com/macspacey/"
         },
         {
           "rel": "alternate",
           "hreflang": "zh-Hans",
-          "href": "https://ajigu.com/deskdeck/zh-hans/"
+          "href": "https://ajigu.com/macspacey/zh-hans/"
         },
         {
           "rel": "alternate",
           "hreflang": "zh-Hant",
-          "href": "https://ajigu.com/deskdeck/zh-hant/"
+          "href": "https://ajigu.com/macspacey/zh-hant/"
         },
         {
           "rel": "alternate",
           "hreflang": "ja",
-          "href": "https://ajigu.com/deskdeck/ja/"
+          "href": "https://ajigu.com/macspacey/ja/"
         },
         {
           "rel": "alternate",
           "hreflang": "ko",
-          "href": "https://ajigu.com/deskdeck/ko/"
+          "href": "https://ajigu.com/macspacey/ko/"
         },
         {
           "rel": "alternate",
           "hreflang": "x-default",
-          "href": "https://ajigu.com/deskdeck/"
+          "href": "https://ajigu.com/macspacey/"
         }
       ],
       "structuredData": []
@@ -84,27 +84,27 @@
       {
         "code": "en",
         "label": "English",
-        "href": "/deskdeck/"
+        "href": "/macspacey/"
       },
       {
         "code": "zh-Hans",
         "label": "简体中文",
-        "href": "/deskdeck/zh-hans/"
+        "href": "/macspacey/zh-hans/"
       },
       {
         "code": "zh-Hant",
         "label": "繁體中文",
-        "href": "/deskdeck/zh-hant/"
+        "href": "/macspacey/zh-hant/"
       },
       {
         "code": "ja",
         "label": "日本語",
-        "href": "/deskdeck/ja/"
+        "href": "/macspacey/ja/"
       },
       {
         "code": "ko",
         "label": "한국어",
-        "href": "/deskdeck/ko/"
+        "href": "/macspacey/ko/"
       }
     ],
     "heading": "MacSpacey",
@@ -202,11 +202,11 @@
         "label": "Support"
       },
       {
-        "href": "/deskdeck/privacy/",
+        "href": "/macspacey/privacy/",
         "label": "Privacy Policy"
       },
       {
-        "href": "/deskdeck/terms/",
+        "href": "/macspacey/terms/",
         "label": "Terms of Service"
       }
     ],
@@ -316,7 +316,7 @@
     ]
   },
   {
-    "route": "/deskdeck/zh-hans/",
+    "route": "/macspacey/zh-hans/",
     "locale": "zh-Hans",
     "metadata": {
       "title": "MacSpacey — 换个任务，桌面也跟着换。",
@@ -335,7 +335,7 @@
         },
         {
           "property": "og:url",
-          "content": "https://ajigu.com/deskdeck/zh-hans/"
+          "content": "https://ajigu.com/macspacey/zh-hans/"
         },
         {
           "property": "og:type",
@@ -361,37 +361,37 @@
         },
         {
           "rel": "canonical",
-          "href": "https://ajigu.com/deskdeck/zh-hans/"
+          "href": "https://ajigu.com/macspacey/zh-hans/"
         },
         {
           "rel": "alternate",
           "hreflang": "en",
-          "href": "https://ajigu.com/deskdeck/"
+          "href": "https://ajigu.com/macspacey/"
         },
         {
           "rel": "alternate",
           "hreflang": "zh-Hans",
-          "href": "https://ajigu.com/deskdeck/zh-hans/"
+          "href": "https://ajigu.com/macspacey/zh-hans/"
         },
         {
           "rel": "alternate",
           "hreflang": "zh-Hant",
-          "href": "https://ajigu.com/deskdeck/zh-hant/"
+          "href": "https://ajigu.com/macspacey/zh-hant/"
         },
         {
           "rel": "alternate",
           "hreflang": "ja",
-          "href": "https://ajigu.com/deskdeck/ja/"
+          "href": "https://ajigu.com/macspacey/ja/"
         },
         {
           "rel": "alternate",
           "hreflang": "ko",
-          "href": "https://ajigu.com/deskdeck/ko/"
+          "href": "https://ajigu.com/macspacey/ko/"
         },
         {
           "rel": "alternate",
           "hreflang": "x-default",
-          "href": "https://ajigu.com/deskdeck/"
+          "href": "https://ajigu.com/macspacey/"
         }
       ],
       "structuredData": []
@@ -400,27 +400,27 @@
       {
         "code": "en",
         "label": "English",
-        "href": "/deskdeck/"
+        "href": "/macspacey/"
       },
       {
         "code": "zh-Hans",
         "label": "简体中文",
-        "href": "/deskdeck/zh-hans/"
+        "href": "/macspacey/zh-hans/"
       },
       {
         "code": "zh-Hant",
         "label": "繁體中文",
-        "href": "/deskdeck/zh-hant/"
+        "href": "/macspacey/zh-hant/"
       },
       {
         "code": "ja",
         "label": "日本語",
-        "href": "/deskdeck/ja/"
+        "href": "/macspacey/ja/"
       },
       {
         "code": "ko",
         "label": "한국어",
-        "href": "/deskdeck/ko/"
+        "href": "/macspacey/ko/"
       }
     ],
     "heading": "MacSpacey",
@@ -518,11 +518,11 @@
         "label": "联系支持"
       },
       {
-        "href": "/deskdeck/privacy/",
+        "href": "/macspacey/privacy/",
         "label": "隐私政策"
       },
       {
-        "href": "/deskdeck/terms/",
+        "href": "/macspacey/terms/",
         "label": "服务条款"
       }
     ],
@@ -632,7 +632,7 @@
     ]
   },
   {
-    "route": "/deskdeck/zh-hant/",
+    "route": "/macspacey/zh-hant/",
     "locale": "zh-Hant",
     "metadata": {
       "title": "MacSpacey — 換個任務，桌面也跟著換。",
@@ -651,7 +651,7 @@
         },
         {
           "property": "og:url",
-          "content": "https://ajigu.com/deskdeck/zh-hant/"
+          "content": "https://ajigu.com/macspacey/zh-hant/"
         },
         {
           "property": "og:type",
@@ -677,37 +677,37 @@
         },
         {
           "rel": "canonical",
-          "href": "https://ajigu.com/deskdeck/zh-hant/"
+          "href": "https://ajigu.com/macspacey/zh-hant/"
         },
         {
           "rel": "alternate",
           "hreflang": "en",
-          "href": "https://ajigu.com/deskdeck/"
+          "href": "https://ajigu.com/macspacey/"
         },
         {
           "rel": "alternate",
           "hreflang": "zh-Hans",
-          "href": "https://ajigu.com/deskdeck/zh-hans/"
+          "href": "https://ajigu.com/macspacey/zh-hans/"
         },
         {
           "rel": "alternate",
           "hreflang": "zh-Hant",
-          "href": "https://ajigu.com/deskdeck/zh-hant/"
+          "href": "https://ajigu.com/macspacey/zh-hant/"
         },
         {
           "rel": "alternate",
           "hreflang": "ja",
-          "href": "https://ajigu.com/deskdeck/ja/"
+          "href": "https://ajigu.com/macspacey/ja/"
         },
         {
           "rel": "alternate",
           "hreflang": "ko",
-          "href": "https://ajigu.com/deskdeck/ko/"
+          "href": "https://ajigu.com/macspacey/ko/"
         },
         {
           "rel": "alternate",
           "hreflang": "x-default",
-          "href": "https://ajigu.com/deskdeck/"
+          "href": "https://ajigu.com/macspacey/"
         }
       ],
       "structuredData": []
@@ -716,27 +716,27 @@
       {
         "code": "en",
         "label": "English",
-        "href": "/deskdeck/"
+        "href": "/macspacey/"
       },
       {
         "code": "zh-Hans",
         "label": "简体中文",
-        "href": "/deskdeck/zh-hans/"
+        "href": "/macspacey/zh-hans/"
       },
       {
         "code": "zh-Hant",
         "label": "繁體中文",
-        "href": "/deskdeck/zh-hant/"
+        "href": "/macspacey/zh-hant/"
       },
       {
         "code": "ja",
         "label": "日本語",
-        "href": "/deskdeck/ja/"
+        "href": "/macspacey/ja/"
       },
       {
         "code": "ko",
         "label": "한국어",
-        "href": "/deskdeck/ko/"
+        "href": "/macspacey/ko/"
       }
     ],
     "heading": "MacSpacey",
@@ -834,11 +834,11 @@
         "label": "聯絡支援"
       },
       {
-        "href": "/deskdeck/privacy/",
+        "href": "/macspacey/privacy/",
         "label": "隱私政策"
       },
       {
-        "href": "/deskdeck/terms/",
+        "href": "/macspacey/terms/",
         "label": "服務條款"
       }
     ],
@@ -948,7 +948,7 @@
     ]
   },
   {
-    "route": "/deskdeck/ja/",
+    "route": "/macspacey/ja/",
     "locale": "ja",
     "metadata": {
       "title": "MacSpacey — 作業に合わせてデスクトップを切り替え。",
@@ -967,7 +967,7 @@
         },
         {
           "property": "og:url",
-          "content": "https://ajigu.com/deskdeck/ja/"
+          "content": "https://ajigu.com/macspacey/ja/"
         },
         {
           "property": "og:type",
@@ -993,37 +993,37 @@
         },
         {
           "rel": "canonical",
-          "href": "https://ajigu.com/deskdeck/ja/"
+          "href": "https://ajigu.com/macspacey/ja/"
         },
         {
           "rel": "alternate",
           "hreflang": "en",
-          "href": "https://ajigu.com/deskdeck/"
+          "href": "https://ajigu.com/macspacey/"
         },
         {
           "rel": "alternate",
           "hreflang": "zh-Hans",
-          "href": "https://ajigu.com/deskdeck/zh-hans/"
+          "href": "https://ajigu.com/macspacey/zh-hans/"
         },
         {
           "rel": "alternate",
           "hreflang": "zh-Hant",
-          "href": "https://ajigu.com/deskdeck/zh-hant/"
+          "href": "https://ajigu.com/macspacey/zh-hant/"
         },
         {
           "rel": "alternate",
           "hreflang": "ja",
-          "href": "https://ajigu.com/deskdeck/ja/"
+          "href": "https://ajigu.com/macspacey/ja/"
         },
         {
           "rel": "alternate",
           "hreflang": "ko",
-          "href": "https://ajigu.com/deskdeck/ko/"
+          "href": "https://ajigu.com/macspacey/ko/"
         },
         {
           "rel": "alternate",
           "hreflang": "x-default",
-          "href": "https://ajigu.com/deskdeck/"
+          "href": "https://ajigu.com/macspacey/"
         }
       ],
       "structuredData": []
@@ -1032,27 +1032,27 @@
       {
         "code": "en",
         "label": "English",
-        "href": "/deskdeck/"
+        "href": "/macspacey/"
       },
       {
         "code": "zh-Hans",
         "label": "简体中文",
-        "href": "/deskdeck/zh-hans/"
+        "href": "/macspacey/zh-hans/"
       },
       {
         "code": "zh-Hant",
         "label": "繁體中文",
-        "href": "/deskdeck/zh-hant/"
+        "href": "/macspacey/zh-hant/"
       },
       {
         "code": "ja",
         "label": "日本語",
-        "href": "/deskdeck/ja/"
+        "href": "/macspacey/ja/"
       },
       {
         "code": "ko",
         "label": "한국어",
-        "href": "/deskdeck/ko/"
+        "href": "/macspacey/ko/"
       }
     ],
     "heading": "MacSpacey",
@@ -1150,11 +1150,11 @@
         "label": "お問い合わせ"
       },
       {
-        "href": "/deskdeck/privacy/",
+        "href": "/macspacey/privacy/",
         "label": "プライバシーポリシー"
       },
       {
-        "href": "/deskdeck/terms/",
+        "href": "/macspacey/terms/",
         "label": "利用規約"
       }
     ],
@@ -1264,7 +1264,7 @@
     ]
   },
   {
-    "route": "/deskdeck/ko/",
+    "route": "/macspacey/ko/",
     "locale": "ko",
     "metadata": {
       "title": "MacSpacey — 작업에 맞게 데스크탑을 바꾸세요.",
@@ -1283,7 +1283,7 @@
         },
         {
           "property": "og:url",
-          "content": "https://ajigu.com/deskdeck/ko/"
+          "content": "https://ajigu.com/macspacey/ko/"
         },
         {
           "property": "og:type",
@@ -1309,37 +1309,37 @@
         },
         {
           "rel": "canonical",
-          "href": "https://ajigu.com/deskdeck/ko/"
+          "href": "https://ajigu.com/macspacey/ko/"
         },
         {
           "rel": "alternate",
           "hreflang": "en",
-          "href": "https://ajigu.com/deskdeck/"
+          "href": "https://ajigu.com/macspacey/"
         },
         {
           "rel": "alternate",
           "hreflang": "zh-Hans",
-          "href": "https://ajigu.com/deskdeck/zh-hans/"
+          "href": "https://ajigu.com/macspacey/zh-hans/"
         },
         {
           "rel": "alternate",
           "hreflang": "zh-Hant",
-          "href": "https://ajigu.com/deskdeck/zh-hant/"
+          "href": "https://ajigu.com/macspacey/zh-hant/"
         },
         {
           "rel": "alternate",
           "hreflang": "ja",
-          "href": "https://ajigu.com/deskdeck/ja/"
+          "href": "https://ajigu.com/macspacey/ja/"
         },
         {
           "rel": "alternate",
           "hreflang": "ko",
-          "href": "https://ajigu.com/deskdeck/ko/"
+          "href": "https://ajigu.com/macspacey/ko/"
         },
         {
           "rel": "alternate",
           "hreflang": "x-default",
-          "href": "https://ajigu.com/deskdeck/"
+          "href": "https://ajigu.com/macspacey/"
         }
       ],
       "structuredData": []
@@ -1348,27 +1348,27 @@
       {
         "code": "en",
         "label": "English",
-        "href": "/deskdeck/"
+        "href": "/macspacey/"
       },
       {
         "code": "zh-Hans",
         "label": "简体中文",
-        "href": "/deskdeck/zh-hans/"
+        "href": "/macspacey/zh-hans/"
       },
       {
         "code": "zh-Hant",
         "label": "繁體中文",
-        "href": "/deskdeck/zh-hant/"
+        "href": "/macspacey/zh-hant/"
       },
       {
         "code": "ja",
         "label": "日本語",
-        "href": "/deskdeck/ja/"
+        "href": "/macspacey/ja/"
       },
       {
         "code": "ko",
         "label": "한국어",
-        "href": "/deskdeck/ko/"
+        "href": "/macspacey/ko/"
       }
     ],
     "heading": "MacSpacey",
@@ -1466,11 +1466,11 @@
         "label": "문의하기"
       },
       {
-        "href": "/deskdeck/privacy/",
+        "href": "/macspacey/privacy/",
         "label": "개인정보 처리방침"
       },
       {
-        "href": "/deskdeck/terms/",
+        "href": "/macspacey/terms/",
         "label": "서비스 약관"
       }
     ],
