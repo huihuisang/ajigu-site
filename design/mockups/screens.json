@@ -129,37 +129,29 @@
     "proof": "Original LogLift app icon from the public source checkout, used as artwork rather than a UI screenshot. No camera color-accuracy claim."
   },
   "design/mockups/screens/dailyapod-discover.webp": {
-    "sha256": "269a721d82f3e2c71064d160cbfa15f26db238a30357023d7c5f7744bb868dff",
+    "sha256": "4806fce58bf27c5392dfb7334b62538246beab7a4ddfdbcd74704ba70860421d",
     "size": [
       1206,
       2622
     ],
     "product": "dailyapod",
     "proof": {
-      "capture": "2026-11-01: sim-use capture of the normal native app. Discoveries landing with live Explore the Universe, Popular Discoveries, and Recent Discoveries shelves. Light appearance; status bar time set to 9:41. No native source edits.",
-      "app": {
-        "version": "2.6.8",
-        "build": "287",
-        "bundleID": "com.linsyorozua.DailyApod"
-      },
-      "simulator": "CB6900CF-6E87-477A-B3F5-739FCFC109F6"
+      "capture": "2026-12-27: Native Discover page with astronomy tool cards; English simulator capture. Captured during the Moon feature development review; converted with cwebp -q 85. Exact capture build number was not recorded.",
+      "sourceSHA256": "0a41f022ed083b1fca11e0a404cfe633b13606193bdec75cb5a12fecb8c66fc9",
+      "sourceFile": "discover-en.png"
     }
   },
   "design/mockups/screens/dailyapod-search.webp": {
-    "sha256": "71ca4930beca6f5cadb9eb8bdedb07d92d2663b432020cff912a5b57c46ed071",
+    "sha256": "31504ba87d165515d736fc54383ce6cd665d19d41b5ca5718a51e1be4902c1e1",
     "size": [
       1206,
       2622
     ],
     "product": "dailyapod",
     "proof": {
-      "capture": "2026-11-01: sim-use capture of the normal native app. APOD search for Nebula, with live matching result images, titles, and dates. Light appearance; status bar time set to 9:41. No native source edits.",
-      "app": {
-        "version": "2.6.8",
-        "build": "287",
-        "bundleID": "com.linsyorozua.DailyApod"
-      },
-      "simulator": "CB6900CF-6E87-477A-B3F5-739FCFC109F6"
+      "capture": "2026-12-27: Native Search landing with APOD recommendations and expandable search control; English simulator capture. Captured during the Moon feature development review; converted with cwebp -q 85. Exact capture build number was not recorded.",
+      "sourceSHA256": "ccf47278619ac36d0cf9798abdb5d858d926a24039f1afc0da10e66cb90a55d4",
+      "sourceFile": "search-en.png"
     }
   },
   "design/mockups/screens/dailyapod-favorites.webp": {
@@ -317,6 +309,45 @@
     "proof": {
       "capture": "DeskDeck preview renderer 77f48628 with Moodsk Sunlit Apartment artwork and isolated sample items, 2026-12-16.",
       "sourceSHA256": "f983b9f03b1ac329eecd806cd109bb5e297b835968e65db8c742404d10c40525"
+    }
+  },
+  "design/mockups/screens/dailyapod-moon.webp": {
+    "sha256": "603efd8968c3a2103986cdf1925b6ff62254f367182109173f69a8b3d7483709",
+    "size": [
+      1206,
+      2622
+    ],
+    "product": "dailyapod",
+    "proof": {
+      "capture": "2026-12-27: Native Moon Phase Calendar in Light appearance, December 9, 2026, showing the real new Moon and observation metrics in one card. Captured during the Moon feature development review; converted with cwebp -q 85. Exact capture build number was not recorded.",
+      "sourceSHA256": "09692f4ee2ad0985d2af506560c79237a873f06b88df198cad078ea3220ec06b",
+      "sourceFile": "light.png"
+    }
+  },
+  "design/mockups/screens/dailyapod-moon-widget.webp": {
+    "sha256": "4cb5f695fd00feecd80f825e673a2a43ed0d922beb775c33daf1a5f7a9e49dea",
+    "size": [
+      1206,
+      2622
+    ],
+    "product": "dailyapod",
+    "proof": {
+      "capture": "2026-12-27: Actual WidgetKit extra-large Moon calendar on the English simulator Home Screen. Captured during the Moon feature development review; converted with cwebp -q 85. Exact capture build number was not recorded.",
+      "sourceSHA256": "c91478038ffc0db29ff5ac70a30e45d3a92bd463c72cae0d874e8a8b81981b54",
+      "sourceFile": "moon-widget-xl-en.png"
+    }
+  },
+  "design/mockups/screens/dailyapod-moon-countdown.webp": {
+    "sha256": "3b1d771d8fbce63a2d4d04e8aa384c19514d27a6f36315d616f4e48cae84f720",
+    "size": [
+      1206,
+      2622
+    ],
+    "product": "dailyapod",
+    "proof": {
+      "capture": "2026-12-27: Actual WidgetKit full Moon countdown on the English simulator Home Screen. Captured during the Moon feature development review; converted with cwebp -q 85. Exact capture build number was not recorded.",
+      "sourceSHA256": "e9606e9406cb702a69a8c600ea1fa7796b758f3549536f123936fa0d73acf565",
+      "sourceFile": "moon-widget-small-en.png"
     }
   }
 }

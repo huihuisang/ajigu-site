@@ -547,7 +547,18 @@ try {
     /dailyapod-home.webp$/,
   );
   assert.equal(await page.locator('[data-view="0"]').getAttribute("aria-checked"), "true");
-  const galleryViews = ["home", "discover", "search", "favorites", "sky", "solar", "mockup"];
+  const galleryViews = [
+    "home",
+    "discover",
+    "search",
+    "favorites",
+    "sky",
+    "solar",
+    "mockup",
+    "moon",
+    "moon-widget",
+    "moon-countdown",
+  ];
   assert.equal(await page.locator("[data-view]").count(), galleryViews.length);
   for (const [index, view] of galleryViews.entries()) {
     await page.locator(`[data-view="${index}"]`).focus();

@@ -195,7 +195,7 @@
         "external": false
       }
     ],
-    "note": "Free download · iPhone, iPad, Mac & Vision Pro",
+    "note": "Free download · iPhone, iPad, Mac & Vision Pro · Moon calendar and updated Discover/Search coming in the next update",
     "sections": [
       {
         "id": "features",
@@ -208,11 +208,11 @@
           },
           {
             "title": "Search the cosmos",
-            "body": "<p>Find pictures by title or keyword—nebulae, galaxies, eclipses, auroras—and jump straight to your favourites.</p>"
+            "body": "<p>Search titles and keywords, expand the search header, or find popular and random APOD pictures in Search.</p>"
           },
           {
             "title": "Home screen widgets",
-            "body": "<p>Choose a daily, random or favourites widget to see astronomy pictures on your Home Screen.</p>"
+            "body": "<p>Alongside picture widgets, explore Moon phase widgets in small, medium, large and extra-large sizes, a full Moon countdown, and a circular Lock Screen widget.</p>"
           },
           {
             "title": "Favourites & iCloud sync",
@@ -221,6 +221,10 @@
           {
             "title": "Translate descriptions",
             "body": "<p>Read supported APOD descriptions in another language. Availability and translation options vary by device, system version and language.</p>"
+          },
+          {
+            "title": "Astronomy tools",
+            "body": "<p>Discover brings astronomy tools together. In the Moon Phase Calendar, swipe across the Moon or tap a date to explore the lunar cycle.</p>"
           },
           {
             "title": "Popular pictures",
@@ -546,7 +550,7 @@
         "external": false
       }
     ],
-    "note": "免费下载 · 支持 iPhone、iPad、Mac 和 Vision Pro",
+    "note": "免费下载 · 支持 iPhone、iPad、Mac 和 Vision Pro · 月相日历及新版发现、搜索功能即将推出",
     "sections": [
       {
         "id": "features",
@@ -559,11 +563,11 @@
           },
           {
             "title": "搜索宇宙",
-            "body": "<p>按标题或关键词搜索——星云、星系、日食、极光——直达你的心头好。</p>"
+            "body": "<p>按标题和关键词搜索，展开搜索标题栏，或在搜索页浏览 APOD 排行榜和随机图片。</p>"
           },
           {
             "title": "桌面小组件",
-            "body": "<p>选择每日、随机或收藏小组件，在主屏幕查看天文图片。</p>"
+            "body": "<p>除了天文图小组件，还可使用小、中、大及特大尺寸的月相小组件、满月倒计时和圆形锁屏小组件。</p>"
           },
           {
             "title": "收藏与 iCloud 同步",
@@ -572,6 +576,10 @@
           {
             "title": "说明文字翻译",
             "body": "<p>在支持的情况下，用其他语言阅读 APOD 说明。可用语言和翻译方式因设备及系统版本而异。</p>"
+          },
+          {
+            "title": "天文工具",
+            "body": "<p>发现页汇集天文工具。在月相日历中，直接滑动月球或点选日期，探索月相变化。</p>"
           },
           {
             "title": "热门图片",
@@ -897,7 +905,7 @@
         "external": false
       }
     ],
-    "note": "免費下載 · 支援 iPhone、iPad、Mac 和 Vision Pro",
+    "note": "免費下載 · 支援 iPhone、iPad、Mac 和 Vision Pro · 月相日曆及新版探索、搜尋功能即將推出",
     "sections": [
       {
         "id": "features",
@@ -910,11 +918,11 @@
           },
           {
             "title": "搜尋宇宙",
-            "body": "<p>按標題或關鍵字搜尋——星雲、星系、日食、極光——直達你的心頭好。</p>"
+            "body": "<p>按標題和關鍵字搜尋，展開搜尋標題列，或在搜尋頁瀏覽 APOD 排行榜和隨機圖片。</p>"
           },
           {
             "title": "桌面小工具",
-            "body": "<p>選擇每日、隨機或收藏小工具，在主畫面查看天文圖片。</p>"
+            "body": "<p>除了天文圖小工具，也可使用小、中、大及特大尺寸的月相小工具、滿月倒數和圓形鎖定畫面小工具。</p>"
           },
           {
             "title": "收藏與 iCloud 同步",
@@ -923,6 +931,10 @@
           {
             "title": "說明文字翻譯",
             "body": "<p>在支援的情況下，以其他語言閱讀 APOD 說明。可用語言與翻譯方式因裝置及系統版本而異。</p>"
+          },
+          {
+            "title": "天文工具",
+            "body": "<p>探索頁匯集天文工具。在月相日曆中，直接滑動月球或點選日期，探索月相變化。</p>"
           },
           {
             "title": "熱門圖片",
@@ -1248,7 +1260,7 @@
         "external": false
       }
     ],
-    "note": "無料ダウンロード · iPhone、iPad、Mac、Vision Pro 対応",
+    "note": "無料ダウンロード · iPhone、iPad、Mac、Vision Pro 対応 · 月相カレンダーと新しい発見・検索機能は次回アップデートで登場予定",
     "sections": [
       {
         "id": "features",
@@ -1261,11 +1273,11 @@
           },
           {
             "title": "宇宙を検索",
-            "body": "<p>タイトルやキーワードで検索——星雲、銀河、日食、オーロラ——お気に入りへすぐジャンプ。</p>"
+            "body": "<p>タイトルやキーワードで検索し、検索ヘッダーを展開できます。人気のAPODやランダムな画像も検索画面から探せます。</p>"
           },
           {
             "title": "ホーム画面ウィジェット",
-            "body": "<p>今日・ランダム・お気に入りのウィジェットから選び、ホーム画面で天文画像を楽しめます。</p>"
+            "body": "<p>天文画像に加え、小・中・大・特大の月相ウィジェット、満月までのカウントダウン、円形のロック画面ウィジェットを使えます。</p>"
           },
           {
             "title": "お気に入りと iCloud 同期",
@@ -1274,6 +1286,10 @@
           {
             "title": "キャプションを翻訳",
             "body": "<p>対応している場合、APOD の説明を別の言語で読めます。利用できる言語や翻訳方法は、デバイスとシステムのバージョンによって異なります。</p>"
+          },
+          {
+            "title": "天文ツール",
+            "body": "<p>発見画面に天文ツールを集めました。月相カレンダーでは、月をスワイプするか日付をタップして月の満ち欠けを調べられます。</p>"
           },
           {
             "title": "人気の写真",
@@ -1599,7 +1615,7 @@
         "external": false
       }
     ],
-    "note": "무료 다운로드 · iPhone, iPad, Mac, Vision Pro 지원",
+    "note": "무료 다운로드 · iPhone, iPad, Mac, Vision Pro 지원 · 달 위상 달력과 새로운 발견·검색 기능은 다음 업데이트에서 제공될 예정입니다",
     "sections": [
       {
         "id": "features",
@@ -1612,11 +1628,11 @@
           },
           {
             "title": "우주 검색",
-            "body": "<p>제목이나 키워드로 검색——성운, 은하, 일식, 오로라——원하는 장면으로 바로 이동합니다.</p>"
+            "body": "<p>제목과 키워드로 검색하고 검색 제목 영역을 펼쳐 보세요. 인기 APOD와 무작위 사진도 검색 화면에서 찾을 수 있습니다.</p>"
           },
           {
             "title": "홈 화면 위젯",
-            "body": "<p>오늘의 사진, 무작위 사진 또는 즐겨찾기 위젯을 골라 홈 화면에서 천문 이미지를 볼 수 있습니다.</p>"
+            "body": "<p>천문 사진 위젯과 함께 소형·중형·대형·특대형 달 위상 위젯, 보름달 카운트다운, 원형 잠금 화면 위젯을 사용할 수 있습니다.</p>"
           },
           {
             "title": "즐겨찾기와 iCloud 동기화",
@@ -1625,6 +1641,10 @@
           {
             "title": "설명 번역",
             "body": "<p>지원되는 경우 APOD 설명을 다른 언어로 읽을 수 있습니다. 사용 가능한 언어와 번역 방식은 기기와 시스템 버전에 따라 다릅니다.</p>"
+          },
+          {
+            "title": "천문 도구",
+            "body": "<p>발견 화면에서 천문 도구를 모아 볼 수 있습니다. 달 위상 달력에서 달을 직접 밀거나 날짜를 눌러 달의 변화를 살펴보세요.</p>"
           },
           {
             "title": "인기 사진",

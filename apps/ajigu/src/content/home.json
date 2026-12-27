@@ -46,7 +46,7 @@
         "art": "dailyapod.jpg",
         "icon": "dailyapod-icon.png",
         "platform": "iPhone",
-        "description": "NASA astronomy pictures, archives and widgets."
+        "description": "NASA astronomy pictures, archives and widgets. Moon features coming soon."
       },
       {
         "id": "tutu",
@@ -307,7 +307,7 @@
         "art": "dailyapod.jpg",
         "icon": "dailyapod-icon.png",
         "platform": "iPhone",
-        "description": "NASA 天文图片、历史档案与小组件。"
+        "description": "NASA 天文图片、历史档案与小组件。月相功能即将推出。"
       },
       {
         "id": "tutu",
@@ -546,7 +546,7 @@
         "art": "dailyapod.jpg",
         "icon": "dailyapod-icon.png",
         "platform": "iPhone",
-        "description": "NASA 天文圖片、歷史檔案與小工具。"
+        "description": "NASA 天文圖片、歷史檔案與小工具。月相功能即將推出。"
       },
       {
         "id": "tutu",
@@ -785,7 +785,7 @@
         "art": "dailyapod.jpg",
         "icon": "dailyapod-icon.png",
         "platform": "iPhone",
-        "description": "NASA の天文画像、アーカイブ、ウィジェット。"
+        "description": "NASA の天文画像、アーカイブ、ウィジェット。月相機能は近日公開予定。"
       },
       {
         "id": "tutu",
@@ -1020,11 +1020,11 @@
       {
         "id": "dailyapod",
         "name": "DailyApod",
-        "url": "https://dailyapod.ajigu.com/",
+        "url": "https://dailyapod.ajigu.com/ko/",
         "art": "dailyapod.jpg",
         "icon": "dailyapod-icon.png",
         "platform": "iPhone",
-        "description": "NASA 천문 이미지와 기록, 홈 화면 위젯."
+        "description": "NASA 천문 이미지와 기록, 홈 화면 위젯. 달 위상 기능 출시 예정."
       },
       {
         "id": "tutu",
