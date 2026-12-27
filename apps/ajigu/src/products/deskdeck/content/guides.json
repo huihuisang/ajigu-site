@@ -1,0 +1,413 @@
+[
+  {
+    "slug": "switch-desktops-on-mac",
+    "cover": "/studio/media/deskdeck/binding.webp",
+    "updated": "2026-12-28",
+    "translations": {
+      "en": {
+        "title": "How to switch desktops on Mac and keep them in order",
+        "description": "Press Control–Left Arrow or Control–Right Arrow to switch between Mac desktops. If the order keeps changing, check two settings in Mission Control.",
+        "steps": [
+          {
+            "title": "How do I create a second desktop?",
+            "body": "Press Control–Up Arrow to open Mission Control. Move the pointer to the top of the screen and click the plus button in the Spaces bar. Drag a window, such as a calendar, onto Desktop 2. Click Desktop 2 to work there."
+          },
+          {
+            "title": "How do I switch desktops with the keyboard?",
+            "body": "Press Control–Left Arrow to go back to Desktop 1, then Control–Right Arrow to return to your calendar. You can also swipe left or right with three or four fingers on a trackpad. If the keys do nothing, check System Settings → Keyboard → Keyboard Shortcuts → Mission Control for the shortcuts to move left and right a space."
+          },
+          {
+            "title": "Why do my Mac desktops keep changing order?",
+            "body": "Go to System Settings → Desktop & Dock → Mission Control. Turn off automatic rearrangement of Spaces based on recent use. Open Mission Control and drag the desktop thumbnails into the order you want. Switch between nonadjacent desktops, then check the strip again."
+          },
+          {
+            "title": "Why does selecting an app take me to another desktop?",
+            "body": "If the thumbnails stay in order but choosing Mail takes you to Desktop 2, look for the separate Mission Control setting that switches to a Space with open windows for the app. Turn it off and try again. Your existing Mail window stays on Desktop 2."
+          },
+          {
+            "title": "Virtual desktops on Mac: Mission Control vs. MacSpacey",
+            "body": "Why are the same files on every desktop? Mission Control separates your windows. Every Space still uses the same Desktop folder, so deleting a file on Desktop 2 also affects Desktop 1. Try opening a different project folder in each desktop’s Finder window. To change the files on the desktop itself, pair each regular desktop with its own Desktop Space in MacSpacey."
+          }
+        ]
+      },
+      "zh-Hans": {
+        "title": "Mac 怎么切换多个桌面？如何固定桌面顺序？",
+        "description": "按 Control 加左右方向键切换桌面。如果桌面总是重新排序，或者点一下应用就跳到别的桌面，分别检查调度中心的两个设置。",
+        "steps": [
+          {
+            "title": "创建第二个桌面",
+            "body": "按 Control 加上方向键打开调度中心，把指针移到屏幕顶部，点右边的加号。把日历窗口拖到“桌面 2”的缩略图上，再点这个缩略图进入新桌面。"
+          },
+          {
+            "title": "用快捷键或触控板来回切换",
+            "body": "按 Control 加左方向键回到桌面 1，再按 Control 加右方向键回到日历。触控板也可以用三指或四指左右轻扫。快捷键没反应时，打开“系统设置”→“键盘”→“键盘快捷键”→“调度中心”，检查向左右移动一个空间的快捷键。"
+          },
+          {
+            "title": "为什么桌面顺序总在变？",
+            "body": "打开“系统设置”→“桌面与程序坞”，找到“调度中心”，关闭根据最近使用情况自动重新排列空间的选项。回到调度中心，把顶部缩略图拖到需要的位置。跳过中间的桌面切换几次，再检查顺序。"
+          },
+          {
+            "title": "为什么点一下应用就跳到别的桌面？",
+            "body": "如果缩略图顺序没变，点“邮件”却跳到了桌面 2，检查同一区域内切换应用时是否移到已有窗口所在空间的选项。关闭后再试一次，原来打开的邮件窗口会留在桌面 2。"
+          },
+          {
+            "title": "为什么两个桌面上有相同的文件？",
+            "body": "macOS 的多个桌面分别管理窗口，共用同一个“桌面”文件夹。在桌面 2 删除文件，桌面 1 也会受影响。可以在每个桌面用访达打开不同的项目文件夹。如果希望桌面上的文件图标也跟着切换，可在 MacSpacey 中为每个普通桌面绑定不同的桌面空间。"
+          }
+        ]
+      },
+      "zh-Hant": {
+        "title": "Mac 如何切換多個桌面並固定排列順序？",
+        "description": "按住 Control 再按左右方向鍵就能切換桌面。桌面順序改變和選取 App 時跳到另一個桌面，各有獨立的設定。",
+        "steps": [
+          {
+            "title": "建立第二個桌面",
+            "body": "按 Control 加向上鍵開啟「指揮中心」，將游標移到螢幕頂端，按一下空間列的加號。將「行事曆」視窗拖到「桌面 2」的縮圖，再按一下縮圖進入新桌面。"
+          },
+          {
+            "title": "用鍵盤快速鍵或觸控式軌跡板切換",
+            "body": "按 Control 加向左鍵回到桌面 1，再按 Control 加向右鍵回到行事曆。也可以用三指或四指在觸控式軌跡板上左右滑動。若按鍵沒有反應，在「系統設定」→「鍵盤」→「鍵盤快速鍵」→「指揮中心」檢查左右移動一個空間的設定。"
+          },
+          {
+            "title": "桌面順序為什麼會改變？",
+            "body": "前往「系統設定」→「桌面與 Dock」，在「指揮中心」關閉依最近使用情況自動重新排列空間的選項。再打開指揮中心，拖移上方縮圖排好順序。跳過中間的桌面來回切換幾次，確認順序維持不變。"
+          },
+          {
+            "title": "為什麼按一下 App 就跳到其他桌面？",
+            "body": "若縮圖順序沒變，選取「郵件」卻跳到桌面 2，請在同一區檢查切換 App 時是否移到已有視窗的空間。關閉這個選項再試一次，原本的郵件視窗會留在桌面 2。"
+          },
+          {
+            "title": "為什麼每個桌面都有相同的檔案？",
+            "body": "macOS 的空間會分開視窗，但共用「桌面」檔案夾。在桌面 2 刪除檔案也會影響桌面 1。可以在各桌面的 Finder 視窗開啟不同專案檔案夾。希望桌面上的檔案也跟著切換時，可用 MacSpacey 將每個一般桌面綁定到不同的桌面空間。"
+          }
+        ]
+      },
+      "ja": {
+        "title": "Macでデスクトップを切り替える",
+        "description": "Mission Controlで作業ごとにウインドウを分け、必要な操作スペースへ素早く移動します。",
+        "steps": [
+          {
+            "title": "操作スペースを追加する",
+            "body": "Control＋上矢印でMission Controlを開き、画面上部のSpacesバーにある「＋」をクリックします。新しいデスクトップが表示されたことを確認してください。"
+          },
+          {
+            "title": "ウインドウを移して切り替える",
+            "body": "Mission Controlで、例えば仕事用のSafariウインドウを新しいデスクトップのサムネールへドラッグします。Control＋左右矢印で切り替え、移したウインドウがあることを確認します。"
+          },
+          {
+            "title": "順番が変わるとき",
+            "body": "「システム設定」＞「デスクトップとDock」のMission Controlで「最新の使用状況に基づいて操作スペースを自動的に並べ替える」をオフにします。左右に移動しても順番が保たれるか確認します。"
+          },
+          {
+            "title": "アプリを選ぶと別のスペースに移るとき",
+            "body": "同じMission Control設定にある「アプリケーションの切り替えで、アプリケーションのウインドウが開いている操作スペースに移動」をオフにします。これは自動並べ替えとは別の設定です。"
+          },
+          {
+            "title": "同じファイルが見える理由",
+            "body": "操作スペースはデスクトップフォルダを共有するため、通常はどのスペースにも同じファイルが表示されます。MacSpaceyはデスクトップ上のファイル表示を管理するもので、アプリのウインドウはMission Controlで整理します。 別のスペースでも同じファイルなので、片方のデスクトップからだけ消す目的でゴミ箱に入れないでください。"
+          }
+        ]
+      },
+      "ko": {
+        "title": "Mac에서 데스크탑 전환하기",
+        "description": "Mission Control에서 작업별로 윈도우를 나누고 필요한 공간으로 빠르게 이동합니다.",
+        "steps": [
+          {
+            "title": "새로운 데스크탑 추가하기",
+            "body": "Control＋위쪽 화살표를 눌러 Mission Control을 연 다음 화면 상단 Spaces 막대의 ‘＋’를 클릭합니다. 새로운 데스크탑이 생겼는지 확인합니다."
+          },
+          {
+            "title": "윈도우를 옮기고 전환하기",
+            "body": "Mission Control에서 예를 들어 업무용 Safari 윈도우를 새 데스크탑의 축소판으로 드래그합니다. Control＋왼쪽 또는 오른쪽 화살표로 전환해 옮긴 윈도우를 확인합니다."
+          },
+          {
+            "title": "데스크탑 순서가 바뀌는 경우",
+            "body": "‘시스템 설정’＞‘데스크탑 및 Dock’의 Mission Control에서 최근 사용 순서에 따라 Spaces를 자동으로 재정렬하는 옵션을 끕니다. 데스크탑을 오가며 순서가 유지되는지 확인합니다."
+          },
+          {
+            "title": "앱을 선택할 때 다른 Space로 이동하는 경우",
+            "body": "같은 Mission Control 설정에서 ‘응용 프로그램으로 전환할 때, 응용 프로그램에 대해 윈도우가 열려 있는 Space로 전환’을 끕니다. 이 옵션은 자동 재정렬과 별개입니다."
+          },
+          {
+            "title": "같은 파일이 보이는 이유",
+            "body": "Spaces는 데스크탑 폴더를 공유하므로 일반적으로 각 Space에 같은 파일이 표시됩니다. MacSpacey는 데스크탑 파일 보기를 관리하며, 앱 윈도우는 Mission Control에서 정리합니다. 같은 파일이므로 한 데스크탑에서만 감추려고 휴지통으로 옮기지 마세요."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "hide-desktop-icons-on-mac",
+    "cover": "/studio/media/deskdeck/styles.webp",
+    "updated": "2026-12-28",
+    "translations": {
+      "en": {
+        "title": "How to hide desktop icons on Mac without deleting files",
+        "description": "Hide files before sharing your screen, keep them accessible in Finder, or remove just the Macintosh HD icon. Here’s how to bring everything back.",
+        "steps": [
+          {
+            "title": "How to hide your Mac desktop before screen sharing",
+            "body": "For a client review, share just the slide window in Zoom or your meeting app. Check the preview with the slides open, then leave the slideshow and check again. If you need the whole screen for a live demo, close private windows and silence notifications first."
+          },
+          {
+            "title": "Hide desktop items and keep your files in Finder",
+            "body": "On macOS Sonoma 14 or later, open System Settings → Desktop & Dock. Under Show Items, turn off On Desktop. If you use Stage Manager, check In Stage Manager too. Open Finder and press Shift–Command–D to check that your Desktop files are still there."
+          },
+          {
+            "title": "Why do the icons come back when I click the wallpaper?",
+            "body": "Clicking the desktop can reveal hidden items. Widgets also have their own visibility settings under Desktop & Dock. Rehearse the click you’ll use to leave the slideshow and check the sharing preview again. If the file names must stay private, share just the window."
+          },
+          {
+            "title": "How do I hide only Macintosh HD or an external drive?",
+            "body": "In Finder, choose Finder → Settings → General. Under the items shown on the desktop, clear Hard disks or External disks. This changes the icons for that whole category. The drive stays mounted, and your documents remain visible."
+          },
+          {
+            "title": "Restore your usual desktop after the call",
+            "body": "Stop sharing, then restore the Show Items, widget or Finder options you changed. For a weekly review, make a blank Desktop Space in MacSpacey, name it Demo and add only your example files. Test switching to Demo and back before the meeting. Open windows still need a separate check."
+          }
+        ]
+      },
+      "zh-Hans": {
+        "title": "Mac 怎么隐藏桌面图标，又不删除文件？",
+        "description": "共享屏幕前暂时收起桌面文件，或只隐藏硬盘图标。文件仍可从访达打开，会议结束后也能恢复显示。",
+        "steps": [
+          {
+            "title": "只需要演示幻灯片时，共享单个窗口",
+            "body": "在会议软件里选择幻灯片窗口，查看共享预览。如果还要切换到其他应用演示，需要共享整块屏幕，先关掉私人窗口，检查通知和桌面小组件。"
+          },
+          {
+            "title": "关掉桌面项目的显示",
+            "body": "在 macOS 14 或更高版本中，打开“系统设置”→“桌面与程序坞”。找到“显示项目”，取消勾选“在桌面上”。如果启用了台前调度，也检查对应选项。切到访达，按 Shift-Command-D，确认文件仍在“桌面”文件夹里。"
+          },
+          {
+            "title": "为什么点一下墙纸，图标又出现了？",
+            "body": "点按桌面可能暂时显示隐藏的项目。小组件也有单独的显示设置。演示前先试一次退出全屏幻灯片，看看共享画面里能否读到文件名。如果文件名不能外露，尽量只共享指定窗口。"
+          },
+          {
+            "title": "只想隐藏 Macintosh HD 或外接硬盘？",
+            "body": "从访达菜单打开“设置”→“通用”，在桌面显示项目中取消勾选“硬盘”或“外置磁盘”。这会隐藏同类磁盘的图标，磁盘仍保持连接，普通文件照常显示。"
+          },
+          {
+            "title": "会议结束后怎么恢复？",
+            "body": "先停止共享，再重新勾选之前改过的显示选项。如果经常演示同一个项目，也可以在 MacSpacey 里准备一个只显示示例文件的桌面空间，会后切回原来的空间。每次共享前仍要检查打开的窗口。"
+          }
+        ]
+      },
+      "zh-Hant": {
+        "title": "如何隱藏 Mac 桌面圖像又保留檔案？",
+        "description": "分享螢幕前暫時隱藏桌面項目，或只隱藏磁碟圖像。你仍可從 Finder 開啟檔案，會後也能恢復顯示。",
+        "steps": [
+          {
+            "title": "簡報時優先分享單一視窗",
+            "body": "在會議 App 選取簡報視窗，確認分享預覽中沒有出現桌面。若需要在簡報和示範程式之間切換，必須分享整個螢幕，請先關閉私人視窗並檢查通知。"
+          },
+          {
+            "title": "關閉桌面項目顯示",
+            "body": "在 macOS 14 或以上版本，打開「系統設定」→「桌面與 Dock」，找到「顯示項目」，取消勾選在桌面顯示的選項。若有使用「幕前調度」，也請檢查對應選項。切到 Finder，按 Shift-Command-D 確認檔案仍在「桌面」檔案夾。"
+          },
+          {
+            "title": "為什麼按一下背景圖片，圖像又出現了？",
+            "body": "按一下桌面可能暫時顯示隱藏的項目。小工具也有獨立的顯示設定。預演一次結束全螢幕簡報的動作，看看分享畫面能否看到檔名。若檔名不能曝光，請只分享指定視窗。"
+          },
+          {
+            "title": "只想隱藏 Macintosh HD 或外接磁碟？",
+            "body": "從 Finder 選單開啟「設定」→「一般」，在顯示於桌面的項目中取消勾選硬碟或外接磁碟。這會隱藏同類磁碟的圖像，磁碟仍保持連接，一般檔案照常顯示。"
+          },
+          {
+            "title": "會議結束後恢復顯示",
+            "body": "先停止分享，再勾回先前變更的選項。經常示範同一個專案時，也可以在 MacSpacey 準備只顯示範例檔案的桌面空間，會後切回原本的空間。每次分享前仍須檢查開啟中的視窗。"
+          }
+        ]
+      },
+      "ja": {
+        "title": "画面共有前にMacのデスクトップアイコンを隠す",
+        "description": "macOS 14以降で、画面に映るデスクトップ項目を減らす方法です。",
+        "steps": [
+          {
+            "title": "共有する範囲を選ぶ",
+            "body": "会議アプリで画面全体ではなく、共有したいウインドウだけを選びます。例えばプレゼン資料のウインドウを選び、共有プレビューにデスクトップが映っていないか確認します。"
+          },
+          {
+            "title": "デスクトップ項目の表示をオフにする",
+            "body": "「システム設定」＞「デスクトップとDock」の「項目を表示」で、「デスクトップ上」と「ステージマネージャ内」のチェックを外します。壁紙をクリックすると項目が一時的に再表示される場合があるため、共有前に表示状態を確認します。"
+          },
+          {
+            "title": "Finderの表示も確認する",
+            "body": "表示をオフにしてもファイルは削除されず、Finderの「デスクトップ」から開けます。外付けディスクのアイコンはFinder＞「設定」＞「一般」のデスクトップに表示する項目でも個別に設定できます。 「ハードディスク」のチェックを外すと、Macintosh HDのアイコンを隠せます。"
+          },
+          {
+            "title": "共有後に元へ戻す",
+            "body": "「デスクトップとDock」に戻り、先ほど外した項目にチェックを入れ直します。デスクトップにアイコンが戻ったことを確認してください。 Finderの設定も変更した場合は元に戻します。"
+          },
+          {
+            "title": "機密情報は別途守る",
+            "body": "アイコンを隠してもファイルへのアクセスは制限されません。通知や別のウインドウにも情報が映ることがあるため、共有プレビューを確認し、必要なら共有を停止してください。"
+          }
+        ]
+      },
+      "ko": {
+        "title": "화면 공유 전에 Mac 데스크탑 아이콘 가리기",
+        "description": "macOS 14 이상에서 화면에 보이는 데스크탑 항목을 줄이는 방법입니다.",
+        "steps": [
+          {
+            "title": "공유할 범위 선택하기",
+            "body": "화상 회의 앱에서 전체 화면 대신 필요한 윈도우만 공유합니다. 예를 들어 발표 자료 윈도우를 선택한 뒤 공유 미리보기에서 데스크탑이 보이지 않는지 확인합니다."
+          },
+          {
+            "title": "데스크탑 항목 표시 끄기",
+            "body": "‘시스템 설정’＞‘데스크탑 및 Dock’의 ‘항목 보기’에서 ‘데스크탑에서’와 ‘스테이지 매니저에서’를 모두 해제합니다. 배경화면을 클릭하면 항목이 일시적으로 다시 나타날 수 있으므로 공유 전에 확인합니다."
+          },
+          {
+            "title": "Finder에서도 확인하기",
+            "body": "표시를 꺼도 파일은 삭제되지 않으며 Finder의 ‘데스크탑’에서 열 수 있습니다. 외장 디스크 아이콘은 Finder＞‘설정’＞‘일반’의 데스크탑 표시 항목에서도 따로 설정할 수 있습니다. ‘하드 디스크’를 해제하면 Macintosh HD 아이콘을 숨길 수 있습니다."
+          },
+          {
+            "title": "공유 후 원래대로 돌리기",
+            "body": "‘데스크탑 및 Dock’으로 돌아가 해제했던 항목을 다시 선택합니다. 아이콘이 데스크탑에 돌아왔는지 확인합니다. Finder 설정도 변경했다면 원래대로 복원합니다."
+          },
+          {
+            "title": "민감한 정보는 따로 보호하기",
+            "body": "아이콘을 가려도 파일 접근이 제한되지는 않습니다. 알림이나 다른 윈도우에도 정보가 보일 수 있으므로 공유 미리보기를 확인하고 필요하면 공유를 중단합니다."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "mac-work-personal-profiles",
+    "cover": "/studio/media/deskdeck/gaming.webp",
+    "updated": "2026-12-28",
+    "translations": {
+      "en": {
+        "title": "How to use Mac profiles for work and personal tasks",
+        "description": "Choose Safari profiles for two website logins, macOS users for separate accounts, or desktop spaces for project files. Try each setup with a quick check.",
+        "steps": [
+          {
+            "title": "How to separate work and personal life on one Mac",
+            "body": "Start with a calendar you use in both roles. In Safari 17 or later, choose Safari → Settings → Profiles. Create a Work profile with a distinct color. Your old browsing data stays in the default Personal profile. Sign in to your work calendar in a Work window, then check your usual calendar in a Personal window."
+          },
+          {
+            "title": "Do Safari profiles share cookies, history or passwords?",
+            "body": "Profiles keep cookies, browsing history and website data separate. They share saved password and AutoFill information. A work login may still appear as a suggestion in a personal window. If someone else uses the Mac, give them their own macOS user account."
+          },
+          {
+            "title": "Use Focus modes to silence work notifications after hours",
+            "body": "In System Settings → Focus, choose a personal Focus and silence notifications from work apps. Set a schedule and check who can still reach you. A Focus can quiet work messages while leaving your accounts signed in."
+          },
+          {
+            "title": "Keep the work files off your personal desktop",
+            "body": "For separate windows, open Mission Control and move the work calendar to a second desktop. Both desktops still show the same Desktop folder. For different visible files in one login, create Work and Personal Desktop Spaces in MacSpacey. Check that your client brief disappears when you switch to Personal and returns when you switch back. Hidden files remain accessible to that user."
+          },
+          {
+            "title": "When should I switch between macOS user accounts?",
+            "body": "For separate home folders and individual sign-ins, ask an administrator to open System Settings → Users & Groups → Add User. Choose a standard account for everyday use. Search System Settings for Fast User Switching to move between signed-in accounts without closing all your apps. Check shared folders and cloud accounts separately."
+          }
+        ]
+      },
+      "zh-Hans": {
+        "title": "如何在同一台 Mac 上分开工作和个人使用？",
+        "description": "同一个网站登录两个账号，可以用 Safari 浏览器的用户场景。需要分开桌面文件、通知或系统登录时，分别选择适合的设置。",
+        "steps": [
+          {
+            "title": "如何同时登录工作和个人日历？",
+            "body": "用 Safari 17 或更高版本打开“Safari 浏览器”→“设置”→“用户场景”，新建“工作”场景并选一种醒目的颜色。原有浏览数据留在默认的“个人”场景。用工作窗口登录公司日历，再打开个人窗口，核对两个窗口登录的账号。"
+          },
+          {
+            "title": "不同的 Safari 用户场景共用密码吗？",
+            "body": "浏览历史记录、Cookie 和网站数据分别保存，密码和自动填充信息仍然共享。个人窗口可能提示填入工作账号。如果有其他人使用这台电脑，建议给对方单独的 macOS 用户账户。"
+          },
+          {
+            "title": "下班后怎样停止工作提醒？",
+            "body": "在“系统设置”→“专注模式”中选择个人专注模式，将工作应用的通知静音并设定时间。检查仍允许联系你的人。这样可以保留登录状态，到了下班时间自动减少打扰。"
+          },
+          {
+            "title": "只分开桌面文件，需要切换用户吗？",
+            "body": "可以在调度中心把工作日历放到另一个桌面。两个桌面仍共用“桌面”文件夹。想切换可见文件，可在 MacSpacey 里分别创建工作和个人桌面空间。切去个人空间时检查客户资料是否隐藏，切回时检查它是否重新出现。同一用户仍能访问这些文件。"
+          },
+          {
+            "title": "什么时候应该新建 Mac 用户？",
+            "body": "需要独立的个人文件夹和登录身份时，请管理员在“系统设置”→“用户与群组”里添加用户。日常使用可选标准账户。在系统设置里搜索“快速用户切换”，就能保留已打开的应用并切换账户。另行检查共享文件夹和云端账号。"
+          }
+        ]
+      },
+      "zh-Hant": {
+        "title": "如何在同一台 Mac 分開工作與私人用途？",
+        "description": "用 Safari 主題類別登入同一網站的兩個帳號。若要分開桌面檔案、通知或登入身分，則可分別設定空間、專注模式和使用者帳號。",
+        "steps": [
+          {
+            "title": "如何同時登入公司和個人行事曆？",
+            "body": "在 Safari 17 或以上版本開啟 Safari →「設定」→「主題類別」，為工作建立一個容易辨識的顏色。原有瀏覽資料會留在預設的個人主題類別。用工作視窗登入公司行事曆，再開啟個人視窗，確認兩邊各自登入了正確的帳號。"
+          },
+          {
+            "title": "不同的 Safari 主題類別會共用密碼嗎？",
+            "body": "瀏覽記錄、Cookie 和網站資料分開儲存，密碼和自動填寫資訊仍然共用。個人視窗可能建議填入工作帳號。若其他人也會使用這台 Mac，請為對方建立獨立的 macOS 使用者帳號。"
+          },
+          {
+            "title": "下班後如何關閉工作提醒？",
+            "body": "在「系統設定」→「專注模式」選擇個人專注模式，將工作 App 的通知設為靜音，並設定排程。確認哪些人仍可聯絡你。下班後可以保留登入狀態，又能減少通知。"
+          },
+          {
+            "title": "只想分開桌面檔案，需要切換使用者嗎？",
+            "body": "用「指揮中心」將工作行事曆移到另一個桌面，兩個桌面仍共用「桌面」檔案夾。若要切換可見檔案，可在 MacSpacey 建立工作與個人兩個空間。切到個人空間時檢查客戶資料是否隱藏，切回來確認資料重新出現。同一位使用者仍可存取這些檔案。"
+          },
+          {
+            "title": "什麼時候應該新增 Mac 使用者？",
+            "body": "需要獨立的個人專屬檔案夾和登入身分時，請管理者在「系統設定」→「使用者與群組」新增使用者。日常使用可選標準帳號。在系統設定搜尋「快速使用者切換」，就能保留開啟的 App 並切換帳號。另行檢查共享檔案夾和雲端帳號。"
+          }
+        ]
+      },
+      "ja": {
+        "title": "1台のMacで仕事とプライベートを分ける",
+        "description": "ブラウザ、通知、ウインドウを整理し、必要に応じてユーザアカウントを分けます。",
+        "steps": [
+          {
+            "title": "Safariのプロファイルを作る",
+            "body": "Safari 17以降でSafari＞「設定」＞「プロファイル」を開き、仕事用と個人用を作成します。履歴やCookieは分かれますが、パスワードは共有されるため、安全なアカウント分離の代わりにはなりません。"
+          },
+          {
+            "title": "集中モードを使う",
+            "body": "「システム設定」＞「集中モード」で仕事用のモードを設定し、通知を許可する人やアプリを選びます。仕事中に不要な通知が届かないか確認します。"
+          },
+          {
+            "title": "ウインドウを分ける",
+            "body": "Mission Controlで操作スペースを追加し、仕事用のウインドウを一方へドラッグします。例えば仕事用Safariと個人用Safariを別々に配置し、Control＋左右矢印で行き来します。"
+          },
+          {
+            "title": "厳密に分けるならユーザを追加する",
+            "body": "「システム設定」＞「ユーザとグループ」で別のユーザを追加します。システム設定で「ユーザの簡易切り替え」を検索し、メニューバーなどに表示すると、ログアウトせずにアカウントを切り替えられます。"
+          },
+          {
+            "title": "デスクトップ表示の境界を知る",
+            "body": "MacSpaceyで仕事用と個人用のデスクトップファイル表示を整理できますが、ファイルへの安全なアクセス分離は提供しません。機密性が必要なら別ユーザを使い、会社の管理方針に従ってください。"
+          }
+        ]
+      },
+      "ko": {
+        "title": "Mac 한 대에서 업무와 개인 생활 나누기",
+        "description": "브라우저와 알림, 윈도우를 정리하고 필요하면 사용자 계정을 분리합니다.",
+        "steps": [
+          {
+            "title": "Safari 프로파일 만들기",
+            "body": "Safari 17 이상에서 Safari＞‘설정’＞‘프로파일’을 열고 업무용과 개인용 프로파일을 만듭니다. 방문 기록과 쿠키는 분리되지만 암호는 공유되므로 안전한 계정 분리를 대신하지는 못합니다."
+          },
+          {
+            "title": "집중 모드 설정하기",
+            "body": "‘시스템 설정’＞‘집중 모드’에서 업무용 모드를 설정하고 알림을 허용할 사람과 앱을 선택합니다. 업무 중 불필요한 알림이 오지 않는지 확인합니다."
+          },
+          {
+            "title": "윈도우 나누기",
+            "body": "Mission Control에서 Space를 추가하고 업무용 윈도우를 그곳으로 드래그합니다. 예를 들어 업무용 Safari와 개인용 Safari를 서로 다른 Space에 두고 Control＋왼쪽 또는 오른쪽 화살표로 오갑니다."
+          },
+          {
+            "title": "확실히 나누려면 사용자 추가하기",
+            "body": "‘시스템 설정’＞‘사용자 및 그룹’에서 별도 사용자를 추가합니다. 시스템 설정에서 ‘빠른 사용자 전환’을 검색한 뒤 메뉴 막대 등에 표시하면 로그아웃하지 않고 계정을 전환할 수 있습니다."
+          },
+          {
+            "title": "데스크탑 보기의 한계 알아두기",
+            "body": "MacSpacey로 업무용과 개인용 데스크탑 파일 보기를 정리할 수 있지만 파일 접근을 보안상 분리하지는 않습니다. 기밀 정보에는 별도 사용자를 사용하고 회사의 관리 정책을 따르세요."
+          }
+        ]
+      }
+    }
+  }
+]

@@ -41,11 +41,21 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
       .map((file) => `/moodsk/${prefix}tutorials/${file.slice(0, -3)}/`);
     return ["ja", "ko"].includes(locale) ? [`/moodsk/${prefix}tutorials/`, ...routes] : routes;
   }));
+  const desktopGuides = JSON.parse(
+    await readFile(new URL("apps/ajigu/src/products/deskdeck/content/guides.json", root), "utf8"),
+  );
+  const desktopPages = generated.filter((page) => page.route.startsWith("/macspacey/"));
+  for (const { slug, translations } of desktopGuides) {
+    assert.deepEqual(Object.keys(translations).sort(), desktopPages.map((page) => page.locale).sort(), slug);
+    for (const { title, description, steps } of Object.values(translations)) {
+      assert.ok(title && description && steps.length && steps.every((step) => step.title && step.body), slug);
+    }
+  }
   const expectedRoutes = [
     ...routes,
     ...generated.map((page) => page.route),
-    ...generated.filter((page) => page.route.startsWith("/macspacey/")).flatMap(({ route, tutorials }) =>
-      ["guides", ...tutorials.map(({ slug }) => "guides/" + slug)].map((folder) => route.replace("/macspacey/", `/macspacey/${folder}/`))
+    ...desktopPages.flatMap(({ route, tutorials }) =>
+      ["guides", ...[...tutorials, ...desktopGuides].map(({ slug }) => "guides/" + slug)].map((folder) => route.replace("/macspacey/", `/macspacey/${folder}/`))
     ),
     "/walkbox/privacy/",
     "/typenote/guides/keyboard-sounds-not-working/",

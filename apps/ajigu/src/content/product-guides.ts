@@ -13,6 +13,7 @@ import { gosleepGuides } from "../products/gosleep/content/guides";
 import { correctTypeNoteGuide } from "./typenote-guide-presentation";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
+import desktopGuides from "../products/deskdeck/content/guides.json";
 import deskdeck from "../products/deskdeck/content/pages.json";
 import nameplate from "./nameplate.json";
 import {
@@ -135,6 +136,31 @@ const moodskTopics = {
     ko: "데스크탑 설정",
   },
 };
+const desktopDirectoryCopy: Record<string, { title: string; description: string }> = {
+  en: {
+    title: "MacSpacey · Mac desktop organizer guides",
+    description:
+      "Learn how to use multiple desktops on Mac, hide icons for a screen share and separate work files from personal projects.",
+  },
+  "zh-Hans": {
+    title: "MacSpacey · Mac 桌面整理指南",
+    description: "在 Mac 上切换多个桌面，共享屏幕前隐藏图标，分开工作与个人文件。",
+  },
+  "zh-Hant": {
+    title: "MacSpacey · Mac 桌面整理指南",
+    description: "在 Mac 切換多個桌面、分享螢幕前隱藏圖像，並分開工作與個人檔案。",
+  },
+  ja: {
+    title: "MacSpacey · Macのデスクトップ整理ガイド",
+    description:
+      "複数のデスクトップの切り替え方、画面共有前にアイコンを隠す方法、仕事と個人のファイルの分け方を紹介します。",
+  },
+  ko: {
+    title: "MacSpacey · Mac 데스크탑 정리 가이드",
+    description:
+      "여러 데스크탑을 전환하고 화면 공유 전에 아이콘을 숨기거나 업무 파일과 개인 파일을 구분하는 방법을 알아보세요.",
+  },
+};
 const moodskDirectoryCopy = {
   ja: {
     title: "Macのデスクトップをカスタマイズするガイド",
@@ -163,6 +189,7 @@ export interface GeneratedGuide extends GuideEntry {
   steps: GuideStep[];
   body?: string;
   trustedHtml?: boolean;
+  related?: string[];
   updated?: string;
   slug?: string;
   markdown?: MarkdownInstance<MoodskFrontmatter>;
@@ -366,10 +393,35 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
   }
   if (id === "deskdeck") {
     const page = deskdeck.find((p) => p.locale === locale) || deskdeck[0];
-    return page.tutorials.map(({ slug, title, description, steps, cover }, index) => ({
+    const tutorials = page.tutorials.map(({ slug, title, description, steps, cover }, index) => ({
       ...item(slug, title, description, steps, cover),
+      slug,
+      updated: slug === "moodsk-styles" ? undefined : "2026-12-28",
       index: number(index),
     }));
+    const guides = desktopGuides.map(({ slug, cover, translations, updated }, index) => {
+      const { title, description, steps } = translations[page.locale as keyof typeof translations];
+      return {
+        ...item(slug, title, description, steps, cover),
+        slug,
+        updated,
+        index: number(tutorials.length + index),
+      };
+    });
+    const companion: Record<string, string> = {
+      "switch-desktops-on-mac": "mission-control",
+      "hide-desktop-icons-on-mac": "moodsk-styles",
+      "mac-work-personal-profiles": "switch-spaces",
+    };
+    return [
+      ...tutorials.map((tutorial) => ({ ...tutorial, related: guides.map(({ href }) => href) })),
+      ...guides.map((guide) => ({
+        ...guide,
+        related: tutorials
+          .filter(({ slug }) => slug === companion[guide.slug])
+          .map(({ href }) => href),
+      })),
+    ];
   }
   if (id === "walkbox") {
     const page = walkbox.find((p) => p.locale === locale) || walkbox[0];
@@ -432,8 +484,10 @@ export function productGuides(id: StoryProduct, requestedLocale: string): GuideC
   let title = `${storyProducts[id][0]} · ${copy.guides}`;
   let description = product.intro;
   let version: string | undefined;
-  let entries: GuideEntry[] = generatedGuides(id, locale);
+  const generated = generatedGuides(id, locale);
+  let entries: GuideEntry[] = generated;
 
+  if (id === "deskdeck") ({ title, description } = desktopDirectoryCopy[locale]);
   if (id === "moodsk" && (locale === "ja" || locale === "ko")) {
     ({ title, description } = moodskDirectoryCopy[locale]);
   }
@@ -494,7 +548,14 @@ export function productGuides(id: StoryProduct, requestedLocale: string): GuideC
     description,
     version,
     entries,
-    featured: entries.slice(0, 3),
+    featured:
+      id === "deskdeck"
+        ? generated.filter(({ slug }) =>
+            ["switch-spaces", "hide-desktop-icons-on-mac", "mac-work-personal-profiles"].includes(
+              slug ?? "",
+            ),
+          )
+        : entries.slice(0, 3),
     topics:
       id === "moodsk"
         ? [
