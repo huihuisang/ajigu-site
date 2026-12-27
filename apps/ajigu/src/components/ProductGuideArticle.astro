@@ -45,7 +45,7 @@ const metadata = resourceMetadata({
   description: guide.description,
   languages,
   product: id,
-  image: id === "moodsk" ? guide.cover : undefined,
+  image: id === "moodsk" || id === "deskdeck" ? guide.cover : undefined,
   structuredData: guide.updated
     ? [
         {
@@ -81,7 +81,9 @@ const metadata = resourceMetadata({
     {catalog}
     guide={entry}
     {contents}
-    related={markdown?.frontmatter.related?.map((slug) => `${catalog.href}${slug}/`)}
+    related={
+      guide.related ?? markdown?.frontmatter.related?.map((slug) => `${catalog.href}${slug}/`)
+    }
     cover={markdown || id === "dailyapod" ? undefined : guide.cover}
     action={source.action}
     updated={guide.updated}
