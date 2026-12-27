@@ -19,7 +19,7 @@ export const storyProducts = {
   dailyapod: ["DailyApod", ["iPhone", "iPad", "Mac", "Apple Vision Pro"]],
   typenote: ["TypeNote", ["Mac"]],
   loglift: ["LogLift", ["Mac"]],
-  deskdeck: ["DeskDeck", ["Mac"]],
+  deskdeck: ["MacSpacey", ["Mac"]],
   walkbox: ["走走看", ["iPhone"]],
   nameplate: ["Nameplate Studio", ["Web"]],
 } as const;
@@ -59,9 +59,13 @@ export function productSource(
       action: { href: release, label: t.hero.cta1, external: true },
     };
   }
+  if (id === "deskdeck") {
+    const page = deskdeck.find((item) => item.locale === locale) || deskdeck[0];
+    const contact = page.sections.find((section) => section.id === "download")!.links![0];
+    return { route: page.route, intro: page.intro, action: contact };
+  }
   const pages = pageData[id];
   const source = pages.find((page) => normalizeLocale(page.locale) === locale) || pages[0];
-  const page =
-    id === "loglift" || id === "walkbox" || id === "deskdeck" ? source : migrateContent(source, id);
+  const page = id === "loglift" || id === "walkbox" ? source : migrateContent(source, id);
   return { route: page.route, intro: page.intro, action: page.actions[0] };
 }

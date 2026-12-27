@@ -267,5 +267,61 @@
     "height": 1080,
     "bytes": 236498,
     "sha256": "9f15ec8da8f119ef19b7e392eba1a03b4e4ea9a8fcc546b62817f12ffe05aaf6"
+  },
+  "deskdeck/tasks.mp4": {
+    "width": 1728,
+    "height": 1080,
+    "bytes": 5236590,
+    "sha256": "46e9da5ef9c39ced1c5f6870492b835bce9cf7d349d254cb32c559329cf0f03c",
+    "duration": 22.566667
+  },
+  "deskdeck/tasks.webp": {
+    "width": 1920,
+    "height": 1200,
+    "bytes": 221648,
+    "sha256": "b38d82d60c0d45c6c41cf2fff777d8c6e70b25ac1e10ea0c595944e799e30fc0"
+  },
+  "deskdeck/design.webp": {
+    "width": 1920,
+    "height": 1200,
+    "bytes": 241662,
+    "sha256": "51ee9fbeb79ae55c66f9e813a0876988b5c96bf0215600d58f7240e6217be009"
+  },
+  "deskdeck/gaming.webp": {
+    "width": 1920,
+    "height": 1200,
+    "bytes": 221484,
+    "sha256": "df993b7c21ab3b6674823444d160be1eacf94a2bdf717118c70b928fd15923d5"
+  },
+  "deskdeck/development.webp": {
+    "width": 1920,
+    "height": 1200,
+    "bytes": 248858,
+    "sha256": "09e87b9865a57b7cd177310c0f71c5bfe3eefb7f9e595a7ecc3a3bdff43a3a87"
+  },
+  "deskdeck/panel.webp": {
+    "width": 1920,
+    "height": 1283,
+    "bytes": 184514,
+    "sha256": "8e79bece0db45b967a06920d3892dda4c5b15a7146e87d11f51e43c951907696"
+  },
+  "deskdeck/binding.webp": {
+    "width": 1376,
+    "height": 774,
+    "bytes": 43828,
+    "sha256": "e2288144b15590f9f652d33c75417c6b4c282743dd13ba24f963f7518f2ab9d9"
+  },
+  "deskdeck/search-panel.webp": {
+    "width": 1376,
+    "height": 774,
+    "bytes": 30336,
+    "sha256": "61c3caa55431e3a52783c1a4aaee5fe085799af3b34d6a8c36c2c1a9376ed51e"
+  },
+  "deskdeck/tasks-small.mp4": {
+    "width": 960,
+    "height": 600,
+    "bytes": 1868327,
+    "sha256": "58fde3c375310774df3682d0383b9ef8cd10d4c8cdd0dbb01f71edadd052d451",
+    "duration": 22.583333
   }
 }

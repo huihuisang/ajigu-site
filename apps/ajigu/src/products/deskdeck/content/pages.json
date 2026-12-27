@@ -3,19 +3,19 @@
     "route": "/deskdeck/",
     "locale": "en",
     "metadata": {
-      "title": "DeskDeck — Switch desktops. Bring your files along.",
+      "title": "MacSpacey — A Mac desktop for every task",
       "meta": [
         {
           "name": "description",
-          "content": "Keep the whole shoot on one Mac desktop and just the lookbook on the next. Bind each space in DeskDeck once. Swipe between desktops and the files, icons and wallpaper follow."
+          "content": "Give design, gaming and development their own files and folders on your Mac. Switch back in MacSpacey and your icons are right where you left them."
         },
         {
           "property": "og:title",
-          "content": "DeskDeck — Switch desktops. Bring your files along."
+          "content": "MacSpacey — A Mac desktop for every task"
         },
         {
           "property": "og:description",
-          "content": "Keep the whole shoot on one Mac desktop and just the lookbook on the next. Bind each space in DeskDeck once. Swipe between desktops and the files, icons and wallpaper follow."
+          "content": "Give design, gaming and development their own files and folders on your Mac. Switch back in MacSpacey and your icons are right where you left them."
         },
         {
           "property": "og:url",
@@ -31,7 +31,7 @@
         },
         {
           "property": "og:image",
-          "content": "https://ajigu.com/gallery/deskdeck-mockup.webp"
+          "content": "https://ajigu.com/studio/media/deskdeck/tasks.webp"
         },
         {
           "name": "twitter:card",
@@ -107,50 +107,54 @@
         "href": "/deskdeck/ko/"
       }
     ],
-    "heading": "DeskDeck",
-    "claim": "Switch desktops. Bring your files along.",
-    "intro": "Keep the whole shoot on one Mac desktop and just the lookbook on the next. Bind each space in DeskDeck once. Swipe between desktops and the files, icons and wallpaper follow.",
+    "heading": "MacSpacey",
+    "claim": "A Mac desktop for every task",
+    "intro": "Give design, gaming and development their own files and folders on your Mac. Switch back in MacSpacey and your icons are right where you left them.",
     "actions": [
       {
-        "href": "/contact/",
-        "label": "Ask about the release"
+        "href": "#film",
+        "label": "Watch switching in action"
       },
       {
-        "href": "#film",
-        "label": "Watch the 35-second film"
+        "href": "#showcase",
+        "label": "Compare three desktops"
       }
     ],
-    "note": "DeskDeck hides inactive files at their original paths. Switching desktop files doesn’t hide open windows.",
-    "showcaseTitle": "One project, five looks",
+    "note": "Inactive files stay hidden at their original Desktop paths. Open windows do not change.",
+    "showcaseTitle": "One Mac, three desktops",
     "mainId": "main",
     "spaces": [
       {
-        "image": "/studio/media/deskdeck/studio.webp",
-        "alt": "Studio with five saved styles",
-        "caption": "The row beneath the preview holds five styles for the same set of files."
+        "label": "Design",
+        "title": "Find the right draft",
+        "body": "Keep the brief and color palette next to your mockups. When it’s time to deliver, open Exports without digging through build files.",
+        "alt": "Design desktop with design files, references and exports"
       },
       {
-        "image": "/studio/media/deskdeck/motion.webp",
-        "alt": "Wallpaper and icon effects in Settings",
-        "caption": "Use Replay Preview to check the timing before choosing an effect."
+        "label": "Gaming",
+        "title": "Leave work behind",
+        "body": "Your screenshots, replays and strategy notes sit together along the bottom. The work files stay out of sight until you switch back.",
+        "alt": "Gaming desktop with screenshots, guides and highlights"
+      },
+      {
+        "label": "Development",
+        "title": "Pick up the next build",
+        "body": "Keep source and tests on the left, logs and release files on the right. Come back from a break and go straight to the build log.",
+        "alt": "Development desktop with code, builds and logs"
       }
     ],
     "sections": [
       {
         "id": "features",
-        "title": "From studio to client meeting",
+        "title": "Two ways to switch",
         "items": [
           {
-            "title": "A swipe takes you to the pitch",
-            "body": "<p>Bind Studio to Desktop 1 and Pitch to Desktop 2 in Mission Control. Switch macOS desktops as usual. DeskDeck brings up the matching desktop files automatically.</p>"
+            "title": "Find it with ⌘K",
+            "body": "<p>Open MacSpacey and press ⌘K. Type “dev”, press Return to preview Development, then Return again to switch.</p>"
           },
           {
-            "title": "Watch your icons arrive",
-            "body": "<p>Slide them in, fade them in or let them spring into place with Bloom. Icon animation has its own setting, independent of the wallpaper.</p>"
-          },
-          {
-            "title": "Find a look with ⌘K",
-            "body": "<p>In DeskDeck, type a space or style name. Press Return to preview the highlighted result. Press Return again to apply it when available.</p>"
+            "title": "Connect Mission Control",
+            "body": "<p>Bind each space to a macOS desktop. Swipe to your development desktop and your code and logs follow automatically.</p>"
           }
         ]
       },
@@ -159,19 +163,31 @@
         "title": "Frequently asked questions",
         "questions": [
           {
-            "question": "Can I use Mission Control on multiple displays?",
-            "answer": "<p>Binding needs a single set of Spaces. Use one display or displays that share Spaces. Full-screen apps can’t be bound.</p>"
+            "question": "What happens to my files when I switch?",
+            "answer": "<p>During normal switching, inactive managed files and folders stay hidden at their original Desktop paths. Switch back to show them again.</p>"
           },
           {
-            "question": "When can I download DeskDeck?",
-            "answer": "<p>The public download is not available yet. Contact us for release information.</p>"
+            "question": "Does MacSpacey manage open windows?",
+            "answer": "<p>No. Switching spaces changes desktop content, not open windows.</p>"
+          },
+          {
+            "question": "What permissions are needed?",
+            "answer": "<p>Choose your Desktop folder to grant access. Finder Automation restores icon positions and view settings; some Mission Control features also need Accessibility permission.</p>"
+          },
+          {
+            "question": "Can I bind desktops on multiple displays?",
+            "answer": "<p>Binding requires one display or displays that share Spaces. Full-screen apps cannot be bound.</p>"
+          },
+          {
+            "question": "When can I download MacSpacey?",
+            "answer": "<p>Public download is not available yet. Contact us for release information.</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "Release updates",
-        "body": "<p>The public download is not available yet. Contact us for release information.</p>",
+        "title": "Release information",
+        "body": "<p>Public download is not available yet. Contact us for release information.</p>",
         "links": [
           {
             "href": "/contact/",
@@ -194,136 +210,108 @@
         "label": "Terms of Service"
       }
     ],
+    "tutorials": [
+      {
+        "title": "Separate your desktop by task",
+        "description": "Create spaces for design and development without repeatedly tidying your files.",
+        "slug": "switch-spaces",
+        "cover": "/studio/media/deskdeck/design.webp",
+        "steps": [
+          {
+            "title": "Save your current desktop",
+            "body": "Complete setup with your current files visible and name the space."
+          },
+          {
+            "title": "Create another space",
+            "body": "Create a new space and add the files and folders for your other task."
+          },
+          {
+            "title": "Switch and check",
+            "body": "Switch between the spaces and check that each shows the files you expect."
+          }
+        ]
+      },
+      {
+        "title": "Connect spaces to Mission Control",
+        "description": "Bring the right desktop files into view as you switch macOS desktops.",
+        "slug": "mission-control",
+        "cover": "/studio/media/deskdeck/panel.webp",
+        "steps": [
+          {
+            "title": "Prepare two desktops",
+            "body": "Create two MacSpacey spaces and two ordinary macOS desktops in Mission Control."
+          },
+          {
+            "title": "Bind each desktop",
+            "body": "On each macOS desktop, select its MacSpacey space and bind it to that desktop."
+          },
+          {
+            "title": "Try switching",
+            "body": "Swipe between desktops and check the files. Multiple displays must share Spaces for binding to work."
+          }
+        ]
+      },
+      {
+        "title": "Restore desktop files and icon positions",
+        "description": "Return to a space to bring back its files and saved layout.",
+        "slug": "moodsk-styles",
+        "cover": "/studio/media/deskdeck/development.webp",
+        "steps": [
+          {
+            "title": "Arrange your desktop",
+            "body": "Place the files and folders for a task on the desktop and arrange their icons."
+          },
+          {
+            "title": "Switch to another space",
+            "body": "Choose another space for a different task; the inactive managed items are hidden in place."
+          },
+          {
+            "title": "Return to your space",
+            "body": "Switch back to show its files and restore the saved icon positions. Finder Automation permission is needed for layout restoration."
+          }
+        ]
+      },
+      {
+        "title": "Switch quickly with ⌘K",
+        "description": "Search and preview a space before switching.",
+        "slug": "transitions",
+        "cover": "/studio/media/deskdeck/search-panel.webp",
+        "steps": [
+          {
+            "title": "Open search",
+            "body": "Press ⌘K in MacSpacey."
+          },
+          {
+            "title": "Find and preview",
+            "body": "Type a space name and press Return to preview the highlighted result."
+          },
+          {
+            "title": "Switch",
+            "body": "Press Return again to switch when available, then check the desktop."
+          }
+        ]
+      }
+    ],
     "cues": [
       {
         "start": 0,
-        "text": "All 15 items for the shoot."
+        "text": "Start with the design brief, references and exports."
       },
       {
-        "start": 2,
-        "text": "The client only needs the lookbook."
+        "start": 2.3,
+        "text": "Preview Development before you switch."
       },
       {
-        "start": 4,
-        "text": "Bind Studio to Desktop 1."
+        "start": 5.2,
+        "text": "Source and tests on the left. Build logs on the right."
       },
       {
-        "start": 6.5,
-        "text": "Bind Pitch to Desktop 2."
+        "start": 10.1,
+        "text": "Switch to Gaming for screenshots, replays and notes."
       },
       {
-        "start": 9,
-        "text": "Swipe back. The studio files return automatically."
-      },
-      {
-        "start": 12,
-        "text": "One space. Five Moodsk looks."
-      },
-      {
-        "start": 14.5,
-        "text": "Same files. A new wallpaper and icon layout."
-      },
-      {
-        "start": 24.5,
-        "text": "Choose separate effects for wallpaper and icons."
-      },
-      {
-        "start": 27,
-        "text": "⌘K finds a space or a style."
-      },
-      {
-        "start": 30,
-        "text": "Check the preview before you switch."
-      },
-      {
-        "start": 32,
-        "text": "DeskDeck for Mac"
-      }
-    ],
-    "themeIntro": "Pick a Moodsk theme below. The 15 items stay the same. Look for the photo folder on the table, the shelf and the windowsill.",
-    "themes": ["Sunlit", "Pixel", "Garden", "Glass", "Arcade"],
-    "effectsTitle": "Give each change a little drama",
-    "effects": "Watch a page unfold, a sweep of light, a grid of tiles and a ripple. In Settings → Transitions, choose a wallpaper effect or turn it off.",
-    "tutorials": [
-      {
-        "title": "Two desktops for one photo shoot",
-        "description": "Prepare a client presentation without tidying away your working files.",
-        "slug": "switch-spaces",
-        "cover": "/studio/media/deskdeck/pitch.webp",
-        "steps": [
-          {
-            "title": "Save the working desktop",
-            "body": "Finish first setup with your shoot files visible. Check the preview, then name this space Studio."
-          },
-          {
-            "title": "Create Pitch before binding",
-            "body": "On an unbound desktop, click New Space. Name it Pitch. When the empty desktop appears, add your lookbook and check that no working files are visible."
-          },
-          {
-            "title": "Check both spaces",
-            "body": "Press ⌘K in DeskDeck and type Studio. Return previews the result. Press Return again to switch. Check the files before sharing your screen and close any private windows."
-          }
-        ]
-      },
-      {
-        "title": "Make Mission Control switch your files",
-        "description": "Set up Studio and Pitch once, then switch with your usual desktop gesture.",
-        "slug": "mission-control",
-        "cover": "/studio/media/deskdeck/first.webp",
-        "steps": [
-          {
-            "title": "Prepare two ordinary desktops",
-            "body": "Open Mission Control and add a second desktop if needed. Leave full-screen apps out of this pair. Both DeskDeck spaces should already exist."
-          },
-          {
-            "title": "Bind one at a time",
-            "body": "On Desktop 1, select Studio and the style you want, then click Bind Desktop and confirm. Go to Desktop 2 and repeat for Pitch. Check the number in the toolbar."
-          },
-          {
-            "title": "Try a round trip",
-            "body": "Swipe between the two macOS desktops. If the files don’t follow, check the binding on each desktop and whether your displays use separate Spaces. A binding needs one shared set."
-          }
-        ]
-      },
-      {
-        "title": "Save a Moodsk look as a style",
-        "description": "Keep a second look without making a second set of files.",
-        "slug": "moodsk-styles",
-        "cover": "/studio/media/deskdeck/look1.webp",
-        "steps": [
-          {
-            "title": "Start with the original",
-            "body": "Select your active style in Studio. Choose Duplicate Style before changing the wallpaper or folder icons. Name the copy Pixel and apply it."
-          },
-          {
-            "title": "Dress the same folders",
-            "body": "Apply a theme in Moodsk. To import an exported Moodsk positions file, use More Actions → Import Folder Positions on the active style. This file contains positions only. Use manual arrangement in Finder."
-          },
-          {
-            "title": "Switch back to compare",
-            "body": "Let the desktop settle. Switch to the original style, then back to Pixel. Check a familiar folder in both looks. Changes to its contents are shared."
-          }
-        ]
-      },
-      {
-        "title": "Tune the transition",
-        "description": "Pick wallpaper and icon motion separately.",
-        "slug": "transitions",
-        "cover": "/studio/media/deskdeck/motion.webp",
-        "steps": [
-          {
-            "title": "Compare the wallpapers",
-            "body": "Open Settings → Transitions. Choose Paper Unfold or Prism Tiles and replay the preview. Try two styles with different wallpapers to see the change."
-          },
-          {
-            "title": "Choose how files arrive",
-            "body": "Under Files and Folders, compare Slide In, Fade In and Bloom. Return to a space with different desktop items to see incoming icons animate."
-          },
-          {
-            "title": "Prefer less movement?",
-            "body": "Choose No Animation for either effect. If the preview stays still, check Reduce Motion in macOS Accessibility settings."
-          }
-        ]
+        "start": 17.1,
+        "text": "Back to Design. Your five items are in their original positions."
       }
     ]
   },
@@ -331,19 +319,19 @@
     "route": "/deskdeck/zh-hans/",
     "locale": "zh-Hans",
     "metadata": {
-      "title": "DeskDeck — 左右一划，桌面换场。",
+      "title": "MacSpacey — 换个任务，桌面也跟着换。",
       "meta": [
         {
           "name": "description",
-          "content": "修图时，15 份素材随手可取。给客户看提案时，桌面只留一本作品集。用 DeskDeck 绑定两个 Mac 桌面，左右轻扫，文件、图标和壁纸就跟着切换。"
+          "content": "用 MacSpacey 给设计、游戏和开发各留一张 Mac 桌面。切回来，文件和图标都在熟悉的位置，不用再收拾一遍。"
         },
         {
           "property": "og:title",
-          "content": "DeskDeck — 左右一划，桌面换场。"
+          "content": "MacSpacey — 换个任务，桌面也跟着换。"
         },
         {
           "property": "og:description",
-          "content": "修图时，15 份素材随手可取。给客户看提案时，桌面只留一本作品集。用 DeskDeck 绑定两个 Mac 桌面，左右轻扫，文件、图标和壁纸就跟着切换。"
+          "content": "用 MacSpacey 给设计、游戏和开发各留一张 Mac 桌面。切回来，文件和图标都在熟悉的位置，不用再收拾一遍。"
         },
         {
           "property": "og:url",
@@ -359,7 +347,7 @@
         },
         {
           "property": "og:image",
-          "content": "https://ajigu.com/gallery/deskdeck-mockup.webp"
+          "content": "https://ajigu.com/studio/media/deskdeck/tasks.webp"
         },
         {
           "name": "twitter:card",
@@ -435,50 +423,54 @@
         "href": "/deskdeck/ko/"
       }
     ],
-    "heading": "DeskDeck",
-    "claim": "左右一划，桌面换场。",
-    "intro": "修图时，15 份素材随手可取。给客户看提案时，桌面只留一本作品集。用 DeskDeck 绑定两个 Mac 桌面，左右轻扫，文件、图标和壁纸就跟着切换。",
+    "heading": "MacSpacey",
+    "claim": "换个任务，桌面也跟着换。",
+    "intro": "用 MacSpacey 给设计、游戏和开发各留一张 Mac 桌面。切回来，文件和图标都在熟悉的位置，不用再收拾一遍。",
     "actions": [
       {
-        "href": "/zh-hans/contact/",
-        "label": "咨询发布进展"
+        "href": "#film",
+        "label": "观看切换演示"
       },
       {
-        "href": "#film",
-        "label": "看 35 秒演示"
+        "href": "#showcase",
+        "label": "对比三个桌面"
       }
     ],
-    "note": "其他空间的桌面文件会在原位置隐藏。切换空间不会隐藏已打开的窗口，共享屏幕前记得检查。",
-    "showcaseTitle": "同一组文件，五种桌面",
+    "note": "其他空间的文件会在原路径隐藏。MacSpacey 不会隐藏已经打开的窗口。",
+    "showcaseTitle": "一台 Mac，三张桌面",
     "mainId": "main",
     "spaces": [
       {
-        "image": "/studio/media/deskdeck/studio.webp",
-        "alt": "Studio 空间里的五个样式",
-        "caption": "主预览下方是同一空间的五种样式。换个摆法，文件还是原来那一批。"
+        "label": "设计",
+        "title": "交稿不翻文件堆",
+        "body": "设计稿、配色和参考图都在左上角。交稿时打开旁边的 Exports，就能找到要发的成品。",
+        "alt": "包含设计稿、参考图和导出文件的设计桌面"
       },
       {
-        "image": "/studio/media/deskdeck/motion.webp",
-        "alt": "壁纸和文件图标的动效设置",
-        "caption": "在设置里点「重播预览」，看清壁纸过渡和图标入场的节奏再选。"
+        "label": "游戏",
+        "title": "下班收起工作文件",
+        "body": "截图、回放和攻略排在屏幕下方。想翻看上一局的记录，不用在工作文件里找。",
+        "alt": "包含游戏截图、攻略和精彩回放的游戏桌面"
+      },
+      {
+        "label": "开发",
+        "title": "接着查构建日志",
+        "body": "左边放源码、构建和测试文件夹，右边放日志和发布包。休息回来，直接打开右侧的 Build.log。",
+        "alt": "包含项目代码、构建和日志的开发桌面"
       }
     ],
     "sections": [
       {
         "id": "features",
-        "title": "从修图到提案，只隔一个桌面",
+        "title": "两种方式切换桌面",
         "items": [
           {
-            "title": "切换系统桌面，文件自动跟上",
-            "body": "<p>在 Mission Control 里准备两个桌面。到桌面 1 绑定 Studio，到桌面 2 绑定 Pitch。以后照常左右轻扫，DeskDeck 自动切到对应空间。</p>"
+            "title": "用 ⌘K 快速查找",
+            "body": "<p>在 MacSpacey 面板按 ⌘K，输入「dev」。按一次回车预览开发桌面，再按一次就能切换。</p>"
           },
           {
-            "title": "让图标一个接一个弹出来",
-            "body": "<p>切回工作空间，文件和文件夹可以滑入、淡入，或像窗台上的盆栽一样弹出来。图标和壁纸的动效可以分开选。</p>"
-          },
-          {
-            "title": "按 ⌘K，找回喜欢的样式",
-            "body": "<p>在 DeskDeck 输入空间名或样式名，按回车预览选中项。确认无误且允许切换时，再按一次回车应用。</p>"
+            "title": "绑定 Mission Control",
+            "body": "<p>将每个空间绑定到不同的 macOS 桌面。轻扫切到开发桌面，源码和日志也会跟着出现。</p>"
           }
         ]
       },
@@ -487,23 +479,35 @@
         "title": "常见问题",
         "questions": [
           {
-            "question": "外接显示器也能绑定 Mission Control 吗？",
-            "answer": "<p>绑定需要一套共用的系统桌面。单显示器或多台显示器共用一组空间时可以绑定。全屏应用所在的空间不支持绑定。</p>"
+            "question": "切换时文件会怎样？",
+            "answer": "<p>正常切换时，未使用空间中受管理的文件和文件夹会在桌面原路径隐藏。切换回来即可重新显示。</p>"
           },
           {
-            "question": "现在可以下载 DeskDeck 吗？",
-            "answer": "<p>暂未开放公开下载。如需了解发布进展，可以联系我们。</p>"
+            "question": "MacSpacey 会管理已打开的窗口吗？",
+            "answer": "<p>不会。切换空间只改变桌面内容，不会切换或隐藏已打开的窗口。</p>"
+          },
+          {
+            "question": "需要哪些权限？",
+            "answer": "<p>选择桌面文件夹以授予访问权限。恢复图标位置和显示设置需要 Finder 自动化权限；部分 Mission Control 功能还需要辅助功能权限。</p>"
+          },
+          {
+            "question": "多显示器可以绑定桌面吗？",
+            "answer": "<p>绑定需要单个显示器，或多个显示器共用空间。全屏应用无法绑定。</p>"
+          },
+          {
+            "question": "什么时候可以下载 MacSpacey？",
+            "answer": "<p>目前尚未开放公开下载，可联系我们了解发行信息。</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "了解发布进展",
-        "body": "<p>暂未开放公开下载。如需了解发布进展，可以联系我们。</p>",
+        "title": "了解发行信息",
+        "body": "<p>目前尚未开放公开下载，欢迎联系我们了解发行信息。</p>",
         "links": [
           {
             "href": "/zh-hans/contact/",
-            "label": "咨询发布进展"
+            "label": "咨询发行信息"
           }
         ]
       }
@@ -522,136 +526,108 @@
         "label": "服务条款"
       }
     ],
+    "tutorials": [
+      {
+        "title": "按任务分开桌面",
+        "description": "为设计和开发创建各自的空间，不必反复整理文件。",
+        "slug": "switch-spaces",
+        "cover": "/studio/media/deskdeck/design.webp",
+        "steps": [
+          {
+            "title": "保存当前桌面",
+            "body": "在当前文件可见时完成初始设置，并为空间命名。"
+          },
+          {
+            "title": "创建另一个空间",
+            "body": "新建空间，放入另一项任务所需的文件和文件夹。"
+          },
+          {
+            "title": "切换并检查",
+            "body": "在两个空间之间切换，确认各自显示需要的文件。"
+          }
+        ]
+      },
+      {
+        "title": "连接 Mission Control",
+        "description": "切换 macOS 桌面时，同时显示对应的桌面文件。",
+        "slug": "mission-control",
+        "cover": "/studio/media/deskdeck/panel.webp",
+        "steps": [
+          {
+            "title": "准备两个桌面",
+            "body": "先创建两个 MacSpacey 空间，再在 Mission Control 中准备两个普通 macOS 桌面。"
+          },
+          {
+            "title": "逐个绑定",
+            "body": "在每个 macOS 桌面上选择对应的 MacSpacey 空间，并绑定该桌面。"
+          },
+          {
+            "title": "试着切换",
+            "body": "在桌面之间轻扫并检查文件。多显示器需要共用空间才能绑定。"
+          }
+        ]
+      },
+      {
+        "title": "恢复桌面文件和图标位置",
+        "description": "返回空间，即可找回文件和保存的布局。",
+        "slug": "moodsk-styles",
+        "cover": "/studio/media/deskdeck/development.webp",
+        "steps": [
+          {
+            "title": "整理桌面",
+            "body": "将任务所需的文件和文件夹放到桌面，排列好图标。"
+          },
+          {
+            "title": "切换到其他空间",
+            "body": "选择另一个空间；未使用空间中受管理的项目会在原位置隐藏。"
+          },
+          {
+            "title": "返回原空间",
+            "body": "切换回来，重新显示文件并恢复保存的图标位置。恢复布局需要 Finder 自动化权限。"
+          }
+        ]
+      },
+      {
+        "title": "用 ⌘K 快速切换",
+        "description": "搜索并预览空间，再切换桌面。",
+        "slug": "transitions",
+        "cover": "/studio/media/deskdeck/search-panel.webp",
+        "steps": [
+          {
+            "title": "打开搜索",
+            "body": "在 MacSpacey 中按 ⌘K。"
+          },
+          {
+            "title": "查找并预览",
+            "body": "输入空间名称，按 Return 预览当前选中的结果。"
+          },
+          {
+            "title": "切换空间",
+            "body": "可以切换时，再按一次 Return，然后检查桌面。"
+          }
+        ]
+      }
+    ],
     "cues": [
       {
         "start": 0,
-        "text": "修图时，15 份文件和文件夹都在手边。"
+        "text": "设计桌面上，参考图、设计稿和导出文件夹都在左上角。"
       },
       {
-        "start": 2,
-        "text": "给客户提案，桌面只留一本作品集。"
+        "start": 2.3,
+        "text": "先看看开发桌面，确认后再切换。"
       },
       {
-        "start": 4,
-        "text": "将 Studio 绑定到系统桌面 1。"
+        "start": 5.2,
+        "text": "源码和测试在左边，构建日志和发布包在右边。"
       },
       {
-        "start": 6.5,
-        "text": "将 Pitch 绑定到系统桌面 2。"
+        "start": 10.1,
+        "text": "切到游戏桌面，截图、回放和攻略排在下方。"
       },
       {
-        "start": 9,
-        "text": "往回一划，工作文件自动归位。"
-      },
-      {
-        "start": 12,
-        "text": "同一个空间，五套 Moodsk 主题。"
-      },
-      {
-        "start": 14.5,
-        "text": "换壁纸、换图标、换布局，文件还是那一批。"
-      },
-      {
-        "start": 24.5,
-        "text": "壁纸怎么切，图标怎么出现，分开选。"
-      },
-      {
-        "start": 27,
-        "text": "按 ⌘K，搜空间或样式。"
-      },
-      {
-        "start": 30,
-        "text": "先看预览，确认后再切换。"
-      },
-      {
-        "start": 32,
-        "text": "DeskDeck，给 Mac 的每张桌面一个用途。"
-      }
-    ],
-    "themeIntro": "点选下面的 Moodsk 主题，看看同样的 15 个项目怎样融进客厅、像素小屋和窗台。",
-    "themes": ["暖阳客厅", "像素小屋", "窗边花园", "冰晶玻璃", "深夜街机"],
-    "effectsTitle": "让壁纸像纸一样展开",
-    "effects": "纸张展开，极光扫过，棱镜翻转，涟漪荡开。打开「设置 → 过渡效果」，挑一种喜欢的壁纸动效，也可以关闭。",
-    "tutorials": [
-      {
-        "title": "为一次拍摄准备两张桌面",
-        "description": "修图素材留在原地，提案时只展示作品集。",
-        "slug": "switch-spaces",
-        "cover": "/studio/media/deskdeck/pitch.webp",
-        "steps": [
-          {
-            "title": "先保存工作桌面",
-            "body": "让拍摄文件留在桌面，完成 DeskDeck 初始设置。核对预览，把这个空间命名为 Studio。"
-          },
-          {
-            "title": "绑定前新建 Pitch",
-            "body": "在未绑定的系统桌面点「新建空间」，命名为 Pitch。等空白桌面出现，放入作品集，确认没有修图素材。"
-          },
-          {
-            "title": "来回检查一次",
-            "body": "在 DeskDeck 按 ⌘K，输入 Studio，按回车预览，再按一次切换。共享前检查桌面文件，并关掉不想展示的窗口。"
-          }
-        ]
-      },
-      {
-        "title": "让 Mission Control 自动切换桌面文件",
-        "description": "绑定一次，之后照常左右轻扫就能在修图和提案之间切换。",
-        "slug": "mission-control",
-        "cover": "/studio/media/deskdeck/first.webp",
-        "steps": [
-          {
-            "title": "准备两个普通桌面",
-            "body": "打开 Mission Control，若只有一个桌面，点加号再建一个。不要选全屏 App 的空间。先在 DeskDeck 建好 Studio 和 Pitch。"
-          },
-          {
-            "title": "分别绑定",
-            "body": "切到系统桌面 1，在 DeskDeck 选 Studio 和想用的样式，点「绑定桌面」并确认。切到桌面 2，为 Pitch 重复操作。核对工具栏里的桌面编号。"
-          },
-          {
-            "title": "左右滑动验收",
-            "body": "切到桌面 2，看是否只剩作品集，再切回桌面 1 检查素材。若没跟随，分别检查绑定编号。多显示器需要共用一组系统空间。"
-          }
-        ]
-      },
-      {
-        "title": "把 Moodsk 主题留在一个新样式里",
-        "description": "保留原来的桌面，再用同一批文件试一套像素主题。",
-        "slug": "moodsk-styles",
-        "cover": "/studio/media/deskdeck/look1.webp",
-        "steps": [
-          {
-            "title": "先复制当前样式",
-            "body": "在 Studio 选中正在使用的样式，点「复制样式」。给副本取名 Pixel 并应用，再动手更换壁纸和图标。"
-          },
-          {
-            "title": "用 Moodsk 布置桌面",
-            "body": "在 Moodsk 应用主题。若另有导出的文件夹位置文件，在 DeskDeck 当前样式的「更多操作 → 导入文件夹位置」中打开。这个文件只带位置，不含壁纸和图标。Finder 需允许手动排列。"
-          },
-          {
-            "title": "切回原样式对照",
-            "body": "等桌面布局稳定后，切回原样式，再切到 Pixel。打开同一个文件夹看看，刚才改过的内容在两种样式里都能看到。"
-          }
-        ]
-      },
-      {
-        "title": "分别设置壁纸过渡和图标入场",
-        "description": "想让壁纸翻转、文件轻轻淡入？这两种动效可以分开调。",
-        "slug": "transitions",
-        "cover": "/studio/media/deskdeck/motion.webp",
-        "steps": [
-          {
-            "title": "先比较壁纸效果",
-            "body": "打开「设置 → 过渡效果」，试试纸张展开和棱镜翻转，点重播预览。切换两套壁纸不同的样式，观察实际效果。"
-          },
-          {
-            "title": "再选文件和文件夹怎么出现",
-            "body": "在「文件和文件夹」里比较滑入、淡入和弹出。切到文件不同的另一个空间，观察新出现的图标。"
-          },
-          {
-            "title": "需要安静一点？",
-            "body": "可以单独关闭其中一种动效。如果预览没有动画，检查 macOS「辅助功能 → 显示」里的减弱动态效果设置。"
-          }
-        ]
+        "start": 17.1,
+        "text": "切回设计桌面，五个项目都回到了原位。"
       }
     ]
   },
@@ -659,19 +635,19 @@
     "route": "/deskdeck/zh-hant/",
     "locale": "zh-Hant",
     "metadata": {
-      "title": "DeskDeck — 左右一滑，桌面換場。",
+      "title": "MacSpacey — 換個任務，桌面也跟著換。",
       "meta": [
         {
           "name": "description",
-          "content": "修圖時，15 份素材隨手可取。向客戶提案時，桌面只留一本作品集。用 DeskDeck 綁定兩個 Mac 桌面，左右滑動，檔案、圖像和桌布就跟著切換。"
+          "content": "用 MacSpacey 為設計、遊戲和開發各留一張 Mac 桌面。切回來，檔案和圖示都在熟悉的位置，不必重新整理。"
         },
         {
           "property": "og:title",
-          "content": "DeskDeck — 左右一滑，桌面換場。"
+          "content": "MacSpacey — 換個任務，桌面也跟著換。"
         },
         {
           "property": "og:description",
-          "content": "修圖時，15 份素材隨手可取。向客戶提案時，桌面只留一本作品集。用 DeskDeck 綁定兩個 Mac 桌面，左右滑動，檔案、圖像和桌布就跟著切換。"
+          "content": "用 MacSpacey 為設計、遊戲和開發各留一張 Mac 桌面。切回來，檔案和圖示都在熟悉的位置，不必重新整理。"
         },
         {
           "property": "og:url",
@@ -687,7 +663,7 @@
         },
         {
           "property": "og:image",
-          "content": "https://ajigu.com/gallery/deskdeck-mockup.webp"
+          "content": "https://ajigu.com/studio/media/deskdeck/tasks.webp"
         },
         {
           "name": "twitter:card",
@@ -763,50 +739,54 @@
         "href": "/deskdeck/ko/"
       }
     ],
-    "heading": "DeskDeck",
-    "claim": "左右一滑，桌面換場。",
-    "intro": "修圖時，15 份素材隨手可取。向客戶提案時，桌面只留一本作品集。用 DeskDeck 綁定兩個 Mac 桌面，左右滑動，檔案、圖像和桌布就跟著切換。",
+    "heading": "MacSpacey",
+    "claim": "換個任務，桌面也跟著換。",
+    "intro": "用 MacSpacey 為設計、遊戲和開發各留一張 Mac 桌面。切回來，檔案和圖示都在熟悉的位置，不必重新整理。",
     "actions": [
       {
-        "href": "/zh-hant/contact/",
-        "label": "詢問發佈進度"
+        "href": "#film",
+        "label": "觀看切換示範"
       },
       {
-        "href": "#film",
-        "label": "看 35 秒示範"
+        "href": "#showcase",
+        "label": "比較三個桌面"
       }
     ],
-    "note": "其他空間的桌面檔案會在原位隱藏。切換空間不會隱藏已開啟的視窗，分享螢幕前請先檢查。",
-    "showcaseTitle": "同一組檔案，五種桌面",
+    "note": "未使用空間的檔案會保留在桌面原位置並隱藏；已開啟的視窗不會隨之切換。",
+    "showcaseTitle": "一台 Mac，三張桌面",
     "mainId": "main",
     "spaces": [
       {
-        "image": "/studio/media/deskdeck/studio.webp",
-        "alt": "Studio 空間中的五個樣式",
-        "caption": "預覽下方是同一空間的五種樣式。換個擺法，仍是原來的檔案。"
+        "label": "設計",
+        "title": "交稿不用翻找檔案",
+        "body": "設計稿、配色和參考圖都在左上角。交稿時打開旁邊的 Exports，就能找到要寄出的成品。",
+        "alt": "包含設計稿、參考圖和匯出檔案的設計桌面"
       },
       {
-        "image": "/studio/media/deskdeck/motion.webp",
-        "alt": "桌布和檔案圖像的動效設定",
-        "caption": "在設定中重播預覽，看看桌布轉場和圖像進場的節奏再選。"
+        "label": "遊戲",
+        "title": "下班後，收起工作檔案",
+        "body": "螢幕截圖、重播和攻略排在畫面下方。想回顧上一局，不必在工作檔案裡找。",
+        "alt": "包含遊戲截圖、攻略和精彩回放的遊戲桌面"
+      },
+      {
+        "label": "開發",
+        "title": "接著查上次的建置記錄",
+        "body": "左邊放原始碼、建置和測試資料夾，右邊放記錄和發行檔。休息回來，直接打開右側的 Build.log。",
+        "alt": "包含專案程式碼、建置產物和記錄檔的開發桌面"
       }
     ],
     "sections": [
       {
         "id": "features",
-        "title": "從修圖到提案，只隔一個桌面",
+        "title": "兩種方式切換桌面",
         "items": [
           {
-            "title": "切換系統桌面，檔案自動跟上",
-            "body": "<p>在 Mission Control 準備兩個桌面。到桌面 1 綁定 Studio，到桌面 2 綁定 Pitch。往後左右滑動，DeskDeck 會切到對應空間。</p>"
+            "title": "用 ⌘K 快速尋找",
+            "body": "<p>在 MacSpacey 面板按 ⌘K，輸入「dev」。按一次 Return 預覽開發桌面，再按一次切換。</p>"
           },
           {
-            "title": "讓圖像一個個彈出來",
-            "body": "<p>切回工作空間，檔案和檔案夾可以滑入、淡入，或像窗台上的盆栽一樣彈出來。圖像和桌布的動效可以分開選。</p>"
-          },
-          {
-            "title": "按 ⌘K 找回喜歡的樣式",
-            "body": "<p>在 DeskDeck 輸入空間或樣式名稱，按 Return 預覽選取項目。確認可以切換後再按一次套用。</p>"
+            "title": "綁定 Mission Control",
+            "body": "<p>將各個空間綁定到不同的 macOS 桌面。滑動切換到開發桌面，原始碼和記錄也會跟著出現。</p>"
           }
         ]
       },
@@ -815,23 +795,35 @@
         "title": "常見問題",
         "questions": [
           {
-            "question": "外接顯示器也能綁定 Mission Control 嗎？",
-            "answer": "<p>綁定需要一組共用的系統桌面。單一顯示器或多台顯示器共用一組空間時可以綁定。全螢幕 App 所在的空間不支援綁定。</p>"
+            "question": "切換時檔案會怎樣？",
+            "answer": "<p>正常切換時，未使用空間中受管理的檔案和資料夾會在桌面原路徑隱藏。切換回來即可重新顯示。</p>"
           },
           {
-            "question": "現在可以下載 DeskDeck 嗎？",
-            "answer": "<p>目前尚未開放公開下載。如需瞭解發佈進度，請聯絡我們。</p>"
+            "question": "MacSpacey 會管理已開啟的視窗嗎？",
+            "answer": "<p>不會。切換空間只改變桌面內容，不會切換或隱藏已開啟的視窗。</p>"
+          },
+          {
+            "question": "需要哪些權限？",
+            "answer": "<p>選擇桌面資料夾以授予存取權限。還原圖示位置和顯示設定需要 Finder 自動化權限；部分 Mission Control 功能還需要輔助使用權限。</p>"
+          },
+          {
+            "question": "多個顯示器可以綁定桌面嗎？",
+            "answer": "<p>綁定需要單一顯示器，或多個顯示器共用空間。全螢幕 App 無法綁定。</p>"
+          },
+          {
+            "question": "何時可以下載 MacSpacey？",
+            "answer": "<p>目前尚未開放公開下載，歡迎聯絡我們了解發行資訊。</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "瞭解發佈進度",
-        "body": "<p>目前尚未開放公開下載。如需瞭解發佈進度，請聯絡我們。</p>",
+        "title": "了解發行資訊",
+        "body": "<p>目前尚未開放公開下載，歡迎聯絡我們了解發行資訊。</p>",
         "links": [
           {
             "href": "/zh-hant/contact/",
-            "label": "詢問發佈進度"
+            "label": "詢問發行資訊"
           }
         ]
       }
@@ -850,136 +842,108 @@
         "label": "服務條款"
       }
     ],
+    "tutorials": [
+      {
+        "title": "依任務分開桌面",
+        "description": "為設計和開發建立各自的空間，不必反覆整理檔案。",
+        "slug": "switch-spaces",
+        "cover": "/studio/media/deskdeck/design.webp",
+        "steps": [
+          {
+            "title": "儲存目前桌面",
+            "body": "在目前檔案可見時完成初始設定，並為空間命名。"
+          },
+          {
+            "title": "建立另一個空間",
+            "body": "新增空間，放入另一項任務所需的檔案和資料夾。"
+          },
+          {
+            "title": "切換並檢查",
+            "body": "在兩個空間之間切換，確認各自顯示需要的檔案。"
+          }
+        ]
+      },
+      {
+        "title": "連接 Mission Control",
+        "description": "切換 macOS 桌面時，同時顯示對應的桌面檔案。",
+        "slug": "mission-control",
+        "cover": "/studio/media/deskdeck/panel.webp",
+        "steps": [
+          {
+            "title": "準備兩個桌面",
+            "body": "先建立兩個 MacSpacey 空間，再於 Mission Control 中準備兩個一般 macOS 桌面。"
+          },
+          {
+            "title": "逐一綁定",
+            "body": "在每個 macOS 桌面上選擇對應的 MacSpacey 空間，並綁定該桌面。"
+          },
+          {
+            "title": "試著切換",
+            "body": "在桌面之間滑動並檢查檔案。多個顯示器需要共用空間才能綁定。"
+          }
+        ]
+      },
+      {
+        "title": "還原桌面檔案和圖示位置",
+        "description": "返回空間，即可找回檔案和儲存的佈局。",
+        "slug": "moodsk-styles",
+        "cover": "/studio/media/deskdeck/development.webp",
+        "steps": [
+          {
+            "title": "整理桌面",
+            "body": "將任務所需的檔案和資料夾放到桌面，排列好圖示。"
+          },
+          {
+            "title": "切換到其他空間",
+            "body": "選擇另一個空間；未使用空間中受管理的項目會在原位置隱藏。"
+          },
+          {
+            "title": "返回原空間",
+            "body": "切換回來，重新顯示檔案並還原儲存的圖示位置。還原佈局需要 Finder 自動化權限。"
+          }
+        ]
+      },
+      {
+        "title": "用 ⌘K 快速切換",
+        "description": "搜尋並預覽空間，再切換桌面。",
+        "slug": "transitions",
+        "cover": "/studio/media/deskdeck/search-panel.webp",
+        "steps": [
+          {
+            "title": "開啟搜尋",
+            "body": "在 MacSpacey 中按 ⌘K。"
+          },
+          {
+            "title": "尋找並預覽",
+            "body": "輸入空間名稱，按 Return 預覽目前選取的結果。"
+          },
+          {
+            "title": "切換空間",
+            "body": "可以切換時，再按一次 Return，然後檢查桌面。"
+          }
+        ]
+      }
+    ],
     "cues": [
       {
         "start": 0,
-        "text": "修圖時，15 份檔案和檔案夾都在手邊。"
+        "text": "設計桌面的參考圖、設計稿和輸出資料夾都在左上角。"
       },
       {
-        "start": 2,
-        "text": "向客戶提案，桌面只留一本作品集。"
+        "start": 2.3,
+        "text": "先預覽開發桌面，確認後再切換。"
       },
       {
-        "start": 4,
-        "text": "將 Studio 綁定到系統桌面 1。"
+        "start": 5.2,
+        "text": "原始碼和測試在左邊，建置記錄和發行檔在右邊。"
       },
       {
-        "start": 6.5,
-        "text": "將 Pitch 綁定到系統桌面 2。"
+        "start": 10.1,
+        "text": "切到遊戲桌面，截圖、重播和攻略排在下方。"
       },
       {
-        "start": 9,
-        "text": "往回一滑，工作檔案自動歸位。"
-      },
-      {
-        "start": 12,
-        "text": "同一個空間，五套 Moodsk 主題。"
-      },
-      {
-        "start": 14.5,
-        "text": "換桌布、圖像和配置，檔案仍是那一批。"
-      },
-      {
-        "start": 24.5,
-        "text": "桌布轉場和圖像進場，可以分開選。"
-      },
-      {
-        "start": 27,
-        "text": "按 ⌘K 搜尋空間或樣式。"
-      },
-      {
-        "start": 30,
-        "text": "先看預覽，確認後再切換。"
-      },
-      {
-        "start": 32,
-        "text": "DeskDeck，讓 Mac 的每張桌面各有用途。"
-      }
-    ],
-    "themeIntro": "點選下方的 Moodsk 主題，看看相同的 15 個項目如何融入客廳、像素小屋和窗台。",
-    "themes": ["暖陽客廳", "像素小屋", "窗邊花園", "冰晶玻璃", "深夜街機"],
-    "effectsTitle": "讓桌布像紙一樣展開",
-    "effects": "紙張展開，極光掃過，稜鏡翻轉，漣漪散開。打開「設定 → 轉場效果」，挑選桌布動效，也可以關閉。",
-    "tutorials": [
-      {
-        "title": "為一次拍攝準備兩張桌面",
-        "description": "修圖素材留在原地，提案時只展示作品集。",
-        "slug": "switch-spaces",
-        "cover": "/studio/media/deskdeck/pitch.webp",
-        "steps": [
-          {
-            "title": "儲存工作桌面",
-            "body": "先將素材留在桌面，完成初始設定。核對預覽，把這個空間命名為 Studio。"
-          },
-          {
-            "title": "綁定前新增 Pitch",
-            "body": "在未綁定的桌面按「新增空間」，命名為 Pitch。等空白桌面出現，放入作品集並檢查檔案。"
-          },
-          {
-            "title": "來回確認",
-            "body": "在 DeskDeck 按 ⌘K，輸入 Studio，按 Return 預覽，再按一次切換。分享前關閉私人視窗。"
-          }
-        ]
-      },
-      {
-        "title": "讓 Mission Control 自動切換檔案",
-        "description": "綁定一次，往後左右滑動即可從修圖切換到提案。",
-        "slug": "mission-control",
-        "cover": "/studio/media/deskdeck/first.webp",
-        "steps": [
-          {
-            "title": "準備兩個一般桌面",
-            "body": "打開 Mission Control，視需要按加號新增桌面。不要選全螢幕 App。先在 DeskDeck 建好 Studio 和 Pitch。"
-          },
-          {
-            "title": "分別綁定",
-            "body": "在桌面 1 選 Studio 和樣式，按「綁定桌面」並確認。到桌面 2 為 Pitch 重複操作，核對工具列的編號。"
-          },
-          {
-            "title": "左右滑動測試",
-            "body": "切到桌面 2 檢查作品集，再回桌面 1 看素材。若沒有跟隨，檢查編號。多部顯示器須共用一組空間。"
-          }
-        ]
-      },
-      {
-        "title": "將 Moodsk 主題存成新樣式",
-        "description": "保留原桌面，讓相同的檔案換上像素風格。",
-        "slug": "moodsk-styles",
-        "cover": "/studio/media/deskdeck/look1.webp",
-        "steps": [
-          {
-            "title": "複製目前樣式",
-            "body": "在 Studio 選取使用中的樣式，按「複製樣式」。將副本命名為 Pixel 並套用。"
-          },
-          {
-            "title": "用 Moodsk 佈置",
-            "body": "在 Moodsk 套用主題。若有匯出檔，在使用中樣式的「更多操作 → 匯入檔案夾位置」開啟。檔案只含位置，桌布和圖像需另外設定。Finder 需允許手動排列。"
-          },
-          {
-            "title": "切回原樣式",
-            "body": "等配置穩定後切回原樣式，再切到 Pixel。開啟同一檔案夾，確認修改的內容在兩邊都看得到。"
-          }
-        ]
-      },
-      {
-        "title": "分別設定桌布轉場和圖像進場",
-        "description": "分開調整兩種動效，搭配自己喜歡的節奏。",
-        "slug": "transitions",
-        "cover": "/studio/media/deskdeck/motion.webp",
-        "steps": [
-          {
-            "title": "比較桌布效果",
-            "body": "在「設定 → 轉場效果」試試紙張和稜鏡，重播預覽，再切換不同桌布的樣式。"
-          },
-          {
-            "title": "選擇圖像進場方式",
-            "body": "在檔案和檔案夾設定試試滑入、淡入和彈出。切到另一組檔案的空間查看效果。"
-          },
-          {
-            "title": "減少動態效果",
-            "body": "兩種動效都能單獨關閉。若預覽不動，檢查 macOS 輔助使用的減少動態效果設定。"
-          }
-        ]
+        "start": 17.1,
+        "text": "切回設計桌面，五個項目都回到了原位。"
       }
     ]
   },
@@ -987,19 +951,19 @@
     "route": "/deskdeck/ja/",
     "locale": "ja",
     "metadata": {
-      "title": "DeskDeck — ひとスワイプで、仕事の続きを。",
+      "title": "MacSpacey — 作業に合わせてデスクトップを切り替え。",
       "meta": [
         {
           "name": "description",
-          "content": "写真を編集するときは15個の素材を。打ち合わせでは作品集だけを。Mac のデスクトップを DeskDeck に紐づけると、ファイルもアイコンも壁紙も一緒に切り替わります。"
+          "content": "MacSpacey なら、デザイン、ゲーム、開発で Mac のデスクトップを使い分けられます。戻るとファイルもアイコンも元の位置に。毎回片付ける手間が省けます。"
         },
         {
           "property": "og:title",
-          "content": "DeskDeck — ひとスワイプで、仕事の続きを。"
+          "content": "MacSpacey — 作業に合わせてデスクトップを切り替え。"
         },
         {
           "property": "og:description",
-          "content": "写真を編集するときは15個の素材を。打ち合わせでは作品集だけを。Mac のデスクトップを DeskDeck に紐づけると、ファイルもアイコンも壁紙も一緒に切り替わります。"
+          "content": "MacSpacey なら、デザイン、ゲーム、開発で Mac のデスクトップを使い分けられます。戻るとファイルもアイコンも元の位置に。毎回片付ける手間が省けます。"
         },
         {
           "property": "og:url",
@@ -1015,7 +979,7 @@
         },
         {
           "property": "og:image",
-          "content": "https://ajigu.com/gallery/deskdeck-mockup.webp"
+          "content": "https://ajigu.com/studio/media/deskdeck/tasks.webp"
         },
         {
           "name": "twitter:card",
@@ -1091,50 +1055,54 @@
         "href": "/deskdeck/ko/"
       }
     ],
-    "heading": "DeskDeck",
-    "claim": "ひとスワイプで、仕事の続きを。",
-    "intro": "写真を編集するときは15個の素材を。打ち合わせでは作品集だけを。Mac のデスクトップを DeskDeck に紐づけると、ファイルもアイコンも壁紙も一緒に切り替わります。",
+    "heading": "MacSpacey",
+    "claim": "作業に合わせてデスクトップを切り替え。",
+    "intro": "MacSpacey なら、デザイン、ゲーム、開発で Mac のデスクトップを使い分けられます。戻るとファイルもアイコンも元の位置に。毎回片付ける手間が省けます。",
     "actions": [
       {
-        "href": "/ja/contact/",
-        "label": "公開予定を問い合わせる"
+        "href": "#film",
+        "label": "切り替えデモを見る"
       },
       {
-        "href": "#film",
-        "label": "35秒のデモを見る"
+        "href": "#showcase",
+        "label": "3つのデスクトップを比べる"
       }
     ],
-    "note": "ほかのスペースのファイルは元の場所で非表示になります。開いたウインドウは非表示になりません。",
-    "showcaseTitle": "同じファイル、5つの表情",
+    "note": "使用していないスペースのファイルはデスクトップの元の場所に隠されます。開いているウインドウは切り替わりません。",
+    "showcaseTitle": "1台の Mac に、3つのデスクトップ",
     "mainId": "main",
     "spaces": [
       {
-        "image": "/studio/media/deskdeck/studio.webp",
-        "alt": "Studio の5つのスタイル",
-        "caption": "プレビューの下には、同じファイルを使う5つのスタイルが並びます。"
+        "label": "デザイン",
+        "title": "納品データを迷わず開く",
+        "body": "デザイン案、配色、参考画像は左上に。納品時はほかのプロジェクトのファイルに紛れず、Exports フォルダから取り出せます。",
+        "alt": "デザインデータ、参考画像、書き出したファイルのあるデスクトップ"
       },
       {
-        "image": "/studio/media/deskdeck/motion.webp",
-        "alt": "壁紙とアイコンの設定",
-        "caption": "プレビューを再生して、動きを確かめましょう。"
+        "label": "ゲーム",
+        "title": "仕事のファイルはひと休み",
+        "body": "画面の下にスクリーンショット、リプレイ、攻略メモをまとめて、前の対戦をすぐに振り返れます。",
+        "alt": "ゲームのスクリーンショット、攻略情報、ハイライトのあるデスクトップ"
+      },
+      {
+        "label": "開発",
+        "title": "ビルドログの確認を再開",
+        "body": "左にはソースとテスト、右にはログと配布用ファイル。休憩から戻ったら右側の Build.log をすぐ開けます。",
+        "alt": "プロジェクトのコード、ビルド、ログのあるデスクトップ"
       }
     ],
     "sections": [
       {
         "id": "features",
-        "title": "写真編集から打ち合わせへ",
+        "title": "デスクトップを切り替える2つの方法",
         "items": [
           {
-            "title": "デスクトップに合わせて自動切り替え",
-            "body": "<p>Mission Control でデスクトップを2つ用意し、1に Studio、2に Pitch を紐づけます。左右にスワイプするたびに対応するファイルが表示されます。</p>"
+            "title": "⌘K ですばやく探す",
+            "body": "<p>MacSpacey のパネルで ⌘K を押して「dev」と入力。Return で開発用のデスクトップを確認し、もう一度押すと切り替わります。</p>"
           },
           {
-            "title": "アイコンが弾むように登場",
-            "body": "<p>スライド、フェード、弾む動きから選べます。壁紙とは別に設定できます。</p>"
-          },
-          {
-            "title": "⌘K でスタイルを探す",
-            "body": "<p>DeskDeck で名前を入力し、Return でプレビュー。切り替え可能ならもう一度 Return で適用します。</p>"
+            "title": "Mission Control に紐づける",
+            "body": "<p>各スペースを macOS のデスクトップに割り当てます。開発用のデスクトップにスワイプすると、ソースとログも表示されます。</p>"
           }
         ]
       },
@@ -1143,23 +1111,35 @@
         "title": "よくある質問",
         "questions": [
           {
-            "question": "複数のディスプレイでも使えますか？",
-            "answer": "<p>1台のディスプレイ、または複数台で操作スペースを共有している場合に紐づけられます。フルスクリーンのアプリには対応していません。</p>"
+            "question": "切り替えるとファイルはどうなりますか？",
+            "answer": "<p>通常の切り替えでは、使用していないスペースの管理対象ファイルとフォルダはデスクトップの元の場所に隠されます。元のスペースに戻ると再表示されます。</p>"
           },
           {
-            "question": "今すぐダウンロードできますか？",
-            "answer": "<p>一般向けダウンロードはまだ開始していません。公開予定についてはお問い合わせください。</p>"
+            "question": "開いているウインドウも管理しますか？",
+            "answer": "<p>いいえ。切り替わるのはデスクトップの内容で、開いているウインドウは切り替えたり隠したりしません。</p>"
+          },
+          {
+            "question": "どの権限が必要ですか？",
+            "answer": "<p>デスクトップフォルダを選んでアクセスを許可します。アイコンの位置と表示設定の復元には Finder のオートメーション権限が必要です。Mission Control の一部の機能にはアクセシビリティ権限も必要です。</p>"
+          },
+          {
+            "question": "複数のディスプレイで紐づけられますか？",
+            "answer": "<p>単一ディスプレイ、または操作スペースを共有する複数ディスプレイで紐づけられます。フルスクリーンアプリには紐づけられません。</p>"
+          },
+          {
+            "question": "MacSpacey はいつダウンロードできますか？",
+            "answer": "<p>一般向けダウンロードはまだ提供していません。公開情報についてはお問い合わせください。</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "公開予定について",
-        "body": "<p>一般向けダウンロードはまだ開始していません。公開予定についてはお問い合わせください。</p>",
+        "title": "公開情報",
+        "body": "<p>一般向けダウンロードはまだ提供していません。公開情報についてはお問い合わせください。</p>",
         "links": [
           {
             "href": "/ja/contact/",
-            "label": "公開予定を問い合わせる"
+            "label": "公開情報を問い合わせる"
           }
         ]
       }
@@ -1178,136 +1158,108 @@
         "label": "利用規約"
       }
     ],
+    "tutorials": [
+      {
+        "title": "作業ごとにデスクトップを分ける",
+        "description": "デザインと開発にそれぞれスペースを作り、何度もファイルを片付けずに切り替えます。",
+        "slug": "switch-spaces",
+        "cover": "/studio/media/deskdeck/design.webp",
+        "steps": [
+          {
+            "title": "現在のデスクトップを保存",
+            "body": "ファイルが表示された状態で初期設定を完了し、スペースに名前を付けます。"
+          },
+          {
+            "title": "別のスペースを作る",
+            "body": "新しいスペースを作り、別の作業に必要なファイルとフォルダを置きます。"
+          },
+          {
+            "title": "切り替えて確認",
+            "body": "2つのスペースを切り替え、それぞれ必要なファイルが表示されることを確認します。"
+          }
+        ]
+      },
+      {
+        "title": "Mission Control に接続する",
+        "description": "macOS のデスクトップを切り替えると、対応するファイルも表示されます。",
+        "slug": "mission-control",
+        "cover": "/studio/media/deskdeck/panel.webp",
+        "steps": [
+          {
+            "title": "2つのデスクトップを用意",
+            "body": "MacSpacey のスペースを2つ作り、Mission Control に通常の macOS デスクトップを2つ用意します。"
+          },
+          {
+            "title": "それぞれ紐づける",
+            "body": "各 macOS デスクトップで対応する MacSpacey スペースを選び、そのデスクトップに紐づけます。"
+          },
+          {
+            "title": "切り替えを試す",
+            "body": "デスクトップ間をスワイプしてファイルを確認します。複数ディスプレイでは操作スペースの共有が必要です。"
+          }
+        ]
+      },
+      {
+        "title": "ファイルとアイコンの位置を復元する",
+        "description": "スペースに戻ると、ファイルと保存した配置が戻ります。",
+        "slug": "moodsk-styles",
+        "cover": "/studio/media/deskdeck/development.webp",
+        "steps": [
+          {
+            "title": "デスクトップを整える",
+            "body": "作業に必要なファイルとフォルダをデスクトップに置き、アイコンを並べます。"
+          },
+          {
+            "title": "別のスペースに切り替える",
+            "body": "別のスペースを選びます。使用していない管理対象の項目は元の場所に隠されます。"
+          },
+          {
+            "title": "元のスペースに戻る",
+            "body": "戻るとファイルが再表示され、保存したアイコンの位置が復元されます。配置の復元には Finder のオートメーション権限が必要です。"
+          }
+        ]
+      },
+      {
+        "title": "⌘K ですばやく切り替える",
+        "description": "スペースを検索してプレビューしてから切り替えます。",
+        "slug": "transitions",
+        "cover": "/studio/media/deskdeck/search-panel.webp",
+        "steps": [
+          {
+            "title": "検索を開く",
+            "body": "MacSpacey で ⌘K を押します。"
+          },
+          {
+            "title": "検索してプレビュー",
+            "body": "スペース名を入力し、Return で選択中の結果をプレビューします。"
+          },
+          {
+            "title": "スペースを切り替える",
+            "body": "切り替え可能な場合はもう一度 Return を押し、デスクトップを確認します。"
+          }
+        ]
+      }
+    ],
     "cues": [
       {
         "start": 0,
-        "text": "写真編集に使う15個の項目。"
+        "text": "デザイン案と参考画像、書き出し先は左上に。"
       },
       {
-        "start": 2,
-        "text": "打ち合わせには作品集だけ。"
+        "start": 2.3,
+        "text": "開発用のデスクトップをプレビューしてから切り替えます。"
       },
       {
-        "start": 4,
-        "text": "Studio をデスクトップ1に紐づける。"
+        "start": 5.2,
+        "text": "左にはソースとテスト、右にはビルドログと配布用ファイル。"
       },
       {
-        "start": 6.5,
-        "text": "Pitch をデスクトップ2に紐づける。"
+        "start": 10.1,
+        "text": "ゲームに切り替えると、スクリーンショットやリプレイが下に並びます。"
       },
       {
-        "start": 9,
-        "text": "スワイプで戻ると素材も元通り。"
-      },
-      {
-        "start": 12,
-        "text": "同じスペースに5つの Moodsk テーマ。"
-      },
-      {
-        "start": 14.5,
-        "text": "ファイルはそのまま、壁紙と配置を変更。"
-      },
-      {
-        "start": 24.5,
-        "text": "壁紙とアイコンの動きを別々に設定。"
-      },
-      {
-        "start": 27,
-        "text": "⌘K でスペースやスタイルを検索。"
-      },
-      {
-        "start": 30,
-        "text": "プレビューで確認してから切り替え。"
-      },
-      {
-        "start": 32,
-        "text": "DeskDeck for Mac"
-      }
-    ],
-    "themeIntro": "Moodsk のテーマを選んでみましょう。同じ15個の項目が部屋や棚、窓辺に並びます。",
-    "themes": ["陽だまり", "ピクセル", "窓辺", "ガラス", "ゲーム室"],
-    "effectsTitle": "紙を広げるように壁紙を切り替える",
-    "effects": "紙、オーロラ、プリズム、波紋。設定の「トランジション」で壁紙の効果を選べます。オフにもできます。",
-    "tutorials": [
-      {
-        "title": "撮影用と提案用のデスクトップを作る",
-        "description": "素材を片付けずに作品集だけを見せる準備をします。",
-        "slug": "switch-spaces",
-        "cover": "/studio/media/deskdeck/pitch.webp",
-        "steps": [
-          {
-            "title": "作業用を保存",
-            "body": "素材を表示したまま初期設定を完了し、プレビューを確認して Studio と名付けます。"
-          },
-          {
-            "title": "紐づける前に Pitch を作成",
-            "body": "未設定のデスクトップで New Space を選び、Pitch と入力。空になったら作品集だけを置きます。"
-          },
-          {
-            "title": "往復して確認",
-            "body": "⌘K で Studio を検索し、Return でプレビュー。もう一度押して切り替えます。画面共有前に私用のウインドウを閉じてください。"
-          }
-        ]
-      },
-      {
-        "title": "Mission Control と連動させる",
-        "description": "左右のスワイプで作業ファイルも切り替えます。",
-        "slug": "mission-control",
-        "cover": "/studio/media/deskdeck/first.webp",
-        "steps": [
-          {
-            "title": "通常のデスクトップを2つ用意",
-            "body": "Mission Control で必要なら追加します。フルスクリーンのアプリは選べません。Studio と Pitch を先に作ります。"
-          },
-          {
-            "title": "1つずつ紐づける",
-            "body": "デスクトップ1で Studio とスタイルを選び Bind Desktop で確定。2で Pitch を設定し、ツールバーの番号を確認します。"
-          },
-          {
-            "title": "スワイプでテスト",
-            "body": "2で作品集、1で素材が見えるか確認。動かないときは番号を確認します。複数のディスプレイでは操作スペースの共有が必要です。"
-          }
-        ]
-      },
-      {
-        "title": "Moodsk のテーマを新しいスタイルにする",
-        "description": "同じファイルでピクセル風のデスクトップを試します。",
-        "slug": "moodsk-styles",
-        "cover": "/studio/media/deskdeck/look1.webp",
-        "steps": [
-          {
-            "title": "スタイルを複製",
-            "body": "Studio で使用中のスタイルを Duplicate Style で複製し、Pixel と名付けて適用します。"
-          },
-          {
-            "title": "Moodsk で模様替え",
-            "body": "テーマを適用します。書き出した配置は使用中のスタイルで More Actions → Import Folder Positions から読み込みます。対象は位置だけです。Finder では手動で並べます。"
-          },
-          {
-            "title": "元に戻して比べる",
-            "body": "配置が落ち着いたら元のスタイルと Pixel を切り替えます。同じフォルダの中身はどちらでも共通です。"
-          }
-        ]
-      },
-      {
-        "title": "壁紙とアイコンの動きを変える",
-        "description": "2種類の効果を好みに合わせます。",
-        "slug": "transitions",
-        "cover": "/studio/media/deskdeck/motion.webp",
-        "steps": [
-          {
-            "title": "壁紙を比較",
-            "body": "Settings → Transitions で Paper Unfold と Prism Tiles を再生。壁紙の違うスタイルに切り替えます。"
-          },
-          {
-            "title": "アイコンを選ぶ",
-            "body": "Files and Folders で Slide In、Fade In、Bloom を選び、別のファイルがあるスペースに移動して確認します。"
-          },
-          {
-            "title": "動きを抑える",
-            "body": "各効果は No Animation でオフにできます。動かない場合は macOS のアクセシビリティで視差効果の設定を確認します。"
-          }
-        ]
+        "start": 17.1,
+        "text": "デザインに戻ると、5つの項目が元の位置に。"
       }
     ]
   },
@@ -1315,19 +1267,19 @@
     "route": "/deskdeck/ko/",
     "locale": "ko",
     "metadata": {
-      "title": "DeskDeck — 한 번 쓸어넘겨 작업 전환",
+      "title": "MacSpacey — 작업에 맞게 데스크탑을 바꾸세요.",
       "meta": [
         {
           "name": "description",
-          "content": "사진을 편집할 때는 자료 15개를, 고객에게 보여 줄 때는 작품집만 꺼내세요. DeskDeck에 Mac 데스크탑을 연결하면 파일과 아이콘, 배경화면이 함께 바뀝니다."
+          "content": "MacSpacey로 디자인, 게임, 개발에 필요한 파일을 각각 다른 Mac 데스크탑에 두세요. 돌아오면 아이콘이 원래 자리에 있어 매번 다시 정리할 필요가 없습니다."
         },
         {
           "property": "og:title",
-          "content": "DeskDeck — 한 번 쓸어넘겨 작업 전환"
+          "content": "MacSpacey — 작업에 맞게 데스크탑을 바꾸세요."
         },
         {
           "property": "og:description",
-          "content": "사진을 편집할 때는 자료 15개를, 고객에게 보여 줄 때는 작품집만 꺼내세요. DeskDeck에 Mac 데스크탑을 연결하면 파일과 아이콘, 배경화면이 함께 바뀝니다."
+          "content": "MacSpacey로 디자인, 게임, 개발에 필요한 파일을 각각 다른 Mac 데스크탑에 두세요. 돌아오면 아이콘이 원래 자리에 있어 매번 다시 정리할 필요가 없습니다."
         },
         {
           "property": "og:url",
@@ -1343,7 +1295,7 @@
         },
         {
           "property": "og:image",
-          "content": "https://ajigu.com/gallery/deskdeck-mockup.webp"
+          "content": "https://ajigu.com/studio/media/deskdeck/tasks.webp"
         },
         {
           "name": "twitter:card",
@@ -1419,50 +1371,54 @@
         "href": "/deskdeck/ko/"
       }
     ],
-    "heading": "DeskDeck",
-    "claim": "한 번 쓸어넘겨 작업 전환",
-    "intro": "사진을 편집할 때는 자료 15개를, 고객에게 보여 줄 때는 작품집만 꺼내세요. DeskDeck에 Mac 데스크탑을 연결하면 파일과 아이콘, 배경화면이 함께 바뀝니다.",
+    "heading": "MacSpacey",
+    "claim": "작업에 맞게 데스크탑을 바꾸세요.",
+    "intro": "MacSpacey로 디자인, 게임, 개발에 필요한 파일을 각각 다른 Mac 데스크탑에 두세요. 돌아오면 아이콘이 원래 자리에 있어 매번 다시 정리할 필요가 없습니다.",
     "actions": [
       {
-        "href": "/ko/contact/",
-        "label": "출시 일정 문의"
+        "href": "#film",
+        "label": "전환 데모 보기"
       },
       {
-        "href": "#film",
-        "label": "35초 데모 보기"
+        "href": "#showcase",
+        "label": "세 데스크탑 비교하기"
       }
     ],
-    "note": "다른 공간의 파일은 원래 위치에서 숨겨집니다. 열린 윈도우는 숨겨지지 않으니 화면을 공유하기 전에 확인하세요.",
-    "showcaseTitle": "같은 파일로 다섯 가지 스타일",
+    "note": "사용하지 않는 공간의 파일은 데스크탑의 원래 위치에 숨겨집니다. 열려 있는 윈도우는 전환되지 않습니다.",
+    "showcaseTitle": "Mac 한 대에 데스크탑 세 개",
     "mainId": "main",
     "spaces": [
       {
-        "image": "/studio/media/deskdeck/studio.webp",
-        "alt": "Studio 공간의 다섯 가지 스타일",
-        "caption": "미리보기 아래에는 같은 파일을 사용하는 스타일 다섯 개가 있습니다."
+        "label": "디자인",
+        "title": "시안을 보낼 때 바로 찾기",
+        "body": "시안과 색상표, 참고 이미지는 왼쪽 위에 모아 두세요. 다른 프로젝트의 압축 파일을 뒤지지 않고 Exports 폴더에서 결과물을 꺼낼 수 있어요.",
+        "alt": "디자인 파일, 참고 이미지, 내보낸 파일이 있는 데스크탑"
       },
       {
-        "image": "/studio/media/deskdeck/motion.webp",
-        "alt": "배경화면 및 아이콘 효과 설정",
-        "caption": "미리보기를 다시 재생해 움직임을 확인하세요."
+        "label": "게임",
+        "title": "게임할 땐 업무 파일 잠시 숨기기",
+        "body": "스크린샷, 리플레이, 공략을 화면 아래에 나란히 두면 지난 게임 기록을 바로 찾을 수 있어요.",
+        "alt": "게임 스크린샷, 공략, 하이라이트가 있는 데스크탑"
+      },
+      {
+        "label": "개발",
+        "title": "빌드 로그 확인 이어 가기",
+        "body": "왼쪽에는 소스와 테스트를, 오른쪽에는 로그와 배포 파일을 두세요. 쉬고 돌아와 오른쪽의 Build.log를 바로 열 수 있어요.",
+        "alt": "프로젝트 코드, 빌드, 로그가 있는 데스크탑"
       }
     ],
     "sections": [
       {
         "id": "features",
-        "title": "사진 편집에서 고객 미팅으로",
+        "title": "데스크탑을 전환하는 두 가지 방법",
         "items": [
           {
-            "title": "데스크탑을 바꾸면 파일도 자동 전환",
-            "body": "<p>Mission Control에서 데스크탑 두 개를 준비하세요. 데스크탑 1에는 Studio를, 2에는 Pitch를 연결하면 좌우로 쓸어넘길 때 해당 공간이 나타납니다.</p>"
+            "title": "⌘K로 빠르게 찾기",
+            "body": "<p>MacSpacey 패널에서 ⌘K를 누르고 ‘dev’를 입력하세요. Return을 한 번 누르면 개발 데스크탑을 미리 보고, 한 번 더 누르면 전환합니다.</p>"
           },
           {
-            "title": "아이콘이 차례로 나타나요",
-            "body": "<p>슬라이드, 페이드 또는 톡톡 튀는 효과를 선택하세요. 아이콘과 배경화면 효과를 따로 설정할 수 있어요.</p>"
-          },
-          {
-            "title": "⌘K로 스타일 찾기",
-            "body": "<p>DeskDeck에서 이름을 입력하고 Return으로 미리 보세요. 전환할 수 있는 경우 다시 Return을 누르면 적용됩니다.</p>"
+            "title": "Mission Control에 연결",
+            "body": "<p>각 공간을 macOS 데스크탑에 연결하세요. 개발 데스크탑으로 쓸어넘기면 소스와 로그도 함께 나타납니다.</p>"
           }
         ]
       },
@@ -1471,23 +1427,35 @@
         "title": "자주 묻는 질문",
         "questions": [
           {
-            "question": "여러 디스플레이에서도 연결할 수 있나요?",
-            "answer": "<p>디스플레이가 하나이거나 여러 디스플레이에서 Spaces를 공유할 때 연결할 수 있습니다. 전체 화면 앱에는 연결할 수 없습니다.</p>"
+            "question": "전환하면 파일은 어떻게 되나요?",
+            "answer": "<p>일반적인 전환에서는 사용하지 않는 공간의 관리 파일과 폴더가 데스크탑의 원래 경로에 숨겨집니다. 해당 공간으로 돌아가면 다시 표시됩니다.</p>"
           },
           {
-            "question": "지금 다운로드할 수 있나요?",
-            "answer": "<p>아직 공개 다운로드를 제공하지 않습니다. 출시 일정이 궁금하면 문의해 주세요.</p>"
+            "question": "열려 있는 윈도우도 관리하나요?",
+            "answer": "<p>아니요. 공간 전환은 데스크탑 콘텐츠만 바꾸며 열린 윈도우를 전환하거나 숨기지 않습니다.</p>"
+          },
+          {
+            "question": "어떤 권한이 필요한가요?",
+            "answer": "<p>데스크탑 폴더를 선택해 접근을 허용하세요. 아이콘 위치와 보기 설정을 복원하려면 Finder 자동화 권한이 필요하며, 일부 Mission Control 기능에는 손쉬운 사용 권한도 필요합니다.</p>"
+          },
+          {
+            "question": "여러 디스플레이에서 연결할 수 있나요?",
+            "answer": "<p>디스플레이가 하나이거나 여러 디스플레이가 Spaces를 공유해야 합니다. 전체 화면 앱에는 연결할 수 없습니다.</p>"
+          },
+          {
+            "question": "MacSpacey는 언제 다운로드할 수 있나요?",
+            "answer": "<p>아직 공개 다운로드를 제공하지 않습니다. 출시 정보는 문의해 주세요.</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "출시 소식 문의",
-        "body": "<p>아직 공개 다운로드를 제공하지 않습니다. 출시 일정이 궁금하면 문의해 주세요.</p>",
+        "title": "출시 정보",
+        "body": "<p>아직 공개 다운로드를 제공하지 않습니다. 출시 정보는 문의해 주세요.</p>",
         "links": [
           {
             "href": "/ko/contact/",
-            "label": "출시 일정 문의"
+            "label": "출시 정보 문의"
           }
         ]
       }
@@ -1506,136 +1474,108 @@
         "label": "서비스 약관"
       }
     ],
-    "cues": [
-      {
-        "start": 0,
-        "text": "사진 편집에 필요한 항목 15개."
-      },
-      {
-        "start": 2,
-        "text": "고객 미팅에는 작품집 하나만."
-      },
-      {
-        "start": 4,
-        "text": "Studio를 데스크탑 1에 연결하세요."
-      },
-      {
-        "start": 6.5,
-        "text": "Pitch를 데스크탑 2에 연결하세요."
-      },
-      {
-        "start": 9,
-        "text": "다시 쓸어넘기면 작업 파일이 돌아옵니다."
-      },
-      {
-        "start": 12,
-        "text": "공간 하나에 Moodsk 테마 다섯 개."
-      },
-      {
-        "start": 14.5,
-        "text": "파일은 그대로 두고 배경화면과 배치를 바꿔 보세요."
-      },
-      {
-        "start": 24.5,
-        "text": "배경화면과 아이콘 효과를 따로 설정하세요."
-      },
-      {
-        "start": 27,
-        "text": "⌘K로 공간이나 스타일을 찾으세요."
-      },
-      {
-        "start": 30,
-        "text": "미리 보고 전환하세요."
-      },
-      {
-        "start": 32,
-        "text": "Mac용 DeskDeck"
-      }
-    ],
-    "themeIntro": "Moodsk 테마를 골라 보세요. 같은 항목 15개가 거실과 선반, 창가에 놓입니다.",
-    "themes": ["햇살", "픽셀", "창가", "유리", "오락실"],
-    "effectsTitle": "종이처럼 펼쳐지는 배경화면",
-    "effects": "설정의 전환 메뉴에서 종이, 오로라, 프리즘, 물결 효과를 선택하거나 끌 수 있습니다.",
     "tutorials": [
       {
-        "title": "촬영용과 발표용 데스크탑 만들기",
-        "description": "사진 자료를 그대로 두고 작품집만 보여 주세요.",
+        "title": "작업별로 데스크탑 분리하기",
+        "description": "디자인과 개발 공간을 만들어 파일을 반복해서 정리하지 않고 전환하세요.",
         "slug": "switch-spaces",
-        "cover": "/studio/media/deskdeck/pitch.webp",
+        "cover": "/studio/media/deskdeck/design.webp",
         "steps": [
           {
-            "title": "작업 공간 저장",
-            "body": "자료를 표시한 상태로 초기 설정을 마치세요. 미리보기를 확인하고 Studio로 이름을 지정하세요."
+            "title": "현재 데스크탑 저장",
+            "body": "현재 파일이 보이는 상태에서 초기 설정을 마치고 공간에 이름을 지정하세요."
           },
           {
-            "title": "연결 전에 Pitch 만들기",
-            "body": "연결되지 않은 데스크탑에서 New Space를 누르고 Pitch로 지정하세요. 빈 데스크탑에 작품집만 놓으세요."
+            "title": "다른 공간 만들기",
+            "body": "새 공간을 만들고 다른 작업에 필요한 파일과 폴더를 놓으세요."
           },
           {
-            "title": "다시 확인하기",
-            "body": "⌘K로 Studio를 검색해 Return으로 미리 보고 다시 눌러 전환하세요. 공유 전 개인 윈도우를 닫으세요."
+            "title": "전환하고 확인",
+            "body": "두 공간을 오가며 각각 필요한 파일이 보이는지 확인하세요."
           }
         ]
       },
       {
         "title": "Mission Control에 연결하기",
-        "description": "좌우로 쓸어넘겨 작업 파일도 전환하세요.",
+        "description": "macOS 데스크탑을 전환할 때 해당 파일도 표시합니다.",
         "slug": "mission-control",
-        "cover": "/studio/media/deskdeck/first.webp",
+        "cover": "/studio/media/deskdeck/panel.webp",
         "steps": [
           {
-            "title": "일반 데스크탑 두 개 준비",
-            "body": "Mission Control에서 필요하면 데스크탑을 하나 더 추가하세요. 전체 화면 앱은 제외하세요. Studio와 Pitch도 먼저 만드세요."
+            "title": "두 데스크탑 준비",
+            "body": "MacSpacey 공간 두 개를 만들고 Mission Control에서 일반 macOS 데스크탑 두 개를 준비하세요."
           },
           {
-            "title": "하나씩 연결하기",
-            "body": "데스크탑 1에서 Studio와 스타일을 선택하고 Bind Desktop으로 확정하세요. 2에서는 Pitch를 연결하고 도구 막대 번호를 확인하세요."
+            "title": "각각 연결",
+            "body": "각 macOS 데스크탑에서 해당 MacSpacey 공간을 선택하고 데스크탑에 연결하세요."
           },
           {
-            "title": "전환 확인",
-            "body": "2에서 작품집을 보고 1로 돌아와 자료를 확인하세요. 전환되지 않으면 번호를 확인하세요. 여러 디스플레이는 Spaces를 공유해야 합니다."
+            "title": "전환해 보기",
+            "body": "데스크탑 사이를 쓸어넘기며 파일을 확인하세요. 여러 디스플레이는 Spaces를 공유해야 연결됩니다."
           }
         ]
       },
       {
-        "title": "Moodsk 테마를 새 스타일로 저장하기",
-        "description": "같은 파일로 픽셀 스타일을 즐기세요.",
+        "title": "파일과 아이콘 위치 복원하기",
+        "description": "공간으로 돌아가 파일과 저장된 배치를 다시 불러옵니다.",
         "slug": "moodsk-styles",
-        "cover": "/studio/media/deskdeck/look1.webp",
+        "cover": "/studio/media/deskdeck/development.webp",
         "steps": [
           {
-            "title": "현재 스타일 복제",
-            "body": "Studio에서 사용 중인 스타일을 Duplicate Style로 복제하고 Pixel로 이름을 정한 뒤 적용하세요."
+            "title": "데스크탑 정리",
+            "body": "작업에 필요한 파일과 폴더를 데스크탑에 놓고 아이콘을 배열하세요."
           },
           {
-            "title": "Moodsk로 꾸미기",
-            "body": "테마를 적용하세요. 위치 파일이 있으면 현재 스타일의 More Actions → Import Folder Positions로 여세요. 위치만 불러옵니다. Finder에서 수동 정렬을 사용하세요."
+            "title": "다른 공간으로 전환",
+            "body": "다른 공간을 선택하면 사용하지 않는 관리 항목이 원래 위치에 숨겨집니다."
           },
           {
-            "title": "원래 스타일과 비교",
-            "body": "배치가 끝나면 원래 스타일과 Pixel 사이를 전환하세요. 폴더 안의 파일은 그대로 공유됩니다."
+            "title": "원래 공간으로 돌아가기",
+            "body": "다시 전환하면 파일이 표시되고 저장된 아이콘 위치가 복원됩니다. 배치 복원에는 Finder 자동화 권한이 필요합니다."
           }
         ]
       },
       {
-        "title": "배경화면과 아이콘 효과 설정",
-        "description": "두 효과를 따로 조절하세요.",
+        "title": "⌘K로 빠르게 전환하기",
+        "description": "공간을 검색하고 미리 본 뒤 전환하세요.",
         "slug": "transitions",
-        "cover": "/studio/media/deskdeck/motion.webp",
+        "cover": "/studio/media/deskdeck/search-panel.webp",
         "steps": [
           {
-            "title": "배경화면 비교",
-            "body": "Settings → Transitions에서 Paper Unfold와 Prism Tiles를 미리 보고 다른 배경화면의 스타일로 바꾸세요."
+            "title": "검색 열기",
+            "body": "MacSpacey에서 ⌘K를 누르세요."
           },
           {
-            "title": "아이콘 효과 선택",
-            "body": "Files and Folders에서 Slide In, Fade In, Bloom을 비교하고 다른 파일이 있는 공간으로 이동해 확인하세요."
+            "title": "검색하고 미리 보기",
+            "body": "공간 이름을 입력하고 Return을 눌러 선택한 결과를 미리 보세요."
           },
           {
-            "title": "동작 줄이기",
-            "body": "No Animation으로 효과를 따로 끌 수 있습니다. 미리보기가 움직이지 않으면 macOS 손쉬운 사용에서 동작 줄이기를 확인하세요."
+            "title": "공간 전환",
+            "body": "전환할 수 있으면 Return을 한 번 더 누르고 데스크탑을 확인하세요."
           }
         ]
+      }
+    ],
+    "cues": [
+      {
+        "start": 0,
+        "text": "시안과 참고 이미지, 내보내기 폴더가 왼쪽 위에 있어요."
+      },
+      {
+        "start": 2.3,
+        "text": "개발 데스크탑을 미리 보고 전환하세요."
+      },
+      {
+        "start": 5.2,
+        "text": "왼쪽에는 소스와 테스트, 오른쪽에는 빌드 로그와 배포 파일이 있어요."
+      },
+      {
+        "start": 10.1,
+        "text": "게임 데스크탑으로 바꾸면 스크린샷과 리플레이가 아래에 나타납니다."
+      },
+      {
+        "start": 17.1,
+        "text": "디자인으로 돌아오면 다섯 항목이 제자리로 돌아옵니다."
       }
     ]
   }

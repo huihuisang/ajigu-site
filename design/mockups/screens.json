@@ -318,5 +318,17 @@
       "capture": "DeskDeck preview renderer 77f48628 with Moodsk Sunlit Apartment artwork and isolated sample items, 2026-12-16.",
       "sourceSHA256": "f983b9f03b1ac329eecd806cd109bb5e297b835968e65db8c742404d10c40525"
     }
+  },
+  "packages/site-kit/media/deskdeck/panel.webp": {
+    "sha256": "8e79bece0db45b967a06920d3892dda4c5b15a7146e87d11f51e43c951907696",
+    "size": [
+      1920,
+      1283
+    ],
+    "product": "deskdeck",
+    "proof": {
+      "capture": "MacSpacey 0.1.0 (6), cc545c52. Native menu panel on macOS 27.3 in Tart with sample files and bundled onboarding wallpapers, 2026-12-28.",
+      "sourceSHA256": "e4c1100a20bb0cbc97eb51981b82de10d9a397dc87aee703be0338779beafc15"
+    }
   }
 }

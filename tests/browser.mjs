@@ -356,22 +356,33 @@ try {
   for (const detail of deskdeckPages) {
     const home = detail.route.slice("/deskdeck".length);
     await page.goto(preview.origins.ajigu + home);
-    await page.locator('[data-product-id="deskdeck"]').click();
+    const card = page.locator('[data-product-id="deskdeck"]');
+    await expect(card).toHaveAccessibleName("MacSpacey");
+    await card.click();
     await page.waitForURL(preview.origins.ajigu + detail.route);
     await expect(page.locator("html")).toHaveAttribute("lang", detail.locale);
-    await expect(page.locator("#showcase .stage img")).toHaveCount(5);
-    await page.locator(".picker label").nth(3).click();
-    await expect(page.locator(".stage img").nth(3)).toHaveCSS("opacity", "1");
-    await expect(page.locator(".product-film video[controls][muted][playsinline]")).toHaveCount(5);
+    await expect(page).toHaveTitle(detail.metadata.title);
+    await expect(page.locator("body")).not.toContainText("DeskDeck");
+    const desktops = page.locator("#showcase .desktops");
+    await expect(desktops.locator("figure")).toHaveCount(3);
+    for (const [index, space] of detail.spaces.entries()) {
+      await desktops.locator("label").nth(index).click();
+      const current = desktops.locator("figure:visible");
+      await expect(current).toHaveCount(1);
+      await expect(current.locator("h3")).toHaveText(space.title);
+      await expect(current.locator("img")).toHaveAttribute("alt", space.alt);
+      await current.locator("img").evaluate((image) => image.decode());
+    }
+    await expect(page.locator(".product-film video[controls][muted][playsinline]")).toHaveCount(1);
     const film = page.locator("#film video");
-    await expect(film).toHaveAccessibleName(detail.actions[1].label);
+    await expect(film).toHaveAccessibleName(detail.actions[0].label);
     await film.scrollIntoViewIfNeeded();
     await expect(film).toHaveJSProperty("paused", true);
     if (await film.evaluate((v) => Boolean(v.canPlayType('video/mp4; codecs="avc1.640028"')))) {
       await film.evaluate(async (v) => {
         await v.play();
         v.pause();
-        v.currentTime = 5;
+        v.currentTime = 6;
       });
       await expect(page.locator("#film figcaption")).toHaveText(detail.cues[2].text);
       await expect(film).toHaveJSProperty("paused", true);

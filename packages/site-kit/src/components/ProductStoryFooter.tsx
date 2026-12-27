@@ -113,7 +113,7 @@ export function ProductStoryFooter({
                   </li>
                 )}
                 <li>
-                  <a href="#download">{copy.getApp}</a>
+                  <a href="#download">{id === "deskdeck" ? nav.contact : copy.getApp}</a>
                 </li>
               </ul>
             </div>
