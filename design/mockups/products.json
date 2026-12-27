@@ -1,14 +1,12 @@
 {
   "typenote": {
-    "template": "apple-macbookpro14",
-    "screenBackground": "#202020",
+    "template": null,
     "screens": [
       "design/mockups/screens/typenote-library.webp"
     ]
   },
   "moodsk": {
-    "template": "apple-macbookpro14",
-    "screenBackground": "#f7f2e9",
+    "template": null,
     "screens": [
       "design/mockups/screens/moodsk-home.webp"
     ]
@@ -39,15 +37,13 @@
     ]
   },
   "nameplate": {
-    "template": "apple-macbookpro14",
-    "screenBackground": "#f4f1e7",
+    "template": null,
     "screens": [
       "design/mockups/screens/nameplate-editor.webp"
     ]
   },
   "loglift": {
-    "template": "apple-macbookpro14",
-    "screenBackground": "#292726",
+    "template": null,
     "screens": [
       "design/mockups/screens/loglift-home.webp"
     ]
@@ -62,10 +58,10 @@
     ]
   },
   "deskdeck": {
-    "template": "apple-macbookpro14",
-    "screenBackground": "#fbfaf8",
+    "template": null,
     "screens": [
-      "design/mockups/screens/deskdeck-moodsk.webp"
-    ]
+      "packages/site-kit/media/deskdeck/panel.webp"
+    ],
+    "windowInset": 5
   }
 }

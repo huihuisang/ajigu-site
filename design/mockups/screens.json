@@ -349,5 +349,17 @@
       "sourceSHA256": "e9606e9406cb702a69a8c600ea1fa7796b758f3549536f123936fa0d73acf565",
       "sourceFile": "moon-widget-small-en.png"
     }
+  },
+  "packages/site-kit/media/deskdeck/panel.webp": {
+    "sha256": "8e79bece0db45b967a06920d3892dda4c5b15a7146e87d11f51e43c951907696",
+    "size": [
+      1920,
+      1283
+    ],
+    "product": "deskdeck",
+    "proof": {
+      "capture": "MacSpacey 0.1.0 (6), cc545c52. Native menu panel on macOS 27.3 in Tart with sample files and bundled onboarding wallpapers, 2026-12-28.",
+      "sourceSHA256": "e4c1100a20bb0cbc97eb51981b82de10d9a397dc87aee703be0338779beafc15"
+    }
   }
 }

@@ -126,7 +126,13 @@ async function inspect(page, entry, width) {
     "download",
   ]);
   assert.equal(metrics.modules.at(-1).closing, true);
-  assert.equal(metrics.closingAction, metrics.primaryAction);
+  if (entry.route.startsWith("/macspacey/")) {
+    const localeRoot = entry.route.slice("/macspacey".length);
+    assert.equal(metrics.primaryAction, new URL("#film", page.url()).href);
+    assert.equal(metrics.closingAction, new URL(localeRoot + "contact/", page.url()).href);
+  } else {
+    assert.equal(metrics.closingAction, metrics.primaryAction);
+  }
   if (entry.site === "tutu" || entry.route.startsWith("/nameplate/about/")) {
     assert.equal(metrics.steps, 3);
   }

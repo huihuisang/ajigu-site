@@ -5,11 +5,16 @@ interface Props {
   cues?: { start: number; text: string }[];
   hero?: boolean;
   wide?: boolean;
+  autoplay?: boolean;
 }
-const { src, title, cues = [], hero = false, wide = false } = Astro.props;
+const { src, title, cues = [], hero = false, wide = false, autoplay = true } = Astro.props;
 ---
 
-<figure class:list={["product-film", { wide }]} data-cues={JSON.stringify(cues)}>
+<figure
+  class:list={["product-film", { wide }]}
+  data-cues={JSON.stringify(cues)}
+  data-autoplay={autoplay}
+>
   <div class="screen">
     <picture>
       {!wide && <source media="(max-width: 640px)" srcset={src + "-square.webp"} />}
@@ -55,7 +60,7 @@ const { src, title, cues = [], hero = false, wide = false } = Astro.props;
     video.addEventListener("error", fallback);
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
     const connection = (navigator as Navigator & { connection?: { saveData: boolean } }).connection;
-    let auto = true;
+    let auto = film.dataset.autoplay !== "false";
     video.addEventListener("play", () => {
       auto = false;
     });
@@ -67,7 +72,7 @@ const { src, title, cues = [], hero = false, wide = false } = Astro.props;
         if (entry.intersectionRatio < 0.45) {
           if (!video.paused) {
             video.pause();
-            auto = !video.ended;
+            auto = film.dataset.autoplay !== "false" && !video.ended;
           }
         } else if (auto && !motion.matches && !connection?.saveData) {
           video.play().catch(() => {});

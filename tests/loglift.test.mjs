@@ -77,7 +77,7 @@ test("LogLift gallery composition uses the authentic app home", async () => {
   const outputs = await json("design/mockups/outputs.json");
   const screens = await json("design/mockups/screens.json");
   const source = "design/mockups/screens/loglift-home.webp";
-  assert.equal(products.loglift.template, "apple-macbookpro14");
+  assert.equal(products.loglift.template, null);
   assert.equal(products.loglift.artwork, undefined);
   assert.deepEqual(products.loglift.screens, [source]);
   assert.deepEqual(

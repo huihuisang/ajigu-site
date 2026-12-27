@@ -15,6 +15,17 @@ test("gallery mockups retain a transparent canvas", async () => {
   }
 });
 
+test("desktop previews use a single window without device hardware", async () => {
+  const products = await readJSON("design/mockups/products.json");
+  const outputs = await readJSON("design/mockups/outputs.json");
+  for (const id of ["typenote", "moodsk", "nameplate", "loglift", "deskdeck"]) {
+    assert.equal(products[id].template, null, id);
+    assert.equal(outputs[id].template, null, id);
+    assert.equal(products[id].screens.length, 1, id);
+    assert.equal(outputs[id].screens[0].file, products[id].screens[0], id);
+  }
+});
+
 test("gallery assets retain source provenance and verified output bytes", async () => {
   const sources = await readJSON("packages/site-kit/icons/sources.json");
   const gallery = await readJSON("apps/ajigu/src/content/gallery.json");

@@ -52,11 +52,12 @@ const labels: Record<string, string> = {
   ko: "한국어",
 };
 const localePath = (locale: string) => (locale === "en" ? "" : `${locale.toLowerCase()}/`);
+const guideRoot = (id: StoryProduct) => (id === "deskdeck" ? "/macspacey" : `/${id}`);
 export function catalogPath(id: StoryProduct, locale: string) {
   const root =
     id === "moodsk"
       ? `/${id}/${localePath(locale)}tutorials/`
-      : `/${id}/guides/${localePath(locale)}`;
+      : `${guideRoot(id)}/guides/${localePath(locale)}`;
   return root;
 }
 export function guideLanguages(id: StoryProduct): LanguageLink[] {
@@ -178,7 +179,7 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
     body?: string,
     trustedHtml?: boolean,
   ): GeneratedGuide => ({
-    href: `/${id}/guides/${slug}/${localePath(locale)}`,
+    href: `${guideRoot(id)}/guides/${slug}/${localePath(locale)}`,
     cover,
     index: "01",
     title,

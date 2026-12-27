@@ -14,7 +14,7 @@ try {
     "/moodsk/",
     "/gosleep/",
     "/loglift/",
-    "/deskdeck/",
+    "/macspacey/",
     "/walkbox/",
   ]) {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 } });

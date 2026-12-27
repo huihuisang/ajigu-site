@@ -1,9 +1,9 @@
 {
   "typenote": {
     "file": "apps/ajigu/public/gallery/typenote-mockup.webp",
-    "sha256": "35194e474a44ea3566a7a0f6ad0e3f85fe2d19524db535838106c698582b27ae",
+    "sha256": "346c286bc303e134c793f5d5cda839a7903b4134c671c8cb4faec5267eac4885",
     "background": "transparent",
-    "template": "apple-macbookpro14",
+    "template": null,
     "screens": [
       {
         "file": "design/mockups/screens/typenote-library.webp",
@@ -13,9 +13,9 @@
   },
   "moodsk": {
     "file": "apps/ajigu/public/gallery/moodsk-mockup.webp",
-    "sha256": "81928c52026501f95d0d947544f83af62f8aa83c1485db3ccf5d2d513993fbba",
+    "sha256": "37ae600a530ba7a07364177425fc8afe69f43d9081f14ef4119e97bf97d48bf9",
     "background": "transparent",
-    "template": "apple-macbookpro14",
+    "template": null,
     "screens": [
       {
         "file": "design/mockups/screens/moodsk-home.webp",
@@ -77,9 +77,9 @@
   },
   "nameplate": {
     "file": "apps/ajigu/public/gallery/nameplate-mockup.webp",
-    "sha256": "c216eda2a0da006138058809d922e8fceb3f3b41b7e47a5cf0edb417a3f77ce9",
+    "sha256": "78af637ea539b141d8e6aceb14bbf9675abdb9dcf1c03ebad0c9acd0e3b7d000",
     "background": "transparent",
-    "template": "apple-macbookpro14",
+    "template": null,
     "screens": [
       {
         "file": "design/mockups/screens/nameplate-editor.webp",
@@ -89,9 +89,9 @@
   },
   "loglift": {
     "file": "apps/ajigu/public/gallery/loglift-mockup.webp",
-    "sha256": "07cfbdc0391662df6129b91b9238d6b80865ff9400e8e8f5f3db5edf2858b692",
+    "sha256": "a2afabe7166c0e9af5177d61061727d7630d21d25e12f2b7e5d8cac28c21aa21",
     "background": "transparent",
-    "template": "apple-macbookpro14",
+    "template": null,
     "screens": [
       {
         "file": "design/mockups/screens/loglift-home.webp",
@@ -121,13 +121,13 @@
   },
   "deskdeck": {
     "file": "apps/ajigu/public/gallery/deskdeck-mockup.webp",
-    "sha256": "9731c85cbafa24e1da0f0fb639a77ff1d130e43fbd0ea166784004735361663d",
+    "sha256": "909ae3b751614a8499ccbe7742f5d4928c33dcbeb8d00469a07a455a695f4037",
     "background": "transparent",
-    "template": "apple-macbookpro14",
+    "template": null,
     "screens": [
       {
-        "file": "design/mockups/screens/deskdeck-moodsk.webp",
-        "sha256": "532a1516c1d238ea1595a2ea20a46f06ed03a2a9be397b21b7f23823c58e57c6"
+        "file": "packages/site-kit/media/deskdeck/panel.webp",
+        "sha256": "8e79bece0db45b967a06920d3892dda4c5b15a7146e87d11f51e43c951907696"
       }
     ]
   }
