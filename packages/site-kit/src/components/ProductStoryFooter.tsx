@@ -43,6 +43,7 @@ const productPrivacy: Record<string, string> = {
   loglift: "https://github.com/huihuisang/DJI-LogLift/blob/master/docs/PRIVACY.md",
   typenote: "/typenote/privacy/",
   nameplate: "/nameplate/privacy/",
+  deskdeck: "/macspacey/privacy/",
 };
 
 export function ProductStoryFooter({
@@ -82,9 +83,11 @@ export function ProductStoryFooter({
   }
   if (!legalLinks.some((link) => /(?:terms|stdeula)/i.test(link.href))) {
     const href =
-      id === "tutu"
-        ? "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
-        : "/terms/";
+      id === "deskdeck"
+        ? "/macspacey/terms/"
+        : id === "tutu"
+          ? "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+          : "/terms/";
     legalLinks.push({ href, label: termsLabel });
   }
   return (
@@ -113,7 +116,7 @@ export function ProductStoryFooter({
                   </li>
                 )}
                 <li>
-                  <a href="#download">{id === "deskdeck" ? nav.contact : copy.getApp}</a>
+                  <a href="#download">{copy.getApp}</a>
                 </li>
               </ul>
             </div>
@@ -135,6 +138,12 @@ export function ProductStoryFooter({
                     </a>
                   </li>
                 )}
+                {id === "deskdeck" &&
+                  !resourceLinks.some(({ href }) => href === "mailto:support@ajigu.com") && (
+                    <li>
+                      <a href="mailto:support@ajigu.com">support@ajigu.com</a>
+                    </li>
+                  )}
                 {resourceLinks
                   .filter((link) => !legalLinks.includes(link))
                   .map((link) => (

@@ -43,7 +43,7 @@ export async function preparePublic(name) {
         filter: (source) => !source.startsWith(path.join(locations.root, "nameplate/about")),
       });
     }
-    for (const folder of ["gallery", "explore"]) {
+    for (const folder of ["gallery", "explore", "macspacey"]) {
       await cp(
         path.join(locations.root, "apps/ajigu/public", folder),
         path.join(locations.public, folder),

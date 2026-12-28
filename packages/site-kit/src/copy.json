@@ -74,7 +74,8 @@
         "preview": "Free preview",
         "paidExport": "Free to try · Paid export"
       },
-      "releaseEstimate": "Estimated from deployment history"
+      "releaseEstimate": "Estimated from deployment history",
+      "beta": "Beta"
     }
   },
   "zh-Hans": {
@@ -144,7 +145,8 @@
         "preview": "免费预览版",
         "paidExport": "免费试用 · 导出付费"
       },
-      "releaseEstimate": "根据部署历史推测"
+      "releaseEstimate": "根据部署历史推测",
+      "beta": "测试版"
     }
   },
   "zh-Hant": {
@@ -214,7 +216,8 @@
         "preview": "免費預覽版",
         "paidExport": "免費試用 · 匯出付費"
       },
-      "releaseEstimate": "根據部署歷史推測"
+      "releaseEstimate": "根據部署歷史推測",
+      "beta": "測試版"
     }
   },
   "ja": {
@@ -284,7 +287,8 @@
         "preview": "無料プレビュー版",
         "paidExport": "無料で試用 · 保存は有料"
       },
-      "releaseEstimate": "デプロイ履歴からの推定"
+      "releaseEstimate": "デプロイ履歴からの推定",
+      "beta": "ベータ版"
     }
   },
   "ko": {
@@ -354,7 +358,8 @@
         "preview": "무료 프리뷰",
         "paidExport": "무료 체험 · 저장은 유료"
       },
-      "releaseEstimate": "배포 기록을 바탕으로 추정"
+      "releaseEstimate": "배포 기록을 바탕으로 추정",
+      "beta": "베타"
     }
   },
   "de": {
@@ -432,7 +437,8 @@
         "preview": "Kostenlose Vorschau",
         "paidExport": "Kostenlos testen · Export kostenpflichtig"
       },
-      "releaseEstimate": "Aus dem Bereitstellungsverlauf geschätzt"
+      "releaseEstimate": "Aus dem Bereitstellungsverlauf geschätzt",
+      "beta": "Beta"
     }
   },
   "fr": {
@@ -510,7 +516,8 @@
         "preview": "Aperçu gratuit",
         "paidExport": "Essai gratuit · Export payant"
       },
-      "releaseEstimate": "Estimation basée sur les déploiements"
+      "releaseEstimate": "Estimation basée sur les déploiements",
+      "beta": "Bêta"
     }
   }
 }

@@ -187,19 +187,23 @@
             "answer": "<p>No. A managed item can appear in more than one space, and edits affect the same file. Keep a separate backup and check it before deleting anything.</p>"
           },
           {
-            "question": "When can I download MacSpacey?",
-            "answer": "<p>Public download is not available yet. Contact us for release information.</p>"
+            "question": "Is there a free trial?",
+            "answer": "<p>The beta includes 30 free desktop switches.</p>"
+          },
+          {
+            "question": "How much will MacSpacey cost?",
+            "answer": "<p>The planned price is US$29.99 one-time for version 1.x on up to 3 Macs, plus applicable tax. Payments are not currently accepted.</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "Release information",
-        "body": "<p>Public download is not available yet. Contact us for release information.</p>",
+        "title": "Download beta",
+        "body": "<p>Download the beta for macOS 14 or later. It includes 30 free switches.</p><p><strong>Pricing:</strong> Planned price: US$29.99 one-time for version 1.x on up to 3 Macs, plus applicable tax. Payments are not currently accepted.</p>",
         "links": [
           {
-            "href": "/contact/",
-            "label": "Ask about the release"
+            "href": "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
+            "label": "Download beta"
           }
         ]
       }
@@ -216,6 +220,10 @@
       {
         "href": "/macspacey/terms/",
         "label": "Terms of Service"
+      },
+      {
+        "href": "mailto:support@ajigu.com",
+        "label": "Support email"
       }
     ],
     "tutorials": [
@@ -523,19 +531,23 @@
             "answer": "<p>不能。同一个文件可以出现在多个空间，编辑会影响同一份内容。请单独备份，删除前先检查备份。</p>"
           },
           {
-            "question": "什么时候可以下载 MacSpacey？",
-            "answer": "<p>目前尚未开放公开下载，可联系我们了解发行信息。</p>"
+            "question": "可以免费试用吗？",
+            "answer": "<p>测试版包含 30 次免费桌面切换。</p>"
+          },
+          {
+            "question": "MacSpacey 的价格是多少？",
+            "answer": "<p>计划售价为一次性 29.99 美元，适用于最多 3 台 Mac 的 1.x 版本；适用税费另计。目前暂不收款。</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "了解发行信息",
-        "body": "<p>目前尚未开放公开下载，欢迎联系我们了解发行信息。</p>",
+        "title": "下载测试版",
+        "body": "<p>下载适用于 macOS 14 或更高版本的测试版，免费体验 30 次切换。</p><p><strong>价格:</strong> 计划售价为一次性 29.99 美元，适用于最多 3 台 Mac 的 1.x 版本；适用税费另计。目前暂不收款。</p>",
         "links": [
           {
-            "href": "/zh-hans/contact/",
-            "label": "咨询发行信息"
+            "href": "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
+            "label": "下载测试版"
           }
         ]
       }
@@ -552,6 +564,10 @@
       {
         "href": "/macspacey/terms/",
         "label": "服务条款"
+      },
+      {
+        "href": "mailto:support@ajigu.com",
+        "label": "支持邮箱"
       }
     ],
     "tutorials": [
@@ -859,19 +875,23 @@
             "answer": "<p>不行。同一檔案可以出現在多個空間，編輯時更動的是同一份內容。請另外備份，刪除前先檢查備份。</p>"
           },
           {
-            "question": "何時可以下載 MacSpacey？",
-            "answer": "<p>目前尚未開放公開下載，歡迎聯絡我們了解發行資訊。</p>"
+            "question": "可以免費試用嗎？",
+            "answer": "<p>測試版包含 30 次免費桌面切換。</p>"
+          },
+          {
+            "question": "MacSpacey 的價格是多少？",
+            "answer": "<p>計畫售價為一次性 29.99 美元，適用於最多 3 台 Mac 的 1.x 版本；適用稅費另計。目前暫不收款。</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "了解發行資訊",
-        "body": "<p>目前尚未開放公開下載，歡迎聯絡我們了解發行資訊。</p>",
+        "title": "下載測試版",
+        "body": "<p>下載適用於 macOS 14 或以上版本的測試版，免費體驗 30 次切換。</p><p><strong>價格:</strong> 計畫售價為一次性 29.99 美元，適用於最多 3 台 Mac 的 1.x 版本；適用稅費另計。目前暫不收款。</p>",
         "links": [
           {
-            "href": "/zh-hant/contact/",
-            "label": "詢問發行資訊"
+            "href": "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
+            "label": "下載測試版"
           }
         ]
       }
@@ -888,6 +908,10 @@
       {
         "href": "/macspacey/terms/",
         "label": "服務條款"
+      },
+      {
+        "href": "mailto:support@ajigu.com",
+        "label": "支援信箱"
       }
     ],
     "tutorials": [
@@ -1195,19 +1219,23 @@
             "answer": "<p>いいえ。同じファイルが複数のスペースに表示されている場合、編集はそのファイルに反映されます。別途バックアップを取り、削除の前に確認してください。</p>"
           },
           {
-            "question": "MacSpacey はいつダウンロードできますか？",
-            "answer": "<p>一般向けダウンロードはまだ提供していません。公開情報についてはお問い合わせください。</p>"
+            "question": "無料で試せますか？",
+            "answer": "<p>ベータ版ではデスクトップを30回無料で切り替えられます。</p>"
+          },
+          {
+            "question": "MacSpacey の価格はいくらですか？",
+            "answer": "<p>予定価格は買い切り US$29.99。バージョン 1.x を最大3台の Mac で使用できます。適用される税金は別途かかります。現在は決済を受け付けていません。</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "公開情報",
-        "body": "<p>一般向けダウンロードはまだ提供していません。公開情報についてはお問い合わせください。</p>",
+        "title": "ベータ版をダウンロード",
+        "body": "<p>macOS 14 以降向けのベータ版をダウンロード。30回まで無料で切り替えられます。</p><p><strong>価格:</strong> 予定価格は買い切り US$29.99。バージョン 1.x を最大3台の Mac で使用できます。適用される税金は別途かかります。現在は決済を受け付けていません。</p>",
         "links": [
           {
-            "href": "/ja/contact/",
-            "label": "公開情報を問い合わせる"
+            "href": "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
+            "label": "ベータ版をダウンロード"
           }
         ]
       }
@@ -1224,6 +1252,10 @@
       {
         "href": "/macspacey/terms/",
         "label": "利用規約"
+      },
+      {
+        "href": "mailto:support@ajigu.com",
+        "label": "サポートメール"
       }
     ],
     "tutorials": [
@@ -1531,19 +1563,23 @@
             "answer": "<p>아니요. 여러 공간에 표시되는 같은 파일을 편집하면 변경 사항이 그대로 반영됩니다. 별도로 백업하고 삭제하기 전에 백업을 확인하세요.</p>"
           },
           {
-            "question": "MacSpacey는 언제 다운로드할 수 있나요?",
-            "answer": "<p>아직 공개 다운로드를 제공하지 않습니다. 출시 정보는 문의해 주세요.</p>"
+            "question": "무료로 체험할 수 있나요?",
+            "answer": "<p>베타에서 데스크탑을 30회 무료로 전환할 수 있습니다.</p>"
+          },
+          {
+            "question": "MacSpacey 가격은 얼마인가요?",
+            "answer": "<p>예정 가격은 일회성 US$29.99이며, 최대 3대의 Mac에서 1.x 버전을 사용할 수 있습니다. 해당 세금은 별도입니다. 현재 결제는 받지 않습니다.</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "출시 정보",
-        "body": "<p>아직 공개 다운로드를 제공하지 않습니다. 출시 정보는 문의해 주세요.</p>",
+        "title": "베타 다운로드",
+        "body": "<p>macOS 14 이상용 베타를 다운로드하세요. 30회 무료로 전환할 수 있습니다.</p><p><strong>가격:</strong> 예정 가격은 일회성 US$29.99이며, 최대 3대의 Mac에서 1.x 버전을 사용할 수 있습니다. 해당 세금은 별도입니다. 현재 결제는 받지 않습니다.</p>",
         "links": [
           {
-            "href": "/ko/contact/",
-            "label": "출시 정보 문의"
+            "href": "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
+            "label": "베타 다운로드"
           }
         ]
       }
@@ -1560,6 +1596,10 @@
       {
         "href": "/macspacey/terms/",
         "label": "서비스 약관"
+      },
+      {
+        "href": "mailto:support@ajigu.com",
+        "label": "지원 이메일"
       }
     ],
     "tutorials": [

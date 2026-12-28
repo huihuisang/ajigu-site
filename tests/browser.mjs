@@ -386,15 +386,20 @@ try {
       await expect(page.locator("#film figcaption")).toHaveText(detail.cues[2].text);
       await expect(film).toHaveJSProperty("paused", true);
     }
-    await expect(page.locator("#download a").first()).toHaveAttribute("href", home + "contact/");
+    await expect(page.locator("#download a").first()).toHaveAttribute(
+      "href",
+      detail.sections.find((s) => s.id === "download").links[0].href,
+    );
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       "href",
       "https://ajigu.com" + detail.route,
     );
     await page.locator("#guides .story-guide-card a").first().click();
     await page.waitForURL(preview.origins.ajigu + "/macspacey/guides/switch-spaces" + home);
-    await page.locator("#download a").first().click();
-    await page.waitForURL(preview.origins.ajigu + home + "contact/");
+    await expect(page.locator("#download a").first()).toHaveAttribute(
+      "href",
+      detail.sections.find((s) => s.id === "download").links[0].href,
+    );
   }
   await page.emulateMedia({ reducedMotion: "no-preference" });
   for (const detail of logliftPages) {

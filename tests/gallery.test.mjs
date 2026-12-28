@@ -86,7 +86,10 @@ test("gallery facts cover each product and all localized pricing labels", async 
     assert.ok(labels.releaseEstimate);
     for (const { id } of page.products) {
       const fact = facts[id];
-      if (fact.releasePending) {
+      if (fact.releaseStatus === "beta") {
+        assert.ok(labels.beta, `${id}: ${page.locale}`);
+        assert.equal(fact.releaseDate, null);
+      } else if (fact.releasePending) {
         assert.ok(labels.releasePending, `${id}: ${page.locale}`);
         assert.equal(fact.releaseDate, null);
         assert.equal(fact.pricing, null);
@@ -107,7 +110,7 @@ test("gallery facts cover each product and all localized pricing labels", async 
   assert.equal(facts.nameplate.releaseDateEstimated, true);
   assert.equal(facts.loglift.pricing, "free");
   assert.equal(facts.walkbox.releasePending, true);
-  assert.equal(facts.deskdeck.releasePending, true);
+  assert.equal(facts.deskdeck.releaseStatus, "beta");
   assert.equal(facts.tutu.pricing, "paidExport");
   for (const id of ["moodsk", "gosleep", "dailyapod"]) {
     assert.equal(facts[id].pricing, "freemium");
