@@ -1,24 +1,19 @@
 ---
 import { productGuides } from "../../content/product-guides";
-import { storyProducts } from "../../content/story-products";
-import gallery from "../../content/gallery.json";
+
 import { migrateContent } from "@ajigu/site-kit/urls";
 import { ProductHero } from "@ajigu/site-kit/components/ProductHero";
-import { ProductFeatureTour } from "@ajigu/site-kit/components/ProductFeatureTour";
+
 import { ProductSections } from "@ajigu/site-kit/components/ProductSections";
-import {
-  ProductStory,
-  ProductPlatforms,
-  ProductGuidePreview,
-} from "@ajigu/site-kit/components/ProductStory";
+import { ProductStory, ProductGuidePreview } from "@ajigu/site-kit/components/ProductStory";
 import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
 import { LinkButton } from "@ajigu/ui/components/link-button";
+import { agentCopy, moodskAgentPath } from "./content/agent";
 import type pages from "./content/pages.json";
 import product from "./content/product.json";
 import story from "./content/story.json";
+import { filmSources } from "./content/film";
 import { moodskFeaturePreviews } from "./content/preview";
-import { agentCopy, moodskAgentPath } from "./content/agent";
-import Onboarding from "./components/Onboarding";
 
 interface Props {
   page: (typeof pages)[number];
@@ -27,7 +22,22 @@ const page = migrateContent(Astro.props.page, "moodsk");
 const identity = migrateContent(product, "moodsk");
 const locale = page.locale as keyof typeof story;
 const copy = story[locale];
-const { file, width, height } = gallery.moodsk;
+const media = "/moodsk/assets/product-story";
+const filmPath = media + (locale === "zh-Hans" ? "/beat.mp4" : "/beat-en.mp4");
+const direct = { label: copy.direct, url: "" };
+const players = filmSources(locale);
+// Keep the local language first until the corresponding upload is public.
+if (players[0]?.label === (locale === "zh-Hans" ? "Bilibili" : "YouTube")) {
+  players.push(direct);
+} else {
+  players.unshift(direct);
+}
+const themeFiles = ["slow-morning-cafe", "moonback-market", "starry-museum"];
+const chapters = [
+  { image: "snow", start: 20 },
+  { image: "focus", start: 24 },
+  { image: "music", start: 32 },
+];
 const catalog = productGuides("moodsk", locale);
 const desktopGuide = catalog.entries.find(({ href }) => href.endsWith("/customize-mac-desktop/"));
 if (desktopGuide) catalog.featured = [desktopGuide, ...catalog.featured.slice(0, 2)];
@@ -112,7 +122,7 @@ const metadata = {
     >
       <Fragment slot="actions">
         <LinkButton {...storeAction} />
-        <LinkButton href="#desktop-demo" label={copy.preview} variant="outline" />
+        <LinkButton href="#features" label={copy.featureAction} variant="outline" />
         <LinkButton
           href={moodskAgentPath(Astro.props.page.route)}
           label={agentCopy[locale].link}
@@ -120,27 +130,59 @@ const metadata = {
         />
       </Fragment>
       <div slot="art" class="moodsk-hero-art">
-        <img
-          src={`/studio/products/${file}`}
-          {width}
-          {height}
-          alt={copy.art}
-          decoding="async"
-          fetchpriority="high"
-        />
+        <div class="film-stage">
+          <a href={filmPath} class="film-cover" aria-label={copy.play + " · " + copy.art}>
+            <img
+              src={media + "/poster.jpg"}
+              width="1280"
+              height="720"
+              alt={copy.art}
+              fetchpriority="high"
+            />
+            <span aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="currentColor">
+                <path d="M6 3v18l15-9z" />
+              </svg>
+              {copy.play} · 1:00
+            </span>
+          </a>
+        </div>
+        <div class="film-sources" role="group" aria-label={copy.source} hidden>
+          {players.map(({ label, url }, i) => (
+            <button type="button" data-player={url} aria-pressed={i === 0 ? "true" : "false"}>
+              {label}
+            </button>
+          ))}
+        </div>
       </div>
     </ProductHero>
-
-    <ProductPlatforms slot="platforms" {locale} platforms={storyProducts.moodsk[1]} />
 
     <section slot="workflow" class="studio-shell story-section" id="showcase">
       <header class="story-section-heading" id="how">
         <h2>{copy.workflowHeading}</h2>
-        <p>{copy.workflowIntro}</p>
+        <p hidden data-film-hint>
+          {copy.workflowIntro}
+        </p>
       </header>
-      <ol class="workflow-steps">
-        {copy.steps.map(({ title, body }) => (
+      <ol class="film-chapters">
+        {copy.steps.map(({ title, body }, index) => (
           <li>
+            <a
+              href={filmPath + "#t=" + chapters[index].start}
+              data-start={chapters[index].start}
+              aria-label={title}
+            >
+              <img
+                width="1280"
+                height="720"
+                src={
+                  media + "/" + chapters[index].image + (locale === "zh-Hans" ? ".jpg" : "-en.jpg")
+                }
+                alt=""
+                loading="lazy"
+              />
+              <span>▶ 0:{chapters[index].start}</span>
+            </a>
             <h3>{title}</h3>
             <p>{body}</p>
           </li>
@@ -149,25 +191,83 @@ const metadata = {
     </section>
 
     <section slot="features" class="studio-shell story-section moodsk-features" id="features">
-      <header class="story-section-heading">
-        <h2>{copy.featuresHeading}</h2>
-        <p>{copy.featuresIntro}</p>
-      </header>
-      <ProductFeatureTour items={features} client:load>
-        <img
-          {...previews.themes}
-          alt={copy.features.themes.title}
-          loading="lazy"
-          decoding="async"
-        />
-      </ProductFeatureTour>
-      <section class="moodsk-demo" id="desktop-demo" aria-labelledby="desktop-demo-title">
-        <header class="story-section-heading">
-          <h2 id="desktop-demo-title">{copy.preview}</h2>
-          <p>{copy.demoIntro}</p>
-        </header>
-        <Onboarding {locale} client:load />
+      <section class="aquarium" id="desktop-scenes">
+        <div>
+          <h2>{copy.scene}</h2>
+          <h3>{copy.fish}</h3>
+          <p>{copy.feed}</p>
+          <p>{copy.collect}</p>
+          <a
+            class="shot-link"
+            href={media + "/" + locale + "/aquarium.webp"}
+            data-shot={copy.settings}
+          >
+            {copy.settings}
+          </a>
+        </div>
+        <video
+          id="aquarium-preview"
+          controls
+          playsinline
+          muted
+          loop
+          preload="none"
+          aria-label={copy.fish}
+          width="1280"
+          height="720"
+          poster={media + "/neon-aquarium.jpg"}
+          src={media + "/neon-aquarium.mp4"}
+        ></video>
       </section>
+      <section class="gallery" id="desktop-themes">
+        <header>
+          <h2>{copy.themes}</h2>
+          <p>{copy.themeIntro}</p>
+        </header>
+        <div class="themes">
+          {copy.examples.map(({ name, body }, index) => (
+            <article>
+              <a href={media + "/" + themeFiles[index] + ".webp"} data-shot={name}>
+                <img
+                  src={media + "/" + themeFiles[index] + ".webp"}
+                  alt={name}
+                  width="1120"
+                  height="630"
+                  loading="lazy"
+                />
+              </a>
+              <h3>{name}</h3>
+              <p>{body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+      <section class="gallery">
+        <h2>{copy.featuresHeading}</h2>
+        <div class="tool-shots">
+          {features.map(({ title, body, image, guide }) => (
+            <article>
+              <a href={image.src} data-shot={title}>
+                <img {...image} alt={title} loading="lazy" decoding="async" />
+              </a>
+              <h3>{title}</h3>
+              <p>{body}</p>
+              {guide && (
+                <a class="story-tour-guide" href={guide.href}>
+                  {guide.title}
+                </a>
+              )}
+            </article>
+          ))}
+        </div>
+      </section>
+      <dialog id="shot-viewer">
+        <button aria-label={copy.close} autofocus>
+          ×
+        </button>
+        <img alt="" />
+      </dialog>
+      <p class="story-section-note">{copy.releaseHighlights}</p>
     </section>
 
     <ProductGuidePreview slot="guides" {locale} {catalog} intro={copy.guideIntro}>
@@ -186,34 +286,328 @@ const metadata = {
   </ProductStory>
 </ProductStoryLayout>
 
+<script>
+  const viewer = document.querySelector<HTMLDialogElement>("#shot-viewer");
+  if (viewer && typeof viewer.showModal === "function") {
+    const image = viewer.querySelector("img")!;
+    document.querySelectorAll<HTMLAnchorElement>("#features [data-shot]").forEach((link) => {
+      link.addEventListener("click", (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        image.src = link.href;
+        image.alt = link.dataset.shot!;
+        viewer.setAttribute("aria-label", image.alt);
+        viewer.showModal();
+      });
+    });
+    viewer.addEventListener("click", (event) => {
+      if (event.target !== image) viewer.close();
+    });
+  }
+  const autoplay =
+    !matchMedia("(prefers-reduced-motion: reduce)").matches &&
+    !(navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+  const aquarium = document.querySelector<HTMLVideoElement>("#aquarium-preview");
+  if (aquarium && autoplay && "IntersectionObserver" in window) {
+    let resume = true;
+    new IntersectionObserver(
+      ([entry]) => {
+        if (entry.intersectionRatio >= 0.25) {
+          if (resume)
+            void aquarium.play().catch(() => {
+              // Native controls remain available if the browser blocks playback.
+            });
+        } else if (!aquarium.paused || aquarium.currentTime > 0) {
+          resume = !aquarium.paused;
+          aquarium.pause();
+        }
+      },
+      { threshold: 0.25 },
+    ).observe(aquarium);
+  }
+  const cover = document.querySelector<HTMLAnchorElement>(".film-cover");
+  const stage = document.querySelector<HTMLElement>(".film-stage");
+  const sources = document.querySelector<HTMLElement>(".film-sources");
+  if (cover && stage && sources) {
+    const buttons = Array.from(sources.querySelectorAll("button"));
+    sources.hidden = buttons.length < 2;
+    let selected = buttons[0];
+    let start = 0;
+    function playFilm(seconds: number) {
+      if (!stage || !cover) return;
+      start = seconds;
+      const url = selected.dataset.player;
+      const title = cover.querySelector("img")!.alt;
+      if (url) {
+        const frame = document.createElement("iframe");
+        frame.title = title;
+        frame.allow = "autoplay; fullscreen; picture-in-picture";
+        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        frame.src = url + seconds;
+        stage.replaceChildren(frame);
+        frame.focus({ preventScroll: true });
+      } else {
+        const video = stage.querySelector("video") ?? document.createElement("video");
+        if (!video.isConnected) {
+          video.id = "moodsk-film";
+          video.controls = true;
+          video.playsInline = true;
+          video.setAttribute("aria-label", title);
+          video.src = cover.href;
+          stage.replaceChildren(video);
+        }
+        video.currentTime = seconds;
+        video.focus({ preventScroll: true });
+        void video.play().catch(() => {
+          // The user can still play via native controls.
+        });
+      }
+    }
+    for (const button of buttons) {
+      button.addEventListener("click", () => {
+        if (selected === button) return;
+        selected.setAttribute("aria-pressed", "false");
+        selected = button;
+        selected.setAttribute("aria-pressed", "true");
+        if (!cover.isConnected) playFilm(start);
+      });
+    }
+    document.querySelector("[data-film-hint]")?.removeAttribute("hidden");
+    for (const link of [
+      cover,
+      ...document.querySelectorAll<HTMLAnchorElement>(".film-chapters a"),
+    ]) {
+      link.addEventListener("click", (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        playFilm(Number(link.dataset.start ?? 0));
+        if (link !== cover) stage.scrollIntoView({ block: "center" });
+      });
+    }
+  }
+</script>
+
 <style>
-  .moodsk-hero-art {
-    display: grid;
-    justify-items: center;
-    padding: var(--space-2) var(--space-4) var(--space-6);
+  .film-stage {
+    position: relative;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    border-radius: var(--radius-panel);
+    background: #080d1a;
   }
-
-  .moodsk-hero-art img {
-    width: min(100%, 880px);
-    height: auto;
-    aspect-ratio: 8 / 5;
-    object-fit: cover;
-  }
-
-  .moodsk-features :global(.story-tour-frame) {
-    min-height: 0;
-  }
-
-  .moodsk-features :global(.story-tour-frame img) {
+  .film-cover,
+  .film-cover img,
+  .film-stage :global(iframe),
+  .film-stage :global(video) {
+    display: block;
     width: 100%;
-    height: clamp(205px, 34vw, 350px);
-    object-fit: contain;
+    height: 100%;
+    border: none;
+  }
+  .film-cover:focus-visible {
+    outline: 3px solid white;
+    outline-offset: -6px;
+  }
+  .film-cover span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: absolute;
+    left: 50%;
+    bottom: 6%;
+    transform: translateX(-50%);
+    padding: 9px 18px;
+    border-radius: 999px;
+    color: white;
+    background: rgb(5 9 18 / 86%);
+    border: 1px solid #ffffff65;
+    white-space: nowrap;
+    font-size: 14px;
+  }
+  .film-cover:hover span {
+    background: #000;
+  }
+  .film-sources:not([hidden]) {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding-top: 8px;
+  }
+  .film-sources button {
+    padding: 6px 10px;
+    font-size: 13px;
     border-radius: var(--radius-control);
+    cursor: pointer;
+  }
+  .film-sources button[aria-pressed="true"] {
+    background: var(--ink-heading);
+    color: white;
+  }
+  @media (min-width: 960px) {
+    :global(.story-page #hero:has(.moodsk-hero-art)) {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    }
+    :global(#hero:has(.moodsk-hero-art) .product-heading) {
+      align-items: flex-start;
+      text-align: start;
+    }
+    :global(#hero:has(.moodsk-hero-art) .product-actions) {
+      justify-content: flex-start;
+    }
+    :global(#hero:has(.moodsk-hero-art) h1) {
+      font-size: clamp(2rem, 3.5vw, 2.75rem);
+    }
+  }
+  #how {
+    margin-inline: 0;
+    justify-items: start;
+    text-align: start;
+  }
+  .film-chapters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: var(--grid-gap);
+    padding: 0;
+    list-style: none;
+  }
+  .film-chapters a {
+    display: block;
+    position: relative;
+    border-radius: var(--radius-control);
+    overflow: hidden;
+  }
+  .film-chapters img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .film-chapters span {
+    position: absolute;
+    bottom: var(--space-2);
+    left: var(--space-2);
+    background: #000b;
+    color: white;
+    padding: 3px 9px;
+    border-radius: var(--radius-control);
+    font-size: 13px;
+  }
+  .film-chapters a:is(:hover, :focus-visible) span {
+    background: black;
+  }
+  .film-chapters h3 {
+    margin-block: var(--space-3) var(--space-2);
+  }
+  .film-chapters p {
+    color: var(--muted-foreground);
+    line-height: 1.65;
   }
 
-  .moodsk-demo {
+  .moodsk-features > section + section {
+    margin-top: var(--space-8);
+    border-top: 1px solid var(--hairline);
+    padding-top: var(--space-12);
+  }
+  .aquarium,
+  .gallery,
+  .themes,
+  .tool-shots {
     display: grid;
     gap: var(--section-content-gap);
-    margin-top: var(--space-8);
+  }
+  .aquarium {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+    gap: var(--space-8);
+  }
+  .aquarium video,
+  .gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--radius-panel);
+  }
+  .aquarium video {
+    background: #071628;
+  }
+  .moodsk-features p {
+    color: var(--muted-foreground);
+    line-height: 1.7;
+    margin-top: var(--space-2);
+  }
+  .moodsk-features h3 {
+    margin-top: var(--space-4);
+  }
+  .aquarium h3 {
+    color: #146477;
+    font-size: 1.35rem;
+  }
+  .shot-link,
+  .gallery .story-tour-guide {
+    display: inline-block;
+    margin-top: var(--space-3);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .gallery header {
+    max-width: 68ch;
+  }
+  .themes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .tool-shots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-10);
+  }
+  .gallery [data-shot] {
+    display: block;
+    cursor: zoom-in;
+  }
+  .tool-shots img {
+    aspect-ratio: 1.35;
+    object-fit: contain;
+    background: #faf6ed;
+  }
+  #shot-viewer {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+    border: none;
+    background: transparent;
+    max-width: 94vw;
+    max-height: 94dvh;
+    overflow: visible;
+  }
+  #shot-viewer::backdrop {
+    background: rgba(8, 12, 20, 0.82);
+  }
+  #shot-viewer img {
+    display: block;
+    max-width: 94vw;
+    max-height: 82dvh;
+    border-radius: var(--radius-control);
+  }
+  #shot-viewer button {
+    display: block;
+    margin: 0 0 8px auto;
+    background: white;
+    color: black;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 26px;
+    cursor: pointer;
+  }
+  @media (max-width: 850px) {
+    .aquarium {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 700px) {
+    .themes,
+    .tool-shots {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 </style>

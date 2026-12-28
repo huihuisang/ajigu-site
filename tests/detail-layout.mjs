@@ -5,7 +5,7 @@ import path from "node:path";
 import { chromium } from "@playwright/test";
 import { startPreview } from "../scripts/preview-workspace.mjs";
 import { sites } from "../packages/site-kit/config/paths.mjs";
-import { inspectMoodskChapters } from "./moodsk-layout.mjs";
+import { inspectMoodskFeatures } from "./moodsk-layout.mjs";
 
 const output = process.env.TASK_ARTIFACT_DIR;
 if (!output) throw new Error("Run layout checks through task-artifacts.");
@@ -118,7 +118,7 @@ async function inspect(page, entry, width) {
   const ids = metrics.modules.map(({ id }) => id);
   assert.deepEqual(ids, [
     "hero",
-    "platforms",
+    ...(entry.site === "moodsk" ? [] : ["platforms"]),
     "showcase",
     "features",
     ...(["tutu", "dailyapod", "gosleep"].includes(entry.site) ? ["reviews"] : []),
@@ -139,7 +139,15 @@ async function inspect(page, entry, width) {
     assert.equal(metrics.steps, 3);
   }
   const { heading, art } = metrics.hero;
-  assert.ok(heading.bottom < art.top);
+  if (entry.site === "moodsk") {
+    assert.equal(await page.locator("#hero .film-cover img[fetchpriority=high]").count(), 1);
+    assert.equal(await page.locator(".film-chapters a[data-start]").count(), 3);
+  }
+  if (entry.site === "moodsk" && width >= 960) {
+    assert.ok(heading.right < art.left);
+  } else {
+    assert.ok(heading.bottom < art.top);
+  }
   assert.equal(metrics.headerLanguages, 0);
   assert.ok(metrics.footerLanguages >= 2);
   assert.equal(metrics.footerBorder, "0px");
@@ -190,7 +198,7 @@ try {
         await page.locator('#faq [data-slot="accordion-trigger"]').first().waitFor();
       }
       matrix.push({ ...entry, width, ...(await inspect(page, entry, width)) });
-      if (entry.site === "moodsk") await inspectMoodskChapters(page, `${entry.route}@${width}`);
+      if (entry.site === "moodsk") await inspectMoodskFeatures(page, `${entry.route}@${width}`);
       if (width !== 1440 && width !== 320) continue;
       const triggers = page.locator('.product-details [data-slot="accordion-trigger"]');
       for (let i = 0; i < (await triggers.count()); i++) {

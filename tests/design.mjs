@@ -223,79 +223,25 @@ try {
   await page.locator('a[href="#gallery"]').first().click();
   assert.ok(await page.locator("#gallery [data-gallery-demo]").isVisible());
   await page.goto(preview.origins.moodsk + "/zh-hans/", { waitUntil: "networkidle" });
-  const stage = page.locator(".moodsk-onboarding");
-  await stage.scrollIntoViewIfNeeded();
-  await page.waitForFunction(
-    () => document.querySelector(".moodsk-onboarding").dataset.active === "true",
-  );
-  await page.waitForTimeout(1600);
-  await page.locator("#pause").click();
-  for (let i = 0; i < 6; i++) {
-    await page.locator(".moodsk-onboarding nav button").nth(i).click();
-    assert.equal(
-      await page.locator(".moodsk-onboarding nav button").nth(i).getAttribute("aria-current"),
-      "step",
-    );
-    assert.ok((await page.locator("#title").innerText()).length > 0);
+  assert.equal(await page.locator(".film-stage video, .film-stage iframe").count(), 0);
+  await page
+    .locator(".film-sources button")
+    .last()
+    .evaluate((button) => button.click());
+  for (const link of await page.locator(".film-chapters a").all()) {
+    const start = Number(await link.getAttribute("data-start"));
+    await link.click();
+    await page.waitForFunction((start) => {
+      const video = document.querySelector("#moodsk-film");
+      return !video.paused && video.currentTime >= start && video.currentTime < start + 3;
+    }, start);
   }
-  await page.locator(".moodsk-onboarding nav button").nth(3).click();
-  await page.locator('[data-effect="1"]').click();
-  assert.equal(await page.locator('[data-effect="1"]').getAttribute("data-state"), "on");
-  assert.equal(await page.locator("[data-color]").count(), 0);
-  assert.equal(await page.locator("[data-effect]").count(), 3);
-  await stage.focus();
-  await page.keyboard.press("ArrowLeft");
-  assert.equal(
-    await page.locator(".moodsk-onboarding nav button").nth(2).getAttribute("aria-current"),
-    "step",
-  );
-  await page.locator("#replay").click();
-  await page.waitForTimeout(1200);
-  await page.locator("footer.site-footer").scrollIntoViewIfNeeded();
-  await page.waitForFunction(
-    () => document.querySelector(".moodsk-onboarding").dataset.active === "false",
-  );
-  await page.waitForFunction(() =>
-    [...document.querySelector(".moodsk-onboarding").getAnimations({ subtree: true })].every(
-      (animation) => animation.playState !== "running",
-    ),
-  );
-  assert.equal(
-    await stage.evaluate(
-      (root) =>
-        root.getAnimations({ subtree: true }).filter((a) => a.playState === "running").length,
-    ),
-    0,
-  );
-  await stage.scrollIntoViewIfNeeded();
-  await page.waitForFunction(
-    () => document.querySelector(".moodsk-onboarding").dataset.active === "true",
-  );
-  await page.evaluate(() => {
-    Object.defineProperty(document, "hidden", { configurable: true, value: true });
-    document.dispatchEvent(new Event("visibilitychange"));
-  });
-  await page.waitForFunction(
-    () => document.querySelector(".moodsk-onboarding").dataset.active === "false",
-  );
-  await page.evaluate(() => {
-    delete document.hidden;
-    document.dispatchEvent(new Event("visibilitychange"));
-  });
-  await page.waitForFunction(
-    () => document.querySelector(".moodsk-onboarding").dataset.active === "true",
-  );
-  const cdp = await context.newCDPSession(page);
-  await cdp.send("Animation.setPlaybackRate", { playbackRate: 0.25 });
-  await page.locator("#replay").click();
-  await page.waitForTimeout(2400);
-  await cdp.send("Animation.setPlaybackRate", { playbackRate: 1 });
   await page.locator(".studio-signature").click();
   await page.waitForTimeout(700);
   assert.equal(await page.locator(".studio-signature").getAttribute("data-delight"), "idle");
   const video = page.video();
   await context.close();
-  await video.saveAs(path.join(evidence, "motion-normal-and-slow.webm"));
+  await video.saveAs(path.join(evidence, "motion.webm"));
   const reduced = await browser.newContext({
     reducedMotion: "reduce",
     viewport: { width: 390, height: 844 },
@@ -303,20 +249,9 @@ try {
   const staticPage = await reduced.newPage();
   staticPage.on("pageerror", (error) => errors.push(error.message));
   await staticPage.goto(preview.origins.moodsk + "/zh-hans/", { waitUntil: "networkidle" });
-  await staticPage.locator(".moodsk-onboarding nav button").nth(3).click();
-  await staticPage.locator('[data-effect="1"]').click();
-  assert.equal(await staticPage.locator('[data-effect="1"]').getAttribute("data-state"), "on");
-  await staticPage.locator("#pause").click();
-  assert.equal(await staticPage.locator(".moodsk-onboarding").getAttribute("data-active"), "false");
-  assert.equal(
-    await staticPage
-      .locator(".moodsk-onboarding")
-      .evaluate(
-        (root) =>
-          root.getAnimations({ subtree: true }).filter((a) => a.playState === "running").length,
-      ),
-    0,
-  );
+  assert.equal(await staticPage.locator(".film-stage video, .film-stage iframe").count(), 0);
+  await staticPage.locator('#hero a[href="#features"]').click();
+  await staticPage.waitForURL("**#features");
   await reduced.close();
   const plain = await browser.newContext({
     javaScriptEnabled: false,
@@ -361,7 +296,7 @@ try {
         visibilityEventSimulation: true,
         noJS320: true,
         reducedMotion: true,
-        recording: "motion-normal-and-slow.webm",
+        recording: "motion.webm",
         errors,
       },
       null,
