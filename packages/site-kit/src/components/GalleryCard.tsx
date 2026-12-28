@@ -20,6 +20,7 @@ interface Props {
     releaseDate: string | null;
     releaseDateEstimated?: boolean;
     releasePending?: boolean;
+    releaseStatus?: string;
     pricing: string | null;
   };
   copy: StudioCopy["gallery"];
@@ -65,8 +66,10 @@ export function GalleryCard({ id, name, href, platform, description, media, fact
         </CardHeader>
         <CardFooter className="gallery-details">
           <div className="gallery-release">
-            {!facts.releasePending && <span>{copy.firstRelease}</span>}
-            {facts.releaseDate ? (
+            {!facts.releasePending && !facts.releaseStatus && <span>{copy.firstRelease}</span>}
+            {facts.releaseStatus === "beta" ? (
+              <span>{copy.beta}</span>
+            ) : facts.releaseDate ? (
               <time
                 dateTime={facts.releaseDate}
                 title={facts.releaseDateEstimated ? copy.releaseEstimate : undefined}

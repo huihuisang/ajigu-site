@@ -88,9 +88,10 @@
   "deskdeck": {
     "releaseDate": null,
     "pricing": null,
-    "releasePending": true,
-    "checkedAt": "2026-12-15",
-    "sources": ["https://deskdeck.ajigu.com/en", "https://deskdeck.ajigu.com/download?lang=en"],
-    "note": "The official download returned download=unavailable. No verified public release date or price."
+    "releasePending": false,
+    "checkedAt": "2026-12-27",
+    "sources": ["https://ajigu.com/macspacey/"],
+    "note": "Public beta; 30 free switches. Planned one-time price US$29.99 for version 1.x on up to three Macs, plus applicable tax. Payments are not currently accepted.",
+    "releaseStatus": "beta"
   }
 }
