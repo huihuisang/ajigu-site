@@ -1,0 +1,329 @@
+{
+  "blog": {
+    "mission-control-vs-macspacey": {
+      "title": "Più scrivanie su Mac: Mission Control o MacSpacey?",
+      "description": "Organizza le finestre e mostra file diversi nelle scrivanie dedicate ai progetti.",
+      "steps": [
+        {
+          "title": "Inizia dalle finestre",
+          "body": "Mission Control permette di creare più scrivanie per organizzare le finestre. Per esempio, sposta il calendario di lavoro sulla Scrivania 2 e lascia il browser personale sulla prima. Passa da una all’altra con Control e le frecce."
+        },
+        {
+          "title": "Perché i file sono uguali?",
+          "body": "Le scrivanie macOS condividono la stessa cartella Scrivania. Una fattura compare quindi in entrambe: spostarla nel Cestino dalla seconda riguarda lo stesso file presente nella prima. Controlla sempre il contenuto prima di eliminarlo."
+        },
+        {
+          "title": "Aggiungi viste dei file",
+          "body": "MacSpacey gestisce gli elementi visibili sulla scrivania e può associare uno spazio a ogni scrivania ordinaria. Crea Lavoro e Personale con un file di prova ciascuno, poi cambia spazio e torna indietro. Le finestre restano gestite da macOS."
+        },
+        {
+          "title": "Verifica la configurazione",
+          "body": "L’associazione richiede un solo monitor oppure monitor che condividono gli spazi; le app a schermo intero non sono associabili. Gli elementi inattivi restano nascosti nel percorso originale e accessibili allo stesso utente. Conserva un backup separato."
+        }
+      ],
+      "table": [
+        ["Esigenza", "Mission Control", "MacSpacey"],
+        ["Finestre", "Le distribuisce fra scrivanie", "Non gestisce le finestre aperte"],
+        ["File", "Cartella Scrivania condivisa", "Elementi visibili diversi per spazio"],
+        ["Cambio", "Gesti e scorciatoie macOS", "Menu, ricerca o associazione"]
+      ]
+    },
+    "macspacey-vs-infinidesk": {
+      "title": "MacSpacey e InfiniDesk: confronto per la scrivania Mac",
+      "description": "Due modi per cambiare i file visibili insieme agli spazi macOS.",
+      "steps": [
+        {
+          "title": "Prova con pochi file",
+          "body": "Un illustratore che alterna preventivi e tavole può preparare più viste della scrivania con entrambe le app. Prima di cambiare abitudini, usa documenti di esempio e verifica che la vista iniziale sia ripristinabile."
+        },
+        {
+          "title": "Collega una vista agli spazi",
+          "body": "InfiniDesk offre Follow Spaces, che cambia la vista quando cambi spazio in Mission Control. MacSpacey può associare i propri spazi alle scrivanie ordinarie, con un monitor oppure monitor che condividono gli spazi. Le app a schermo intero non sono associabili in MacSpacey."
+        },
+        {
+          "title": "Scegli il metodo più comodo",
+          "body": "InfiniDesk include anche Classic Mode, selezionabile dalla barra dei menu. MacSpacey offre ricerca con ⌘K e anteprima prima del cambio. Prova autorizzazioni e comportamento con la tua configurazione di monitor."
+        },
+        {
+          "title": "Proteggi i documenti",
+          "body": "Le app organizzano la visibilità, non sostituiscono gli account utente. In MacSpacey gli elementi inattivi restano nascosti nel percorso originale e riappaiono tornando allo spazio. Un file presente in due spazi è sempre lo stesso: conserva un backup indipendente."
+        }
+      ],
+      "table": [
+        ["Funzione", "InfiniDesk", "MacSpacey"],
+        ["Cambio manuale", "Classic Mode nella barra menu", "Menu e ricerca con anteprima"],
+        ["Mission Control", "Follow Spaces", "Associazione a scrivanie ordinarie"],
+        ["File inattivi", "Visibilità modificata", "Nascosti nel percorso originale"],
+        ["Finestre", "Organizzate da macOS", "Organizzate da macOS"],
+        [
+          "Riconoscere un progetto",
+          "Sfondo e widget per ogni vista",
+          "Anteprima dei file e posizione delle icone"
+        ]
+      ]
+    },
+    "same-files-on-every-desktop": {
+      "title": "Perché vedo gli stessi file su tutte le scrivanie Mac?",
+      "description": "Come funziona la cartella condivisa e quali alternative usare per i progetti.",
+      "steps": [
+        {
+          "title": "Una cartella, più scrivanie",
+          "body": "Dopo aver creato una seconda scrivania con Mission Control potresti ritrovare gli stessi screenshot e PDF. È normale: gli spazi separano le finestre, ma usano la stessa cartella Scrivania del tuo account."
+        },
+        {
+          "title": "Non cancellare per nascondere",
+          "body": "Spostare una fattura nel Cestino dalla seconda scrivania modifica lo stesso file visibile sulla prima. Prima di riordinare, controlla il percorso nel Finder e conserva una copia di sicurezza indipendente dei documenti importanti."
+        },
+        {
+          "title": "Organizza le finestre Finder",
+          "body": "Apri la cartella Cliente A in una finestra sulla prima scrivania e Cliente B sulla seconda. Puoi passare da un progetto all’altro senza cambiare i file mostrati sullo sfondo, usando Control e le frecce."
+        },
+        {
+          "title": "Cambia gli elementi visibili",
+          "body": "Per mostrare file diversi sulla scrivania, crea due spazi MacSpacey con un file di prova ciascuno. Associali a scrivanie ordinarie e verifica il ritorno. Gli elementi inattivi rimangono nascosti nel percorso originale e accessibili allo stesso utente."
+        }
+      ]
+    },
+    "different-icons-per-desktop": {
+      "title": "Icone diverse su ogni scrivania Mac: come organizzarle",
+      "description": "Disponi le icone per progetto e ritrova la posizione salvata quando torni.",
+      "steps": [
+        {
+          "title": "Capisci cosa rappresentano le icone",
+          "body": "Le icone sulla scrivania possono rappresentare file, cartelle o dischi. Ingrandirle o allinearle alla griglia dalle opzioni del Finder migliora la leggibilità, ma non crea elenchi di file diversi per gli spazi di Mission Control."
+        },
+        {
+          "title": "Prepara due esempi",
+          "body": "Mantieni lo spazio attuale e crea uno spazio vuoto chiamato Presentazione su una scrivania non associata. Inserisci un documento dimostrativo e lascia i file di lavoro nel primo spazio."
+        },
+        {
+          "title": "Controlla il ritorno",
+          "body": "Torna allo spazio di lavoro e cerca la cartella abituale, poi riapri Presentazione. Disponi le icone come preferisci. Per ripristinare le posizioni salvate, MacSpacey richiede il permesso di automazione del Finder."
+        },
+        {
+          "title": "Icone scomparse non significa eliminate",
+          "body": "Un elemento gestito può essere nascosto nel percorso originale quando il suo spazio è inattivo. Torna prima allo spazio corretto e controlla le impostazioni Finder. I file rimangono accessibili allo stesso utente: conserva un backup separato."
+        }
+      ]
+    },
+    "separate-work-desktop": {
+      "title": "Separare scrivania di lavoro e personale su Mac",
+      "description": "Organizza file, finestre e notifiche scegliendo il livello di separazione adatto.",
+      "steps": [
+        {
+          "title": "Dividi le finestre",
+          "body": "Se lavori da casa, crea una seconda scrivania in Mission Control e trascina lì calendario e finestre professionali. Lascia le attività personali sulla prima. La cartella Scrivania rimane però condivisa."
+        },
+        {
+          "title": "Mostra i file utili",
+          "body": "Crea in MacSpacey gli spazi Lavoro e Personale e inserisci inizialmente un file di prova in ciascuno. Cambia dal menu e torna indietro per verificare il documento. Gli elementi nascosti restano accessibili al tuo account."
+        },
+        {
+          "title": "Riduci le interruzioni",
+          "body": "In Impostazioni di Sistema → Full immersion programma una modalità personale dopo il lavoro. Controlla le persone e le app autorizzate a inviarti notifiche. Questa scelta silenzia avvisi, ma non disconnette gli account."
+        },
+        {
+          "title": "Scegli il confine corretto",
+          "body": "Per accedere a un sito con due identità puoi usare i profili Safari. Per cartelle personali e accessi separati servono account macOS distinti. Prima di condividere lo schermo controlla anche finestre, widget e notifiche."
+        }
+      ]
+    },
+    "mac-vs-windows-virtual-desktops": {
+      "title": "Desktop virtuali di Windows 11 e scrivanie del Mac a confronto",
+      "description": "Crea scrivanie, cambia finestra e comprendi cosa succede ai file.",
+      "steps": [
+        {
+          "title": "Crea un nuovo spazio",
+          "body": "Sul Mac apri Mission Control con Control–freccia su e aggiungi una scrivania con il pulsante più. Su Windows apri Visualizzazione attività con Windows–Tab e scegli Nuovo desktop. Sposta una finestra nello spazio desiderato."
+        },
+        {
+          "title": "Passa rapidamente da uno all’altro",
+          "body": "Su macOS usa Control e freccia sinistra o destra. Su Windows usa Windows–Control e le stesse frecce. Se il comando Mac non risponde, controlla le abbreviazioni di Mission Control nelle impostazioni della tastiera."
+        },
+        {
+          "title": "Controlla i file sulla scrivania",
+          "body": "I desktop virtuali organizzano soprattutto le finestre e non creano account separati. Sul Mac gli spazi condividono la cartella Scrivania. Non eliminare un documento pensando di rimuoverlo da una sola vista."
+        },
+        {
+          "title": "Personalizza la vista sul Mac",
+          "body": "MacSpacey può associare spazi di file a scrivanie macOS ordinarie. Prova con due file temporanei e torna alla vista iniziale. I file nascosti restano accessibili allo stesso utente e questa organizzazione non sostituisce un backup."
+        }
+      ],
+      "table": [
+        ["Operazione", "macOS", "Windows"],
+        ["Panoramica", "Mission Control", "Visualizzazione attività"],
+        ["Aprire la panoramica", "Control–freccia su", "Windows–Tab"],
+        [
+          "Cambiare desktop",
+          "Control–freccia sinistra/destra",
+          "Windows–Control–freccia sinistra/destra"
+        ],
+        ["Separare gli accessi", "Account utente macOS", "Account utente Windows"]
+      ]
+    }
+  },
+  "guides": {
+    "switch-spaces": {
+      "title": "Organizzare la scrivania Mac per progetto",
+      "description": "Crea due spazi e verifica il cambio con file di prova.",
+      "steps": [
+        {
+          "title": "Riconosci lo spazio iniziale",
+          "body": "Mantieni i file durante la configurazione e chiama lo spazio attuale Design. Ricorda un brief in un angolo per riconoscerlo al ritorno."
+        },
+        {
+          "title": "Crea Sviluppo",
+          "body": "Su una scrivania non associata scegli New Blank Space e crea Sviluppo. Aggiungi un file di prova chiamato Note build."
+        },
+        {
+          "title": "Cambia dal menu",
+          "body": "Torna a Design e cerca il brief, poi apri Note build in Sviluppo. Un file presente in entrambi gli spazi è sempre lo stesso: le modifiche si riflettono ovunque."
+        },
+        {
+          "title": "Non riesci a creare uno spazio vuoto?",
+          "body": "Verifica se la scrivania corrente è già associata. Passa a una non associata o aggiungi una scrivania ordinaria in Mission Control e riprova."
+        }
+      ]
+    },
+    "mission-control": {
+      "title": "File diversi su più scrivanie Mac",
+      "description": "Associa due scrivanie Mission Control a due spazi MacSpacey.",
+      "steps": [
+        {
+          "title": "Prepara due scrivanie",
+          "body": "Crea due scrivanie ordinarie in Mission Control e due spazi MacSpacey, Design e Sviluppo, con un file di prova diverso. Un’app a schermo intero non è associabile."
+        },
+        {
+          "title": "Associa ogni scrivania",
+          "body": "Sulla Scrivania 1 apri MacSpacey e scegli Bind Desktop per Design. Verifica il numero e conferma. Ripeti sulla Scrivania 2 per Sviluppo."
+        },
+        {
+          "title": "Controlla file e finestre",
+          "body": "Usa Control e le frecce sinistra o destra. Il brief dovrebbe lasciare posto alle note build. Se cambiano solo le finestre, controlla le associazioni nel pannello su entrambe le scrivanie."
+        },
+        {
+          "title": "Usi due monitor?",
+          "body": "L’associazione richiede un solo monitor o monitor che condividono gli spazi. Se ogni monitor ha spazi separati, prova prima con uno solo, senza modificare subito le impostazioni di sistema."
+        }
+      ]
+    },
+    "moodsk-styles": {
+      "title": "Ripristinare file e posizioni delle icone",
+      "description": "Torna allo spazio per mostrare i suoi elementi e la disposizione salvata.",
+      "steps": [
+        {
+          "title": "Disponi la scrivania",
+          "body": "Metti file e cartelle del progetto sulla scrivania e sistema le icone."
+        },
+        {
+          "title": "Cambia spazio",
+          "body": "Scegli un altro spazio. Gli elementi gestiti nello spazio inattivo vengono nascosti nel percorso originale."
+        },
+        {
+          "title": "Torna allo spazio",
+          "body": "Riapri lo spazio iniziale per mostrare i file e ripristinare le posizioni salvate. Per ripristinare la disposizione serve il permesso di automazione del Finder."
+        }
+      ]
+    },
+    "transitions": {
+      "title": "Cercare e aprire un progetto con la tastiera in MacSpacey",
+      "description": "Configura una combinazione e controlla l’anteprima prima di cambiare.",
+      "steps": [
+        {
+          "title": "Imposta la scorciatoia",
+          "body": "In MacSpacey Settings → General → Keyboard Shortcut registra una combinazione per mostrare o nascondere il pannello. Provala con Finder attivo."
+        },
+        {
+          "title": "Cerca il progetto",
+          "body": "Con il pannello aperto premi ⌘K e scrivi parte del nome, per esempio Svi. Seleziona Sviluppo. In altre app ⌘K può eseguire un comando diverso."
+        },
+        {
+          "title": "Guarda l’anteprima",
+          "body": "Premi Invio una volta e cerca un file o una disposizione riconoscibile. Se due progetti hanno nomi simili, affina la ricerca."
+        },
+        {
+          "title": "Cambia e verifica",
+          "body": "Premi ancora Invio quando il cambio è disponibile e controlla i file. Se la scorciatoia apre un’altra app, scegli un’altra combinazione o ripristina quella predefinita."
+        }
+      ]
+    },
+    "switch-desktops-on-mac": {
+      "title": "Cambiare scrivania Mac e mantenere gli spazi in ordine",
+      "description": "Scorciatoie Mission Control e impostazioni da controllare.",
+      "steps": [
+        {
+          "title": "Crea una seconda scrivania",
+          "body": "Premi Control–freccia su per aprire Mission Control e fai clic su + nella barra degli spazi. Trascina una finestra calendario sulla Scrivania 2 e selezionala."
+        },
+        {
+          "title": "Come cambiare scrivania su Mac con la tastiera?",
+          "body": "Premi Control–freccia sinistra o destra oppure scorri sul trackpad con tre o quattro dita. Se i tasti non rispondono, controlla Impostazioni di Sistema → Tastiera → Abbreviazioni da tastiera → Mission Control."
+        },
+        {
+          "title": "Mantieni l’ordine",
+          "body": "In Impostazioni di Sistema → Scrivania e Dock → Mission Control disattiva il riordino automatico in base all’uso recente. Trascina le miniature nell’ordine desiderato e controlla dopo alcuni cambi."
+        },
+        {
+          "title": "Un’app apre un altro spazio?",
+          "body": "Nelle stesse impostazioni disattiva separatamente l’opzione che passa a uno spazio con finestre aperte dell’app. La finestra esistente resta sulla scrivania precedente."
+        },
+        {
+          "title": "Perché i file sono uguali?",
+          "body": "Gli spazi condividono la cartella Scrivania: eliminare un file riguarda tutte le viste. Apri cartelle di progetto diverse in finestre Finder oppure associa spazi MacSpacey per cambiare i file visibili."
+        }
+      ]
+    },
+    "hide-desktop-icons-on-mac": {
+      "title": "Nascondere le icone della scrivania Mac senza eliminare i file",
+      "description": "Prepara la condivisione e conserva i documenti nel Finder.",
+      "steps": [
+        {
+          "title": "Scegli cosa condividere",
+          "body": "Per una presentazione condividi la finestra delle slide e controlla l’anteprima prima e dopo averla chiusa. Se condividi tutto lo schermo, chiudi le finestre private e silenzia le notifiche."
+        },
+        {
+          "title": "Nascondi gli elementi",
+          "body": "Da macOS 14, apri Impostazioni di Sistema → Scrivania e Dock. Sotto Mostra elementi disattiva la visualizzazione sulla scrivania e controlla anche Stage Manager se lo usi. Nel Finder premi Maiuscole–Command–D per aprire la cartella Scrivania."
+        },
+        {
+          "title": "Perché le icone riappaiono?",
+          "body": "Facendo clic sullo sfondo gli elementi possono riapparire temporaneamente. I widget hanno impostazioni proprie. Prova la presentazione e controlla l’anteprima; se i nomi sono riservati, condividi solo la finestra."
+        },
+        {
+          "title": "Nascondi solo i dischi",
+          "body": "In Finder → Impostazioni → Generali disattiva la visualizzazione dei dischi rigidi o esterni sulla scrivania. La modifica riguarda l’intera categoria; il disco resta collegato."
+        },
+        {
+          "title": "Ripristina dopo la chiamata",
+          "body": "Interrompi la condivisione e ripristina le opzioni modificate. Per demo ricorrenti puoi preparare uno spazio vuoto Demo in MacSpacey con file di esempio. Prova il cambio e controlla le finestre aperte."
+        }
+      ]
+    },
+    "mac-work-personal-profiles": {
+      "title": "Separare lavoro e uso personale sul Mac",
+      "description": "Usa profili Safari, Full immersion e account distinti secondo le tue esigenze.",
+      "steps": [
+        {
+          "title": "Crea un profilo Safari",
+          "body": "In Safari 17 o successivo apri Safari → Impostazioni → Profili e crea Lavoro con un colore riconoscibile. Accedi al calendario aziendale e controlla quello personale nel profilo iniziale."
+        },
+        {
+          "title": "Verifica i dati condivisi",
+          "body": "I profili separano cronologia, cookie e dati dei siti, ma condividono password e riempimento automatico. Se un’altra persona usa il Mac, crea per lei un account macOS distinto."
+        },
+        {
+          "title": "Programma Full immersion",
+          "body": "In Impostazioni di Sistema → Full immersion scegli una modalità personale per silenziare le app di lavoro fuori orario. Controlla chi può comunque contattarti."
+        },
+        {
+          "title": "Organizza i file visibili",
+          "body": "Mission Control separa le finestre ma la cartella Scrivania è condivisa. Crea Lavoro e Personale in MacSpacey e verifica che un brief scompaia e riappaia tornando indietro. Lo stesso utente può ancora accedere ai file."
+        },
+        {
+          "title": "Aggiungi un utente quando serve",
+          "body": "Per accessi e cartelle personali distinti, chiedi a un amministratore di aggiungere un utente standard in Impostazioni di Sistema → Utenti e Gruppi. Cerca il cambio rapido utente e verifica separatamente le cartelle condivise."
+        }
+      ]
+    }
+  }
+}

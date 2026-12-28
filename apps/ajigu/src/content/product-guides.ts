@@ -139,11 +139,11 @@ const desktopDirectoryCopy: Record<string, { title: string; description: string 
       "Learn how to use multiple desktops on Mac, hide icons for a screen share and separate work files from personal projects.",
   },
   "zh-Hans": {
-    title: "MacSpacey · Mac 桌面整理指南",
+    title: "MacSpacey · Mac 桌面整理与切换教程",
     description: "在 Mac 上切换多个桌面，共享屏幕前隐藏图标，分开工作与个人文件。",
   },
   "zh-Hant": {
-    title: "MacSpacey · Mac 桌面整理指南",
+    title: "MacSpacey · Mac 桌面整理與切換教學",
     description: "在 Mac 切換多個桌面、分享螢幕前隱藏圖像，並分開工作與個人檔案。",
   },
   ja: {

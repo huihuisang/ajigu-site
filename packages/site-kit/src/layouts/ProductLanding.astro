@@ -14,6 +14,7 @@ interface Props {
   product: ProductIdentity;
   catalog: GuideCatalog;
   platforms: readonly string[];
+  blog?: { label: string; href: string };
   closingSectionId?: string;
   reviews?: ProductReviewData;
 }
@@ -42,6 +43,7 @@ const workflowIntro =
 ---
 
 <ProductStoryLayout
+  blog={Astro.props.blog}
   {product}
   metadata={page.metadata}
   locale={page.locale}

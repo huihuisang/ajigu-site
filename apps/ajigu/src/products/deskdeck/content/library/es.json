@@ -1,0 +1,323 @@
+{
+  "blog": {
+    "mission-control-vs-macspacey": {
+      "title": "Mission Control o MacSpacey: qué cambia en cada escritorio",
+      "description": "Compara las ventanas de Mission Control con los archivos visibles de MacSpacey y descubre cuándo combinarlos.",
+      "steps": [
+        {
+          "title": "Dos necesidades distintas",
+          "body": "Mission Control crea varios escritorios para organizar ventanas. Por ejemplo, deja el correo en uno y una presentación en otro. Al cambiar, los archivos del escritorio siguen siendo los mismos, porque comparten la carpeta Escritorio."
+        },
+        {
+          "title": "Añade archivos por proyecto",
+          "body": "MacSpacey permite organizar los elementos visibles en espacios de escritorio. Crea uno para un cliente y otro para administración; al volver, reaparecen sus elementos y la posición guardada de los iconos. Las ventanas abiertas se gestionan aparte."
+        },
+        {
+          "title": "Úsalos juntos",
+          "body": "En un solo monitor, vincula cada escritorio normal de Mission Control con un espacio de MacSpacey. Comprueba el número antes de confirmar y cambia con Control y las flechas. También funciona con pantallas que comparten Spaces; las apps a pantalla completa no se vinculan."
+        },
+        {
+          "title": "Ten presente el límite",
+          "body": "Ocultar no restringe el acceso ni crea una copia. Si un archivo aparece en dos espacios, editarlo modifica el mismo documento. Mantén una copia de seguridad independiente."
+        }
+      ],
+      "table": [
+        ["Función", "Mission Control", "MacSpacey"],
+        ["Organizar ventanas", "Sí", "No cambia ventanas"],
+        ["Archivos visibles", "Comparte la carpeta Escritorio", "Cambia los elementos visibles"],
+        ["Cambiar con Spaces", "Función integrada", "Vinculación con escritorios normales"]
+      ]
+    },
+    "macspacey-vs-infinidesk": {
+      "title": "MacSpacey frente a InfiniDesk: escritorios por proyecto",
+      "description": "Dos herramientas para cambiar los archivos visibles del escritorio en Mac, con distintas formas de trabajar con Spaces.",
+      "steps": [
+        {
+          "title": "Qué resuelven",
+          "body": "Si preparas una propuesta para un cliente y luego pasas a facturación, ambas aplicaciones permiten cambiar el conjunto de archivos visibles del escritorio. Mission Control, por sí solo, organiza ventanas y mantiene la misma carpeta Escritorio."
+        },
+        {
+          "title": "Cómo siguen a Mission Control",
+          "body": "InfiniDesk ofrece Follow Spaces: fija una Desktop View a un Space. MacSpacey permite vincular un espacio propio a cada escritorio normal. Para esta vinculación, usa una pantalla o pantallas que compartan Spaces; las apps a pantalla completa no se vinculan."
+        },
+        {
+          "title": "Prueba antes de decidir",
+          "body": "En InfiniDesk compara el modo Classic, seleccionado desde la barra de menús, con Follow Spaces. En MacSpacey prueba la búsqueda con ⌘K y la vista previa antes de confirmar. Usa archivos de ejemplo y vuelve al espacio inicial para comprobar el resultado."
+        },
+        {
+          "title": "Los archivos siguen siendo tuyos",
+          "body": "Cambiar lo visible no es una barrera de seguridad ni una copia de respaldo. Antes de borrar un documento, comprueba qué archivo estás eliminando y conserva una copia independiente."
+        }
+      ],
+      "table": [
+        ["Función", "InfiniDesk", "MacSpacey"],
+        ["Cambio manual", "Classic desde la barra de menús", "Panel y barra de menús"],
+        ["Seguir Spaces", "Follow Spaces", "Vincular escritorios normales"],
+        ["Vista antes de cambiar", "Consulta la aplicación", "Búsqueda y vista previa con ⌘K"],
+        [
+          "Reconocer el proyecto",
+          "Fondo y widgets de cada vista",
+          "Vista previa de archivos y posición de los iconos"
+        ]
+      ]
+    },
+    "same-files-on-every-desktop": {
+      "title": "Por qué aparecen los mismos archivos en todos los escritorios del Mac",
+      "description": "Los Spaces separan ventanas, pero comparten la carpeta Escritorio. Aprende a organizarte sin borrar documentos por error.",
+      "steps": [
+        {
+          "title": "Un solo escritorio en Finder",
+          "body": "Creas un segundo escritorio para la universidad y aún ves las capturas del trabajo. Es normal: Mission Control cambia el grupo de ventanas, no crea otra carpeta Escritorio. Por eso un archivo eliminado en uno también desaparece del otro."
+        },
+        {
+          "title": "Una solución sin instalar nada",
+          "body": "Abre una carpeta distinta en Finder en cada Space: por ejemplo, Apuntes en uno y Facturas en otro. Arrastra las ventanas a las miniaturas correspondientes en Mission Control. Así accedes rápido a cada proyecto sin modificar los archivos del escritorio."
+        },
+        {
+          "title": "Cambia los elementos visibles",
+          "body": "Si quieres que cambien también los iconos, crea espacios en MacSpacey y prueba con un documento de ejemplo. Los elementos inactivos se ocultan en su ruta original y reaparecen al volver; los archivos compartidos entre espacios siguen siendo el mismo archivo."
+        },
+        {
+          "title": "Comprueba antes de limpiar",
+          "body": "No uses la papelera para ocultar un archivo solo en un escritorio. Verifica su ubicación y tu copia de seguridad antes de eliminarlo. Para separar el acceso de personas distintas, utiliza cuentas de macOS diferentes."
+        }
+      ]
+    },
+    "different-icons-per-desktop": {
+      "title": "Cómo tener iconos distintos en cada escritorio del Mac",
+      "description": "Organiza archivos por tarea y recupera la disposición de iconos al cambiar de espacio.",
+      "steps": [
+        {
+          "title": "Prepara un ejemplo pequeño",
+          "body": "Deja un presupuesto de prueba en el escritorio y coloca su icono arriba a la izquierda. Los escritorios de Mission Control comparten la carpeta Escritorio, así que crear otro no cambia por sí solo los iconos."
+        },
+        {
+          "title": "Crea otro espacio",
+          "body": "En MacSpacey crea un espacio vacío para otro proyecto y añade una nota de prueba. Si el escritorio actual ya está vinculado, pasa a uno sin vincular antes de crear el espacio. Cambia desde la barra de menús y confirma que aparece cada documento."
+        },
+        {
+          "title": "Recupera la disposición",
+          "body": "Vuelve al primer espacio y revisa el presupuesto y su posición. Para restaurar la disposición, concede el permiso de automatización de Finder cuando se solicite. Los elementos inactivos se ocultan en su ubicación original."
+        },
+        {
+          "title": "Vincula si te resulta cómodo",
+          "body": "Con una pantalla o pantallas que compartan Spaces, vincula espacios a escritorios normales y cambia con Control y las flechas. Una app a pantalla completa no se puede vincular. La disposición no protege archivos ni sustituye una copia de seguridad."
+        }
+      ]
+    },
+    "separate-work-desktop": {
+      "title": "Separar trabajo y vida personal en el escritorio del Mac",
+      "description": "Combina escritorios, perfiles de Safari y modos de concentración según lo que necesites separar.",
+      "steps": [
+        {
+          "title": "Ordena las ventanas",
+          "body": "Abre Mission Control, crea un escritorio adicional y arrastra allí el calendario del trabajo. Deja las ventanas personales en el primero. Control y las flechas izquierda o derecha permiten desplazarte entre escritorios."
+        },
+        {
+          "title": "Aparta los archivos de la vista",
+          "body": "Los dos escritorios comparten la carpeta Escritorio. Para mostrar unos archivos durante el trabajo y otros después, crea espacios Trabajo y Personal en MacSpacey. Prueba con un documento de ejemplo y verifica que reaparece al regresar. Los archivos ocultos siguen siendo accesibles."
+        },
+        {
+          "title": "Separa la navegación y los avisos",
+          "body": "En Safari 17 o posterior crea un perfil de trabajo en Ajustes → Perfiles para mantener separados historial y cookies. Las contraseñas guardadas se comparten. Configura un modo de concentración personal para silenciar avisos de trabajo fuera de horario."
+        },
+        {
+          "title": "Elige cuentas cuando haga falta",
+          "body": "Si otra persona utiliza el equipo o necesitas carpetas personales y accesos separados, crea otra cuenta de usuario en Ajustes del Sistema. Revisa por separado las carpetas compartidas y las cuentas en la nube."
+        }
+      ]
+    },
+    "mac-vs-windows-virtual-desktops": {
+      "title": "Escritorios virtuales en Windows 11 y Mac: cómo cambiar de uno a otro",
+      "description": "Aprende a crear escritorios, mover ventanas y entender qué ocurre con los archivos visibles.",
+      "steps": [
+        {
+          "title": "Crea espacios para cada tarea",
+          "body": "En Mac, abre Mission Control con Control y flecha arriba y añade un escritorio con el botón más. En Windows, abre Vista de tareas y crea otro escritorio. En ambos casos puedes dedicar uno a reuniones y otro a trabajo concentrado."
+        },
+        {
+          "title": "Cambia sin perder el contexto",
+          "body": "En el Mac usa Control con las flechas izquierda y derecha, o un gesto del trackpad configurado. En Windows usa la Vista de tareas o Windows + Control + flechas. Comprueba los atajos en tu equipo si están personalizados."
+        },
+        {
+          "title": "No confundas ventanas con archivos",
+          "body": "Los escritorios virtuales organizan ventanas; no son cuentas de usuario distintas. En Mac, los Spaces comparten la carpeta Escritorio. Si necesitas diferentes elementos visibles, MacSpacey puede vincular espacios a escritorios normales compatibles."
+        },
+        {
+          "title": "Elige según la tarea",
+          "body": "Para un proyecto pequeño basta con mover ventanas. Si compartes pantalla, revisa también notificaciones y ventanas abiertas; cuando puedas, comparte solo la ventana de presentación. Usa cuentas distintas cuando necesites separar accesos."
+        }
+      ],
+      "table": [
+        ["Función", "Mac", "Windows"],
+        ["Vista general", "Mission Control", "Vista de tareas"],
+        ["Crear escritorio", "Botón + en Spaces", "Nuevo escritorio en Vista de tareas"],
+        ["Cambiar con teclado", "Control + flechas", "Windows + Control + flechas"]
+      ]
+    }
+  },
+  "guides": {
+    "switch-spaces": {
+      "title": "Organizar el escritorio del Mac por proyectos",
+      "description": "Crea espacios para diseño y desarrollo y prueba el cambio con archivos de ejemplo.",
+      "steps": [
+        {
+          "title": "Parte del escritorio actual",
+          "body": "Conserva los archivos visibles y llama Diseño al espacio actual. Recuerda un documento y su posición para comprobar el regreso."
+        },
+        {
+          "title": "Crea un espacio vacío",
+          "body": "Elige crear un espacio vacío llamado Desarrollo. Una vez activo, guarda una nota de prueba en el escritorio."
+        },
+        {
+          "title": "Cambia y comprueba",
+          "body": "Vuelve a Diseño desde la barra de menús y localiza el documento; regresa a Desarrollo y abre la nota. Un archivo incluido en ambos espacios sigue siendo el mismo."
+        },
+        {
+          "title": "Si no puedes crear el espacio",
+          "body": "Comprueba si el escritorio actual ya está vinculado. Cambia a uno sin vincular o crea un escritorio normal en Mission Control y vuelve a intentarlo."
+        }
+      ]
+    },
+    "mission-control": {
+      "title": "Cómo tener varios escritorios con distintos archivos en Mac",
+      "description": "Vincula escritorios normales de Mission Control con espacios de MacSpacey y verifica el resultado.",
+      "steps": [
+        {
+          "title": "Prepara dos escritorios",
+          "body": "Crea dos escritorios normales en Mission Control y dos espacios de MacSpacey con archivos de prueba diferentes. No uses una app a pantalla completa para la vinculación."
+        },
+        {
+          "title": "Vincula cada escritorio",
+          "body": "En el escritorio 1 vincula el primer espacio y revisa el número antes de confirmar. Repite el proceso en el escritorio 2 con el segundo espacio."
+        },
+        {
+          "title": "Comprueba el cambio",
+          "body": "Pulsa Control y las flechas para alternar. Si solo cambian las ventanas, abre el panel en cada escritorio y revisa su vinculación."
+        },
+        {
+          "title": "Revisa las pantallas",
+          "body": "Se necesita una pantalla o varias que compartan Spaces. Si cada pantalla tiene Spaces separados, prueba primero con una sola antes de modificar ajustes del sistema."
+        }
+      ]
+    },
+    "moodsk-styles": {
+      "title": "Ordenar iconos del escritorio y recuperar su posición",
+      "description": "Guarda una disposición de trabajo y recupérala al volver a tu espacio.",
+      "steps": [
+        {
+          "title": "Ordena los iconos",
+          "body": "Coloca los documentos y carpetas de un proyecto en el escritorio y distribúyelos de forma reconocible."
+        },
+        {
+          "title": "Cambia de espacio",
+          "body": "Elige otro espacio en MacSpacey. Los elementos gestionados del espacio inactivo se ocultan en su ubicación original."
+        },
+        {
+          "title": "Vuelve y revisa",
+          "body": "Regresa para mostrar los archivos y restaurar sus posiciones guardadas. La restauración requiere permiso de automatización de Finder."
+        }
+      ]
+    },
+    "transitions": {
+      "title": "Buscar y cambiar de proyecto con atajos en MacSpacey",
+      "description": "Configura una combinación global y busca un espacio antes de confirmar el cambio.",
+      "steps": [
+        {
+          "title": "Configura el atajo",
+          "body": "En Ajustes → General → atajo de teclado, asigna una combinación para mostrar u ocultar MacSpacey. Pruébala con Finder activo."
+        },
+        {
+          "title": "Busca el proyecto",
+          "body": "Con el panel abierto, pulsa ⌘K y escribe parte del nombre. Selecciona el espacio deseado; en otra app ⌘K puede ejecutar otro comando."
+        },
+        {
+          "title": "Mira la vista previa",
+          "body": "Pulsa Return una vez y busca un archivo o disposición conocida. Si los nombres se parecen, afina la búsqueda."
+        },
+        {
+          "title": "Confirma el cambio",
+          "body": "Pulsa Return de nuevo cuando se pueda cambiar y comprueba los archivos. Si el atajo global abre otra herramienta, asigna otra combinación o restaura el valor predeterminado."
+        }
+      ]
+    },
+    "switch-desktops-on-mac": {
+      "title": "Cambiar de escritorio en Mac y mantener el orden",
+      "description": "Usa el teclado y revisa dos ajustes de Mission Control si los escritorios se mueven o una app te lleva a otro Space.",
+      "steps": [
+        {
+          "title": "Crea otro escritorio",
+          "body": "Pulsa Control y flecha arriba, lleva el puntero al borde superior y pulsa el botón más. Arrastra una ventana al nuevo escritorio."
+        },
+        {
+          "title": "¿Cómo cambiar de escritorio en Mac con el teclado?",
+          "body": "Usa Control y las flechas izquierda o derecha. Si no funcionan, revisa los atajos de Mission Control en Ajustes del Sistema → Teclado."
+        },
+        {
+          "title": "Fija el orden",
+          "body": "En Ajustes del Sistema → Escritorio y Dock, desactiva la reorganización automática de Spaces según el uso reciente. Arrastra las miniaturas al orden deseado."
+        },
+        {
+          "title": "Evita saltos al abrir una app",
+          "body": "En la misma sección, revisa el ajuste que cambia al Space con ventanas abiertas de la aplicación. Desactívalo si prefieres permanecer en el escritorio actual."
+        },
+        {
+          "title": "Entiende los archivos compartidos",
+          "body": "Los Spaces comparten la carpeta Escritorio. Puedes abrir carpetas distintas en Finder o vincular espacios de MacSpacey para cambiar elementos visibles; no borres un archivo para ocultarlo solo en uno."
+        }
+      ]
+    },
+    "hide-desktop-icons-on-mac": {
+      "title": "Ocultar iconos del escritorio del Mac sin borrar archivos",
+      "description": "Prepara una videollamada, conserva los archivos en Finder y restaura la vista después.",
+      "steps": [
+        {
+          "title": "Comparte una ventana",
+          "body": "Para enseñar una presentación, selecciona solo su ventana en la aplicación de reuniones y revisa la vista previa. Si compartes toda la pantalla, cierra ventanas privadas y silencia avisos."
+        },
+        {
+          "title": "Oculta los elementos",
+          "body": "En macOS 14 o posterior abre Ajustes del Sistema → Escritorio y Dock y desactiva la visualización de elementos en el escritorio. Comprueba también el organizador visual si lo usas. En Finder, Mayúsculas + Comando + D abre Escritorio."
+        },
+        {
+          "title": "Comprueba antes de compartir",
+          "body": "Al pulsar el fondo los elementos pueden aparecer temporalmente. Los widgets tienen ajustes propios. Ensaya la salida de la presentación y revisa la vista previa."
+        },
+        {
+          "title": "Oculta solo discos",
+          "body": "En Finder → Ajustes → General, desmarca discos duros o externos entre los elementos mostrados en el escritorio. El disco sigue conectado y los documentos permanecen visibles."
+        },
+        {
+          "title": "Restaura la vista",
+          "body": "Termina la compartición y recupera los ajustes anteriores. Para demostraciones frecuentes puedes probar un espacio vacío de MacSpacey con archivos de ejemplo; revisa igualmente ventanas y avisos."
+        }
+      ]
+    },
+    "mac-work-personal-profiles": {
+      "title": "Separar trabajo y vida personal en un solo Mac",
+      "description": "Elige perfiles de Safari, modos de concentración, espacios o cuentas según el tipo de separación.",
+      "steps": [
+        {
+          "title": "Crea un perfil de Safari",
+          "body": "En Safari 17 o posterior abre Safari → Ajustes → Perfiles y crea uno de trabajo. Inicia sesión en el calendario profesional y comprueba el personal en otra ventana."
+        },
+        {
+          "title": "Conoce lo que comparten",
+          "body": "Los perfiles separan cookies, historial y datos web, pero comparten contraseñas guardadas y autorrelleno. Para otra persona utiliza una cuenta de macOS propia."
+        },
+        {
+          "title": "Silencia avisos fuera de horario",
+          "body": "En Ajustes del Sistema → Modos de concentración configura uno personal, silencia apps de trabajo y comprueba qué contactos pueden avisarte."
+        },
+        {
+          "title": "Organiza los archivos visibles",
+          "body": "Mission Control separa ventanas, pero sus escritorios comparten la carpeta Escritorio. Con MacSpacey prueba espacios Trabajo y Personal; los archivos ocultos siguen accesibles al mismo usuario."
+        },
+        {
+          "title": "Crea otra cuenta si hace falta",
+          "body": "Para carpetas personales e inicios de sesión separados, un administrador puede añadir un usuario en Ajustes del Sistema → Usuarios y grupos. Revisa las carpetas compartidas y cuentas en la nube."
+        }
+      ]
+    }
+  }
+}

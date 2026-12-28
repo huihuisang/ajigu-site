@@ -16,6 +16,7 @@ interface Props {
   languages: LanguageLink[];
   intro: string;
   guideHref: string;
+  blog?: Link;
   guideLabel?: string;
   mainId?: string;
   landing?: boolean;
@@ -50,6 +51,7 @@ const navigation = [
   { href: anchor("features"), label: nav.features },
   ...(hasReviews ? [{ href: anchor("reviews"), label: copy.reviews }] : []),
   { href: helpHref || guideHref, label: copy.guides },
+  ...(Astro.props.blog ? [Astro.props.blog] : []),
 ];
 ---
 

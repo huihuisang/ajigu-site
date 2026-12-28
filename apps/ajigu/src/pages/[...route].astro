@@ -29,9 +29,13 @@ import TutuEditorialGuide from "../products/tutu/components/EditorialGuide.astro
 import { tutuEditorialRoutes } from "../products/tutu/content/editorials";
 import { archivedGuideRoutes, guideDirectories, guideArticles } from "../content/product-guides";
 import { productPath } from "@ajigu/site-kit/urls";
+// Keep the shared site styles before the library’s product navigation styles.
+import LibraryPage from "../products/deskdeck/LibraryPage.astro";
+import { readingRoutes } from "../products/deskdeck/routes";
 
 export function getStaticPaths() {
   return [
+    ...readingRoutes(),
     ...tutuEditorialRoutes.map((editorial) => ({
       params: { route: editorial.href.slice(1, -1) },
       props: { editorial },
@@ -100,6 +104,7 @@ export function getStaticPaths() {
   ];
 }
 const {
+  reading,
   home,
   explore,
   contact,
@@ -120,6 +125,7 @@ const {
 } = Astro.props;
 ---
 
+{reading && <LibraryPage {...reading} />}
 {home && <HomePage page={home} />}
 {explore && <ExplorePage page={explore} />}
 {contact && <ContactPage page={contact} />}

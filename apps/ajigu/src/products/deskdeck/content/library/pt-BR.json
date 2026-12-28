@@ -1,0 +1,323 @@
+{
+  "blog": {
+    "mission-control-vs-macspacey": {
+      "title": "Mission Control ou MacSpacey: o que muda em cada mesa",
+      "description": "Veja como organizar janelas com o Mission Control e trocar os arquivos visíveis com o MacSpacey.",
+      "steps": [
+        {
+          "title": "Organize as janelas",
+          "body": "No Mission Control, crie uma mesa para reuniões e outra para concentrar o trabalho. Ao alternar, mudam as janelas disponíveis, mas as duas mesas usam a mesma pasta Mesa. Por isso, o arquivo salvo nela aparece nos dois espaços."
+        },
+        {
+          "title": "Organize os arquivos visíveis",
+          "body": "No MacSpacey, crie espaços para projetos diferentes. Ao voltar para um deles, seus itens aparecem novamente e as posições salvas dos ícones podem ser restauradas. A troca de conteúdo não altera as janelas abertas."
+        },
+        {
+          "title": "Combine as ferramentas",
+          "body": "Em uma tela, vincule cada mesa comum do Mission Control a um espaço do MacSpacey. Confira o número da mesa e teste a troca com Controle e as setas. A vinculação também aceita telas que compartilham Spaces, mas não apps em tela cheia."
+        },
+        {
+          "title": "Cuide dos arquivos",
+          "body": "Ocultar um item não limita o acesso nem cria backup. Um arquivo presente em dois espaços continua sendo o mesmo: alterações valem nos dois. Faça uma cópia independente antes de excluir algo."
+        }
+      ],
+      "table": [
+        ["Recurso", "Mission Control", "MacSpacey"],
+        ["Janelas", "Organiza em Spaces", "Não altera janelas"],
+        ["Arquivos visíveis", "Mesma pasta Mesa", "Alterna itens visíveis"],
+        ["Integração com Spaces", "Nativa", "Vincula mesas comuns"]
+      ]
+    },
+    "macspacey-vs-infinidesk": {
+      "title": "MacSpacey ou InfiniDesk: compare as mesas por projeto",
+      "description": "Conheça duas opções para mudar os arquivos visíveis da mesa do Mac e integrá-los ao Mission Control.",
+      "steps": [
+        {
+          "title": "O que cada app resolve",
+          "body": "Quem alterna entre clientes pode querer uma mesa para cada projeto. InfiniDesk e MacSpacey permitem mudar os itens visíveis, enquanto o Mission Control organiza as janelas dos Spaces e usa a mesma pasta Mesa."
+        },
+        {
+          "title": "Acompanhe os Spaces",
+          "body": "No InfiniDesk, o modo Follow Spaces fixa uma Desktop View a um Space. No MacSpacey, vincule um espaço a uma mesa comum. Essa vinculação requer uma tela ou telas que compartilhem Spaces; apps em tela cheia não podem ser vinculados."
+        },
+        {
+          "title": "Experimente com arquivos de teste",
+          "body": "No InfiniDesk, compare Follow Spaces com o modo Classic, selecionado pela barra de menus. No MacSpacey, abra a busca com ⌘K e confira a prévia antes de mudar. Volte à mesa inicial para verificar seus itens."
+        },
+        {
+          "title": "Entenda o limite",
+          "body": "Mudar a visibilidade não é controle de acesso nem substitui backup. Antes de apagar um documento, confira qual arquivo será removido e guarde uma cópia separada."
+        }
+      ],
+      "table": [
+        ["Recurso", "InfiniDesk", "MacSpacey"],
+        ["Troca manual", "Modo Classic pela barra de menus", "Painel e barra de menus"],
+        ["Acompanhar Spaces", "Follow Spaces", "Vinculação a mesas comuns"],
+        ["Busca e prévia", "Consulte o aplicativo", "Busca com ⌘K e prévia"],
+        [
+          "Reconhecer o projeto",
+          "Papel de parede e widgets por visualização",
+          "Prévia dos arquivos e posição dos ícones"
+        ]
+      ]
+    },
+    "same-files-on-every-desktop": {
+      "title": "Por que os mesmos arquivos aparecem em todas as mesas do Mac?",
+      "description": "Entenda a pasta Mesa compartilhada e organize projetos sem apagar arquivos por engano.",
+      "steps": [
+        {
+          "title": "Uma pasta para vários Spaces",
+          "body": "Você criou uma mesa para estudar, mas as capturas de tela do trabalho continuam aparecendo. Isso acontece porque o Mission Control separa janelas, não cria uma pasta Mesa para cada Space. Apagar um arquivo em uma mesa afeta a mesma pasta nas outras."
+        },
+        {
+          "title": "Use pastas no Finder",
+          "body": "Sem instalar outro app, abra uma janela do Finder com a pasta Estudos e outra com Trabalho. Arraste cada janela para a miniatura da mesa desejada no Mission Control. Assim você muda de contexto sem mexer nos arquivos da mesa."
+        },
+        {
+          "title": "Troque os itens visíveis",
+          "body": "Para mudar também os ícones, crie espaços no MacSpacey e comece com um arquivo de teste. Itens inativos são ocultados no caminho original e reaparecem ao voltar. Um arquivo incluído em dois espaços continua sendo um só."
+        },
+        {
+          "title": "Confira antes de limpar",
+          "body": "Não mova um documento para o Lixo apenas para escondê-lo de uma mesa. Confira a localização e mantenha backup. Para separar o acesso entre pessoas, use contas diferentes no macOS."
+        }
+      ]
+    },
+    "different-icons-per-desktop": {
+      "title": "Como ter ícones diferentes em cada mesa do Mac",
+      "description": "Organize arquivos por tarefa e recupere as posições ao voltar para um espaço.",
+      "steps": [
+        {
+          "title": "Comece com uma referência",
+          "body": "Coloque um orçamento de teste no canto superior da mesa. Criar outra mesa no Mission Control organiza as janelas, mas não muda os ícones: os Spaces compartilham a pasta Mesa."
+        },
+        {
+          "title": "Crie outro espaço",
+          "body": "No MacSpacey, crie um espaço vazio para outro projeto e salve nele uma nota de teste. Se a mesa atual já estiver vinculada, passe para uma sem vínculo antes de criar o espaço. Alterne pela barra de menus e confira os dois arquivos."
+        },
+        {
+          "title": "Volte à disposição anterior",
+          "body": "Retorne ao primeiro espaço e procure o orçamento na posição conhecida. A restauração das posições exige permissão de automação do Finder. Os itens inativos ficam ocultos no caminho original."
+        },
+        {
+          "title": "Associe às mesas",
+          "body": "Com uma tela ou telas que compartilhem Spaces, vincule espaços a mesas comuns e alterne com Controle e setas. Apps em tela cheia não podem ser vinculados. Isso organiza a visualização, não restringe acesso nem substitui backup."
+        }
+      ]
+    },
+    "separate-work-desktop": {
+      "title": "Como separar trabalho e vida pessoal na mesa do Mac",
+      "description": "Combine Spaces, perfis do Safari e modos de Foco para mudar de contexto no mesmo computador.",
+      "steps": [
+        {
+          "title": "Separe as janelas",
+          "body": "No Mission Control, crie outra mesa e arraste o calendário profissional para ela. Deixe as janelas pessoais na primeira e use Controle com as setas para alternar."
+        },
+        {
+          "title": "Mude os arquivos visíveis",
+          "body": "As duas mesas ainda usam a mesma pasta Mesa. Para mostrar arquivos diferentes, experimente espaços Trabalho e Pessoal no MacSpacey. Use um documento de teste e confira se ele reaparece ao voltar. Arquivos ocultos continuam acessíveis ao mesmo usuário."
+        },
+        {
+          "title": "Organize navegação e notificações",
+          "body": "No Safari 17 ou posterior, crie um perfil de trabalho em Ajustes → Perfis para separar histórico e cookies. As senhas salvas são compartilhadas. Configure um Foco pessoal para silenciar apps profissionais depois do expediente."
+        },
+        {
+          "title": "Considere outra conta",
+          "body": "Se outra pessoa usa o Mac ou você precisa de pastas pessoais e logins separados, crie outro usuário nos Ajustes do Sistema. Verifique também pastas compartilhadas e contas na nuvem."
+        }
+      ]
+    },
+    "mac-vs-windows-virtual-desktops": {
+      "title": "Área de trabalho virtual no Windows 11 e mesas do Mac: quais atalhos usar?",
+      "description": "Compare atalhos, organização de janelas e o que acontece com arquivos na mesa.",
+      "steps": [
+        {
+          "title": "Crie uma mesa por atividade",
+          "body": "No Mac, abra o Mission Control com Controle e seta para cima e clique no botão de adicionar mesa. No Windows, abra a Visão de Tarefas e crie outra área de trabalho. Experimente reservar uma para reuniões e outra para planejamento."
+        },
+        {
+          "title": "Alterne pelo teclado",
+          "body": "No Mac, use Controle com as setas esquerda ou direita, ou um gesto configurado no trackpad. No Windows, use Windows + Controle + setas ou a Visão de Tarefas. Confira os ajustes se os atalhos foram personalizados."
+        },
+        {
+          "title": "Entenda o papel dos arquivos",
+          "body": "Áreas virtuais organizam janelas e não equivalem a contas de usuário separadas. No Mac, os Spaces compartilham a pasta Mesa. Para mudar os itens visíveis, o MacSpacey permite vincular espaços a mesas comuns compatíveis."
+        },
+        {
+          "title": "Prepare uma apresentação",
+          "body": "Antes de compartilhar a tela, confira janelas, notificações e widgets. Se possível, compartilhe apenas a janela da apresentação. Quando precisar separar o acesso de pessoas diferentes, use contas próprias."
+        }
+      ],
+      "table": [
+        ["Recurso", "Mac", "Windows"],
+        ["Visão geral", "Mission Control", "Visão de Tarefas"],
+        ["Nova área", "Botão + na barra de Spaces", "Nova área de trabalho"],
+        ["Atalho de troca", "Controle + setas", "Windows + Controle + setas"]
+      ]
+    }
+  },
+  "guides": {
+    "switch-spaces": {
+      "title": "Como organizar a mesa do Mac por projeto",
+      "description": "Crie espaços para projetos diferentes e teste a troca com arquivos de exemplo.",
+      "steps": [
+        {
+          "title": "Comece pela mesa atual",
+          "body": "Mantenha os arquivos visíveis e dê ao espaço atual o nome Design. Memorize um documento e sua posição para verificar a volta."
+        },
+        {
+          "title": "Crie outro espaço",
+          "body": "Escolha criar um espaço vazio chamado Desenvolvimento. Com ele ativo, salve uma nota de teste na mesa."
+        },
+        {
+          "title": "Alterne e confira",
+          "body": "Volte a Design pela barra de menus e localize o documento. Retorne a Desenvolvimento e abra a nota. Um arquivo presente nos dois espaços continua sendo o mesmo."
+        },
+        {
+          "title": "Se não conseguir criar",
+          "body": "Confira se a mesa atual já está vinculada. Passe para uma mesa sem vínculo ou crie uma mesa comum no Mission Control e tente novamente."
+        }
+      ]
+    },
+    "mission-control": {
+      "title": "Como usar vários Spaces com arquivos diferentes no Mac",
+      "description": "Vincule mesas comuns do Mission Control a espaços do MacSpacey e teste a troca.",
+      "steps": [
+        {
+          "title": "Prepare duas mesas",
+          "body": "Crie duas mesas comuns no Mission Control e dois espaços no MacSpacey com arquivos de teste diferentes. Um app em tela cheia não serve para essa vinculação."
+        },
+        {
+          "title": "Vincule cada mesa",
+          "body": "Na Mesa 1, vincule o primeiro espaço e confira o número antes de confirmar. Repita na Mesa 2 com o segundo espaço."
+        },
+        {
+          "title": "Teste a troca",
+          "body": "Pressione Controle com as setas para alternar. Se só as janelas mudarem, abra o painel em cada mesa e confira o vínculo."
+        },
+        {
+          "title": "Confira os monitores",
+          "body": "A vinculação exige uma tela ou telas que compartilhem Spaces. Se cada tela tiver Spaces separados, teste primeiro com uma só antes de mudar ajustes do sistema."
+        }
+      ]
+    },
+    "moodsk-styles": {
+      "title": "Como organizar ícones da mesa e recuperar suas posições",
+      "description": "Salve uma disposição e volte a ela ao trocar de espaço.",
+      "steps": [
+        {
+          "title": "Organize os ícones",
+          "body": "Coloque documentos e pastas de um projeto na mesa e organize os ícones de uma forma fácil de reconhecer."
+        },
+        {
+          "title": "Mude de espaço",
+          "body": "Escolha outro espaço no MacSpacey. Os itens gerenciados do espaço inativo ficam ocultos no caminho original."
+        },
+        {
+          "title": "Volte e confira",
+          "body": "Retorne para mostrar os arquivos e restaurar as posições salvas. A restauração exige permissão de automação do Finder."
+        }
+      ]
+    },
+    "transitions": {
+      "title": "Como buscar e trocar de projeto pelo teclado no MacSpacey",
+      "description": "Configure um atalho global, busque um projeto e veja a prévia antes de trocar.",
+      "steps": [
+        {
+          "title": "Configure o atalho",
+          "body": "Em Ajustes → Geral → atalho de teclado, grave uma combinação para mostrar ou ocultar o MacSpacey. Teste com o Finder ativo."
+        },
+        {
+          "title": "Busque o projeto",
+          "body": "Com o painel aberto, pressione ⌘K e digite parte do nome. Selecione o espaço desejado; em outro aplicativo, ⌘K pode executar outro comando."
+        },
+        {
+          "title": "Confira a prévia",
+          "body": "Pressione Return uma vez e procure um arquivo ou uma disposição conhecida. Se os nomes forem parecidos, refine a busca."
+        },
+        {
+          "title": "Confirme a troca",
+          "body": "Pressione Return novamente quando a troca estiver disponível e confira os arquivos. Se o atalho global abrir outro app, grave outra combinação ou restaure o padrão."
+        }
+      ]
+    },
+    "switch-desktops-on-mac": {
+      "title": "Como trocar de mesa no Mac e manter a ordem",
+      "description": "Use o teclado e ajuste o Mission Control se as mesas mudarem de ordem ou um app levar você a outro Space.",
+      "steps": [
+        {
+          "title": "Crie outra mesa",
+          "body": "Pressione Controle e seta para cima, mova o cursor para a borda superior e clique no botão de adição. Arraste uma janela para a nova mesa."
+        },
+        {
+          "title": "Como mudar de mesa no Mac pelo teclado?",
+          "body": "Use Controle com as setas esquerda ou direita. Se não funcionar, confira os atalhos do Mission Control em Ajustes do Sistema → Teclado."
+        },
+        {
+          "title": "Mantenha a ordem",
+          "body": "Em Ajustes do Sistema → Mesa e Dock, desative a reorganização automática dos Spaces por uso recente. Arraste as miniaturas para a ordem desejada."
+        },
+        {
+          "title": "Evite saltos ao escolher um app",
+          "body": "Na mesma seção, procure o ajuste que muda para um Space com janelas abertas do aplicativo. Desative-o se preferir ficar na mesa atual."
+        },
+        {
+          "title": "Entenda os arquivos",
+          "body": "Os Spaces compartilham a pasta Mesa. Abra pastas diferentes no Finder ou vincule espaços do MacSpacey para mudar os itens visíveis. Não apague um arquivo para escondê-lo só em uma mesa."
+        }
+      ]
+    },
+    "hide-desktop-icons-on-mac": {
+      "title": "Como ocultar ícones da mesa do Mac sem apagar arquivos",
+      "description": "Prepare o compartilhamento de tela, mantenha os arquivos no Finder e restaure a visualização depois.",
+      "steps": [
+        {
+          "title": "Compartilhe uma janela",
+          "body": "Para apresentar slides, selecione apenas a janela no aplicativo de reunião e confira a prévia. Se precisar compartilhar a tela inteira, feche janelas privadas e silencie notificações."
+        },
+        {
+          "title": "Oculte os itens",
+          "body": "No macOS 14 ou posterior, abra Ajustes do Sistema → Mesa e Dock e desative a exibição de itens na mesa. Confira também o Organizador Visual se o usar. No Finder, Maiúsculas + Comando + D abre a pasta Mesa."
+        },
+        {
+          "title": "Teste antes da reunião",
+          "body": "Clicar no fundo pode mostrar temporariamente os itens ocultos. Widgets têm ajustes próprios. Ensaie a saída da apresentação e confira a prévia do compartilhamento."
+        },
+        {
+          "title": "Oculte apenas discos",
+          "body": "Em Finder → Ajustes → Geral, desmarque discos rígidos ou externos nos itens exibidos na mesa. O disco continua conectado e os documentos permanecem visíveis."
+        },
+        {
+          "title": "Restaure depois",
+          "body": "Encerre o compartilhamento e volte aos ajustes anteriores. Para apresentações frequentes, teste um espaço vazio do MacSpacey com arquivos de exemplo; confira também janelas e notificações."
+        }
+      ]
+    },
+    "mac-work-personal-profiles": {
+      "title": "Como separar trabalho e uso pessoal em um Mac",
+      "description": "Escolha perfis do Safari, Foco, espaços ou contas de usuário conforme a separação necessária.",
+      "steps": [
+        {
+          "title": "Crie um perfil no Safari",
+          "body": "No Safari 17 ou posterior, abra Safari → Ajustes → Perfis e crie um perfil de trabalho. Entre no calendário profissional e confira o pessoal em outra janela."
+        },
+        {
+          "title": "Saiba o que é compartilhado",
+          "body": "Perfis separam cookies, histórico e dados de sites, mas compartilham senhas salvas e preenchimento automático. Para outra pessoa, use uma conta própria do macOS."
+        },
+        {
+          "title": "Silencie avisos após o expediente",
+          "body": "Em Ajustes do Sistema → Foco, configure um Foco pessoal, silencie apps de trabalho e confira quem ainda pode enviar notificações."
+        },
+        {
+          "title": "Organize os arquivos visíveis",
+          "body": "O Mission Control separa janelas, mas as mesas compartilham a pasta Mesa. No MacSpacey, teste espaços Trabalho e Pessoal; os arquivos ocultos continuam acessíveis ao mesmo usuário."
+        },
+        {
+          "title": "Crie outra conta quando necessário",
+          "body": "Para pastas pessoais e logins separados, peça a um administrador que adicione um usuário em Ajustes do Sistema → Usuários e Grupos. Confira também pastas compartilhadas e contas na nuvem."
+        }
+      ]
+    }
+  }
+}
