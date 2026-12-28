@@ -116,7 +116,6 @@ const metadata = {
       name={identity.name}
       heading={copy.heading}
       intro={copy.intro}
-      note={copy.heroNote}
       hasGallery
     >
       <Fragment slot="actions">
@@ -275,6 +274,7 @@ const metadata = {
         <h2>{download.title}</h2>
       </header>
       <LinkButton {...storeAction} />
+      {(locale === "ja" || locale === "ko") && <p class="product-note">{copy.heroNote}</p>}
       <div class="story-download-note prose" set:html={download.body} />
     </section>
   </ProductStory>
@@ -388,6 +388,7 @@ const metadata = {
     overflow: hidden;
     border-radius: var(--radius-panel);
     background: #080d1a;
+    box-shadow: var(--shadow-panel);
   }
   .film-cover,
   .film-cover img,
@@ -438,19 +439,43 @@ const metadata = {
     background: var(--ink-heading);
     color: white;
   }
-  @media (min-width: 960px) {
-    :global(.story-page #hero:has(.moodsk-hero-art)) {
-      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  :global(.story-page #hero:has(.moodsk-hero-art)) {
+    gap: var(--space-8);
+    padding-top: var(--space-8);
+  }
+  :global(#hero:has(.moodsk-hero-art) .product-heading) {
+    gap: var(--space-4);
+  }
+  :global(#hero:has(.moodsk-hero-art) h1) {
+    max-width: none;
+    font-size: clamp(1.875rem, 4.6vw, 3.5rem);
+    line-height: 1.16;
+  }
+  :global(#hero:has(.moodsk-hero-art) .product-intro) {
+    max-width: 36rem;
+    text-wrap: balance;
+    line-height: 1.65;
+  }
+  :global(#hero:has(.moodsk-hero-art) .product-actions) {
+    margin-top: var(--space-1);
+  }
+  :global(#hero:has(.moodsk-hero-art) .product-art) {
+    width: min(100%, clamp(36rem, calc((100svh - 360px) * 16 / 9), 50rem));
+    margin-inline: auto;
+    overflow: visible;
+  }
+  .moodsk-hero-art:has(.film-cover) .film-sources {
+    display: none;
+  }
+  @media (max-width: 600px) {
+    .film-cover span {
+      font-size: 12px;
+      padding: 4px 12px;
+      bottom: 3%;
     }
-    :global(#hero:has(.moodsk-hero-art) .product-heading) {
-      align-items: flex-start;
-      text-align: start;
-    }
-    :global(#hero:has(.moodsk-hero-art) .product-actions) {
-      justify-content: flex-start;
-    }
-    :global(#hero:has(.moodsk-hero-art) h1) {
-      font-size: clamp(2rem, 3.5vw, 2.75rem);
+    .film-cover svg {
+      width: 16px;
+      height: 16px;
     }
   }
   #how {
