@@ -9,7 +9,26 @@ import product from "./content/product.json";
 interface Props {
   page: (typeof pages)[number];
 }
-const { page } = Astro.props;
+import { translations, copy, pathFor } from "./library";
+import BlogLink from "./BlogLink.astro";
+const source = Astro.props.page;
+const languages = translations("product");
+const page = {
+  ...source,
+  languages,
+  metadata: {
+    ...source.metadata,
+    links: [
+      ...source.metadata.links.filter((link) => link.rel !== "alternate"),
+      ...languages.map(({ code, href }) => ({
+        rel: "alternate",
+        hreflang: code,
+        href: "https://ajigu.com" + href,
+      })),
+      { rel: "alternate", hreflang: "x-default", href: "https://ajigu.com/macspacey/" },
+    ],
+  },
+};
 const base = "/studio/media/deskdeck/";
 const desktops = ["design", "gaming", "development"];
 const controls = ["search-panel", "binding"];
@@ -17,10 +36,12 @@ const controls = ["search-panel", "binding"];
 
 <ProductLanding
   page={page}
+  blog={{ label: copy(page.locale).blog, href: pathFor(page.locale, "blog") }}
   product={product}
   catalog={productGuides("deskdeck", page.locale)}
   platforms={storyProducts.deskdeck[1]}
 >
+  <BlogLink slot="after-features" locale={page.locale} />
   <div slot="hero-art" id="film">
     <ProductFilm
       src={base + "tasks"}

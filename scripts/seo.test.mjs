@@ -51,7 +51,17 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
       assert.ok(title && description && steps.length && steps.every((step) => step.title && step.body), slug);
     }
   }
+  const library = new URL("apps/ajigu/src/products/deskdeck/content/library/", root);
+  const editorial = await Promise.all((await readdir(library)).map(async (file) => {
+    const data = JSON.parse(await readFile(new URL(file, library), "utf8"));
+    const locale = file.slice(0,-5);
+    const suffix = locale === "en" ? "" : locale.toLowerCase() + "/";
+    const entries = (section) => ["", ...Object.keys(data[section])].map((slug) =>
+      "/macspacey/" + section + "/" + (slug ? slug + "/" : "") + suffix);
+    return [...entries("blog"), ...(data.guides ? ["/macspacey/" + suffix, ...entries("guides")] : [])];
+  }));
   const expectedRoutes = [
+    ...editorial.flat(),
     ...routes,
     ...generated.map((page) => page.route),
     ...desktopPages.flatMap(({ route, tutorials }) =>

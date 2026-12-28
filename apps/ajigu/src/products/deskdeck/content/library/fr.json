@@ -1,0 +1,337 @@
+{
+  "blog": {
+    "mission-control-vs-macspacey": {
+      "title": "Plusieurs bureaux sur Mac : Mission Control ou MacSpacey ?",
+      "description": "Découvrez comment organiser les fenêtres et afficher des fichiers différents sur chaque bureau.",
+      "steps": [
+        {
+          "title": "Commencez par les fenêtres",
+          "body": "Mission Control crée plusieurs bureaux pour répartir les fenêtres. Par exemple, déplacez votre calendrier professionnel vers Bureau 2 et gardez votre navigateur personnel sur Bureau 1. Control et les flèches permettent ensuite de passer de l’un à l’autre."
+        },
+        {
+          "title": "Pourquoi les mêmes fichiers restent-ils visibles ?",
+          "body": "Les bureaux macOS partagent le même dossier Bureau : une facture déposée sur l’un apparaît aussi sur l’autre. La mettre à la corbeille ne la retire pas seulement du bureau actif. Vérifiez toujours le fichier avant de le supprimer."
+        },
+        {
+          "title": "Ajoutez des espaces de fichiers",
+          "body": "MacSpacey organise les éléments visibles du Bureau et peut associer un espace à chaque bureau ordinaire. Créez Travail et Personnel avec un fichier de test, puis passez de l’un à l’autre. Les fenêtres restent gérées par macOS ; les éléments masqués restent accessibles au même utilisateur."
+        },
+        {
+          "title": "Vérifiez votre configuration",
+          "body": "L’association nécessite un écran ou plusieurs écrans partageant leurs espaces. Les applications en plein écran ne peuvent pas être associées. Revenez à votre premier espace pour vérifier que les fichiers réapparaissent et conservez une sauvegarde séparée."
+        }
+      ],
+      "table": [
+        ["Besoin", "Mission Control", "MacSpacey"],
+        ["Fenêtres", "Répartit les fenêtres entre bureaux", "Ne gère pas les fenêtres ouvertes"],
+        [
+          "Fichiers du Bureau",
+          "Même dossier sur les bureaux",
+          "Affichage différent selon l’espace"
+        ],
+        ["Changement", "Raccourcis et gestes macOS", "Menu, recherche ou association à un bureau"]
+      ]
+    },
+    "macspacey-vs-infinidesk": {
+      "title": "MacSpacey ou InfiniDesk : quel outil pour organiser son bureau Mac ?",
+      "description": "Comparez deux façons de changer les fichiers visibles avec les espaces macOS.",
+      "steps": [
+        {
+          "title": "Deux approches à essayer",
+          "body": "Pour un graphiste alternant devis et maquettes, les deux applications permettent de préparer plusieurs vues des fichiers du Bureau. Testez avec quelques documents sans valeur avant d’y placer vos dossiers courants, puis revenez à la vue initiale."
+        },
+        {
+          "title": "Associer une vue à un espace",
+          "body": "InfiniDesk propose Follow Spaces : le contenu affiché suit l’espace Mission Control sélectionné. MacSpacey peut aussi associer ses espaces à des bureaux ordinaires, sur un écran unique ou des écrans partageant leurs espaces. Les applications plein écran ne sont pas associables dans MacSpacey."
+        },
+        {
+          "title": "Choisir selon ses habitudes",
+          "body": "InfiniDesk propose aussi un mode Classic sélectionné depuis la barre de menus. MacSpacey offre une recherche avec ⌘K et une prévisualisation avant changement. Vérifiez les autorisations et le comportement sur votre configuration avant de choisir."
+        },
+        {
+          "title": "Préserver ses fichiers",
+          "body": "Ces outils organisent la visibilité, pas les droits d’accès. Dans MacSpacey, les éléments inactifs restent masqués à leur emplacement et réapparaissent au retour. Gardez une sauvegarde indépendante ; un même fichier présent dans deux espaces reste le même fichier."
+        }
+      ],
+      "table": [
+        ["Critère", "InfiniDesk", "MacSpacey"],
+        [
+          "Changement manuel",
+          "Mode Classic dans la barre de menus",
+          "Menu et recherche avec aperçu"
+        ],
+        ["Avec Mission Control", "Follow Spaces", "Association aux bureaux ordinaires"],
+        ["Fichiers inactifs", "Visibilité modifiée", "Masqués à leur emplacement"],
+        ["Fenêtres", "Mission Control les organise", "Mission Control les organise"],
+        [
+          "Repérer un projet",
+          "Fond d’écran et widgets par vue",
+          "Aperçu des fichiers et position des icônes"
+        ]
+      ]
+    },
+    "same-files-on-every-desktop": {
+      "title": "Pourquoi les mêmes fichiers apparaissent sur tous les bureaux Mac ?",
+      "description": "Comprenez le dossier Bureau partagé et choisissez comment organiser vos projets.",
+      "steps": [
+        {
+          "title": "Un dossier, plusieurs vues",
+          "body": "Après avoir créé un deuxième bureau dans Mission Control, vous retrouvez les mêmes captures d’écran et PDF. C’est normal : les bureaux virtuels organisent les fenêtres, mais utilisent le même dossier Bureau de votre compte."
+        },
+        {
+          "title": "Ne supprimez pas pour faire de la place",
+          "body": "Déplacer un document vers la corbeille depuis Bureau 2 affecte le même document visible depuis Bureau 1. Avant tout nettoyage, ouvrez Finder et examinez son emplacement ; gardez une sauvegarde indépendante des documents importants."
+        },
+        {
+          "title": "Essayez d’abord avec Finder",
+          "body": "Ouvrez un dossier Client A dans une fenêtre Finder sur le premier bureau, puis Client B sur le second. C’est pratique si vous souhaitez simplement séparer vos fenêtres sans modifier les éléments du Bureau."
+        },
+        {
+          "title": "Changer les éléments visibles",
+          "body": "Pour afficher des fichiers différents sur le fond d’écran, créez deux espaces MacSpacey avec un exemple chacun. Associez-les à deux bureaux ordinaires et testez l’aller-retour. Les éléments inactifs sont masqués à leur emplacement et restent accessibles au même utilisateur."
+        }
+      ]
+    },
+    "different-icons-per-desktop": {
+      "title": "Des icônes différentes sur chaque bureau Mac : comment faire ?",
+      "description": "Organisez les icônes par projet et retrouvez leur disposition en revenant sur votre espace.",
+      "steps": [
+        {
+          "title": "Comprendre les icônes du Bureau",
+          "body": "Les icônes représentent des fichiers, dossiers ou volumes. Agrandir les icônes ou les aligner sur une grille rend le Bureau plus lisible, mais ne crée pas de liste de fichiers différente pour chaque bureau Mission Control."
+        },
+        {
+          "title": "Préparer deux petits exemples",
+          "body": "Dans MacSpacey, conservez votre espace actuel et créez un espace vierge sur un bureau non associé. Nommez-le Réunion, puis ajoutez un document de démonstration. Gardez votre dossier de travail habituel dans le premier espace."
+        },
+        {
+          "title": "Tester le retour",
+          "body": "Passez à l’espace initial et vérifiez que son dossier revient, puis revenez à Réunion. Disposez les icônes à votre convenance. L’autorisation d’automatisation de Finder est nécessaire pour restaurer leur position enregistrée."
+        },
+        {
+          "title": "Une icône disparue n’est pas forcément supprimée",
+          "body": "Un élément inactif peut simplement être masqué à son emplacement. Revenez à son espace avant d’agir et contrôlez vos réglages Finder. Les fichiers restent accessibles au même compte ; conservez une sauvegarde distincte."
+        }
+      ]
+    },
+    "separate-work-desktop": {
+      "title": "Séparer bureau professionnel et personnel sur un Mac",
+      "description": "Organisez fichiers, fenêtres et notifications sans confondre espaces et comptes utilisateurs.",
+      "steps": [
+        {
+          "title": "Distinguer les besoins",
+          "body": "Pour une journée en télétravail, commencez par deux bureaux Mission Control : déplacez la messagerie professionnelle sur l’un et vos loisirs sur l’autre. Les fenêtres changent de place, mais le dossier Bureau reste commun."
+        },
+        {
+          "title": "Préparer les fichiers utiles",
+          "body": "Créez dans MacSpacey un espace Travail et un espace Personnel avec chacun un fichier de test. Depuis le menu, passez de l’un à l’autre puis revenez vérifier votre document de travail. Les éléments masqués restent accessibles à votre compte."
+        },
+        {
+          "title": "Réduire les interruptions",
+          "body": "Dans Réglages Système → Concentration, programmez un mode personnel pour limiter les notifications professionnelles après votre journée. Vérifiez les personnes et applications autorisées : ce réglage ne déconnecte pas vos comptes."
+        },
+        {
+          "title": "Choisir le bon niveau de séparation",
+          "body": "Pour deux connexions distinctes à un site, utilisez les profils Safari. Pour des dossiers personnels et sessions séparés, demandez un autre compte macOS. Avant un partage d’écran, contrôlez aussi les fenêtres, notifications et widgets visibles."
+        }
+      ]
+    },
+    "mac-vs-windows-virtual-desktops": {
+      "title": "Bureaux virtuels sur Mac et Windows 11 : quels raccourcis utiliser ?",
+      "description": "Retrouvez les gestes et raccourcis pour organiser vos fenêtres sur les deux systèmes.",
+      "steps": [
+        {
+          "title": "Créer un espace de travail",
+          "body": "Sur Mac, ouvrez Mission Control avec Control–flèche vers le haut et ajoutez un bureau avec le bouton +. Sur Windows, ouvrez l’affichage des tâches avec Windows–Tab puis choisissez Nouveau bureau. Déplacez une fenêtre vers l’espace voulu."
+        },
+        {
+          "title": "Passer rapidement de l’un à l’autre",
+          "body": "Sur Mac, Control et les flèches gauche ou droite changent de bureau. Sur Windows, utilisez Windows–Control et les flèches gauche ou droite. Si un raccourci Mac ne répond pas, vérifiez les raccourcis Mission Control dans les réglages du clavier."
+        },
+        {
+          "title": "Comprendre les fichiers du Bureau",
+          "body": "Les bureaux virtuels servent d’abord à organiser les fenêtres ; ils ne constituent pas des comptes séparés. Sur Mac, le même dossier Bureau apparaît dans les espaces. Ne supprimez pas une facture en pensant la retirer d’un seul espace."
+        },
+        {
+          "title": "Afficher d’autres fichiers sur Mac",
+          "body": "MacSpacey peut associer des espaces de fichiers à des bureaux macOS ordinaires. Testez deux fichiers temporaires, puis revenez à la vue initiale. Cette organisation ne protège pas les fichiers contre l’accès du même utilisateur et ne remplace pas une sauvegarde."
+        }
+      ],
+      "table": [
+        ["Action", "macOS", "Windows"],
+        ["Vue des bureaux", "Mission Control", "Affichage des tâches"],
+        ["Ouvrir la vue", "Control–flèche haut", "Windows–Tab"],
+        [
+          "Changer de bureau",
+          "Control–flèche gauche/droite",
+          "Windows–Control–flèche gauche/droite"
+        ],
+        ["Séparer les comptes", "Comptes utilisateurs macOS", "Comptes utilisateurs Windows"]
+      ]
+    }
+  },
+  "guides": {
+    "switch-spaces": {
+      "title": "Organiser le bureau Mac par projet",
+      "description": "Créez un espace pour chaque projet et testez le retour avec un fichier.",
+      "steps": [
+        {
+          "title": "Repérez un document",
+          "body": "Gardez vos fichiers pendant la configuration et nommez votre espace actuel Création. Repérez le brief dans un coin du Bureau pour vérifier son retour."
+        },
+        {
+          "title": "Créez un espace Développement",
+          "body": "Sur un bureau non associé, choisissez New Blank Space, nommez-le Développement et créez-le. Ajoutez un fichier de test nommé Notes de build."
+        },
+        {
+          "title": "Changez depuis le menu",
+          "body": "Revenez à Création et cherchez le brief, puis rouvrez Notes de build dans Développement. Un fichier ajouté aux deux espaces reste unique : toute modification s’y retrouve."
+        },
+        {
+          "title": "Impossible de créer un espace vierge ?",
+          "body": "Le bureau courant est peut-être déjà associé. Passez sur un bureau non associé ou ajoutez un bureau ordinaire dans Mission Control, puis réessayez."
+        }
+      ]
+    },
+    "mission-control": {
+      "title": "Afficher des fichiers différents sur plusieurs bureaux Mac",
+      "description": "Associez deux bureaux Mission Control à deux espaces MacSpacey.",
+      "steps": [
+        {
+          "title": "Préparez deux bureaux",
+          "body": "Dans Mission Control, créez deux bureaux ordinaires. Dans MacSpacey, préparez Création et Développement avec un fichier test différent. Une application en plein écran ne peut pas être associée."
+        },
+        {
+          "title": "Associez chaque bureau",
+          "body": "Sur Bureau 1, ouvrez MacSpacey et choisissez Bind Desktop pour Création. Vérifiez le numéro avant de confirmer. Répétez sur Bureau 2 avec Développement."
+        },
+        {
+          "title": "Testez fenêtres et fichiers",
+          "body": "Utilisez Control et les flèches gauche ou droite. Le brief doit laisser place aux notes de build. Si seules les fenêtres changent, vérifiez les associations dans le panneau."
+        },
+        {
+          "title": "Deux écrans ?",
+          "body": "L’association nécessite un écran unique ou des écrans partageant leurs espaces. Si chaque écran utilise ses propres espaces, refaites le test sur un seul écran avant de modifier les réglages système."
+        }
+      ]
+    },
+    "moodsk-styles": {
+      "title": "Retrouver les fichiers et la disposition des icônes",
+      "description": "Revenez à un espace pour réafficher ses éléments et leur position enregistrée.",
+      "steps": [
+        {
+          "title": "Rangez le Bureau",
+          "body": "Placez les fichiers et dossiers du projet sur le Bureau et disposez les icônes."
+        },
+        {
+          "title": "Changez d’espace",
+          "body": "Choisissez un autre espace. Les éléments gérés de l’espace inactif sont masqués à leur emplacement."
+        },
+        {
+          "title": "Revenez en arrière",
+          "body": "Rouvrez le premier espace pour réafficher les fichiers et restaurer les positions enregistrées. La restauration nécessite l’autorisation d’automatisation de Finder."
+        }
+      ]
+    },
+    "transitions": {
+      "title": "Retrouver un projet au clavier dans MacSpacey",
+      "description": "Configurez un raccourci, recherchez un projet et vérifiez son aperçu.",
+      "steps": [
+        {
+          "title": "Configurez le raccourci",
+          "body": "Dans MacSpacey Settings → General → Keyboard Shortcut, définissez la combinaison pour afficher ou masquer le panneau. Essayez-la avec Finder actif."
+        },
+        {
+          "title": "Recherchez un projet",
+          "body": "Dans le panneau, appuyez sur ⌘K et saisissez une partie du nom, par exemple Dév. Sélectionnez Développement. Dans une autre application, ⌘K peut avoir une autre fonction."
+        },
+        {
+          "title": "Vérifiez l’aperçu",
+          "body": "Appuyez une fois sur Entrée et cherchez un fichier ou une disposition reconnaissable. Affinez la recherche si deux projets ont des noms proches."
+        },
+        {
+          "title": "Changez puis retestez",
+          "body": "Appuyez de nouveau sur Entrée lorsque le changement est disponible et vérifiez les fichiers. En cas de conflit avec une autre application, choisissez une autre combinaison ou rétablissez le raccourci par défaut."
+        }
+      ]
+    },
+    "switch-desktops-on-mac": {
+      "title": "Changer de bureau sur Mac : raccourcis et ordre des espaces",
+      "description": "Créez plusieurs bureaux et vérifiez les réglages Mission Control.",
+      "steps": [
+        {
+          "title": "Ajoutez un bureau",
+          "body": "Appuyez sur Control–flèche haut, puis sur + dans la barre des espaces. Faites glisser une fenêtre calendrier vers Bureau 2 et cliquez sur sa vignette."
+        },
+        {
+          "title": "Quel raccourci pour changer de bureau sur Mac ?",
+          "body": "Utilisez Control–flèche gauche ou droite, ou balayez le trackpad avec trois ou quatre doigts. Si les touches ne fonctionnent pas, vérifiez Réglages Système → Clavier → Raccourcis clavier → Mission Control."
+        },
+        {
+          "title": "Fixez leur ordre",
+          "body": "Dans Réglages Système → Bureau et Dock → Mission Control, désactivez la réorganisation automatique selon l’utilisation récente. Réordonnez les vignettes par glisser-déposer et vérifiez après plusieurs changements."
+        },
+        {
+          "title": "Une app ouvre un autre bureau ?",
+          "body": "Dans les mêmes réglages, désactivez séparément l’option qui rejoint un espace contenant des fenêtres de l’application. La fenêtre déjà ouverte reste sur son bureau."
+        },
+        {
+          "title": "Pourquoi les mêmes fichiers ?",
+          "body": "Les espaces partagent le dossier Bureau : supprimer un fichier affecte tous les bureaux. Ouvrez plutôt un dossier de projet dans chaque fenêtre Finder, ou associez des espaces MacSpacey pour changer les fichiers visibles."
+        }
+      ]
+    },
+    "hide-desktop-icons-on-mac": {
+      "title": "Masquer les icônes du bureau Mac sans supprimer les fichiers",
+      "description": "Préparez un partage d’écran et retrouvez vos documents dans Finder.",
+      "steps": [
+        {
+          "title": "Choisissez ce que vous partagez",
+          "body": "Pour présenter un diaporama, partagez sa fenêtre et vérifiez l’aperçu avant et après sa fermeture. Pour partager tout l’écran, fermez les fenêtres privées et coupez les notifications."
+        },
+        {
+          "title": "Masquez les éléments du Bureau",
+          "body": "Sur macOS 14 ou ultérieur, ouvrez Réglages Système → Bureau et Dock. Sous Afficher les éléments, désactivez l’affichage sur le Bureau et vérifiez aussi Stage Manager si vous l’utilisez. Dans Finder, Shift–Command–D ouvre le dossier Bureau."
+        },
+        {
+          "title": "Pourquoi les icônes réapparaissent-elles ?",
+          "body": "Cliquer sur le fond d’écran peut les révéler temporairement. Les widgets ont leurs propres réglages. Répétez votre présentation et examinez l’aperçu ; si les noms sont sensibles, partagez uniquement la fenêtre."
+        },
+        {
+          "title": "Masquez seulement les disques",
+          "body": "Dans Finder → Réglages → Général, décochez les disques durs ou externes parmi les éléments affichés sur le Bureau. Le disque reste monté et les documents restent visibles."
+        },
+        {
+          "title": "Rétablissez votre affichage",
+          "body": "Arrêtez le partage puis réactivez les options modifiées. Pour une démonstration régulière, créez un espace vierge Demo dans MacSpacey avec des exemples, testez l’aller-retour et vérifiez les fenêtres ouvertes."
+        }
+      ]
+    },
+    "mac-work-personal-profiles": {
+      "title": "Séparer travail et vie personnelle sur Mac",
+      "description": "Choisissez entre profils Safari, espaces de fichiers et comptes macOS.",
+      "steps": [
+        {
+          "title": "Créez un profil Safari",
+          "body": "Dans Safari 17 ou ultérieur, ouvrez Safari → Réglages → Profils et créez un profil Travail avec une couleur distincte. Connectez-y votre calendrier professionnel puis vérifiez votre calendrier personnel dans le profil initial."
+        },
+        {
+          "title": "Comprenez les données partagées",
+          "body": "Les profils séparent historique, cookies et données des sites, mais partagent les mots de passe et le remplissage automatique. Pour une autre personne, créez plutôt un compte macOS distinct."
+        },
+        {
+          "title": "Planifiez une concentration",
+          "body": "Dans Réglages Système → Concentration, programmez un mode personnel qui réduit les notifications des apps professionnelles. Vérifiez les personnes autorisées à vous joindre."
+        },
+        {
+          "title": "Organisez les fichiers visibles",
+          "body": "Mission Control sépare les fenêtres mais les bureaux partagent le dossier Bureau. Dans MacSpacey, créez Travail et Personnel ; vérifiez qu’un brief est masqué puis revient. Le même compte peut toujours accéder aux fichiers."
+        },
+        {
+          "title": "Ajoutez un compte si nécessaire",
+          "body": "Pour des sessions et dossiers personnels distincts, demandez à un administrateur d’ajouter un utilisateur standard dans Réglages Système → Utilisateurs et groupes. Recherchez le changement rapide d’utilisateur et vérifiez séparément les dossiers partagés."
+        }
+      ]
+    }
+  }
+}

@@ -13,7 +13,7 @@
             "body": "Press Control–Up Arrow to open Mission Control. Move the pointer to the top of the screen and click the plus button in the Spaces bar. Drag a window, such as a calendar, onto Desktop 2. Click Desktop 2 to work there."
           },
           {
-            "title": "How do I switch desktops with the keyboard?",
+            "title": "How do I switch desktops on Mac without a trackpad?",
             "body": "Press Control–Left Arrow to go back to Desktop 1, then Control–Right Arrow to return to your calendar. You can also swipe left or right with three or four fingers on a trackpad. If the keys do nothing, check System Settings → Keyboard → Keyboard Shortcuts → Mission Control for the shortcuts to move left and right a space."
           },
           {
@@ -25,7 +25,7 @@
             "body": "If the thumbnails stay in order but choosing Mail takes you to Desktop 2, look for the separate Mission Control setting that switches to a Space with open windows for the app. Turn it off and try again. Your existing Mail window stays on Desktop 2."
           },
           {
-            "title": "Virtual desktops on Mac: Mission Control vs. MacSpacey",
+            "title": "Why do the same files appear on every desktop?",
             "body": "Why are the same files on every desktop? Mission Control separates your windows. Every Space still uses the same Desktop folder, so deleting a file on Desktop 2 also affects Desktop 1. Try opening a different project folder in each desktop’s Finder window. To change the files on the desktop itself, pair each regular desktop with its own Desktop Space in MacSpacey."
           }
         ]
@@ -39,7 +39,7 @@
             "body": "按 Control 加上方向键打开调度中心，把指针移到屏幕顶部，点右边的加号。把日历窗口拖到“桌面 2”的缩略图上，再点这个缩略图进入新桌面。"
           },
           {
-            "title": "用快捷键或触控板来回切换",
+            "title": "Mac 虚拟桌面切换快捷键是什么？",
             "body": "按 Control 加左方向键回到桌面 1，再按 Control 加右方向键回到日历。触控板也可以用三指或四指左右轻扫。快捷键没反应时，打开“系统设置”→“键盘”→“键盘快捷键”→“调度中心”，检查向左右移动一个空间的快捷键。"
           },
           {
@@ -57,16 +57,16 @@
         ]
       },
       "zh-Hant": {
-        "title": "Mac 如何切換多個桌面並固定排列順序？",
-        "description": "按住 Control 再按左右方向鍵就能切換桌面。桌面順序改變和選取 App 時跳到另一個桌面，各有獨立的設定。",
+        "title": "Mac 切換桌面快速鍵：新增多個桌面並固定順序",
+        "description": "用 Mac 切換桌面快速鍵在多個空間之間移動，並檢查桌面順序或選取 App 時自動跳轉的設定。",
         "steps": [
           {
             "title": "建立第二個桌面",
             "body": "按 Control 加向上鍵開啟「指揮中心」，將游標移到螢幕頂端，按一下空間列的加號。將「行事曆」視窗拖到「桌面 2」的縮圖，再按一下縮圖進入新桌面。"
           },
           {
-            "title": "用鍵盤快速鍵或觸控式軌跡板切換",
-            "body": "按 Control 加向左鍵回到桌面 1，再按 Control 加向右鍵回到行事曆。也可以用三指或四指在觸控式軌跡板上左右滑動。若按鍵沒有反應，在「系統設定」→「鍵盤」→「鍵盤快速鍵」→「指揮中心」檢查左右移動一個空間的設定。"
+            "title": "用 Mac 切換桌面快速鍵與觸控式軌跡板",
+            "body": "按 Control 加向左鍵回到桌面 1，再按 Control 加向右鍵回到行事曆。也可以用三指或四指在觸控式軌跡板上左右滑動。若按鍵沒有反應，在「系統設定」→「鍵盤」→「鍵盤快速鍵」→「指揮中心」檢查左右移動一個空間的設定。 若快速鍵沒有作用，請確認「鍵盤快速鍵」的指揮中心設定中已啟用左右移動空間。"
           },
           {
             "title": "桌面順序為什麼會改變？",
@@ -83,16 +83,16 @@
         ]
       },
       "ja": {
-        "title": "Macでデスクトップを切り替える",
-        "description": "Mission Controlで作業ごとにウインドウを分け、必要な操作スペースへ素早く移動します。",
+        "title": "Macの仮想デスクトップを切り替えるショートカットと順番の固定",
+        "description": "Macの仮想デスクトップをControl＋左右矢印で切り替え、順番の自動変更やアプリ選択時の移動も設定で確認します。",
         "steps": [
           {
             "title": "操作スペースを追加する",
             "body": "Control＋上矢印でMission Controlを開き、画面上部のSpacesバーにある「＋」をクリックします。新しいデスクトップが表示されたことを確認してください。"
           },
           {
-            "title": "ウインドウを移して切り替える",
-            "body": "Mission Controlで、例えば仕事用のSafariウインドウを新しいデスクトップのサムネールへドラッグします。Control＋左右矢印で切り替え、移したウインドウがあることを確認します。"
+            "title": "ショートカットで仮想デスクトップを切り替える",
+            "body": "Mission Controlで、例えば仕事用のSafariウインドウを新しいデスクトップのサムネールへドラッグします。Control＋左右矢印で切り替え、移したウインドウがあることを確認します。 ショートカットが反応しない場合は「システム設定」＞「キーボード」＞「キーボードショートカット」＞「Mission Control」で左右への移動を確認します。"
           },
           {
             "title": "順番が変わるとき",
@@ -109,16 +109,16 @@
         ]
       },
       "ko": {
-        "title": "Mac에서 데스크탑 전환하기",
-        "description": "Mission Control에서 작업별로 윈도우를 나누고 필요한 공간으로 빠르게 이동합니다.",
+        "title": "맥북 데스크탑 전환 단축키와 순서 고정 방법",
+        "description": "맥북 데스크탑 전환 단축키로 Spaces를 오가고 순서가 바뀌거나 앱 선택 시 화면이 이동하는 설정을 확인합니다.",
         "steps": [
           {
             "title": "새로운 데스크탑 추가하기",
             "body": "Control＋위쪽 화살표를 눌러 Mission Control을 연 다음 화면 상단 Spaces 막대의 ‘＋’를 클릭합니다. 새로운 데스크탑이 생겼는지 확인합니다."
           },
           {
-            "title": "윈도우를 옮기고 전환하기",
-            "body": "Mission Control에서 예를 들어 업무용 Safari 윈도우를 새 데스크탑의 축소판으로 드래그합니다. Control＋왼쪽 또는 오른쪽 화살표로 전환해 옮긴 윈도우를 확인합니다."
+            "title": "맥북 데스크탑 전환 단축키 사용하기",
+            "body": "Mission Control에서 예를 들어 업무용 Safari 윈도우를 새 데스크탑의 축소판으로 드래그합니다. Control＋왼쪽 또는 오른쪽 화살표로 전환해 옮긴 윈도우를 확인합니다. 단축키가 작동하지 않으면 시스템 설정의 키보드 단축키에서 Mission Control의 좌우 Space 이동 설정을 확인하세요."
           },
           {
             "title": "데스크탑 순서가 바뀌는 경우",
@@ -194,11 +194,11 @@
         ]
       },
       "zh-Hant": {
-        "title": "如何隱藏 Mac 桌面圖像又保留檔案？",
-        "description": "分享螢幕前暫時隱藏桌面項目，或只隱藏磁碟圖像。你仍可從 Finder 開啟檔案，會後也能恢復顯示。",
+        "title": "Mac 隱藏桌面圖示：不刪除檔案的設定方法",
+        "description": "視訊分享前隱藏 Mac 桌面圖示，從 Finder 確認檔案仍在，並在會議後恢復顯示。",
         "steps": [
           {
-            "title": "簡報時優先分享單一視窗",
+            "title": "視訊分享前先決定要顯示的畫面",
             "body": "在會議 App 選取簡報視窗，確認分享預覽中沒有出現桌面。若需要在簡報和示範程式之間切換，必須分享整個螢幕，請先關閉私人視窗並檢查通知。"
           },
           {
@@ -215,16 +215,16 @@
           },
           {
             "title": "會議結束後恢復顯示",
-            "body": "先停止分享，再勾回先前變更的選項。經常示範同一個專案時，也可以在 MacSpacey 準備只顯示範例檔案的桌面空間，會後切回原本的空間。每次分享前仍須檢查開啟中的視窗。"
+            "body": "先停止分享，再勾回先前變更的選項。經常示範同一個專案時，也可以在 MacSpacey 準備只顯示範例檔案的桌面空間，會後切回原本的空間。每次分享前仍須檢查開啟中的視窗。 會議結束後，把變更過的顯示設定切回原狀，再用 Finder 確認文件。"
           }
         ]
       },
       "ja": {
-        "title": "画面共有前にMacのデスクトップアイコンを隠す",
-        "description": "macOS 14以降で、画面に映るデスクトップ項目を減らす方法です。",
+        "title": "Macのデスクトップアイコンを非表示にする：ファイルを消さずに隠す",
+        "description": "画面共有前にMacのデスクトップアイコンを非表示にし、Finderからファイルを確認する方法と元に戻す手順を紹介します。",
         "steps": [
           {
-            "title": "共有する範囲を選ぶ",
+            "title": "画面共有の前に表示範囲を決める",
             "body": "会議アプリで画面全体ではなく、共有したいウインドウだけを選びます。例えばプレゼン資料のウインドウを選び、共有プレビューにデスクトップが映っていないか確認します。"
           },
           {
@@ -241,16 +241,16 @@
           },
           {
             "title": "機密情報は別途守る",
-            "body": "アイコンを隠してもファイルへのアクセスは制限されません。通知や別のウインドウにも情報が映ることがあるため、共有プレビューを確認し、必要なら共有を停止してください。"
+            "body": "アイコンを隠してもファイルへのアクセスは制限されません。通知や別のウインドウにも情報が映ることがあるため、共有プレビューを確認し、必要なら共有を停止してください。 ミーティング後は変更した表示設定を戻し、Finderで書類が残っていることも確認しましょう。"
           }
         ]
       },
       "ko": {
-        "title": "화면 공유 전에 Mac 데스크탑 아이콘 가리기",
-        "description": "macOS 14 이상에서 화면에 보이는 데스크탑 항목을 줄이는 방법입니다.",
+        "title": "맥북 바탕화면 아이콘 숨기기: 파일 삭제 없이 정리하기",
+        "description": "화면 공유 전 맥북 바탕화면 아이콘을 숨기고 Finder에서 파일을 확인한 뒤 원래 설정으로 되돌리는 방법입니다.",
         "steps": [
           {
-            "title": "공유할 범위 선택하기",
+            "title": "화면 공유 전에 표시 범위 정하기",
             "body": "화상 회의 앱에서 전체 화면 대신 필요한 윈도우만 공유합니다. 예를 들어 발표 자료 윈도우를 선택한 뒤 공유 미리보기에서 데스크탑이 보이지 않는지 확인합니다."
           },
           {
@@ -267,7 +267,7 @@
           },
           {
             "title": "민감한 정보는 따로 보호하기",
-            "body": "아이콘을 가려도 파일 접근이 제한되지는 않습니다. 알림이나 다른 윈도우에도 정보가 보일 수 있으므로 공유 미리보기를 확인하고 필요하면 공유를 중단합니다."
+            "body": "아이콘을 가려도 파일 접근이 제한되지는 않습니다. 알림이나 다른 윈도우에도 정보가 보일 수 있으므로 공유 미리보기를 확인하고 필요하면 공유를 중단합니다. 회의가 끝나면 바꾼 표시 설정을 되돌리고 Finder에서 파일을 확인하세요."
           }
         ]
       }

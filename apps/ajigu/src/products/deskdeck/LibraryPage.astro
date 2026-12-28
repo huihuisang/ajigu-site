@@ -1,0 +1,433 @@
+---
+import { explicitLanguageHref } from "@ajigu/site-kit/scripts/language";
+import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
+import "@ajigu/site-kit/layouts/product-story.css";
+import { SiteHeader } from "@ajigu/site-kit/components/SiteHeader";
+import { getCopy } from "@ajigu/site-kit/copy";
+import { LinkButton } from "@ajigu/ui/components/link-button";
+import { resourceMetadata } from "../../content/resource-meta";
+import {
+  library,
+  landing,
+  copy,
+  translations,
+  pathFor,
+  topics,
+  guideCovers,
+  blogFor,
+  beta,
+  type Section,
+} from "./library";
+import product from "./content/product.json";
+interface Props {
+  locale: string;
+  section: Section;
+  slug: string;
+}
+const { locale, section, slug } = Astro.props;
+const words = copy(locale);
+const productPage = section === "product";
+const isBlog = section === "blog";
+const home = pathFor(locale);
+const route = pathFor(locale, section, slug);
+const languages = translations(section, slug);
+const data = library(locale);
+const items = isBlog ? data.blog : data.guides;
+const article = slug ? items[slug] : undefined;
+const info = landing[locale];
+const title =
+  article?.title ?? (productPage ? info.title : isBlog ? words.blogTitle : words.guideTitle);
+const description =
+  article?.description ?? (productPage ? info.intro : isBlog ? words.blogIntro : words.guideIntro);
+const cover = (key: string) =>
+  isBlog ? "/studio/media/deskdeck/" + topics[key].cover + ".webp" : guideCovers[key];
+const image = article ? cover(slug) : "/studio/media/deskdeck/tasks.webp";
+const site = "https://ajigu.com";
+const related = article ? (isBlog ? topics[slug].guides : blogFor(slug)) : [];
+const category = isBlog ? words.blog : words.guide;
+const nav = [
+  { href: pathFor(locale, "guides"), label: words.guide },
+  { href: pathFor(locale, "blog"), label: words.blog },
+];
+const appleLang: Record<string, string> = {
+  "zh-Hans": "zh-cn",
+  "zh-Hant": "zh-tw",
+  ja: "ja-jp",
+  ko: "ko-kr",
+  de: "de-de",
+  fr: "fr-fr",
+  it: "it-it",
+  es: "es-es",
+  "pt-BR": "pt-br",
+  en: "en-us",
+};
+const sources = [
+  {
+    label: "Apple · Mission Control",
+    href: "https://support.apple.com/" + appleLang[locale] + "/guide/mac-help/mh14112/mac",
+  },
+  ...(slug === "macspacey-vs-infinidesk"
+    ? [
+        { label: "InfiniDesk · FAQ", href: "https://infinidesk.app/faq" },
+        {
+          label: "InfiniDesk · Follow Spaces",
+          href: "https://infinidesk.app/tutorials/follow-spaces-mode-for-true-virtual-desktops-on-mac",
+        },
+      ]
+    : []),
+  ...(slug === "mac-vs-windows-virtual-desktops"
+    ? [
+        {
+          label: "Microsoft · Windows",
+          href: "https://support.microsoft.com/en-gb/accessibility/windows/keyboard-shortcuts-in-windows",
+        },
+      ]
+    : []),
+];
+const metadata = resourceMetadata({
+  route,
+  title: title + " | MacSpacey",
+  description,
+  languages,
+  product: product.id,
+  image,
+  structuredData: [
+    {
+      "@context": "https://schema.org",
+      url: site + route,
+      inLanguage: locale,
+      description,
+      image: site + image,
+      ...(article
+        ? {
+            "@type": isBlog ? "BlogPosting" : "Article",
+            headline: title,
+            mainEntityOfPage: site + route,
+            author: { "@type": "Organization", name: "ajigu", url: site + "/" },
+            isPartOf: {
+              "@type": isBlog ? "Blog" : "CollectionPage",
+              url: site + pathFor(locale, section),
+            },
+          }
+        : productPage
+          ? {
+              "@type": "SoftwareApplication",
+              name: "MacSpacey",
+              operatingSystem: "macOS",
+              applicationCategory: "UtilitiesApplication",
+            }
+          : {
+              "@type": isBlog ? "Blog" : "CollectionPage",
+              name: title,
+              hasPart: Object.entries(items).map(([key, item]) => ({
+                "@type": isBlog ? "BlogPosting" : "Article",
+                headline: item.title,
+                url: site + pathFor(locale, section, key),
+              })),
+            }),
+    },
+  ],
+});
+if (article) metadata.meta.find((tag) => tag.property === "og:type")!.content = "article";
+---
+
+<SiteLayout {locale} {metadata} product={product.id}>
+  <a class="studio-skip" href="#main">
+    {words.skip}
+  </a>
+  <SiteHeader
+    client:load
+    name={product.name}
+    icon={product.icon}
+    appId={product.id}
+    productBrand
+    productRoute={home}
+    {route}
+    language={locale}
+    {languages}
+    copy={{ ...getCopy(locale), work: words.guide + " / " + words.blog }}
+    productLinks={nav}
+    productAction={{ label: words.download, href: home + "#download" }}
+  />
+  <main class="studio-shell library" id="main">
+    <nav class="trail">
+      <a href={home}>MacSpacey</a>
+      {!productPage && (
+        <>
+          <span>/</span>
+          <a href={pathFor(locale, section)}>{category}</a>
+        </>
+      )}
+      <a class="lang" href="#languages" lang={locale}>
+        {words.language} ↓
+      </a>
+    </nav>
+    <header class="lead">
+      <h1>{title}</h1>
+      <p>{description}</p>
+    </header>
+    {productPage ? (
+      <section class="reading">
+        <img src={image} alt="" width="1920" height="1200" />
+        <div id="download">
+          <LinkButton label={words.download + " MacSpacey"} href={beta} />
+          <p>{info.trial}</p>
+        </div>
+        <h2>{info.filesQuestion}</h2>
+        <p>{info.filesAnswer}</p>
+        <h2>{info.spacesQuestion}</h2>
+        <p>{info.spacesAnswer}</p>
+        <div class="further">
+          {nav.map((link) => (
+            <a href={link.href}>{link.label} →</a>
+          ))}
+        </div>
+      </section>
+    ) : article ? (
+      <article class="reading">
+        {article.table && (
+          <table aria-label={title}>
+            <thead>
+              <tr>
+                {article.table[0].map((cell) => (
+                  <th scope="col">{cell}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {article.table.slice(1).map((row) => (
+                <tr>
+                  <th scope="row">{row[0]}</th>
+                  <td>{row[1]}</td>
+                  <td>{row[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
+        {!isBlog && <img src={image} alt="" />}
+        {article.steps.map((step, i) => (
+          <section id={"step-" + (i + 1)}>
+            <h2>
+              {!isBlog && <span>{i + 1}. </span>}
+              {step.title}
+            </h2>
+            <p>{step.body}</p>
+            {isBlog && i === 0 && (
+              <a href={image} aria-label={"MacSpacey · " + title}>
+                <img src={image} alt="" loading="lazy" />
+              </a>
+            )}
+          </section>
+        ))}
+        {isBlog && (
+          <div class="sources">
+            <h2>{words.sources}</h2>
+            {sources.map((s) => (
+              <a href={s.href}>{s.label} ↗</a>
+            ))}
+          </div>
+        )}
+        <nav class="further">
+          <h2>{words.next}</h2>
+          {related.map((key) => (
+            <a href={pathFor(locale, isBlog ? "guides" : "blog", key)}>
+              {(isBlog ? data.guides : data.blog)[key].title} →
+            </a>
+          ))}
+          <a href={pathFor(locale, section)}>{category} →</a>
+        </nav>
+      </article>
+    ) : (
+      <section class="stories">
+        {Object.entries(items).map(([key, item], i) => (
+          <article>
+            <a href={pathFor(locale, section, key)}>
+              <img src={cover(key)} loading={i > 1 ? "lazy" : "eager"} alt="" />
+              <h2>{item.title}</h2>
+            </a>
+            <p>{item.description}</p>
+          </article>
+        ))}
+      </section>
+    )}
+  </main>
+  <footer class="studio-shell desk-footer">
+    <nav>
+      {nav.map((link) => (
+        <a href={link.href}>{link.label}</a>
+      ))}
+      <a href={home + "#download"}>{words.download} MacSpacey</a>
+      {info && (
+        <>
+          <a href="/macspacey/privacy/">{info.privacy}</a>
+          <a href="/macspacey/terms/">{info.terms}</a>
+        </>
+      )}
+    </nav>
+    <nav id="languages" aria-label={words.languages}>
+      {languages.map((l) => (
+        <a
+          lang={l.code}
+          href={explicitLanguageHref(l.href, l.code)}
+          data-language={l.code}
+          aria-current={locale === l.code ? "page" : undefined}
+        >
+          {l.label}
+        </a>
+      ))}
+    </nav>
+  </footer>
+  <script>
+    import { saveLanguagePreference } from "@ajigu/site-kit/scripts/language";
+    document.querySelectorAll<HTMLAnchorElement>("#languages [data-language]").forEach((link) => {
+      link.addEventListener("click", () => saveLanguagePreference(link.lang));
+    });
+  </script>
+</SiteLayout>
+<style>
+  .library,
+  .desk-footer {
+    max-width: 1120px;
+    overflow-wrap: anywhere;
+  }
+  .library {
+    padding-block: clamp(24px, 5vw, 72px) 64px;
+  }
+  .trail,
+  .desk-footer nav,
+  .sources,
+  .further {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    align-items: baseline;
+  }
+  .trail,
+  .desk-footer,
+  .sources {
+    font-size: 0.94rem;
+    color: var(--ink-muted);
+  }
+  .lang {
+    margin-inline-start: auto;
+  }
+  .lead,
+  .reading {
+    max-width: 770px;
+    margin-inline: auto;
+  }
+  .lead {
+    margin-block: clamp(30px, 5vw, 64px) 36px;
+  }
+  .lead h1 {
+    font-size: clamp(2rem, 4.7vw, 3.55rem);
+    line-height: 1.13;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+    font-weight: 700;
+  }
+  .lead p {
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+    line-height: 1.6;
+    margin-top: 22px;
+  }
+  .reading p,
+  .stories p {
+    font-size: 1.08rem;
+    line-height: 1.76;
+    margin-top: 12px;
+  }
+  h2 {
+    font-size: clamp(1.35rem, 2.7vw, 1.75rem);
+    font-weight: 650;
+    line-height: 1.3;
+    text-wrap: pretty;
+  }
+  .reading h2 {
+    margin-top: 42px;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+  }
+  .reading img {
+    margin-block: 28px;
+  }
+  .stories {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px 32px;
+  }
+  .stories img {
+    aspect-ratio: 1.72;
+    object-fit: cover;
+    margin-bottom: 20px;
+  }
+  table {
+    border-collapse: collapse;
+    table-layout: fixed;
+    width: 100%;
+    line-height: 1.5;
+    text-align: start;
+    hyphens: auto;
+  }
+  th,
+  td {
+    padding: 14px 12px;
+    border-block-end: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+    vertical-align: top;
+    text-align: start;
+  }
+  thead {
+    background: color-mix(in srgb, currentColor 6%, transparent);
+  }
+  th {
+    font-weight: 640;
+  }
+  .further {
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 36px;
+  }
+  .further a,
+  .sources a,
+  a:hover,
+  [aria-current] {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .sources h2 {
+    width: 100%;
+    font-size: inherit;
+  }
+  .desk-footer {
+    border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+    padding-block: 30px 65px;
+  }
+  .desk-footer nav + nav {
+    margin-top: 22px;
+  }
+  #download,
+  #languages {
+    scroll-margin-top: 100px;
+  }
+  @media (max-width: 680px) {
+    .stories {
+      grid-template-columns: 1fr;
+    }
+    th,
+    td {
+      padding: 10px 5px;
+      font-size: 0.88rem;
+    }
+    .trail {
+      gap: 8px;
+    }
+    .lead h1 {
+      letter-spacing: -0.02em;
+    }
+  }
+</style>

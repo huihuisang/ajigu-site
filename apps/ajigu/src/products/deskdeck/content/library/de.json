@@ -1,0 +1,325 @@
+{
+  "blog": {
+    "mission-control-vs-macspacey": {
+      "title": "Mehrere Schreibtische am Mac: Mission Control oder MacSpacey?",
+      "description": "Fenster aufteilen und für Projekte unterschiedliche Dateien sichtbar machen.",
+      "steps": [
+        {
+          "title": "Fenster auf mehrere Schreibtische verteilen",
+          "body": "Mission Control erstellt zusätzliche Schreibtische für Fenster. Ziehen Sie etwa Ihren Arbeitskalender auf Schreibtisch 2 und lassen Sie den privaten Browser auf Schreibtisch 1. Mit Control und den Pfeiltasten wechseln Sie zwischen ihnen."
+        },
+        {
+          "title": "Warum sind überall dieselben Dateien?",
+          "body": "Alle macOS-Schreibtische verwenden denselben Schreibtischordner. Eine Rechnung erscheint daher auf beiden. Wer sie auf Schreibtisch 2 in den Papierkorb legt, entfernt dieselbe Datei auch von Schreibtisch 1. Prüfen Sie vor dem Löschen den Inhalt."
+        },
+        {
+          "title": "Dateiansichten ergänzen",
+          "body": "MacSpacey verwaltet die sichtbaren Schreibtischobjekte und kann Desktop Spaces mit normalen macOS-Schreibtischen verknüpfen. Erstellen Sie Arbeit und Privat mit je einer Testdatei und wechseln Sie hin und zurück. Mission Control bleibt für Fenster zuständig."
+        },
+        {
+          "title": "Einrichtung prüfen",
+          "body": "Die Bindung benötigt einen Bildschirm oder Bildschirme mit gemeinsamen Spaces; Vollbild-Apps lassen sich nicht binden. Inaktive Objekte bleiben am ursprünglichen Ort verborgen und für denselben Benutzer zugänglich. Bewahren Sie eine separate Sicherung auf."
+        }
+      ],
+      "table": [
+        ["Aufgabe", "Mission Control", "MacSpacey"],
+        ["Fenster", "Auf Schreibtische verteilen", "Verwaltet offene Fenster nicht"],
+        ["Dateien", "Gemeinsamer Schreibtischordner", "Unterschiedliche sichtbare Objekte"],
+        ["Wechsel", "Gesten und macOS-Kürzel", "Menü, Suche oder Schreibtischbindung"]
+      ]
+    },
+    "macspacey-vs-infinidesk": {
+      "title": "MacSpacey und InfiniDesk im Vergleich",
+      "description": "Zwei Möglichkeiten, unterschiedliche Dateien auf dem Mac-Schreibtisch anzuzeigen.",
+      "steps": [
+        {
+          "title": "Beide Apps ausprobieren",
+          "body": "Wer zwischen Kundenentwürfen und Buchhaltung wechselt, kann mit beiden Anwendungen verschiedene Ansichten des Schreibtischs einrichten. Testen Sie zunächst mit wenigen Beispieldateien und wechseln Sie zurück, bevor Sie Ihren Arbeitsablauf umstellen."
+        },
+        {
+          "title": "An Mission Control koppeln",
+          "body": "InfiniDesk bietet Follow Spaces: Die angezeigte Desktop View folgt dem gewählten macOS-Space. MacSpacey bindet seine Desktop Spaces ebenfalls an normale Schreibtische. Dafür braucht es einen Bildschirm oder Bildschirme mit gemeinsamen Spaces; Vollbild-Apps sind ausgeschlossen."
+        },
+        {
+          "title": "Passend zur Arbeitsweise wählen",
+          "body": "InfiniDesk bietet zusätzlich den Classic Mode mit Auswahl über die Menüleiste. In MacSpacey finden Sie einen Space mit ⌘K und sehen vor dem Wechsel eine Vorschau. Prüfen Sie Berechtigungen und das Verhalten auf Ihrer Bildschirmkonfiguration."
+        },
+        {
+          "title": "Dateien bleiben dieselben",
+          "body": "Beide Lösungen verwalten die Sichtbarkeit; sie ersetzen keine Benutzerkonten. Bei MacSpacey bleiben inaktive verwaltete Objekte am ursprünglichen Ort verborgen und erscheinen beim Zurückwechseln. Eine Datei in mehreren Spaces bleibt dieselbe Datei. Sichern Sie wichtige Daten separat."
+        }
+      ],
+      "table": [
+        ["Merkmal", "InfiniDesk", "MacSpacey"],
+        ["Manueller Wechsel", "Classic Mode über Menüleiste", "Menü und Suche mit Vorschau"],
+        ["Mission Control", "Follow Spaces", "Bindung an normale Schreibtische"],
+        ["Inaktive Dateien", "Sichtbarkeit geändert", "Am ursprünglichen Ort verborgen"],
+        ["Fenster", "Organisation durch macOS", "Organisation durch macOS"],
+        [
+          "Ein Projekt erkennen",
+          "Hintergrund und Widgets je Ansicht",
+          "Vorschau der Dateien und Symbolpositionen"
+        ]
+      ]
+    },
+    "same-files-on-every-desktop": {
+      "title": "Warum zeigt jeder Mac-Schreibtisch dieselben Dateien?",
+      "description": "Der gemeinsame Schreibtischordner erklärt und praktische Alternativen für Projekte.",
+      "steps": [
+        {
+          "title": "Ein Ordner für mehrere Spaces",
+          "body": "Nach dem Anlegen eines zweiten Schreibtischs sehen Sie dieselben Screenshots und PDFs. Das ist normales Verhalten: Mission Control ordnet Fenster, während die Spaces den Schreibtischordner Ihres Benutzerkontos gemeinsam verwenden."
+        },
+        {
+          "title": "Nicht versehentlich löschen",
+          "body": "Eine Datei auf dem zweiten Schreibtisch in den Papierkorb zu legen, betrifft auch die Ansicht auf dem ersten. Öffnen Sie Finder und prüfen Sie den Speicherort, bevor Sie aufräumen. Wichtige Unterlagen gehören zusätzlich in eine unabhängige Sicherung."
+        },
+        {
+          "title": "Mit Finder-Fenstern arbeiten",
+          "body": "Öffnen Sie den Projektordner Kunde A auf Schreibtisch 1 und Kunde B auf Schreibtisch 2. So trennen Sie Fenster, ohne die Darstellung der Schreibtischdateien zu verändern. Wechseln Sie mit Control und den Pfeiltasten."
+        },
+        {
+          "title": "Sichtbare Dateien wechseln",
+          "body": "Für unterschiedliche Objekte auf dem Hintergrund erstellen Sie in MacSpacey zwei Desktop Spaces mit je einer Testdatei. Binden Sie sie an normale Schreibtische und testen Sie den Rückweg. Verborgene Dateien bleiben für denselben Benutzer zugänglich."
+        }
+      ]
+    },
+    "different-icons-per-desktop": {
+      "title": "Unterschiedliche Schreibtisch-Symbole auf dem Mac",
+      "description": "Symbole nach Projekt anordnen und eine gespeicherte Position wiederherstellen.",
+      "steps": [
+        {
+          "title": "Symbole und Dateien unterscheiden",
+          "body": "Schreibtischsymbole stehen für Dateien, Ordner oder Laufwerke. Über die Finder-Darstellungsoptionen lassen sie sich vergrößern oder am Raster ausrichten. Dadurch entstehen jedoch keine getrennten Dateiansichten für Mission-Control-Schreibtische."
+        },
+        {
+          "title": "Zwei Beispiele vorbereiten",
+          "body": "Behalten Sie Ihren vorhandenen Space und erstellen Sie auf einem nicht gebundenen Schreibtisch einen leeren Space namens Präsentation. Legen Sie dort eine Beispieldatei ab. Ihre gewohnten Arbeitsunterlagen bleiben im ersten Space."
+        },
+        {
+          "title": "Positionen testen",
+          "body": "Wechseln Sie zurück und suchen Sie Ihren Arbeitsordner; öffnen Sie danach wieder Präsentation. Ordnen Sie die Symbole passend an. Zum Wiederherstellen gespeicherter Positionen benötigt MacSpacey die Automatisierungsberechtigung für Finder."
+        },
+        {
+          "title": "Verschwunden heißt nicht gelöscht",
+          "body": "Ein verwaltetes Objekt kann im inaktiven Space am ursprünglichen Ort verborgen sein. Wechseln Sie zuerst zurück und prüfen Sie auch die Finder-Einstellungen, bevor Sie etwas löschen. Die Dateien bleiben demselben Benutzer zugänglich; eine Sicherung bleibt wichtig."
+        }
+      ]
+    },
+    "separate-work-desktop": {
+      "title": "Arbeits- und privaten Schreibtisch am Mac trennen",
+      "description": "Fenster, Dateien und Mitteilungen passend zum Feierabend organisieren.",
+      "steps": [
+        {
+          "title": "Zwei Fensterbereiche anlegen",
+          "body": "Im Homeoffice können Sie in Mission Control einen zweiten Schreibtisch erstellen und Kalender sowie Arbeitsfenster dorthin ziehen. Der private Browser bleibt auf dem ersten. Der Schreibtischordner selbst ist weiterhin gemeinsam."
+        },
+        {
+          "title": "Dateien nach Aufgabe anzeigen",
+          "body": "Erstellen Sie in MacSpacey die Desktop Spaces Arbeit und Privat und legen Sie zunächst je eine Testdatei ab. Wechseln Sie über das Menü und zurück, um die Ansicht zu prüfen. Verborgene Dateien bleiben für Ihr Benutzerkonto zugänglich."
+        },
+        {
+          "title": "Mitteilungen begrenzen",
+          "body": "Richten Sie unter Systemeinstellungen → Fokus einen persönlichen Fokus für den Feierabend ein. Legen Sie einen Zeitplan fest und kontrollieren Sie, welche Personen und Apps weiterhin Mitteilungen senden dürfen. Ihre Konten bleiben dabei angemeldet."
+        },
+        {
+          "title": "Grenzen bewusst wählen",
+          "body": "Für zwei Website-Anmeldungen eignen sich Safari-Profile. Für getrennte Benutzerordner und Anmeldungen benötigen Sie separate macOS-Benutzerkonten. Prüfen Sie vor einer Bildschirmfreigabe außerdem offene Fenster, Widgets und Mitteilungen."
+        }
+      ]
+    },
+    "mac-vs-windows-virtual-desktops": {
+      "title": "Windows 11 und macOS im Vergleich: virtuelle Desktops per Tastatur wechseln",
+      "description": "Schreibtische anlegen, per Tastatur wechseln und Dateien richtig einordnen.",
+      "steps": [
+        {
+          "title": "Neuen Arbeitsbereich erstellen",
+          "body": "Auf dem Mac öffnen Sie Mission Control mit Control–Pfeil nach oben und fügen oben mit Plus einen Schreibtisch hinzu. Unter Windows öffnet Windows–Tab die Aufgabenansicht; dort wählen Sie Neuer Desktop und verschieben ein Fenster."
+        },
+        {
+          "title": "Schnell wechseln",
+          "body": "Auf macOS wechseln Control und Pfeil links oder rechts den Schreibtisch. Unter Windows nutzen Sie Windows–Control und die Pfeiltasten. Reagiert das Mac-Kürzel nicht, prüfen Sie die Mission-Control-Kurzbefehle in den Tastatureinstellungen."
+        },
+        {
+          "title": "Dateien richtig verstehen",
+          "body": "Virtuelle Schreibtische dienen vor allem der Fensterorganisation und sind keine getrennten Benutzerkonten. Auf dem Mac teilen die Spaces denselben Schreibtischordner. Löschen Sie eine Datei deshalb nicht in der Annahme, sie verschwinde nur aus einer Ansicht."
+        },
+        {
+          "title": "Ansicht auf dem Mac ergänzen",
+          "body": "MacSpacey kann Desktop Spaces mit normalen macOS-Schreibtischen verbinden. Testen Sie das mit zwei temporären Dateien und wechseln Sie zurück. Verborgene Dateien bleiben für denselben Benutzer erreichbar; eine unabhängige Sicherung ist weiterhin nötig."
+        }
+      ],
+      "table": [
+        ["Aufgabe", "macOS", "Windows"],
+        ["Übersicht", "Mission Control", "Aufgabenansicht"],
+        ["Übersicht öffnen", "Control–Pfeil nach oben", "Windows–Tab"],
+        ["Wechseln", "Control–Pfeil links/rechts", "Windows–Control–Pfeil links/rechts"],
+        ["Konten trennen", "macOS-Benutzerkonten", "Windows-Benutzerkonten"]
+      ]
+    }
+  },
+  "guides": {
+    "switch-spaces": {
+      "title": "Mac-Schreibtisch nach Projekten organisieren",
+      "description": "Zwei Desktop Spaces mit Beispieldateien testen.",
+      "steps": [
+        {
+          "title": "Ausgangslage merken",
+          "body": "Benennen Sie den aktuellen Space Design und lassen Sie die Dateien zunächst liegen. Merken Sie sich ein Briefing oben links, um es beim Zurückwechseln wiederzufinden."
+        },
+        {
+          "title": "Entwicklung anlegen",
+          "body": "Wählen Sie auf einem ungebundenen Schreibtisch New Blank Space und erstellen Sie Entwicklung. Legen Sie dort eine Testdatei namens Build-Notizen auf den Schreibtisch."
+        },
+        {
+          "title": "Über das Menü wechseln",
+          "body": "Wechseln Sie zu Design und suchen Sie das Briefing; öffnen Sie dann die Build-Notizen in Entwicklung. Ein Objekt in beiden Spaces bleibt eine Datei, deren Änderungen überall gelten."
+        },
+        {
+          "title": "Kein leerer Space möglich?",
+          "body": "Prüfen Sie, ob der aktuelle Schreibtisch bereits gebunden ist. Wechseln Sie auf einen ungebundenen oder erstellen Sie in Mission Control einen normalen Schreibtisch und versuchen Sie es dort."
+        }
+      ]
+    },
+    "mission-control": {
+      "title": "Verschiedene Dateien auf mehreren Mac-Schreibtischen",
+      "description": "Zwei Mission-Control-Schreibtische mit MacSpacey verbinden.",
+      "steps": [
+        {
+          "title": "Zwei Schreibtische vorbereiten",
+          "body": "Erstellen Sie in Mission Control zwei normale Schreibtische. Legen Sie in MacSpacey Design und Entwicklung mit unterschiedlichen Testdateien an. Vollbild-Apps lassen sich nicht binden."
+        },
+        {
+          "title": "Jeweils zuordnen",
+          "body": "Öffnen Sie auf Schreibtisch 1 MacSpacey und wählen Sie für Design Bind Desktop. Prüfen Sie die Nummer und bestätigen Sie. Wiederholen Sie dies auf Schreibtisch 2 für Entwicklung."
+        },
+        {
+          "title": "Dateien und Fenster prüfen",
+          "body": "Wechseln Sie mit Control und Pfeil links oder rechts. Das Briefing sollte den Build-Notizen weichen. Ändern sich nur Fenster, prüfen Sie auf beiden Schreibtischen die Bindung."
+        },
+        {
+          "title": "Was gilt bei zwei Monitoren?",
+          "body": "Die Bindung benötigt einen Bildschirm oder gemeinsam genutzte Spaces. Bei separaten Spaces je Bildschirm testen Sie die Zuordnung zunächst mit einem Monitor, bevor Sie Systemeinstellungen ändern."
+        }
+      ]
+    },
+    "moodsk-styles": {
+      "title": "Schreibtischdateien und Symbolpositionen wiederherstellen",
+      "description": "Kehren Sie zum Space zurück, um seine Ansicht wiederzufinden.",
+      "steps": [
+        {
+          "title": "Symbole anordnen",
+          "body": "Legen Sie Projektdateien und Ordner auf den Schreibtisch und ordnen Sie ihre Symbole an."
+        },
+        {
+          "title": "Space wechseln",
+          "body": "Wählen Sie einen anderen Space. Inaktive verwaltete Objekte werden an ihrem ursprünglichen Ort verborgen."
+        },
+        {
+          "title": "Zurückkehren",
+          "body": "Öffnen Sie den ersten Space erneut. Dateien erscheinen wieder und gespeicherte Symbolpositionen werden wiederhergestellt. Dafür ist die Finder-Automatisierungsberechtigung nötig."
+        }
+      ]
+    },
+    "transitions": {
+      "title": "MacSpacey per Tastenkürzel öffnen und Projekte suchen",
+      "description": "Richten Sie ein Kürzel ein und prüfen Sie die Vorschau vor dem Wechsel.",
+      "steps": [
+        {
+          "title": "Kürzel festlegen",
+          "body": "Öffnen Sie MacSpacey Settings → General → Keyboard Shortcut und zeichnen Sie eine Kombination zum Ein- und Ausblenden auf. Testen Sie sie bei aktivem Finder."
+        },
+        {
+          "title": "Projekt suchen",
+          "body": "Drücken Sie im geöffneten Panel ⌘K und geben Sie etwa Ent ein. Markieren Sie Entwicklung. In anderen Apps kann ⌘K eine andere Funktion auslösen."
+        },
+        {
+          "title": "Vorschau ansehen",
+          "body": "Drücken Sie einmal die Eingabetaste und suchen Sie eine bekannte Datei oder Anordnung. Bei ähnlichen Projektnamen verfeinern Sie die Suche."
+        },
+        {
+          "title": "Wechsel prüfen",
+          "body": "Drücken Sie erneut die Eingabetaste, sobald der Wechsel verfügbar ist, und prüfen Sie die Dateien. Bei einem Konflikt mit einer anderen App wählen Sie ein anderes Kürzel oder setzen es zurück."
+        }
+      ]
+    },
+    "switch-desktops-on-mac": {
+      "title": "Mac-Schreibtische wechseln und ihre Reihenfolge behalten",
+      "description": "Mission Control einrichten und Tastenkombinationen prüfen.",
+      "steps": [
+        {
+          "title": "Zweiten Schreibtisch erstellen",
+          "body": "Öffnen Sie Mission Control mit Control–Pfeil nach oben und klicken Sie oben auf Plus. Ziehen Sie ein Kalenderfenster auf Schreibtisch 2 und öffnen Sie ihn."
+        },
+        {
+          "title": "Mit welcher Tastenkombination kann ich den Mac-Schreibtisch wechseln?",
+          "body": "Nutzen Sie Control–Pfeil links oder rechts oder streichen Sie mit drei beziehungsweise vier Fingern. Falls das Kürzel nicht reagiert, prüfen Sie Systemeinstellungen → Tastatur → Tastaturkurzbefehle → Mission Control."
+        },
+        {
+          "title": "Reihenfolge beibehalten",
+          "body": "Deaktivieren Sie unter Systemeinstellungen → Schreibtisch & Dock → Mission Control das automatische Sortieren nach letzter Verwendung. Ordnen Sie die Miniaturen per Ziehen und prüfen Sie sie nach mehreren Wechseln."
+        },
+        {
+          "title": "App öffnet anderen Space",
+          "body": "Deaktivieren Sie dort bei Bedarf separat die Option, beim Wechsel zur App zu einem Space mit deren Fenstern zu wechseln. Das bereits offene Fenster bleibt auf seinem Schreibtisch."
+        },
+        {
+          "title": "Gleiche Dateien auf allen Spaces",
+          "body": "Spaces teilen den Schreibtischordner. Löschen betrifft dieselbe Datei. Öffnen Sie alternativ je einen Projektordner in einem Finder-Fenster oder binden Sie MacSpacey-Spaces für unterschiedliche sichtbare Dateien."
+        }
+      ]
+    },
+    "hide-desktop-icons-on-mac": {
+      "title": "Mac-Schreibtisch-Symbole ausblenden ohne Dateien zu löschen",
+      "description": "Für Bildschirmfreigaben aufräumen und Dateien im Finder behalten.",
+      "steps": [
+        {
+          "title": "Freigabe vorbereiten",
+          "body": "Teilen Sie für eine Präsentation möglichst nur das Folienfenster und kontrollieren Sie die Vorschau. Bei Freigabe des gesamten Bildschirms schließen Sie private Fenster und schalten Mitteilungen stumm."
+        },
+        {
+          "title": "Schreibtischobjekte ausblenden",
+          "body": "Öffnen Sie ab macOS 14 Systemeinstellungen → Schreibtisch & Dock und deaktivieren Sie unter Objekte anzeigen die Anzeige auf dem Schreibtisch. Prüfen Sie auch Stage Manager. Im Finder öffnet Umschalt–Command–D den Schreibtischordner."
+        },
+        {
+          "title": "Warum erscheinen Symbole wieder?",
+          "body": "Ein Klick auf den Hintergrund kann Objekte vorübergehend einblenden. Widgets haben eigene Einstellungen. Testen Sie den Präsentationsablauf und prüfen Sie die Freigabevorschau; bei sensiblen Dateinamen teilen Sie nur das Fenster."
+        },
+        {
+          "title": "Nur Laufwerke ausblenden",
+          "body": "Deaktivieren Sie in Finder → Einstellungen → Allgemein die Anzeige von Festplatten oder externen Festplatten. Das betrifft die jeweilige Kategorie; das Laufwerk bleibt verbunden."
+        },
+        {
+          "title": "Ansicht wiederherstellen",
+          "body": "Stoppen Sie die Freigabe und setzen Sie geänderte Optionen zurück. Für regelmäßige Demos können Sie in MacSpacey einen leeren Space mit Beispieldateien vorbereiten. Testen Sie Hin- und Rückwechsel und prüfen Sie offene Fenster."
+        }
+      ]
+    },
+    "mac-work-personal-profiles": {
+      "title": "Arbeit und Privatleben auf einem Mac organisieren",
+      "description": "Safari-Profile, Fokus und Benutzerkonten passend einsetzen.",
+      "steps": [
+        {
+          "title": "Safari-Profil anlegen",
+          "body": "Öffnen Sie ab Safari 17 Safari → Einstellungen → Profile und erstellen Sie ein farblich erkennbares Arbeitsprofil. Melden Sie dort den Arbeitskalender an und prüfen Sie im bisherigen Profil den privaten Kalender."
+        },
+        {
+          "title": "Geteilte Daten beachten",
+          "body": "Profile trennen Verlauf, Cookies und Websitedaten, teilen aber Passwörter und AutoFill-Daten. Für eine andere Person ist ein eigenes macOS-Benutzerkonto geeignet."
+        },
+        {
+          "title": "Fokus planen",
+          "body": "Wählen Sie unter Systemeinstellungen → Fokus einen persönlichen Fokus und planen Sie arbeitsfreie Zeiten. Prüfen Sie, welche Personen und Apps weiterhin Mitteilungen senden dürfen."
+        },
+        {
+          "title": "Dateiansicht organisieren",
+          "body": "Mission Control trennt Fenster, aber der Schreibtischordner bleibt gemeinsam. Erstellen Sie Arbeit und Privat in MacSpacey und prüfen Sie, ob ein Briefing beim Wechsel verschwindet und zurückkehrt. Derselbe Benutzer kann weiterhin darauf zugreifen."
+        },
+        {
+          "title": "Bei Bedarf Benutzer hinzufügen",
+          "body": "Für getrennte Anmeldungen und Benutzerordner kann eine Administration unter Systemeinstellungen → Benutzer & Gruppen ein Standardkonto hinzufügen. Suchen Sie nach schnellem Benutzerwechsel und prüfen Sie gemeinsame Ordner gesondert."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+---
+import { copy, pathFor, blogFor, library } from "./library";
+const { locale, slug } = Astro.props as { locale: string; slug?: string };
+const posts = library(locale).blog;
+---
+
+<aside>
+  <a href={pathFor(locale, "blog")}>
+    {copy(locale).blog} <span aria-hidden="true">↗</span>
+  </a>
+  {slug &&
+    blogFor(slug).map((key) => <a href={pathFor(locale, "blog", key)}>{posts[key].title}</a>)}
+</aside>
+<style>
+  aside {
+    display: flex;
+    gap: 12px 24px;
+    flex-wrap: wrap;
+    padding-block: 1.2rem;
+    align-items: baseline;
+  }
+  aside a {
+    font-weight: 550;
+    text-decoration: underline;
+    text-decoration-color: currentColor;
+    text-underline-offset: 0.24em;
+    line-height: 1.55;
+  }
+</style>

@@ -1,0 +1,142 @@
+{
+  "blog": {
+    "mission-control-vs-macspacey": {
+      "title": "Virtual desktops on Mac: Mission Control vs. MacSpacey",
+      "description": "You can put a meeting on one Mac desktop and a spreadsheet on another. What happens to the client files behind those windows? Try this quick check before choosing a tool.",
+      "steps": [
+        {
+          "title": "Do you need a second desktop or a second set of files?",
+          "body": "Imagine keeping a calendar open while you move from editing a podcast to preparing its artwork. You want the calendar to stay put and the audio files to give way to cover drafts. That is a change of desktop content. If you only want to put the editor on a different screen, macOS already has the right tool."
+        },
+        {
+          "title": "Try two desktops on one screen",
+          "body": "Press Control–Up Arrow and add a desktop with the plus button. Drag a window to Desktop 2 and switch with Control–Right Arrow. Look at a file on the desktop behind it. The window moved to a different Space, but the file still appears in both. You can stop here if the windows were the distraction."
+        },
+        {
+          "title": "When it makes sense to use both",
+          "body": "In MacSpacey, bind a different Desktop Space to each regular macOS desktop. Now repeat the same switch and watch the icons as well as the window. Binding works with one display or displays that share Spaces. A full-screen app occupies a different kind of Space and cannot be bound."
+        }
+      ],
+      "table": [
+        ["Task", "Mission Control", "MacSpacey"],
+        ["Switch what you see", "Groups of windows", "Sets of desktop files and folders"],
+        ["Keep a layout", "Arrange windows across Spaces", "Restore desktop icon positions"],
+        ["Connect the two", "Create regular desktops", "Bind a file set to each desktop"]
+      ]
+    },
+    "macspacey-vs-infinidesk": {
+      "title": "MacSpacey vs. InfiniDesk for organizing a Mac desktop",
+      "description": "Both apps can change which files you see when you switch macOS desktops. Your choice may come down to how you recognize a project and what you want to restore.",
+      "steps": [
+        {
+          "title": "Start with your most frequent switch",
+          "body": "If you alternate between two clients with similar folder names, try finding the right one while a document stays open. In MacSpacey, open the panel and press ⌘K. Look at the preview before switching. If you recognize a client by their background color instead, try assigning distinct wallpapers in InfiniDesk."
+        },
+        {
+          "title": "Check how the switch is triggered",
+          "body": "InfiniDesk offers manual selection and a Follow Spaces mode. MacSpacey can switch content independently or bind it to a regular desktop. If you dock a laptop at work, test that exact arrangement. MacSpacey binding requires a single display or displays sharing Spaces."
+        },
+        {
+          "title": "Compare with a disposable project",
+          "body": "Use one app at a time. Put a sample brief in the upper left and an empty folder on the right. Switch away, switch back and check both positions. Try the same exercise with your second monitor connected. Choose the setup you can recognize and restore reliably, and keep your normal backup."
+        }
+      ],
+      "table": [
+        ["What to try", "MacSpacey", "InfiniDesk"],
+        [
+          "Find a workspace",
+          "Search by name and preview files",
+          "Choose a Desktop View from the menu bar"
+        ],
+        [
+          "Follow macOS desktops",
+          "Bind a regular desktop to a Desktop Space",
+          "Use Follow Spaces mode"
+        ],
+        [
+          "Recognize a setup",
+          "Check saved icon positions",
+          "Choose a wallpaper and widget visibility per view"
+        ]
+      ]
+    },
+    "same-files-on-every-desktop": {
+      "title": "Why do all my Mac desktops show the same files?",
+      "description": "Desktop 1 and Desktop 2 show the same files because macOS gives your account one Desktop folder. The numbers identify separate groups of windows.",
+      "steps": [
+        {
+          "title": "Check the folder without changing anything",
+          "body": "Press Shift–Command–D in Finder to open Desktop. Pick an existing item and note its name. Switch to the next desktop, open a new Finder window there and use the same shortcut. Both windows point to the same folder. Different wallpaper can make those two views look surprisingly independent."
+        },
+        {
+          "title": "Why turning off iCloud won’t split the desktops",
+          "body": "The sharing happens within one login on this Mac. iCloud Drive can also sync your Desktop across devices, which is a different question. Leave your sync settings alone for this check. Moving a document to the Trash on Desktop 2 affects the original visible on Desktop 1."
+        },
+        {
+          "title": "Choose what should be separate",
+          "body": "For a research project, open a Sources folder in one Space and a Drafts folder in another. Keep those Finder windows on their own desktops. If you need the icons themselves to change, use separate file sets. For different people who need private home folders, create separate macOS users."
+        }
+      ]
+    },
+    "different-icons-per-desktop": {
+      "title": "Can I have different desktop icons on each Mac Space?",
+      "description": "A different wallpaper is easy to spot. A different set of icons takes a little planning. Decide whether you want new artwork, fewer distractions or a different group of files.",
+      "steps": [
+        {
+          "title": "Changing the picture on a folder",
+          "body": "A custom folder icon belongs to that folder. Changing its picture affects how the same folder appears elsewhere. If you want two distinct visual landmarks, start with two project folders, such as a green folder for current work and a gray one for delivered work."
+        },
+        {
+          "title": "Hiding desktop icons for a call",
+          "body": "If the real goal is a clear screen for ten minutes, use the desktop item visibility setting in Desktop & Dock. It applies beyond a single Space. Rehearse with the screen-sharing preview, including a click on the wallpaper that could reveal the icons. Share a window if possible."
+        },
+        {
+          "title": "Keeping different icons in different positions",
+          "body": "Try putting a sample invoice on the right in a Billing space and a reference folder on the left in a Design space. Switch back twice and check the positions. In MacSpacey, a file can belong to both sets. Edits affect the same original, so use separate copies if you need independent versions."
+        }
+      ]
+    },
+    "separate-work-desktop": {
+      "title": "How to create a separate work desktop on a MacBook",
+      "description": "A work desktop is useful when it takes less time to get back to a project than to reconstruct it. Start with the first three things you open on Monday.",
+      "steps": [
+        {
+          "title": "Give work a visible starting point",
+          "body": "Put your calendar and project board on a second macOS desktop. Open a Finder window to the current project and give that desktop a recognizable wallpaper. Keep your personal reading on Desktop 1. Switch back after lunch and see if you can find the next task without searching."
+        },
+        {
+          "title": "Decide where your accounts belong",
+          "body": "If the same website keeps opening the wrong account, use separate Safari profiles for the two sign-ins. If someone else uses the Mac, give them their own macOS account. A work desktop alone leaves the same user signed in, and Focus only changes which interruptions get through."
+        },
+        {
+          "title": "Make closing time repeatable",
+          "body": "Before leaving work, save the draft and close confidential windows. Switch to a personal set of desktop files. If you use MacSpacey, preview the work set the next morning before bringing it back. Check that a shared folder opens the latest draft. A restored layout does not rewind the document."
+        }
+      ]
+    },
+    "mac-vs-windows-virtual-desktops": {
+      "title": "Mac vs. Windows virtual desktops: shortcuts and everyday differences",
+      "description": "Moving from Windows 11 to a Mac? Start with the shortcuts for Task View and Mission Control, then check what happens when you open a full-screen app.",
+      "steps": [
+        {
+          "title": "Find the window you just moved",
+          "body": "In Windows, open Task View and drag a browser window to a second desktop. On the Mac, open Mission Control and drag the window to a desktop thumbnail at the top. Use the switching shortcut twice. The Mac uses Control for this action even if you use Command for most other shortcuts."
+        },
+        {
+          "title": "Why the next swipe looks different",
+          "body": "On a Mac, taking an app full screen can add a Space to the strip. If an extra screen appears between two desktops, open Mission Control and look for the app name. Leave full screen to put the window back on a regular desktop."
+        },
+        {
+          "title": "What stays on the desktop",
+          "body": "On both systems an extra desktop helps separate open windows. It does not create another user folder for documents. If you are migrating a project, start with a folder for each job. Verify those folders first, then arrange your windows and choose which desktop items you want visible on the Mac."
+        }
+      ],
+      "table": [
+        ["Action", "macOS", "Windows 11"],
+        ["See desktops", "Control + ↑", "Windows + Tab"],
+        ["Create a desktop", "Click + in Mission Control", "Windows + Ctrl + D"],
+        ["Move left or right", "Control + ← or →", "Windows + Ctrl + ← or →"]
+      ]
+    }
+  }
+}
