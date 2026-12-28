@@ -23,6 +23,9 @@ const matrix = [],
   errors = [],
   externalFonts = [];
 const locale = { en: "en", zh: "zh-Hans", zht: "zh-Hant", ja: "ja", ko: "ko" };
+const homePages = JSON.parse(
+  await readFile(new URL("../apps/ajigu/src/content/home.json", import.meta.url), "utf8"),
+);
 const tutuCopy = JSON.parse(
   await readFile(new URL("../apps/ajigu/src/products/tutu/content/editor.json", import.meta.url)),
 );
@@ -164,10 +167,16 @@ try {
         assert.equal(await page.locator(".gallery-mockup").count(), 9);
         const tutu = page.locator('[data-product-id="tutu"]');
         await expect(tutu).toHaveAttribute("href", `https://ajigu.com/tutu${entry.route}`);
-        await expect(tutu.locator(".gallery-platform")).toHaveText("iPhone · iPad · Mac");
-        await expect(tutu.locator('[data-slot="card-description"]')).toContainText(
-          tutuCopy[entry.language].heroHeading,
-        );
+        const card = homePages
+          .find(({ locale }) => locale === entry.language)
+          .products.find(({ id }) => id === "tutu");
+        await expect(tutu.locator(".gallery-platform")).toHaveText(card.platform);
+        const summary = card.description
+          .replace(/<br\s*\/?>|\n/gi, " ")
+          .trim()
+          .replace(/[.!。！]$/u, "");
+        assert.match(summary, /\S/);
+        await expect(tutu.locator('[data-slot="card-description"]')).toHaveText(summary);
         const mediaLocale = entry.language === "en" ? "en-US" : entry.language;
         assert.deepEqual(
           await tutu

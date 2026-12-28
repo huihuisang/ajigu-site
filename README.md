@@ -69,13 +69,35 @@ Astro compiler staging uses the shared `node_modules/.cache/studio-build/`
 directory on the source volume; this avoids cross-device rename failures.
 Dependency, compiler and generated-type caches are excluded from version control.
 
+### Local release checks
+
+Run `pnpm release:setup` once in each colocated jj clone and after changing
+the guard scripts. It installs a repository-local Git pre-push hook and a jj
+Git wrapper that enables the hook for pushes. Existing custom hooks or wrappers
+require manual integration. Ordinary pushes to other branches are unaffected.
+
+For an authorized production release, fetch origin, review the committed local
+`main` bookmark and its diff against `main@origin`, then run:
+
 ```sh
-task-artifacts run TASK_ID -- pnpm verify
-task-artifacts run TASK_ID -- pnpm test:browser
-task-artifacts run TASK_ID -- pnpm test:layout
-task-artifacts run TASK_ID -- pnpm test:visual
-task-artifacts run TASK_ID -- pnpm test:redirects
+task-artifacts run TASK_ID -- pnpm release:main
 ```
+
+The command also works as `pnpm release:main` without a task ID. It tests a
+temporary archive of the local main commit with a frozen install and
+`pnpm verify`. It only pushes that exact commit to origin/main on success.
+Uncommitted files outside the bookmark are excluded. The temporary checkout
+and its browser evidence are removed on exit. For debugging, run
+`task-artifacts run TASK_ID -- pnpm verify` in the matching source checkout.
+Running verification alone never pushes or unlocks a future push.
+
+`pnpm verify:core` checks peers, formatting, types, unit tests, the build and
+its output. Local `pnpm verify` also runs `pnpm verify:browser` for browser,
+layout, visual, header, contact, locale, store and redirect checks.
+GitHub Actions runs only the frozen install and `pnpm verify:core` before
+uploading the verified artifact for Pages. The local guard prevents accidental
+pushes in configured clones. It cannot enforce policy on other clones, GitHub
+web edits, or deliberate hook bypasses.
 
 Browser checks use Playwright with installed Chrome locally and installed
 Playwright Chromium in CI. They cover all six products and their language routes,
@@ -83,7 +105,7 @@ static compatibility pages, responsive layouts, product demos, sound opt-in,
 storage failures and the original PNG export.
 Layout checks cover every localized product detail page, including LogLift, at six viewport widths.
 They measure module and heading alignment, shared spacing, expanded chapters and
-no-script fallbacks. The release-candidate workflow runs them after browser checks.
+no-script fallbacks. Local release verification runs them after browser checks.
 Use `pnpm format:check` to check the new workspace code style.
 Visual-system checks cover five homepage languages at eight widths. They verify
 rendered font families, original headline text, grid geometry, nested media,

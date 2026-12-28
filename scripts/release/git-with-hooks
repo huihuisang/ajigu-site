@@ -1,0 +1,11 @@
+#!/bin/bash
+# ajigu-site release guard
+# jj passes --no-verify on push. Preserve all other arguments and leases.
+args=()
+push=false
+for arg in "$@"; do
+  if [[ $push == true && $arg == --no-verify ]]; then continue; fi
+  if [[ $arg == push ]]; then push=true; fi
+  args+=("$arg")
+done
+exec git "${args[@]}"

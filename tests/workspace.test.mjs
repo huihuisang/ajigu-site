@@ -96,9 +96,11 @@ test("the reusable release-candidate workflow has no publication capability", as
     assert.doesNotMatch(value, /runner\./);
   assert.ok(workflow.jobs.verify.steps.some((step) => step.run?.includes('"$GITHUB_ENV"')));
   assert.doesNotMatch(source, /secrets\.|configure-pages|deploy-pages|git push|pages:\s*write/);
+  assert.ok(workflow.jobs.verify.steps.some((step) => step.run === "pnpm verify:core"));
+  assert.doesNotMatch(source, /playwright|verify:browser|test:browser/);
   const uploads = workflow.jobs.verify.steps.filter((step) =>
     step.uses?.startsWith("actions/upload-artifact"),
   );
   assert.ok(uploads.some((step) => step.with.name === "ajigu-com"));
-  assert.deepEqual(uploads.map((step) => step.with.name).sort(), ["ajigu-com", "browser-evidence"]);
+  assert.deepEqual(uploads.map((step) => step.with.name).sort(), ["ajigu-com"]);
 });

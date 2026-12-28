@@ -22,3 +22,18 @@ test("production Pages permissions are limited to the deployment job after verif
   assert.equal(workflow.jobs.deploy.steps[0].with.name, "ajigu-com");
   assert.doesNotMatch(source, /secrets\./);
 });
+
+test("the push guard requires the verified commit for every main update", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const { fileURLToPath } = await import("node:url");
+  const hook = fileURLToPath(new URL("../scripts/release/pre-push", import.meta.url));
+  const sha = "a".repeat(40);
+  const update = (branch) => `HEAD ${sha} refs/heads/${branch} ${"0".repeat(40)}\n`;
+  const check = (input, verified = "") =>
+    spawnSync("sh", [hook], { input, env: { ...process.env, AJIGU_VERIFIED_MAIN: verified } })
+      .status;
+  assert.equal(check(update("dev")), 0);
+  assert.equal(check(update("dev") + update("main")), 1);
+  assert.equal(check(update("main"), "b".repeat(40)), 1);
+  assert.equal(check(update("main"), sha), 0);
+});

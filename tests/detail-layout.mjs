@@ -34,7 +34,12 @@ const cases = [
       ),
     )
   ).flatMap((pages) =>
-    pages.map(({ route, locale }) => ({ site: "ajigu", route, language: locale })),
+    pages.map(({ route, locale, sections }) => ({
+      site: "ajigu",
+      route,
+      language: locale,
+      downloadHref: sections?.find(({ id }) => id === "download")?.links?.[0]?.href,
+    })),
   ),
   ...Object.entries({ en: "en", zh: "zh-Hans", zht: "zh-Hant", ja: "ja", ko: "ko" }).map(
     ([code, language]) => ({ site: "typenote", route: `/?lang=${code}`, language }),
@@ -127,11 +132,14 @@ async function inspect(page, entry, width) {
   ]);
   assert.equal(metrics.modules.at(-1).closing, true);
   if (entry.route.startsWith("/macspacey/")) {
+    const href = entry.downloadHref;
+    if (href?.startsWith("/")) {
+      assert.equal(href, entry.route.slice("/macspacey".length) + "contact/");
+    } else {
+      assert.match(href, /^https:\/\/ajigu\.com\/macspacey\/downloads\/MacSpacey-[\w.-]+\.dmg$/);
+    }
     assert.equal(metrics.primaryAction, new URL("#film", page.url()).href);
-    assert.equal(
-      metrics.closingAction,
-      "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
-    );
+    assert.equal(metrics.closingAction, new URL(href, page.url()).href);
   } else {
     assert.equal(metrics.closingAction, metrics.primaryAction);
   }

@@ -1,0 +1,16 @@
+#!/bin/sh
+# ajigu-site release guard
+set -eu
+while read -r local_ref local_oid remote_ref remote_oid; do
+  [ "$remote_ref" = refs/heads/main ] || continue
+  if [ -z "$local_oid" ] || [ "$local_oid" != "${AJIGU_VERIFIED_MAIN:-}" ]; then
+    echo "Blocked main update. Run pnpm release:main to verify and push the main bookmark." >&2
+    exit 1
+  fi
+  case "$remote_oid" in
+    *[!0]*) git merge-base --is-ancestor "$remote_oid" "$local_oid" || {
+      echo "Blocked non-fast-forward main update." >&2
+      exit 1
+    };;
+  esac
+done

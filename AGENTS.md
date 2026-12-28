@@ -13,6 +13,8 @@ This pnpm workspace owns the ajigu website and its listed applications. Use [REA
 
 ## Verification
 
+- For an explicitly authorized main release, fetch origin, review the committed local main bookmark and use `pnpm release:main`. It runs full verification before pushing. Never bypass the guard or push main directly.
+
 - For prose-only changes, check the document and any edited links. For code or content that feeds the site, run `pnpm check` or the affected `pnpm test` suite. Run `pnpm verify` for changes to shared build, routing, or output contracts.
 - For visual or navigation changes, use the matching browser, layout, locale, or redirect check documented in the README.
 
