@@ -142,12 +142,11 @@ async function inspect(page, entry, width) {
   if (entry.site === "moodsk") {
     assert.equal(await page.locator("#hero .film-cover img[fetchpriority=high]").count(), 1);
     assert.equal(await page.locator(".film-chapters a[data-start]").count(), 3);
+    const title = await page.locator("#hero h1").boundingBox();
+    near(title.x + title.width / 2, width / 2, "Moodsk title center");
+    near((art.left + art.right) / 2, width / 2, "Moodsk video center");
   }
-  if (entry.site === "moodsk" && width >= 960) {
-    assert.ok(heading.right < art.left);
-  } else {
-    assert.ok(heading.bottom < art.top);
-  }
+  assert.ok(heading.bottom < art.top);
   assert.equal(metrics.headerLanguages, 0);
   assert.ok(metrics.footerLanguages >= 2);
   assert.equal(metrics.footerBorder, "0px");
