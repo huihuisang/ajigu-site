@@ -609,28 +609,10 @@ try {
     "84",
   );
   await page.goto(preview.origins.moodsk + "/zh-hans/", { waitUntil: "networkidle" });
-  await page.locator(".desktop-showcase").scrollIntoViewIfNeeded();
-  assert.equal(await page.locator(".desktop-showcase nav button").count(), 6);
-  const chapters = page.locator(".desktop-showcase nav button");
-  assert.equal(await chapters.nth(0).getAttribute("aria-current"), "step");
-  await page.waitForFunction(
-    () =>
-      document.querySelectorAll(".desktop-showcase nav button")[1].getAttribute("aria-current") ===
-      "step",
-    null,
-    { timeout: 16000 },
-  );
-  assert.equal(await page.locator("#pause").getAttribute("aria-pressed"), "true");
-  await page.locator("#pause").click();
-  for (let index = 0; index < 6; index++) {
-    await page.locator(".desktop-showcase nav button").nth(index).click();
-    assert.equal(
-      await page.locator(".desktop-showcase nav button").nth(index).getAttribute("aria-current"),
-      "step",
-    );
-    assert.ok((await page.locator("#title").innerText()).length > 0);
-  }
-  await page.locator("#replay").click();
+  await page.locator('#hero a[href="#features"]').click();
+  await expect(page.locator("#features")).toBeInViewport();
+  await expect(page.locator("#desktop-demo")).toHaveCount(0);
+  await expect(page.locator(".tool-shots img")).toHaveCount(6);
   await page.goto(preview.origins.ajigu + "/zh-hans/", { waitUntil: "networkidle" });
   assert.equal(await page.locator(".work-tile").count(), 9);
   assert.equal(await page.locator(".studio-hero,.studio-beliefs").count(), 0);

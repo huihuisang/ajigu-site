@@ -1,226 +1,318 @@
 {
   "en-GB": {
-    "heading": "Make your Mac desktop yours",
-    "intro": "Moodsk brings matching wallpapers, folder icons and desktop widgets to your Mac. Change one folder icon or apply icons in batches, and add cursor effects.",
-    "summary": "Mac desktop themes, folder icons, widgets and cursor effects.",
-    "preview": "Try the desktop demo",
-    "art": "Moodsk’s Themes home and theme gallery on a MacBook Pro",
-    "workflowHeading": "Set up your desktop in three steps",
-    "workflowIntro": "Start with a theme, then decide which details to make your own.",
+    "heading": "Bring your Mac desktop to life",
+    "intro": "Match your wallpaper and folder icons in Moodsk, or turn your desktop into a neon aquarium. Feed the fish and cast a line between tasks.",
+    "summary": "Live Mac desktops, folder icons, widgets and cursor effects.",
+    "featureAction": "Explore features",
+    "art": "Moodsk in 60 seconds",
+    "workflowHeading": "Small touches for everyday use",
+    "workflowIntro": "Select a scene to jump to that part of the film.",
     "steps": [
       {
-        "title": "Choose a theme",
-        "body": "Browse the theme gallery and preview the wallpaper and matching icons."
+        "title": "Snow on the windowsill",
+        "body": "Adjust the wind and snowfall. Watch snow settle on your windows and tiny visitors walk through it, all over your existing wallpaper."
       },
       {
-        "title": "Set the wallpaper and icons",
-        "body": "Set the wallpaper, then apply an icon to one folder or update a group of folders together."
+        "title": "One clear window",
+        "body": "Keep your work in focus while a layer of mist softens the rest of the screen. Use the desktop Pomodoro timer to plan your next break."
       },
       {
-        "title": "Add the finishing touches",
-        "body": "Pick a widget for the things you glance at often, or preview a cursor effect before turning it on."
+        "title": "A shelf, a frame and a record player",
+        "body": "Drag a file onto the shelf, drop a photo into the frame or click the turntable to control your music. Change the style of all three."
       }
     ],
-    "featuresHeading": "What you can do with Moodsk",
-    "featuresIntro": "Select a feature to see an example from the Mac app.",
+    "featuresHeading": "More desktop tools",
     "features": {
-      "themes": {
-        "title": "Desktop themes",
-        "body": "Explore coordinated wallpapers and folder icons, from quiet rooms to miniature worlds."
+      "ornaments": {
+        "title": "Desktop ornaments",
+        "body": "Drag files onto a shelf or drop a photo into a frame. Add a Pomodoro timer, a notes board, a private vault or a turntable that controls your music."
       },
       "icons": {
-        "title": "Custom folder icons",
-        "body": "Build icons in layers with images, text, emoji and SF Symbols. Apply them in batches or restore the defaults."
+        "title": "Themes and folder icons",
+        "body": "Choose icons from a theme or layer pictures, text and SF Symbols to make your own. Apply them in batches and restore the originals whenever you like."
       },
       "widgets": {
         "title": "Desktop widgets",
-        "body": "Choose designs for clocks, calendars, photos, music and more."
+        "body": "Choose a size and style for clocks, calendars, countdowns, launchers, to-do lists, photos, music, weather and notes."
       },
       "cursor": {
         "title": "Cursor effects",
-        "body": "Preview bubbles, koi and sparkles. Adjust movement and click effects separately."
+        "body": "Let an animal follow your pointer or watch koi swim across the screen. Choose separate effects for movement and clicks."
       },
       "wallpapers": {
         "title": "Wallpapers",
-        "body": "Browse the wallpaper library or import your own photos."
+        "body": "Preview still and live wallpapers or import a favourite photo. Match your folder icons to the background."
       },
       "tools": {
         "title": "File organisation",
-        "body": "Set rules for sorting files and hide selected desktop icons."
+        "body": "Sort files with rules, hide desktop icons or filenames and reset desktop folder icons in batches."
       }
     },
-    "demoIntro": "Step through six scenes to explore icons, wallpapers, widgets and cursor effects.",
     "guideIntro": "See how to customise your desktop, change folder icons and organise them by colour.",
-    "seoTitle": "Mac folder icons and desktop themes",
+    "seoTitle": "Mac desktop themes, interactive scenes and folder icons",
     "heroNote": "Free to download. Built-in colour icons and Soap Bubbles are free; editor output requires All Access.",
-    "releaseHighlights": "Moodsk 1.4.0 adds a desktop Pomodoro timer and interactive scenes with snow, visitors, fog and an aquarium. Personalise desktop decorations and use music controls; weather and music may need network access or system permissions."
-  },
-  "zh-Hans": {
-    "heading": "给 Mac 桌面换个样子",
-    "intro": "Moodsk 为 Mac 提供配套壁纸、文件夹图标和桌面小组件。可以更换单个图标、批量应用图标，还能添加光标特效。",
-    "summary": "Mac 桌面主题、文件夹图标、小组件和光标特效。",
-    "preview": "体验桌面演示",
-    "art": "MacBook Pro 上的 Moodsk 首页，展示桌面主题库",
-    "workflowHeading": "三步布置你的 Mac 桌面",
-    "workflowIntro": "从一套主题开始，再按你的习惯调整每个细节。",
-    "steps": [
+    "releaseHighlights": "Some themes, colours and ornament styles require Pro. Weather and music may need internet access or system permissions.",
+    "scene": "Desktop scenes",
+    "fish": "Neon Aquarium",
+    "feed": "Click an empty spot on your desktop to drop food into the water. Fish turn to chase it while jellyfish drift and tiny crabs scuttle along the bottom.",
+    "collect": "Option-click to cast, then reel in when the float dips. Your catch joins your collection. Choose which fish to keep in the tank and adjust the water colours and swimming speed.",
+    "settings": "View aquarium settings",
+    "themes": "Desktop themes",
+    "themeIntro": "Each theme pairs a wallpaper with folder icons. Choose a setting, then turn the folders you use every day into objects in the scene.",
+    "examples": [
       {
-        "title": "挑一套喜欢的主题",
-        "body": "在主题库里预览壁纸和配套的文件夹图标。"
+        "name": "Slow Morning Cafe",
+        "body": "Keep documents in a leather notebook and music in a pair of headphones on a sunlit desk."
       },
       {
-        "title": "换上壁纸和图标",
-        "body": "设置壁纸，再给一个文件夹换图标，或一次更换多个文件夹的图标。"
+        "name": "Moonback Market",
+        "body": "Travellers and repair robots meet at a lunar market. Each character can stand for a folder."
       },
       {
-        "title": "加上常用小组件",
-        "body": "把时钟、照片或待办放到桌面，也可以先预览光标特效再开启。"
+        "name": "Starry Museum",
+        "body": "Give each folder a piece of The Starry Night and put the painting back together on the gallery wall."
       }
     ],
-    "featuresHeading": "Moodsk 可以做什么",
-    "featuresIntro": "选择一项功能，查看它在 Mac App 里的效果。",
+    "close": "Close preview",
+    "play": "Watch the film",
+    "source": "Video source",
+    "direct": "Play from this site"
+  },
+  "zh-Hans": {
+    "heading": "让 Mac 桌面动起来",
+    "intro": "用 Moodsk 给壁纸配一套文件夹图标，或把桌面变成能投喂、能钓鱼的霓虹鱼缸。再摆上时钟和唱片机，留出自己顺手的工作区。",
+    "summary": "Mac 动态桌面、文件夹图标、小组件和光标特效。",
+    "featureAction": "查看功能",
+    "art": "一分钟看 Moodsk",
+    "workflowHeading": "桌面上的小日常",
+    "workflowIntro": "点击画面，跳到视频里的对应片段。",
+    "steps": [
+      {
+        "title": "让雪落在窗口上",
+        "body": "调节雪量和风速，看雪在窗口边缘慢慢堆起。还可以让小访客在积雪间走动，保留原来的壁纸。"
+      },
+      {
+        "title": "给手头的工作留一扇窗",
+        "body": "开启聚焦遮罩，让雾气盖住周围的干扰，保留清晰的工作窗口。再用桌面番茄钟安排休息。"
+      },
+      {
+        "title": "把常用的东西摆在手边",
+        "body": "把文件拖上书架，给相框换张照片，点一下唱片机控制音乐。三件摆件都能换风格。"
+      }
+    ],
+    "featuresHeading": "更多桌面工具",
     "features": {
-      "themes": {
-        "title": "桌面主题",
-        "body": "从房间场景到微缩世界，挑选已经搭配好的壁纸和文件夹图标。"
+      "ornaments": {
+        "title": "桌面摆件",
+        "body": "拖文件上书架，往相框里放照片。还可以摆上番茄钟、便笺板、私人保险箱或能控制音乐的唱片机。"
       },
       "icons": {
-        "title": "自定义文件夹图标",
-        "body": "用图片、文字、表情和 SF Symbols 分层制作图标，支持批量应用和恢复默认。"
+        "title": "主题库与文件夹图标",
+        "body": "从主题库挑选图标，也可以用图片、文字和 SF Symbols 分层制作。批量应用后，随时能恢复默认图标。"
       },
       "widgets": {
         "title": "桌面小组件",
-        "body": "为时钟、日历、照片和音乐等小组件挑选喜欢的样式。"
+        "body": "从时钟、日历、倒计时、启动器、待办、照片、音乐、天气和便笺中挑选，按桌面空间调整尺寸和样式。"
       },
       "cursor": {
         "title": "光标特效",
-        "body": "预览泡泡、锦鲤和星光，分别调整移动与点击效果。"
+        "body": "让小动物跟着指针走，或让锦鲤游过屏幕。移动轨迹和点击效果可以分开搭配。"
       },
       "wallpapers": {
         "title": "壁纸",
-        "body": "浏览壁纸库，或导入自己的照片作为壁纸。"
+        "body": "预览静态和动态壁纸，或导入自己的照片。搭配主题图标，让常用文件夹更好找。"
       },
       "tools": {
         "title": "文件整理",
-        "body": "设置规则归类文件，也可以隐藏选中的桌面图标。"
+        "body": "按规则归类文件，临时隐藏桌面图标或文件名。想换回原样时，可批量重置桌面文件夹图标。"
       }
     },
-    "demoIntro": "在六个互动场景里体验图标、壁纸、小组件和光标特效。",
     "guideIntro": "跟着教程布置桌面、更换文件夹图标，再用颜色区分常用文件夹。",
-    "seoTitle": "Mac 文件夹图标与桌面美化",
+    "seoTitle": "Mac 桌面主题、互动场景与文件夹图标",
     "heroNote": "免费下载。内置颜色图标和泡泡光标免费使用；编辑器输出需要 All Access。",
-    "releaseHighlights": "Moodsk 1.4.0 新增桌面番茄钟，以及雪景、访客、雾和水族箱等互动场景。还可以调整桌面装饰样式和使用音乐控制；天气与音乐功能可能需要联网或系统权限。"
-  },
-  "ja": {
-    "heading": "Mac のデスクトップを、自分らしく",
-    "intro": "Moodsk は Mac 向けの壁紙、フォルダアイコン、デスクトップウィジェットをまとめて楽しめます。アイコンの個別・一括変更やカーソルエフェクトにも対応します。",
-    "summary": "Mac のデスクトップテーマ、フォルダアイコン、ウィジェット、カーソルエフェクト。",
-    "preview": "デスクトップデモを試す",
-    "art": "MacBook Pro で開いた Moodsk のホーム画面とテーマ一覧",
-    "workflowHeading": "3 ステップでデスクトップをアレンジ",
-    "workflowIntro": "テーマを選んでから、好みに合わせて細部を調整します。",
-    "steps": [
+    "releaseHighlights": "部分主题、配色和摆件样式需要 Pro。天气与音乐可能需要联网或系统权限。",
+    "scene": "桌面场景",
+    "fish": "霓虹鱼缸",
+    "feed": "在桌面空白处点一下，鱼食从水面落下，附近的鱼会转身追过来。水草间还有水母和沿着缸底爬的小螃蟹。",
+    "collect": "按住 ⌥ 点击桌面抛竿，等浮标下沉再收线。钓到的鱼会自动加入收藏，你可以挑选哪些留在缸里，随时调整水色和游速。",
+    "settings": "查看鱼缸设置",
+    "themes": "桌面主题",
+    "themeIntro": "一套主题包含壁纸和配套的文件夹图标。先挑喜欢的背景，再把常用文件夹换成画面里的物件。",
+    "examples": [
       {
-        "title": "テーマを選ぶ",
-        "body": "ギャラリーで壁紙とおそろいのフォルダアイコンをプレビューします。"
+        "name": "慢晨咖啡馆",
+        "body": "把文稿换成皮面笔记本，音乐换成耳机，放在洒满晨光的木桌上。"
       },
       {
-        "title": "壁紙とアイコンを変更する",
-        "body": "壁紙を設定し、一つのフォルダにアイコンを適用するか、複数のフォルダを一括で変更します。"
+        "name": "月背旧货集",
+        "body": "让旅行者和维修机器人在月球集市碰面。每个角色都能代表一个文件夹。"
       },
       {
-        "title": "ウィジェットを加える",
-        "body": "時計や写真、タスクをデスクトップに配置。カーソルエフェクトは有効にする前に試せます。"
+        "name": "星月夜博物馆",
+        "body": "把文件夹换成画作的不同部分，在展墙上拼回一幅完整的《星月夜》。"
       }
     ],
-    "featuresHeading": "Moodsk でできること",
-    "featuresIntro": "機能を選ぶと、Mac アプリでの使い方が画像でわかります。",
+    "close": "关闭大图",
+    "play": "播放宣传片",
+    "source": "播放来源",
+    "direct": "站内播放"
+  },
+  "ja": {
+    "heading": "Mac のデスクトップに動きを",
+    "intro": "Moodsk で壁紙とフォルダアイコンをおそろいに。デスクトップをネオン水槽に変えて、魚に餌をあげたり、釣りを楽しんだりできます。",
+    "summary": "Mac の動く壁紙、フォルダアイコン、ウィジェット、カーソルエフェクト。",
+    "featureAction": "機能を見る",
+    "art": "1分で見る Moodsk",
+    "workflowHeading": "いつものデスクトップで",
+    "workflowIntro": "画像を選ぶと、動画の該当シーンから再生します。",
+    "steps": [
+      {
+        "title": "窓辺に積もる雪",
+        "body": "壁紙はそのままで、降雪量と風速を調整できます。ウインドウの縁に雪が積もり、小さな訪問者が歩きます。"
+      },
+      {
+        "title": "作業中のウインドウに集中",
+        "body": "周囲を霧でぼかして作業中のウインドウだけをくっきりと表示。デスクトップのポモドーロタイマーで休憩の時間を決められます。"
+      },
+      {
+        "title": "本棚と写真立てと音楽",
+        "body": "ファイルを本棚にドラッグし、写真立ての写真を入れ替え、レコードプレーヤーで音楽を操作。どれも見た目を変えられます。"
+      }
+    ],
+    "featuresHeading": "デスクトップの便利な機能",
     "features": {
-      "themes": {
-        "title": "デスクトップテーマ",
-        "body": "部屋の風景やミニチュアの世界など、壁紙とフォルダアイコンのテーマを選べます。"
+      "ornaments": {
+        "title": "デスクトップの小物",
+        "body": "本棚にファイルを置いたり、写真立てに写真を飾ったり。ポモドーロタイマー、メモボード、プライベート金庫、音楽を操作できるレコードプレーヤーもあります。"
       },
       "icons": {
         "title": "カスタムフォルダアイコン",
-        "body": "画像、文字、絵文字、SF Symbols をレイヤーで組み合わせます。一括適用や元のアイコンへの復元もできます。"
+        "body": "テーマから選ぶほか、画像や文字、SF Symbols を重ねてアイコンを作成できます。一括で適用したり、元に戻したりできます。"
       },
       "widgets": {
         "title": "デスクトップウィジェット",
-        "body": "時計、カレンダー、写真、音楽などのウィジェットを好きなデザインに。"
+        "body": "時計、カレンダー、カウントダウン、ランチャー、ToDo、写真、音楽、天気、メモのサイズやデザインを選べます。"
       },
       "cursor": {
         "title": "カーソルエフェクト",
-        "body": "泡、鯉、きらめきなどを試して、移動時とクリック時のエフェクトを個別に調整できます。"
+        "body": "ポインタの後を追う小動物や画面を泳ぐ鯉。移動とクリックの効果を別々に選べます。"
       },
       "wallpapers": {
         "title": "壁紙",
-        "body": "ライブラリから探すか、自分の写真を壁紙として読み込めます。"
+        "body": "静止画や動く壁紙をプレビューしたり、自分の写真を読み込んだりできます。"
       },
       "tools": {
         "title": "ファイル整理",
-        "body": "ルールを指定してファイルを分類し、選択したデスクトップアイコンを非表示にできます。"
+        "body": "ルールでファイルを整理し、アイコンやファイル名を非表示に。デスクトップのフォルダアイコンを一括でリセットできます。"
       }
     },
-    "demoIntro": "6 つのシーンでアイコン、壁紙、ウィジェット、カーソルエフェクトを体験できます。",
     "guideIntro": "壁紙やウィジェットの設定、フォルダアイコンの変更と色分けをガイドで紹介します。",
-    "seoTitle": "Mac のフォルダアイコンとデスクトップテーマ",
+    "seoTitle": "Mac のデスクトップテーマ、シーン、フォルダアイコン",
     "heroNote": "無料でダウンロード。内蔵カラーアイコンとシャボン玉は無料で使用でき、エディタの出力には All Access が必要です。",
-    "releaseHighlights": "Moodsk 1.4.0 では、デスクトップのポモドーロタイマーと、雪・訪問者・霧・水族館のインタラクティブなシーンが追加されました。デスクトップ装飾のスタイル変更や音楽操作にも対応。天気や音楽にはネットワーク接続やシステムの許可が必要な場合があります。"
-  },
-  "ko": {
-    "heading": "Mac 데스크탑을 내 취향대로",
-    "intro": "Moodsk는 Mac용 배경화면, 폴더 아이콘과 데스크탑 위젯을 제공합니다. 아이콘을 하나씩 또는 일괄 변경하고 커서 효과를 더할 수 있습니다.",
-    "summary": "Mac 데스크탑 테마, 폴더 아이콘, 위젯과 커서 효과.",
-    "preview": "데스크탑 데모 체험하기",
-    "art": "MacBook Pro에서 Moodsk의 홈 화면과 테마 보관함을 보는 모습",
-    "workflowHeading": "세 단계로 데스크탑 꾸미기",
-    "workflowIntro": "테마를 고른 다음 원하는 부분을 취향에 맞게 조정하세요.",
-    "steps": [
+    "releaseHighlights": "一部のテーマや配色、小物のスタイルには Pro が必要です。天気や音楽には通信やシステムの許可が必要な場合があります。",
+    "scene": "デスクトップシーン",
+    "fish": "ネオン水槽",
+    "feed": "デスクトップの空いた場所をクリックすると、水面から餌が落ちて魚が集まります。水中を漂うクラゲや底を歩く小さなカニも見つかります。",
+    "collect": "⌥ を押しながらクリックして釣り糸を垂らし、ウキが沈んだら巻き上げます。釣った魚は自動でコレクションへ。水槽に入れる魚や水の色、泳ぐ速さを選べます。",
+    "settings": "水槽の設定を見る",
+    "themes": "デスクトップテーマ",
+    "themeIntro": "壁紙とフォルダアイコンをセットで選べます。好きな背景を選んで、よく使うフォルダを風景の一部にしてみましょう。",
+    "examples": [
       {
-        "title": "테마 고르기",
-        "body": "갤러리에서 배경화면과 어울리는 폴더 아이콘을 미리 보세요."
+        "name": "朝のカフェ",
+        "body": "朝日が差し込む机の上に、書類は革のノート、音楽はヘッドホンの姿で並べられます。"
       },
       {
-        "title": "배경화면과 아이콘 바꾸기",
-        "body": "배경화면을 설정하고 폴더 하나에 아이콘을 적용하거나 여러 폴더를 한꺼번에 바꾸세요."
+        "name": "月の裏側マーケット",
+        "body": "月の市場に集まる旅人や修理ロボット。一人ひとりがフォルダの目印になります。"
       },
       {
-        "title": "위젯으로 마무리하기",
-        "body": "시계, 사진, 할 일을 데스크탑에 두세요. 커서 효과는 켜기 전에 미리 볼 수 있어요."
+        "name": "星月夜の美術館",
+        "body": "フォルダを絵画の一部に変えて、展示室の壁に『星月夜』を組み立てます。"
       }
     ],
-    "featuresHeading": "Moodsk로 할 수 있는 일",
-    "featuresIntro": "기능을 선택해 Mac 앱에 표시되는 예시를 살펴보세요.",
+    "close": "プレビューを閉じる",
+    "play": "紹介動画を見る",
+    "source": "再生元",
+    "direct": "サイト内で再生"
+  },
+  "ko": {
+    "heading": "Mac 데스크탑에 생동감을 더하세요",
+    "intro": "Moodsk에서 배경화면과 폴더 아이콘을 한 세트로 맞춰 보세요. 데스크탑을 네온 수족관으로 바꾸면 물고기에게 먹이를 주고 낚시도 할 수 있어요.",
+    "summary": "Mac 라이브 배경화면, 폴더 아이콘, 위젯과 커서 효과.",
+    "featureAction": "기능 보기",
+    "art": "1분으로 보는 Moodsk",
+    "workflowHeading": "매일 쓰는 데스크탑의 작은 즐거움",
+    "workflowIntro": "이미지를 선택하면 영상의 해당 장면부터 재생됩니다.",
+    "steps": [
+      {
+        "title": "창가에 쌓이는 눈",
+        "body": "배경화면을 그대로 두고 눈의 양과 풍속을 조절하세요. 창가에 눈이 쌓이고 작은 방문객이 눈 위를 걸어요."
+      },
+      {
+        "title": "작업 중인 창에 집중하기",
+        "body": "작업 중인 창은 선명하게 두고 주변은 안개로 가려 보세요. 데스크탑 뽀모도로 타이머로 휴식 시간도 정할 수 있어요."
+      },
+      {
+        "title": "책장과 액자, 턴테이블",
+        "body": "책장에 파일을 끌어다 놓고 액자 사진을 바꾸거나 턴테이블을 눌러 음악을 제어하세요. 세 가지 모두 스타일을 바꿀 수 있어요."
+      }
+    ],
+    "featuresHeading": "더 많은 데스크탑 도구",
     "features": {
-      "themes": {
-        "title": "데스크탑 테마",
-        "body": "방 안 풍경부터 미니어처 세상까지, 배경화면과 폴더 아이콘이 어울리는 테마를 골라보세요."
+      "ornaments": {
+        "title": "데스크탑 소품",
+        "body": "파일을 책장에 끌어 놓거나 액자에 사진을 넣어 보세요. 뽀모도로 타이머, 메모판, 개인 금고와 음악을 제어하는 턴테이블도 있어요."
       },
       "icons": {
         "title": "나만의 폴더 아이콘",
-        "body": "이미지, 텍스트, 이모지, SF Symbols를 레이어로 조합하세요. 여러 폴더에 적용하거나 기본 아이콘으로 복원할 수 있어요."
+        "body": "테마에서 고르거나 이미지와 글자, SF Symbols를 겹쳐 아이콘을 만드세요. 한꺼번에 적용하고 원래 아이콘으로 되돌릴 수 있어요."
       },
       "widgets": {
         "title": "데스크탑 위젯",
-        "body": "시계, 캘린더, 사진, 음악 위젯을 원하는 스타일로 꾸며보세요."
+        "body": "시계, 달력, 카운트다운, 런처, 할 일, 사진, 음악, 날씨, 메모 위젯의 크기와 스타일을 고르세요."
       },
       "cursor": {
         "title": "커서 효과",
-        "body": "비눗방울, 비단잉어, 반짝임을 미리 보고 이동과 클릭 효과를 따로 조정하세요."
+        "body": "포인터를 따라오는 작은 동물이나 화면을 헤엄치는 비단잉어를 만나 보세요. 이동과 클릭 효과를 따로 고를 수 있어요."
       },
       "wallpapers": {
         "title": "배경화면",
-        "body": "배경화면 보관함에서 고르거나 내 사진을 가져오세요."
+        "body": "정적 배경화면과 라이브 배경화면을 미리 보거나 내 사진을 가져오세요."
       },
       "tools": {
         "title": "파일 정리",
-        "body": "규칙을 만들어 파일을 분류하고 선택한 데스크탑 아이콘을 숨길 수 있어요."
+        "body": "규칙에 따라 파일을 정리하고 아이콘이나 파일 이름을 숨기세요. 데스크탑 폴더 아이콘도 한꺼번에 초기화할 수 있어요."
       }
     },
-    "demoIntro": "여섯 가지 장면에서 아이콘, 배경화면, 위젯, 커서 효과를 체험해 보세요.",
     "guideIntro": "배경화면과 위젯 설정, 폴더 아이콘 변경과 색상 구분 방법을 알아보세요.",
-    "seoTitle": "Mac 폴더 아이콘과 데스크탑 테마",
+    "seoTitle": "Mac 데스크탑 테마, 인터랙티브 장면과 폴더 아이콘",
     "heroNote": "무료 다운로드. 내장 색상 아이콘과 비눗방울은 무료이며 편집기 내보내기에는 All Access가 필요합니다.",
-    "releaseHighlights": "Moodsk 1.4.0에는 데스크탑 뽀모도로 타이머와 눈, 방문자, 안개, 수족관이 있는 인터랙티브 장면이 추가되었습니다. 데스크탑 장식 스타일을 바꾸고 음악을 제어할 수도 있습니다. 날씨와 음악에는 네트워크 연결이나 시스템 권한이 필요할 수 있습니다."
+    "releaseHighlights": "일부 테마와 색상, 소품 스타일에는 Pro가 필요해요. 날씨와 음악은 인터넷 연결이나 시스템 권한이 필요할 수 있어요.",
+    "scene": "데스크탑 장면",
+    "fish": "네온 수족관",
+    "feed": "데스크탑 빈 곳을 클릭하면 수면에서 먹이가 떨어지고 물고기가 모여들어요. 떠다니는 해파리와 바닥을 걷는 작은 게도 찾아보세요.",
+    "collect": "⌥ 키를 누른 채 클릭해 낚싯줄을 던지고 찌가 잠기면 감아 올리세요. 잡은 물고기는 자동으로 컬렉션에 추가돼요. 수족관에 넣을 물고기와 물빛, 헤엄치는 속도를 고를 수 있어요.",
+    "settings": "수족관 설정 보기",
+    "themes": "데스크탑 테마",
+    "themeIntro": "테마마다 배경화면과 어울리는 폴더 아이콘이 들어 있어요. 마음에 드는 배경을 고르고 자주 쓰는 폴더를 풍경 속 소품으로 바꿔 보세요.",
+    "examples": [
+      {
+        "name": "느긋한 아침 카페",
+        "body": "아침 햇살이 비치는 책상 위에 문서 폴더는 가죽 노트로, 음악 폴더는 헤드폰으로 놓아 보세요."
+      },
+      {
+        "name": "달 뒷면 벼룩시장",
+        "body": "달의 시장에서 여행자와 수리 로봇이 만나요. 각 캐릭터를 폴더 아이콘으로 쓸 수 있어요."
+      },
+      {
+        "name": "별이 빛나는 미술관",
+        "body": "폴더마다 그림 한 조각을 입혀 전시실 벽에 〈별이 빛나는 밤〉을 완성하세요."
+      }
+    ],
+    "close": "미리보기 닫기",
+    "play": "소개 영상 보기",
+    "source": "재생 소스",
+    "direct": "사이트에서 재생"
   }
 }
