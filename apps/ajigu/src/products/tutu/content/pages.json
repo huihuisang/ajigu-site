@@ -11,7 +11,7 @@
         },
         {
           "name": "description",
-          "content": "TUTU is the AI photo eraser for iPhone. Tap any object—people, wires, trash cans—and on-device AI removes it and rebuilds the scene, privately."
+          "content": "TUTU is an iPhone photo eraser that uses on-device AI to remove selected people and objects and fill the background locally."
         },
         {
           "property": "og:title",
@@ -19,7 +19,7 @@
         },
         {
           "property": "og:description",
-          "content": "The AI photo eraser for iPhone. Remove people, objects, and blemishes with a tap—on-device AI rebuilds the scene so naturally it was never there."
+          "content": "Remove unwanted people, objects, and blemishes from photos with on-device AI. Results depend on the image and selection."
         },
         {
           "property": "og:image",
@@ -90,7 +90,7 @@
           "alternateName": ["TUTU photo eraser", "AI object remover", "photo eraser app"],
           "operatingSystem": "iOS, iPadOS",
           "applicationCategory": "PhotographyApplication",
-          "description": "The AI photo eraser for iPhone. Remove people, objects, and blemishes with a tap—on-device AI rebuilds the scene so naturally it was never there.",
+          "description": "Remove unwanted people, objects, and blemishes from photos with on-device AI. Results depend on the image and selection.",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -174,7 +174,7 @@
     ],
     "heading": "TUTU",
     "claim": "Tap it. It's gone.",
-    "intro": "Passers-by, power lines, trash cans—tap anything in your photo and TUTU's on-device AI erases it, rebuilding the scene so naturally it was never there.",
+    "intro": "Select unwanted people, power lines, or other objects in a photo. TUTU uses on-device AI to fill the selected area; results depend on the image and selection.",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/tutu-ai-object-remover/id6480340301?uo=4",
@@ -196,7 +196,7 @@
         "items": [
           {
             "title": "Tap to erase",
-            "body": "<p>Tap any object and TUTU finds its outline automatically—no careful tracing, no masks. One tap, and it&#x27;s history.</p>"
+            "body": "<p>Tap an object to select its outline, or use the brush, line, and rectangle tools to mark an area. Results depend on the photo.</p>"
           },
           {
             "title": "Brush, line & box",
@@ -472,7 +472,7 @@
     ],
     "heading": "TUTU",
     "claim": "轻轻一点， 它就消失了。",
-    "intro": "路人、电线、垃圾桶——点一下照片里的任何东西，TUTU 的设备端 AI 就会把它擦掉，再自然地重建画面，就像它从未存在过。",
+    "intro": "选中照片中的路人、电线或其他物体，TUTU 的设备端 AI 会填补选中的区域；效果取决于照片和选区。",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/tutu-ai-object-remover/id6480340301?uo=4",
@@ -494,7 +494,7 @@
         "items": [
           {
             "title": "点按消除",
-            "body": "<p>点一下任何物体，TUTU 自动找到它的轮廓——不用描边，不用抠图。一次点击，让它成为历史。</p>"
+            "body": "<p>点按物体以选择轮廓，也可以用画笔、直线和矩形工具标记区域。效果因照片而异。</p>"
           },
           {
             "title": "画笔、直线与方框",
@@ -770,7 +770,7 @@
     ],
     "heading": "TUTU",
     "claim": "輕輕一點， 它就消失了。",
-    "intro": "路人、電線、垃圾桶——點一下照片裡的任何東西，TUTU 的裝置端 AI 就會把它擦掉，再自然地重建畫面，就像它從未存在過。",
+    "intro": "選取照片中的路人、電線或其他物體，TUTU 的裝置端 AI 會填補選取的區域；效果取決於照片和選取範圍。",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/tutu-ai-object-remover/id6480340301?uo=4",
@@ -792,7 +792,7 @@
         "items": [
           {
             "title": "點按消除",
-            "body": "<p>點一下任何物體，TUTU 自動找到它的輪廓——不用描邊，不用去背。一次點擊，讓它成為歷史。</p>"
+            "body": "<p>點按物體以選取輪廓，也可以用畫筆、直線和矩形工具標記區域。效果因照片而異。</p>"
           },
           {
             "title": "畫筆、直線與方框",
@@ -1068,7 +1068,7 @@
     ],
     "heading": "TUTU",
     "claim": "タップしたら、 消えている。",
-    "intro": "通りすがりの人、電線、ゴミ箱——写真の中のいらないものをタップするだけ。TUTU のオンデバイス AI が消して、まるで最初からなかったかのように背景を自然に仕上げます。",
+    "intro": "写真の人物や電線など、消したいものを選択。TUTU のオンデバイス AI が選択範囲を補完します。仕上がりは写真や選択範囲によって異なります。",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/tutu-ai-object-remover/id6480340301?uo=4",
@@ -1090,7 +1090,7 @@
         "items": [
           {
             "title": "タップして消す",
-            "body": "<p>物をタップすれば輪郭を自動検出。なぞることもマスク作りも不要。ワンタップで過去のものに。</p>"
+            "body": "<p>物をタップして輪郭を選択するほか、ブラシ・直線・四角形で範囲を指定できます。仕上がりは写真によって異なります。</p>"
           },
           {
             "title": "ブラシ・直線・四角形",
@@ -1366,7 +1366,7 @@
     ],
     "heading": "TUTU",
     "claim": "탭하면, 사라집니다.",
-    "intro": "지나가는 사람, 전선, 쓰레기통—사진 속 지우고 싶은 것을 한 번 탭하세요. TUTU의 온디바이스 AI가 지운 뒤, 처음부터 없었던 것처럼 배경을 자연스럽게 되살립니다.",
+    "intro": "사진에서 사람이나 전선 등 지우고 싶은 부분을 선택하면 TUTU의 온디바이스 AI가 선택 영역을 채웁니다. 결과는 사진과 선택 영역에 따라 달라집니다.",
     "actions": [
       {
         "href": "https://apps.apple.com/us/app/tutu-ai-object-remover/id6480340301?uo=4",
@@ -1388,7 +1388,7 @@
         "items": [
           {
             "title": "탭해서 지우기",
-            "body": "<p>물체를 한 번 탭하면 TUTU가 윤곽을 자동으로 찾아냅니다. 정교한 외곽선 그리기도, 마스크도 필요 없어요.</p>"
+            "body": "<p>물체를 탭해 윤곽을 선택하거나 브러시, 선, 사각형으로 영역을 표시할 수 있습니다. 결과는 사진에 따라 달라집니다.</p>"
           },
           {
             "title": "브러시·선·사각형",

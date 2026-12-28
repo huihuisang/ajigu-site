@@ -195,7 +195,7 @@
         "external": false
       }
     ],
-    "note": "Free download · iPhone, iPad, Mac & Vision Pro · Moon calendar and updated Discover/Search coming in the next update",
+    "note": "Free download · iPhone, iPad, Mac & Vision Pro · Moon calendar and widgets available on iPhone and iPad in 2.6.16 · Mac update awaiting review",
     "sections": [
       {
         "id": "features",
@@ -212,7 +212,7 @@
           },
           {
             "title": "Home screen widgets",
-            "body": "<p>Alongside picture widgets, explore Moon phase widgets in small, medium, large and extra-large sizes, a full Moon countdown, and a circular Lock Screen widget.</p>"
+            "body": "<p>Alongside picture widgets, explore Moon phase widgets in small, medium, large and extra-large sizes, a full Moon countdown, and a circular Lock Screen widget. Available sizes and locations depend on your device and system.</p>"
           },
           {
             "title": "Favourites & iCloud sync",
@@ -550,7 +550,7 @@
         "external": false
       }
     ],
-    "note": "免费下载 · 支持 iPhone、iPad、Mac 和 Vision Pro · 月相日历及新版发现、搜索功能即将推出",
+    "note": "免费下载 · 支持 iPhone、iPad、Mac 和 Vision Pro · iPhone 与 iPad 版 2.6.16 已推出月相日历与小组件 · Mac 版更新待审核",
     "sections": [
       {
         "id": "features",
@@ -567,7 +567,7 @@
           },
           {
             "title": "桌面小组件",
-            "body": "<p>除了天文图小组件，还可使用小、中、大及特大尺寸的月相小组件、满月倒计时和圆形锁屏小组件。</p>"
+            "body": "<p>除了天文图小组件，还可使用小、中、大及特大尺寸的月相小组件、满月倒计时和圆形锁屏小组件。可用尺寸和位置取决于设备与系统。</p>"
           },
           {
             "title": "收藏与 iCloud 同步",
@@ -905,7 +905,7 @@
         "external": false
       }
     ],
-    "note": "免費下載 · 支援 iPhone、iPad、Mac 和 Vision Pro · 月相日曆及新版探索、搜尋功能即將推出",
+    "note": "免費下載 · 支援 iPhone、iPad、Mac 和 Vision Pro · iPhone 與 iPad 版 2.6.16 已推出月相日曆與小工具 · Mac 版更新待審核",
     "sections": [
       {
         "id": "features",
@@ -922,7 +922,7 @@
           },
           {
             "title": "桌面小工具",
-            "body": "<p>除了天文圖小工具，也可使用小、中、大及特大尺寸的月相小工具、滿月倒數和圓形鎖定畫面小工具。</p>"
+            "body": "<p>除了天文圖小工具，也可使用小、中、大及特大尺寸的月相小工具、滿月倒數和圓形鎖定畫面小工具。可用尺寸與位置取決於裝置及系統。</p>"
           },
           {
             "title": "收藏與 iCloud 同步",
@@ -1260,7 +1260,7 @@
         "external": false
       }
     ],
-    "note": "無料ダウンロード · iPhone、iPad、Mac、Vision Pro 対応 · 月相カレンダーと新しい発見・検索機能は次回アップデートで登場予定",
+    "note": "無料ダウンロード · iPhone、iPad、Mac、Vision Pro 対応 · 月相カレンダーとウィジェットは iPhone・iPad 版 2.6.16 で提供 · Mac 版は審査待ち",
     "sections": [
       {
         "id": "features",
@@ -1277,7 +1277,7 @@
           },
           {
             "title": "ホーム画面ウィジェット",
-            "body": "<p>天文画像に加え、小・中・大・特大の月相ウィジェット、満月までのカウントダウン、円形のロック画面ウィジェットを使えます。</p>"
+            "body": "<p>天文画像に加え、小・中・大・特大の月相ウィジェット、満月までのカウントダウン、円形のロック画面ウィジェットを使えます。選べるサイズと表示場所はデバイスやシステムによって異なります。</p>"
           },
           {
             "title": "お気に入りと iCloud 同期",
@@ -1615,7 +1615,7 @@
         "external": false
       }
     ],
-    "note": "무료 다운로드 · iPhone, iPad, Mac, Vision Pro 지원 · 달 위상 달력과 새로운 발견·검색 기능은 다음 업데이트에서 제공될 예정입니다",
+    "note": "무료 다운로드 · iPhone, iPad, Mac, Vision Pro 지원 · 달 위상 달력과 위젯은 iPhone·iPad 2.6.16에서 제공 · Mac 업데이트 심사 대기 중",
     "sections": [
       {
         "id": "features",
@@ -1632,7 +1632,7 @@
           },
           {
             "title": "홈 화면 위젯",
-            "body": "<p>천문 사진 위젯과 함께 소형·중형·대형·특대형 달 위상 위젯, 보름달 카운트다운, 원형 잠금 화면 위젯을 사용할 수 있습니다.</p>"
+            "body": "<p>천문 사진 위젯과 함께 소형·중형·대형·특대형 달 위상 위젯, 보름달 카운트다운, 원형 잠금 화면 위젯을 사용할 수 있습니다. 사용 가능한 크기와 위치는 기기와 시스템에 따라 다릅니다.</p>"
           },
           {
             "title": "즐겨찾기와 iCloud 동기화",
