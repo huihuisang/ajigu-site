@@ -177,9 +177,25 @@ export async function transformPublic(root, directory) {
     }
   }
   const canonical = [...new Set(allURLs)];
+  const guideUpdates = JSON.parse(
+    await readFile(path.join(root, "apps/ajigu/src/content/dailyapod-guide-updates.json"), "utf8"),
+  );
+  const lastmod = new Map(
+    Object.entries(guideUpdates).map(([route, date]) => [origin + route, date]),
+  );
+  for (const [url, date] of lastmod) {
+    if (!canonical.includes(url) || !/^\d{4}-\d{2}-\d{2}$/.test(date))
+      throw new Error(`Invalid explicit sitemap modification: ${url}`);
+  }
+  const entries = canonical
+    .map((url) => {
+      const updated = lastmod.get(url);
+      return `<url><loc>${escapeHTML(url)}</loc>${updated ? `<lastmod>${updated}</lastmod>` : ""}</url>`;
+    })
+    .join("");
   await writeFile(
     path.join(directory, "sitemap.xml"),
-    `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${canonical.map((url) => `<url><loc>${escapeHTML(url)}</loc></url>`).join("")}</urlset>\n`,
+    `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${entries}</urlset>\n`,
   );
   const robots = path.join(directory, "robots.txt");
   await writeFile(robots, (await readFile(robots, "utf8")) + "\n" + robotRules.join("\n\n") + "\n");

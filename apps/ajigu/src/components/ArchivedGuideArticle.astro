@@ -14,6 +14,7 @@ import { resourceMetadata } from "../content/resource-meta";
 import { tutuGuideLanguages } from "../products/tutu/content/editorials";
 import GuideArticleLayout from "./GuideArticleLayout.astro";
 import { guideAdditions } from "../content/dailyapod-extra-guides";
+import guideUpdates from "../content/dailyapod-guide-updates.json";
 import {
   birthdayGuideDescription,
   birthdayGuideIntro,
@@ -39,17 +40,29 @@ if (birthdayRefresh) {
     birthdayGuideDescription,
   );
   $(".guide-lead").first().html(birthdayGuideIntro);
-  $(".article-meta time").first().attr("datetime", "2026-12-07");
   $('script[type="application/ld+json"]').each((_, script) => {
     const data = JSON.parse($(script).text());
     if (data["@type"] === "Article") {
       data.headline = birthdayGuideTitle;
       data.description = birthdayGuideDescription;
-      data.dateModified = "2026-12-07";
     } else if (data["@type"] === "BreadcrumbList") {
       data.itemListElement.at(-1).name = birthdayGuideTitle;
     }
     $(script).text(JSON.stringify(data));
+  });
+}
+// The five birthday guides received localized screenshots and substantive FAQ
+// changes in the December 17 release (2b31a0f2 and e895f6c0). Reuse the
+// same evidenced date in visible metadata, Article data, and the sitemap.
+const updated = (guideUpdates as Record<string, string>)[entry.href];
+if (updated) {
+  $(".article-meta time").first().attr("datetime", updated);
+  $('script[type="application/ld+json"]').each((_, script) => {
+    const data = JSON.parse($(script).text());
+    if (data["@type"] === "Article") {
+      data.dateModified = updated;
+      $(script).text(JSON.stringify(data));
+    }
   });
 }
 const archive = guideArchiveContent($);

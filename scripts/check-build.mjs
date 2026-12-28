@@ -87,6 +87,31 @@ export async function checkBuild() {
   }
   assert.deepEqual([...urls].sort(), [...new Set(expectedURLs)].sort());
   assert.equal(new Set(urls).size, urls.length);
+  const guideUpdates = await json(
+    path.join(locations.root, "apps/ajigu/src/content/dailyapod-guide-updates.json"),
+  );
+  const $sitemap = load(sitemap, { xml: true });
+  const datedEntries = $sitemap("url")
+    .toArray()
+    .filter((entry) => $sitemap(entry).find("lastmod").length);
+  assert.equal(datedEntries.length, Object.keys(guideUpdates).length);
+  for (const entry of datedEntries) {
+    const $entry = $sitemap(entry);
+    const route = new URL($entry.find("loc").text()).pathname;
+    const date = guideUpdates[route];
+    assert.ok(date, `Unexpected sitemap lastmod: ${route}`);
+    assert.equal($entry.find("lastmod").length, 1, route);
+    assert.equal($entry.find("lastmod").text(), date, route);
+    const $page = load(await readFile(urlFile(locations.site, route), "utf8"));
+    assert.equal($page("time[datetime]").first().attr("datetime"), date, route);
+    const article = $page("script[type='application/ld+json']")
+      .toArray()
+      .map((element) => JSON.parse($page(element).html()))
+      .filter((entity) => entity["@type"] === "Article");
+    assert.equal(article.length, 1, route);
+    assert.equal(article[0].dateModified, date, route);
+  }
+
   for (const url of urls) {
     assert.equal(new URL(url).origin, origin);
     const html = await readFile(urlFile(locations.site, new URL(url).pathname), "utf8"),
