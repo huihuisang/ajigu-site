@@ -127,9 +127,11 @@ async function inspect(page, entry, width) {
   ]);
   assert.equal(metrics.modules.at(-1).closing, true);
   if (entry.route.startsWith("/macspacey/")) {
-    const localeRoot = entry.route.slice("/macspacey".length);
     assert.equal(metrics.primaryAction, new URL("#film", page.url()).href);
-    assert.equal(metrics.closingAction, new URL(localeRoot + "contact/", page.url()).href);
+    assert.equal(
+      metrics.closingAction,
+      "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
+    );
   } else {
     assert.equal(metrics.closingAction, metrics.primaryAction);
   }
