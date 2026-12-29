@@ -72,20 +72,7 @@ async function choose(k) {
   $("name").textContent = x.getAttribute("aria-label");
   $("desc").textContent = x.dataset.description;
 
-  $("art").style.setProperty(
-    "--wash",
-    [
-      "#948bcc",
-      "#b7c7e9",
-      "#a1ceec",
-      "#ffe196",
-      "#ffce89",
-      "#f2bd69",
-      "#b5d4fe",
-      "#b5c4cd",
-      "#ffae74",
-    ][i],
-  );
+  art.style.setProperty("--wash", x.dataset.wash);
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
     for (const id of ["name", "desc"])
       $(id).animate(

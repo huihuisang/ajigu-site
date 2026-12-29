@@ -8,6 +8,7 @@ const output = process.env.TASK_ARTIFACT_DIR;
 if (!output) throw new Error("Run visual checks through task-artifacts.");
 const evidence = path.join(output, "visual-system");
 await mkdir(evidence, { recursive: true });
+import worksOrder from "../apps/ajigu/src/content/works-order.json" with { type: "json" };
 const pages = JSON.parse(
   await readFile(new URL("../apps/ajigu/src/content/home.json", import.meta.url), "utf8"),
 );
@@ -179,7 +180,8 @@ try {
   }
   // Delay one preview so a later selection finishes first.
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  const slow = /\/gallery\/(compact\/)?typenote-mockup\.webp$/;
+  const [first, second, , fourth] = worksOrder;
+  const slow = new RegExp("/gallery/(compact/)?" + second + "-mockup[.]webp$");
   let release;
   const gate = new Promise((resolve) => {
     release = resolve;
@@ -191,16 +193,22 @@ try {
   await page.goto(preview.origins.ajigu + "/", { waitUntil: "domcontentloaded" });
   await page.waitForSelector("#art img");
   await page.locator("#next").click();
-  assert.equal(await page.locator("#art img").getAttribute("src"), "/gallery/deskdeck-mockup.webp");
+  assert.equal(await page.locator("#art img").getAttribute("src"), `/gallery/${first}-mockup.webp`);
   assert.equal(await page.locator("#art").evaluate((el) => el.getAnimations().length), 0);
   await page.locator("#next").click();
-  await page.waitForSelector('#art img[src="/gallery/tutu-mockup.webp"]');
+  await page.waitForSelector(`#art img[src="/gallery/${fourth}-mockup.webp"]`);
   const loaded = page.waitForResponse(slow);
   release();
   await (await loaded).finished();
   await page.waitForLoadState("networkidle");
-  assert.equal(await page.locator("#art img").getAttribute("src"), "/gallery/tutu-mockup.webp");
-  assert.equal(await page.locator("#name").innerText(), "TUTU");
+  assert.equal(
+    await page.locator("#art img").getAttribute("src"),
+    `/gallery/${fourth}-mockup.webp`,
+  );
+  assert.equal(
+    await page.locator("#name").innerText(),
+    pages[0].products.find((p) => p.id === fourth).name,
+  );
   await page.unroute(slow);
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto(preview.origins.typenote + "/?lang=en", { waitUntil: "load" });

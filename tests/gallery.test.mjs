@@ -165,3 +165,9 @@ test("Nameplate launch estimate follows its first retained deployment in Shangha
   assert.equal(facts.nameplate.releaseDateEstimated, true);
   assert.ok(facts.nameplate.sources.includes(deployment.html_url));
 });
+
+test("works ranking lists every gallery app exactly once", async () => {
+  const order = await readJSON("apps/ajigu/src/content/works-order.json");
+  const gallery = await readJSON("apps/ajigu/src/content/gallery.json");
+  assert.deepEqual(order.sort(), Object.keys(gallery).sort());
+});

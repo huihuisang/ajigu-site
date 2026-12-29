@@ -5,6 +5,7 @@ import pages from "../content/home.json";
 import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
 import { getCopy } from "@ajigu/site-kit/copy";
 
+import worksOrder from "../content/works-order.json";
 import gallery from "../content/gallery.json";
 import { moodskGallerySummary } from "../products/moodsk/content/preview";
 import "../styles/gallery.css";
@@ -38,42 +39,44 @@ const codes = ["EN", "简", "繁", "JA", "KO"];
 const language = page.languages.findIndex((item) => item.code === page.locale);
 const split =
   page.locale === "ko" ? page.headline.lastIndexOf(" ") : page.headline.search(/[.，、]/) + 1;
-const order = [
-  "dailyapod",
-  "gosleep",
-  "moodsk",
-  "walkbox",
+const washes: Record<string, string> = {
+  dailyapod: "#948bcc",
+  gosleep: "#b7c7e9",
+  moodsk: "#a1ceec",
+  walkbox: "#ffe196",
+  deskdeck: "#ffce89",
+  typenote: "#f2bd69",
+  tutu: "#b5d4fe",
+  loglift: "#b5c4cd",
+  nameplate: "#ffae74",
+};
+const footerOrder = [
   "deskdeck",
   "typenote",
   "tutu",
   "loglift",
   "nameplate",
+  "dailyapod",
+  "gosleep",
+  "moodsk",
+  "walkbox",
 ];
-const products = page.products
-  .toSorted((a, b) => order.indexOf(a.id) - order.indexOf(b.id))
-  .map((p) => ({
-    ...p,
-    description: p.id === "moodsk" ? moodskGallerySummary(page.locale) : p.description,
-    shot: "/gallery/" + gallery[p.id as keyof typeof gallery].file,
-  }));
+const entries = page.products.map((p) => ({
+  ...p,
+  wash: washes[p.id],
+  description: p.id === "moodsk" ? moodskGallerySummary(page.locale) : p.description,
+  shot: "/gallery/" + gallery[p.id as keyof typeof gallery].file,
+}));
+const ranked = (ids: string[]) => entries.toSorted((a, b) => ids.indexOf(a.id) - ids.indexOf(b.id));
+const footerProducts = ranked(footerOrder);
+const works = ranked(worksOrder);
+// Rank 1 is centered. Rank 2 is the next app, rank 3 the previous one.
+const left = works.filter((_, i) => i > 0 && i % 2 === 0).reverse();
+const center = left.length;
+const current = works[0];
+const products = [...left, current, ...works.filter((_, i) => i % 2 === 1)];
 const previewSources = (shot: string) =>
   `${shot.replace("/gallery/", "/gallery/compact/")} 900w, ${shot} 1600w`;
-const center = products.findIndex((p) => p.id === "deskdeck");
-const current = products[center];
-const footerProducts = products.slice(center).concat(products.slice(0, center));
-const worksOrder = [
-  "moodsk",
-  "deskdeck",
-  "tutu",
-  "dailyapod",
-  "gosleep",
-  "typenote",
-  "loglift",
-  "nameplate",
-  "walkbox",
-];
-const rank = (id: string) => (worksOrder.includes(id) ? worksOrder.indexOf(id) : worksOrder.length);
-const works = products.toSorted((a, b) => rank(a.id) - rank(b.id));
 const platforms = [
   { title: "Mac", matches: /Mac|macOS/ },
   { title: "iPhone", matches: /iPhone/ },
@@ -197,7 +200,7 @@ const platforms = [
       <a id="open" href={current.url}>
         {more} ↗
       </a>
-      <a id="art" href={current.url}>
+      <a id="art" href={current.url} style={{ "--wash": current.wash }}>
         <img
           width="1600"
           height="1200"
@@ -221,6 +224,7 @@ const platforms = [
           data-product-id={p.id}
           data-description={p.description}
           data-shot={p.shot}
+          data-wash={p.wash}
           data-srcset={previewSources(p.shot)}
           aria-label={p.name}
         >

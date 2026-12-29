@@ -67,3 +67,56 @@ export function planChanges(diff = "") {
   }
   return { suites: full.suites.filter((s) => suites.has(s)), targets: [...targets].sort() };
 }
+
+// Narrow data-only changes only when every file has a known consumer.
+export function leafPlan(diff, versions) {
+  const fields = diff.split("\0");
+  if (fields.pop() !== "" || !fields.length || fields.length % 2) return null;
+  const result = { order: false, images: [], locales: {}, json: [] };
+  for (let i = 0; i < fields.length; i += 2) {
+    const file = fields[i + 1];
+    if (fields[i] !== "M") return null;
+    const image = file.match(/^apps\/ajigu\/public\/gallery\/(compact\/)?([a-z]+)-mockup\.webp$/);
+    if (image && products.has(image[2])) {
+      result.images.push({ id: image[2], compact: !!image[1] });
+      continue;
+    }
+    result.json.push(file);
+    if (file === "apps/ajigu/src/content/works-order.json") {
+      result.order = true;
+      continue;
+    }
+    const product =
+      file === "apps/ajigu/src/content/contact.json"
+        ? "contact"
+        : file.match(/^apps\/ajigu\/src\/products\/(moodsk|tutu)\/content\/story\.json$/)?.[1];
+    if (!product) return null;
+    const [before, after] = versions(file);
+    if (!sameStructure(before, after)) return null;
+    const locales = Object.keys(after).filter(
+      (key) => JSON.stringify(before[key]) !== JSON.stringify(after[key]),
+    );
+    if (!locales.length) return null;
+    result.locales[product] = locales;
+  }
+  return result;
+}
+
+function sameStructure(a, b) {
+  if (a === b) return true;
+  if (typeof a === "string" && typeof b === "string") {
+    return !!b.trim() && ![a, b].some((v) => /https?:|^[/#]|mailto:|<[^>]+>/i.test(v));
+  }
+  if (
+    !a ||
+    !b ||
+    typeof a !== "object" ||
+    typeof b !== "object" ||
+    Array.isArray(a) !== Array.isArray(b)
+  )
+    return false;
+  return (
+    Object.keys(a).length === Object.keys(b).length &&
+    Object.keys(a).every((key) => Object.hasOwn(b, key) && sameStructure(a[key], b[key]))
+  );
+}

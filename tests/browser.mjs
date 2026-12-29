@@ -25,6 +25,7 @@ const matrix = [],
   errors = [],
   externalFonts = [];
 const locale = { en: "en", zh: "zh-Hans", zht: "zh-Hant", ja: "ja", ko: "ko" };
+import worksOrder from "../apps/ajigu/src/content/works-order.json" with { type: "json" };
 const homePages = JSON.parse(
   await readFile(new URL("../apps/ajigu/src/content/home.json", import.meta.url), "utf8"),
 );
@@ -136,6 +137,10 @@ async function run() {
         const icons = page.locator("#arc button img");
         await expect(rows).toHaveCount(home.products.length);
         await expect(icons).toHaveCount(home.products.length);
+        assert.deepEqual(
+          await rows.evaluateAll((nodes) => nodes.map((n) => n.dataset.productId)),
+          worksOrder,
+        );
         const iconPaths = await icons.evaluateAll((images) =>
           images.map((image) => new URL(image.src).pathname),
         );
@@ -168,21 +173,21 @@ async function run() {
             `/studio/icons/${id}.webp`,
           );
         };
-        await checkSelection("deskdeck");
+        await checkSelection(worksOrder[0]);
         await feature.locator("#prev").click();
-        await checkSelection("walkbox");
+        await checkSelection(worksOrder[2]);
         await feature.locator("#next").click();
-        await checkSelection("deskdeck");
+        await checkSelection(worksOrder[0]);
         const visited = new Set();
         for (let index = 0; index < home.products.length; index++) {
           await feature.locator("#next").click();
           const id = await page.locator('#arc button[aria-pressed="true"]').getAttribute("data-id");
-          if (index === 0) assert.equal(id, "typenote");
+          if (index === 0) assert.equal(id, worksOrder[1]);
           await checkSelection(id);
           visited.add(id);
         }
         assert.deepEqual(visited, new Set(byId.keys()));
-        await checkSelection("deskdeck");
+        await checkSelection(worksOrder[0]);
       }
       if (!galleryPage) {
         const screenshots = page.locator(".product-art img");

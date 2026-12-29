@@ -12,6 +12,13 @@ work=$(cd "$work" && pwd)
 trap 'rm -rf -- "$work"' EXIT
 mkdir "$work/src"
 git diff --no-renames --name-status -z "$base" "$sha" -- > "$work/changes"
+cache=$(git rev-parse --absolute-git-dir)/ajigu-verify
+for file in apps/ajigu/src/content/contact.json apps/ajigu/src/products/{moodsk,tutu}/content/story.json; do
+  if git cat-file -e "$base:$file" 2>/dev/null; then
+    mkdir -p "$work/previous/$(dirname "$file")"
+    git show "$base:$file" > "$work/previous/$file"
+  fi
+done
 git archive "$sha" | tar -xf - -C "$work/src"
 (
   cd "$work/src"
@@ -22,6 +29,11 @@ git archive "$sha" | tar -xf - -C "$work/src"
       throw Error("Candidate lacks the full release verification pipeline");
     }'
   pnpm install --frozen-lockfile
-  AJIGU_RELEASE_DIFF="$work/changes" pnpm verify
+  export AJIGU_RELEASE_DIFF="$work/changes"
+  if [[ -f scripts/release/run-checks.mjs ]]; then
+    node scripts/release/run-checks.mjs "$base" "$sha" "$cache" "$work/previous"
+  else
+    pnpm verify
+  fi
 )
 echo "Verification completed in ${SECONDS}s"

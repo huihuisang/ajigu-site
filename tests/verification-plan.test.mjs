@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { planChanges } from "../scripts/verification-plan.mjs";
+import { leafPlan, planChanges } from "../scripts/verification-plan.mjs";
 
 const modified = (...files) => files.map((file) => "M\0apps/ajigu/" + file + "\0").join("");
 test("shared, unknown, structural and malformed diffs keep the full suite", () => {
@@ -54,4 +54,28 @@ test("product routing data keeps language and legacy URL coverage", () => {
     "home",
     "moodsk",
   ]);
+});
+
+test("focused checks combine only known consumers and changed languages", () => {
+  const before = { en: { title: "Hello" }, ko: { title: "안녕" } };
+  const diff = modified(
+    "src/content/contact.json",
+    "src/content/works-order.json",
+    "public/gallery/compact/moodsk-mockup.webp",
+  );
+  const plan = leafPlan(diff, () => [before, { ...before, en: { title: "Hi" } }]);
+  assert.deepEqual(plan.locales, { contact: ["en"] });
+  assert.equal(plan.order, true);
+  assert.deepEqual(plan.images, [{ id: "moodsk", compact: true }]);
+  for (const en of [{ title: " " }, { title: "/new/" }, { title: "<span>" }, { added: "Hi" }, []]) {
+    assert.equal(
+      leafPlan(diff, () => [before, { ...before, en }]),
+      null,
+    );
+  }
+  assert.equal(
+    leafPlan(diff + modified("src/shared.js"), () => [before, { ...before, en: { title: "Hi" } }]),
+    null,
+  );
+  assert.equal(leafPlan(diff.replace(/^M/, "D")), null);
 });

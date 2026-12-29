@@ -98,8 +98,14 @@ its output. Local `pnpm verify` also runs `pnpm verify:browser` for browser,
 layout, visual, header, contact, locale, store and redirect checks.
 Browser suites run in up to three workers. An ordinary `pnpm verify` runs
 all eight. For releases, the verifier compares the committed candidate with
-the exact origin/main commit using a NUL-delimited diff. Every release runs
-the entire core pipeline. Changes confined to known homepage, contact or
+the exact origin/main commit using a NUL-delimited diff. Changes limited to works order,
+gallery mockups or text in contact, Moodsk and TUTU story translations run
+JSON formatting checks, unit tests, a production build, output validation and
+mobile and desktop checks on affected routes. On macOS the last successful
+release check can be reused for 24 hours for the same base, candidate and
+toolchain fingerprint. Direct `pnpm verify` does not use this cache.
+
+Other changes run the core pipeline. Changes confined to known homepage, contact or
 product files run the union of their browser checks. Product checks include
 the homepage, and changes to product pages.json also check languages and
 redirects. New, removed, renamed, shared and unrecognized files, including
