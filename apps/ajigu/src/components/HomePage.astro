@@ -60,7 +60,20 @@ const previewSources = (shot: string) =>
   `${shot.replace("/gallery/", "/gallery/compact/")} 900w, ${shot} 1600w`;
 const center = products.findIndex((p) => p.id === "deskdeck");
 const current = products[center];
-const list = products.slice(center).concat(products.slice(0, center));
+const footerProducts = products.slice(center).concat(products.slice(0, center));
+const worksOrder = [
+  "moodsk",
+  "deskdeck",
+  "tutu",
+  "dailyapod",
+  "gosleep",
+  "typenote",
+  "loglift",
+  "nameplate",
+  "walkbox",
+];
+const rank = (id: string) => (worksOrder.includes(id) ? worksOrder.indexOf(id) : worksOrder.length);
+const works = products.toSorted((a, b) => rank(a.id) - rank(b.id));
 const platforms = [
   { title: "Mac", matches: /Mac|macOS/ },
   { title: "iPhone", matches: /iPhone/ },
@@ -201,7 +214,7 @@ const platforms = [
         {work}
         <sup>{String(products.length).padStart(2, "0")}</sup>
       </h2>
-      {list.map((p) => (
+      {works.map((p) => (
         <a
           class="row"
           href={p.url}
@@ -232,7 +245,7 @@ const platforms = [
         <div class="directory-column">
           <nav aria-label={title}>
             <h3>{title}</h3>
-            {list
+            {footerProducts
               .filter((p) => matches.test(p.platform))
               .map((p) => (
                 <a href={p.url}>{p.name}</a>
