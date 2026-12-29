@@ -55,6 +55,34 @@ try {
           };
         };
         const nav = document.querySelector(".studio-nav");
+        const footer = document.querySelector("footer");
+        const links = [...footer.querySelectorAll("a")];
+        for (const row of document.querySelectorAll("#works .row")) {
+          if (
+            !links.some(
+              (link) =>
+                link.href === row.href &&
+                link.textContent.trim() === row.getAttribute("aria-label"),
+            )
+          ) {
+            throw new Error("Missing footer product: " + row.href);
+          }
+        }
+        if (
+          footer.querySelector("a[aria-current=page]")?.lang !== document.documentElement.lang ||
+          footer.querySelectorAll("a[lang]").length !== 5
+        ) {
+          throw new Error("Incorrect footer languages");
+        }
+        if (
+          links.some(
+            (link) =>
+              link.getBoundingClientRect().right > innerWidth + 1 ||
+              (innerWidth <= 700 && link.getBoundingClientRect().height < 44),
+          )
+        ) {
+          throw new Error("Footer link outside viewport or too small");
+        }
         const title = document.querySelector(".gallery-intro h1");
         const intro = document.querySelector(".gallery-intro p");
         const icons = [...document.querySelectorAll("#arc button")].filter(

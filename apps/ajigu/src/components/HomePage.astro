@@ -25,6 +25,15 @@ const labels = {
   ko: ["앱", "자세히 보기", "이전 앱", "다음 앱"],
 };
 const [work, more, previous, next] = labels[page.locale as keyof typeof labels];
+const footerLabels = {
+  en: ["Studio", "About us", "Terms of service", "Language", "Web", "Community"],
+  "zh-Hans": ["工作室", "关于我们", "服务条款（英文）", "语言", "网页应用", "社区"],
+  "zh-Hant": ["工作室", "關於我們", "服務條款（英文）", "語言", "網頁應用程式", "社群"],
+  ja: ["スタジオ", "私たちについて", "利用規約（英語）", "言語", "ウェブアプリ", "コミュニティ"],
+  ko: ["스튜디오", "소개", "이용약관 (영어)", "언어", "웹 앱", "커뮤니티"],
+};
+const [studio, about, terms, languageLabel, web, community] =
+  footerLabels[page.locale as keyof typeof footerLabels];
 const codes = ["EN", "简", "繁", "JA", "KO"];
 const language = page.languages.findIndex((item) => item.code === page.locale);
 const split =
@@ -50,6 +59,11 @@ const products = page.products
 const center = products.findIndex((p) => p.id === "deskdeck");
 const current = products[center];
 const list = products.slice(center).concat(products.slice(0, center));
+const platforms = [
+  { title: "Mac", matches: /Mac|macOS/ },
+  { title: "iPhone", matches: /iPhone/ },
+  { title: web, matches: /Web/ },
+];
 ---
 
 <SiteLayout metadata={page.metadata} locale={page.locale} languages={page.languages} gallery>
@@ -195,9 +209,58 @@ const list = products.slice(center).concat(products.slice(0, center));
     </section>
   </main>
   <footer>
-    <div class="footer-inner">
+    <div class="studio-directory">
+      <div class="studio-signature">
+        <a href="#studio" aria-label="ajigu">
+          <img src="/assets/logo.webp" width="64" height="64" alt="" />
+          ajigu
+        </a>
+        <p>{page.headline}</p>
+      </div>
+      {platforms.map(({ title, matches }) => (
+        <div class="directory-column">
+          <nav aria-label={title}>
+            <h3>{title}</h3>
+            {list
+              .filter((p) => matches.test(p.platform))
+              .map((p) => (
+                <a href={p.url}>{p.name}</a>
+              ))}
+          </nav>
+          {title === web && (
+            <nav aria-label={community}>
+              <h3>{community}</h3>
+              {page.contactLinks.map(({ href, label }) => (
+                <a href={href}>{label} ↗</a>
+              ))}
+            </nav>
+          )}
+        </div>
+      ))}
+      <nav aria-label={studio}>
+        <h3>{studio}</h3>
+        <a href="#about">{about}</a>
+        <a href={page.route + "explore/"}>{copy.explore}</a>
+        <a href={page.route + "contact/"}>{copy.contact}</a>
+      </nav>
+    </div>
+    <div class="studio-colophon">
       <span>© ajigu studio</span>
-      <a href={page.route + "contact/"}>{copy.contact} ↗</a>
+      <a href="/terms/" hreflang="en">
+        {terms}
+      </a>
+      <nav aria-label={languageLabel}>
+        {page.languages.map(({ href, code, label }) => (
+          <a
+            lang={code}
+            hreflang={code}
+            href={explicitLanguageHref(href, code)}
+            aria-current={code === page.locale ? "page" : undefined}
+          >
+            {label}
+          </a>
+        ))}
+      </nav>
     </div>
   </footer>
 </SiteLayout>
