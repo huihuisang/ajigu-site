@@ -119,6 +119,20 @@ uploading the verified artifact for Pages. The local guard prevents accidental
 pushes in configured clones. It cannot enforce policy on other clones, GitHub
 web edits, or deliberate hook bypasses.
 
+After a successful production deployment, the independent IndexNow job verifies
+the live revision and compares canonical sitemap pages with the latest
+`indexnow-state` artifact from main. Without a checkpoint it downloads the
+previous successful production build. Missing baselines stop notification
+instead of submitting the entire site. Text, metadata, structured data, links
+and alt text count as content. CSS and icon asset changes alone do not.
+
+The job checks the public root key before sending added, changed and removed
+URLs to Bing. It retries transient failures three times. Only an empty diff
+or HTTP 200/202 advances the checkpoint. Check the job summary and logs for
+the result and URL list. An accepted batch does not imply indexing.
+Notification failures do not block Pages. Retry the job while that revision
+is live, or let the next deployment compare against the last checkpoint.
+
 Browser checks use Playwright with installed Chrome locally and installed
 Playwright Chromium in CI. They cover all six products and their language routes,
 static compatibility pages, responsive layouts, product demos, sound opt-in,

@@ -40,3 +40,17 @@ test("the push guard requires the verified commit for every main update", async 
   assert.equal(check(update("main"), sha, "b".repeat(40)), 1);
   assert.equal(check(update("main"), sha), 0);
 });
+
+test("IndexNow runs only after deployment and checkpoints only successful checks", async () => {
+  const workflow = parse(
+    await readFile(new URL("../.github/workflows/deploy-studio.yml", import.meta.url), "utf8"),
+  );
+  const job = workflow.jobs.indexnow;
+  assert.equal(job.needs, "deploy");
+  assert.equal(job["continue-on-error"], true);
+  assert.deepEqual(job.permissions, { actions: "read", contents: "read" });
+  const notify = job.steps.findIndex((step) => step.run?.includes("node scripts/indexnow.mjs"));
+  assert.ok(notify > 0);
+  assert.equal(job.steps[notify + 1].with.name, "indexnow-state");
+  assert.equal(job.steps[notify + 1].if, undefined);
+});
