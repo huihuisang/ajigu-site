@@ -1,0 +1,262 @@
+[
+  {
+    "product": "tutu",
+    "kind": "privacy",
+    "lang": "zh-Hans",
+    "title": "TUTU 隐私政策",
+    "route": "/tutu/privacy/zh-hans/",
+    "paragraphs": [
+      "本政策说明 TUTU 如何处理你选择的照片、购买信息和应用分析信息。",
+      "**照片与图像处理**",
+      "你选择的照片在设备上进行编辑和 AI 图像处理。TUTU 不会为了这些图像处理功能将照片上传给我们或 RevenueCat。保存结果时，应用会按系统要求请求相关照片权限。若你选择保存在 iCloud 的照片，Apple 的系统服务可能需要先下载照片。",
+      "**购买与会员**",
+      "购买由 Apple App Store 处理。TUTU 使用 RevenueCat 验证购买、恢复会员和判断 Premium 权益。相关信息包括匿名应用用户标识、产品和交易信息、购买日期、订阅状态与到期时间。我们不会通过该购买流程获得你的银行卡信息。TUTU 不要求注册账号，也不会在这一步要求姓名、邮箱或电话号码。",
+      "**应用分析与 Apple Ads 归因**",
+      "RevenueCat 会处理购买信息及相关应用技术信息，例如应用版本、系统版本和平台，用于会员功能与分析。TUTU 还使用 Apple AdServices 标准归因，通过 RevenueCat 处理归因令牌，以及 Apple 返回的广告来源信息（如有），例如广告系列、广告组及关键词标识。这些信息与匿名应用用户标识和购买记录关联，用于了解安装和后续购买的广告效果。",
+      "本归因功能不读取 IDFA，也不为此请求 App 跟踪透明度授权。发送归因令牌不表示你一定来自广告；未获得归因结果也不保证安装来自自然渠道。",
+      "**第三方与外部链接**",
+      "Apple 提供 App Store 购买、系统照片服务及 AdServices。RevenueCat 提供购买验证、会员管理和相关分析。你主动打开应用中的第三方网页时，该网站会按自己的隐私政策处理相关访问。",
+      "**保存与请求**",
+      "照片及编辑结果按你的操作保存在设备或系统照片库。购买及分析记录由相关服务处理和保存，用于提供会员、维护服务和分析效果。若你希望了解或请求处理与 TUTU 有关的数据，请联系 support@ajigu.com。由于应用使用匿名标识且不要求账号，我们可能需要额外信息来定位相关记录。Apple 自身的购买记录与系统服务由 Apple 管理。",
+      "**政策变更与联系**",
+      "我们会在本页面发布政策更新。有关本政策的问题可发送至 support@ajigu.com。"
+    ]
+  },
+  {
+    "product": "tutu",
+    "kind": "privacy",
+    "lang": "en",
+    "title": "TUTU Privacy Policy",
+    "route": "/tutu/privacy/",
+    "paragraphs": [
+      "This policy explains how TUTU handles the photos you select, purchase information, and app analytics information.",
+      "**Photos and image processing**",
+      "Photo editing and AI image processing take place on your device. TUTU does not upload your photos to us or RevenueCat for these image processing features. The app requests the relevant system permission when saving results. If you select a photo stored in iCloud, Apple system services may need to download it first.",
+      "**Purchases and Premium**",
+      "Apple App Store processes purchases. TUTU uses RevenueCat to validate purchases, restore access, and determine Premium entitlements. Related information includes an anonymous app user identifier, product and transaction information, purchase dates, subscription status, and expiration dates. This purchase flow does not provide us with your payment card information. TUTU does not require an account or ask for your name, email address, or phone number as part of this flow.",
+      "**App analytics and Apple Ads attribution**",
+      "RevenueCat processes purchase information and related app technical information, such as app version, operating system version, and platform, for membership functionality and analytics. TUTU also uses standard Apple AdServices attribution through RevenueCat. RevenueCat processes the attribution token and advertising source information returned by Apple, when available, such as campaign, ad group, and keyword identifiers. This information is associated with an anonymous app user identifier and purchase records to measure advertising-driven installs and subsequent purchases.",
+      "This attribution feature does not access IDFA or request App Tracking Transparency permission. Sending a token does not mean that your install came from an ad. An unavailable attribution result does not guarantee that an install was organic.",
+      "**Third-party services and external links**",
+      "Apple provides App Store purchases, system photo services, and AdServices. RevenueCat provides purchase validation, membership management, and related analytics. When you choose to open an external website from the app, that website handles your visit under its own privacy policy.",
+      "**Storage and requests**",
+      "Photos and edited results are stored on your device or in the system photo library according to your actions. Relevant services process and retain purchase and analytics records to provide membership access, maintain the service, and analyze performance. Contact support@ajigu.com with questions or requests about data related to TUTU. Because the app uses anonymous identifiers and does not require an account, we may need additional information to locate a relevant record. Apple manages its own purchase records and system services.",
+      "**Changes and contact**",
+      "We will publish policy updates on this page. Questions about this policy can be sent to support@ajigu.com."
+    ]
+  },
+  {
+    "product": "loglift",
+    "kind": "privacy",
+    "lang": "en",
+    "title": "LogLift Privacy Policy",
+    "route": "/loglift/privacy/",
+    "paragraphs": [
+      "Effective date: November 3, 2026",
+      "LogLift is published by huihuisang. This policy covers the native macOS app, LogLift, and its Finder extension.",
+      "## Local video processing",
+      "LogLift reads the videos you select and converts them on your Mac. It does not upload your videos, audio, filenames, or media metadata to the developer. No account is required. The app does not send analytics or session recordings to the developer and does not track you across apps or websites.",
+      "## Settings and file access",
+      "The app stores preferences and file access bookmarks on your Mac. These include camera order, export settings, the output folder, and folders you approve for Finder imports. The app uses the file access you grant through macOS. It does not request access to your whole disk.",
+      "You can disable notifications and the Finder extension in System Settings. You can remove saved preferences and file access bookmarks from the app's local container after you close the app. If you remove these records, the app must request access again when needed.",
+      "## File retention",
+      "Your source videos stay in their original locations. Completed exports stay in the folder you select until you delete them. Removing a clip from the queue does not delete its original or completed export. A failed or cancelled conversion removes its temporary output when the app can complete cleanup. If the app is force quit or the system stops it, a partial output can remain in the export folder.",
+      "The developer does not hold copies of your selected videos or local preferences. Files outside the app's container, including completed exports, must be deleted separately if you no longer want them.",
+      "## External links and support",
+      "The website and privacy links open in your browser. External sites handle requests under their own privacy policies.",
+      "For support or privacy questions, email support@ajigu.com. Do not include private videos, personal data or credentials. LogLift does not send requests or attach files on your behalf.",
+      "## Policy changes",
+      "If the app's data practices change, this policy and its effective date will be updated. App Store privacy answers will be updated when required."
+    ]
+  },
+  {
+    "product": "loglift",
+    "kind": "privacy",
+    "lang": "zh-Hans",
+    "title": "LogLift 隐私政策",
+    "route": "/loglift/privacy/zh-hans/",
+    "paragraphs": [
+      "生效日期：2026 年 11 月 3 日",
+      "LogLift 由 huihuisang 发布。本政策适用于原生 macOS 应用 LogLift 及其 Finder 扩展。",
+      "## 本地视频处理",
+      "LogLift 在你的 Mac 上读取并转换所选视频，不会将视频、音频、文件名或媒体元数据上传给开发者。使用应用无需账号。应用不会向开发者发送分析数据或会话录制，也不会跨应用或网站追踪你。",
+      "## 设置与文件访问",
+      "应用在 Mac 本地保存偏好设置和文件访问书签，包括相机顺序、导出设置、输出文件夹及你批准用于 Finder 导入的文件夹。应用通过你在 macOS 中授予的权限访问文件，不会请求整个磁盘的访问权限。",
+      "你可以在系统设置中关闭通知和 Finder 扩展。关闭应用后，可以从应用的本地容器中移除已保存的偏好设置和文件访问书签。移除这些记录后，应用会在需要时重新请求访问权限。",
+      "## 文件保留",
+      "原始视频保留在原来的位置。已完成的导出视频保留在你选择的文件夹中，直到你自行删除。从队列中移除视频不会删除原片或已完成的导出。转换失败或取消时，应用会在能够完成清理的情况下删除临时输出。如果强制退出应用或系统终止应用，导出文件夹中可能保留未完成的文件。",
+      "开发者不会持有你所选视频或本地偏好设置的副本。如果不再需要，位于应用容器之外的文件，包括已完成的导出视频，需要单独删除。",
+      "## 外部链接与支持",
+      "网站和隐私链接会在浏览器中打开。访问外部网站时，相关请求由该网站按照其隐私政策处理。",
+      "如需技术支持或咨询隐私问题，请联系 support@ajigu.com。不要附带私人视频、个人资料或凭据。应用不会代你发送请求或附加视频。",
+      "## 政策更新",
+      "如果应用的数据处理方式发生变化，本政策及生效日期会随之更新，并按要求更新 App Store 隐私回答。"
+    ]
+  },
+  {
+    "product": "loglift",
+    "kind": "privacy",
+    "lang": "ja",
+    "title": "LogLift プライバシーポリシー",
+    "route": "/loglift/privacy/ja/",
+    "paragraphs": [
+      "施行日：2026 年 11 月 3 日",
+      "LogLift の公開者は huihuisang です。本ポリシーは、ネイティブ macOS アプリ LogLift と、その Finder 拡張機能に適用されます。",
+      "## ローカルでの動画処理",
+      "LogLift は選択した動画を Mac 上で読み込み、変換します。動画、音声、ファイル名、メディアのメタデータを開発者にアップロードしません。アカウントは不要です。分析データやセッション記録を開発者に送信せず、アプリやウェブサイトを横断する追跡も行いません。",
+      "## 設定とファイルへのアクセス",
+      "カメラの順序、書き出し設定、出力フォルダ、Finder 読み込みで許可したフォルダなどの設定と、ファイルアクセスのブックマークを Mac 上に保存します。macOS で許可された範囲でファイルにアクセスし、ディスク全体へのアクセスは要求しません。",
+      "通知と Finder 拡張機能はシステム設定で無効にできます。アプリを終了後、ローカルのアプリコンテナから設定とアクセスのブックマークを削除できます。削除後、必要な場合には再度アクセスを要求します。",
+      "## ファイルの保存期間",
+      "元の動画は元の場所に残ります。書き出した動画は、削除するまで選択したフォルダに残ります。キューから削除しても、元の動画や書き出し済みの動画は削除しません。変換に失敗した場合やキャンセルした場合は、処理を完了できる範囲で一時出力を削除します。強制終了やシステムによる終了後には、出力フォルダに未完成のファイルが残る場合があります。",
+      "開発者は、選択した動画やローカル設定のコピーを保有しません。アプリコンテナ外のファイルや書き出した動画が不要になった場合は、別途削除してください。",
+      "## 外部リンクとサポート",
+      "ウェブサイトとプライバシーのリンクはブラウザで開きます。外部サイトへのアクセスには各サイトのプライバシーポリシーが適用されます。",
+      "サポートやプライバシーに関するお問い合わせは support@ajigu.com まで。私的な動画、個人情報、認証情報は送信しないでください。アプリが代わりに問い合わせやファイルの添付を行うことはありません。",
+      "## ポリシーの変更",
+      "データの取り扱いが変わる場合は、本ポリシーと施行日を更新し、必要に応じて App Store のプライバシー回答も更新します。"
+    ]
+  },
+  {
+    "product": "loglift",
+    "kind": "privacy",
+    "lang": "ko",
+    "title": "LogLift 개인정보 처리방침",
+    "route": "/loglift/privacy/ko/",
+    "paragraphs": [
+      "시행일: 2026년 11월 3일",
+      "LogLift의 게시자는 huihuisang입니다. 본 방침은 네이티브 macOS 앱 LogLift와 Finder 확장에 적용됩니다.",
+      "## 로컬 동영상 처리",
+      "LogLift는 선택한 동영상을 Mac에서 읽고 변환합니다. 동영상, 오디오, 파일 이름 또는 미디어 메타데이터를 개발자에게 업로드하지 않습니다. 계정이 필요하지 않습니다. 분석 데이터나 세션 기록을 개발자에게 전송하지 않으며 앱이나 웹사이트 사이에서 사용자를 추적하지 않습니다.",
+      "## 설정 및 파일 접근",
+      "카메라 순서, 내보내기 설정, 출력 폴더 및 Finder 가져오기에서 허용한 폴더 등 환경설정과 파일 접근 북마크를 Mac에 저장합니다. macOS에서 사용자가 허용한 범위 안에서 파일에 접근하며 전체 디스크 접근 권한은 요청하지 않습니다.",
+      "시스템 설정에서 알림과 Finder 확장을 끌 수 있습니다. 앱을 종료한 뒤 로컬 앱 컨테이너에서 저장된 환경설정과 파일 접근 북마크를 제거할 수 있습니다. 기록을 제거하면 필요한 경우 접근 권한을 다시 요청합니다.",
+      "## 파일 보관",
+      "원본 동영상은 원래 위치에 남습니다. 내보낸 동영상은 직접 삭제할 때까지 선택한 폴더에 남습니다. 대기열에서 클립을 제거해도 원본이나 완료된 내보내기는 삭제되지 않습니다. 변환 실패 또는 취소 시 앱이 정리를 완료할 수 있는 경우 임시 출력을 삭제합니다. 강제 종료하거나 시스템이 앱을 종료하면 출력 폴더에 미완성 파일이 남을 수 있습니다.",
+      "개발자는 선택한 동영상이나 로컬 환경설정의 사본을 보유하지 않습니다. 앱 컨테이너 밖에 있는 파일과 완료된 내보내기가 더 이상 필요하지 않으면 별도로 삭제해야 합니다.",
+      "## 외부 링크 및 지원",
+      "웹사이트와 개인정보 링크는 브라우저에서 열립니다. 외부 웹사이트는 자체 개인정보 처리방침에 따라 요청을 처리합니다.",
+      "지원 또는 개인정보 문의는 support@ajigu.com 으로 보내 주세요. 개인 동영상, 개인정보 또는 인증 정보는 보내지 마세요. 앱이 대신 문의를 보내거나 파일을 첨부하지 않습니다.",
+      "## 방침 변경",
+      "앱의 데이터 처리 방식이 변경되면 본 방침과 시행일을 업데이트하고 필요한 경우 App Store 개인정보 답변도 업데이트합니다."
+    ]
+  },
+  {
+    "product": "dailyapod",
+    "kind": "privacy",
+    "lang": "en",
+    "title": "DailyApod Privacy Policy",
+    "route": "/dailyapod/privacy/",
+    "paragraphs": [
+      "## Astronomy content and search",
+      "DailyApod requests pictures, videos and descriptions from NASA and other media hosts. These services receive network requests, including your IP address and the dates, search terms or media identifiers needed to return results. Opening an external link takes you to a site with its own privacy policy.",
+      "## Favourites and iCloud",
+      "DailyApod saves favourites on your device. With iCloud enabled, favourites can sync across your devices using Apple’s CloudKit. The app also uses shared CloudKit records to cache public astronomy content and translations and to update aggregate popularity counts for pictures you favourite or remove. You can remove items from Favourites and manage iCloud data in Apple settings.",
+      "## Sky view and photos",
+      "If you allow location access, the sky view uses your location to show the sky from your position. You can change this permission in system settings. Saving an image to Photos uses the system photo library. When you share an image, you choose the destination.",
+      "## Purchases",
+      "Apple processes purchases. DailyApod uses RevenueCat to verify and restore Pro access. RevenueCat processes an app user identifier, purchase history and technical information such as the platform and app version. Apple manages payment details and App Store transaction records.",
+      "## Questions and changes",
+      "For privacy requests, email support@ajigu.com. Include the platform and relevant feature, without sending passwords or payment details. Updates to this policy will appear here."
+    ]
+  },
+  {
+    "product": "dailyapod",
+    "kind": "privacy",
+    "lang": "zh-Hans",
+    "title": "DailyApod 隐私政策",
+    "route": "/dailyapod/privacy/zh-hans/",
+    "paragraphs": [
+      "## 天文内容与搜索",
+      "DailyApod 向 NASA 等内容提供方请求图片、视频和说明。服务方会收到网络请求，包括 IP 地址和返回结果所需的日期、搜索词或媒体标识。打开外部链接时，目标网站按其隐私政策处理访问。",
+      "## 收藏与 iCloud",
+      "收藏保存在设备上。启用 iCloud 后，收藏可通过 Apple 的 CloudKit 在你的设备之间同步。应用还使用共享的 CloudKit 记录缓存公开天文内容与翻译，并在收藏或取消收藏时更新图片的汇总热度。你可以在收藏页移除项目，在 Apple 系统设置中管理 iCloud 数据。",
+      "## 星空与照片",
+      "获得定位授权后，星空视图使用你的位置展示当地天空。你可以在系统设置中调整定位权限。保存图片时会使用系统照片库，分享时由你选择接收方。",
+      "## 购买",
+      "Apple 处理购买。DailyApod 使用 RevenueCat 验证和恢复 Pro 权益。RevenueCat 处理应用用户标识、购买记录、平台与应用版本等技术信息。付款资料和商店交易记录由 Apple 管理。",
+      "## 联系与更新",
+      "如有隐私问题或数据请求，请联系 support@ajigu.com 并说明平台和相关功能。请勿发送密码或支付资料。政策变更会在本页公布。"
+    ]
+  },
+  {
+    "product": "tutu",
+    "kind": "support",
+    "lang": "en",
+    "title": "TUTU Support",
+    "route": "/tutu/support/",
+    "paragraphs": [
+      "If a photo will not open, check Photos access and download the original from iCloud. For an editing issue, tell us which tool you used and whether it happens with other images.",
+      "## Restore purchases",
+      "Sign in to the App Store with the Apple Account used for the purchase, then restore purchases from the purchase screen.",
+      "## Contact support",
+      "Email support@ajigu.com with the app and system versions, steps to reproduce the issue and what you expected. Do not attach private photos, videos, passwords or payment details."
+    ]
+  },
+  {
+    "product": "tutu",
+    "kind": "support",
+    "lang": "zh-Hans",
+    "title": "TUTU 技术支持",
+    "route": "/tutu/support/zh-hans/",
+    "paragraphs": [
+      "照片无法打开时，请检查照片权限，并确认 iCloud 原图已下载。反馈编辑问题时，请说明使用的工具，以及其他图片是否也能复现。",
+      "## 恢复购买",
+      "请使用购买时的 Apple 账户登录 App Store，再到应用的购买页面恢复购买。",
+      "## 联系支持",
+      "请发送应用版本、系统版本、复现步骤和预期结果至 support@ajigu.com。请勿附带私人照片、视频、密码或支付资料。"
+    ]
+  },
+  {
+    "product": "dailyapod",
+    "kind": "support",
+    "lang": "en",
+    "title": "DailyApod Support",
+    "route": "/dailyapod/support/",
+    "paragraphs": [
+      "If an image is missing, check the network and try another date. Some days feature a video. For widget issues, include the date shown in the app and the date on the widget.",
+      "## Restore purchases",
+      "Sign in to the App Store with the Apple Account used for the purchase, then restore purchases from the purchase screen.",
+      "## Contact support",
+      "Email support@ajigu.com with the app and system versions, steps to reproduce the issue and what you expected. Do not attach private photos, videos, passwords or payment details."
+    ]
+  },
+  {
+    "product": "dailyapod",
+    "kind": "support",
+    "lang": "zh-Hans",
+    "title": "DailyApod 技术支持",
+    "route": "/dailyapod/support/zh-hans/",
+    "paragraphs": [
+      "图片无法加载时，请检查网络并尝试其他日期。部分日期的内容是视频。反馈小组件问题时，请注明应用和小组件各自显示的日期。",
+      "## 恢复购买",
+      "请使用购买时的 Apple 账户登录 App Store，再到应用的购买页面恢复购买。",
+      "## 联系支持",
+      "请发送应用版本、系统版本、复现步骤和预期结果至 support@ajigu.com。请勿附带私人照片、视频、密码或支付资料。"
+    ]
+  },
+  {
+    "product": "loglift",
+    "kind": "support",
+    "lang": "en",
+    "title": "LogLift Support",
+    "route": "/loglift/support/",
+    "paragraphs": [
+      "Check the camera model and Log profile against your source clip. For export problems, check write access and free space in the destination folder. Include the codec, resolution and error message.",
+      "## Contact support",
+      "Email support@ajigu.com with the app and system versions, steps to reproduce the issue and what you expected. Do not attach private photos, videos, passwords or payment details."
+    ]
+  },
+  {
+    "product": "loglift",
+    "kind": "support",
+    "lang": "zh-Hans",
+    "title": "LogLift 技术支持",
+    "route": "/loglift/support/zh-hans/",
+    "paragraphs": [
+      "请核对相机型号及素材的 Log 格式。导出失败时，检查目标文件夹的写入权限与剩余空间，并提供视频编码、分辨率和报错信息。",
+      "## 联系支持",
+      "请发送应用版本、系统版本、复现步骤和预期结果至 support@ajigu.com。请勿附带私人照片、视频、密码或支付资料。"
+    ]
+  }
+]

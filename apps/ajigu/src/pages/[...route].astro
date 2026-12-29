@@ -1,4 +1,6 @@
 ---
+import AppResource from "../components/AppResource.astro";
+import resources from "../content/app-resources.json";
 import homes from "../content/home.json";
 import nameplates from "../content/nameplate.json";
 import HomePage from "../components/HomePage.astro";
@@ -36,6 +38,10 @@ import { readingRoutes } from "../products/deskdeck/routes";
 export function getStaticPaths() {
   return [
     ...readingRoutes(),
+    ...resources.map((resource) => ({
+      params: { route: resource.route.slice(1, -1) },
+      props: { resource },
+    })),
     ...tutuEditorialRoutes.map((editorial) => ({
       params: { route: editorial.href.slice(1, -1) },
       props: { editorial },
@@ -104,6 +110,7 @@ export function getStaticPaths() {
   ];
 }
 const {
+  resource,
   reading,
   home,
   explore,
@@ -125,6 +132,7 @@ const {
 } = Astro.props;
 ---
 
+{resource && <AppResource page={resource} />}
 {reading && <LibraryPage {...reading} />}
 {home && <HomePage page={home} />}
 {explore && <ExplorePage page={explore} />}

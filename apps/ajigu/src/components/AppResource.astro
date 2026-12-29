@@ -1,0 +1,122 @@
+---
+import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
+import pages from "../content/app-resources.json";
+
+interface Props {
+  page: (typeof pages)[number];
+}
+const { page } = Astro.props;
+const { product, lang, kind, route, title, paragraphs } = page;
+const names: Record<string, string> = { dailyapod: "DailyApod", tutu: "TUTU", loglift: "LogLift" };
+const languages: Record<string, string> = {
+  en: "English",
+  "zh-Hans": "简体中文",
+  ja: "日本語",
+  ko: "한국어",
+};
+const translations = pages.filter((p) => p.product === product && p.kind === kind);
+const related =
+  pages.find((p) => p.product === product && p.kind !== kind && p.lang === lang) ??
+  pages.find((p) => p.product === product && p.kind !== kind && p.lang === "en");
+const url = (path: string) => new URL(path, "https://ajigu.com").href;
+const metadata = {
+  title,
+  meta: [
+    {
+      name: "description",
+      content: paragraphs.find((p) => !p.startsWith("##") && !p.startsWith("**")) || title,
+    },
+  ],
+  links: [
+    { rel: "canonical", href: url(route) },
+    ...translations.map((p) => ({ rel: "alternate", hreflang: p.lang, href: url(p.route) })),
+  ],
+  structuredData: [],
+};
+const email = "support@ajigu.com";
+---
+
+<SiteLayout metadata={metadata} locale={lang} product={product}>
+  <main class="studio-shell resource">
+    <nav>
+      <a href={`/${product}/${lang === "en" ? "" : lang.toLowerCase() + "/"}`}>
+        ← {names[product]}
+      </a>
+      <div>
+        {translations.map((p) => (
+          <a href={p.route} lang={p.lang} aria-current={lang === p.lang ? "page" : undefined}>
+            {languages[p.lang]}
+          </a>
+        ))}
+      </div>
+    </nav>
+    <h1>{title}</h1>
+    {paragraphs.map((text) =>
+      text.startsWith("## ") || text.startsWith("**") ? (
+        <h2>{text.replace(/^## |^\*\*|\*\*$/g, "")}</h2>
+      ) : (
+        <p>
+          {text.split(email).map((part, i) => (
+            <>
+              {i > 0 && <a href={`mailto:${email}?subject=${product}`}>{email}</a>}
+              {part}
+            </>
+          ))}
+        </p>
+      ),
+    )}
+    {related && (
+      <footer>
+        <a href={related.route}>{related.title} →</a>
+      </footer>
+    )}
+  </main>
+</SiteLayout>
+<style>
+  .resource {
+    width: min(90%, 44rem);
+    margin: 0 auto;
+    padding: clamp(2rem, 6vw, 5rem) 0 6rem;
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+  }
+  .resource nav,
+  .resource nav div {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .resource nav {
+    font-size: 0.93rem;
+  }
+  .resource a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+  }
+  .resource a[aria-current] {
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .resource h1 {
+    font-size: clamp(2rem, 6vw, 3.4rem);
+    line-height: 1.14;
+    letter-spacing: -0.035em;
+    margin: 3.5rem 0 2rem;
+  }
+  .resource h2 {
+    font-size: 1.35rem;
+    line-height: 1.35;
+    margin: 2.2rem 0 0.6rem;
+  }
+  .resource p {
+    margin: 0.7rem 0;
+    font-size: 1.08rem;
+  }
+  .resource footer {
+    border-top: 1px solid currentColor;
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+  }
+</style>

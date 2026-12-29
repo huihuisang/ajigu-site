@@ -37,9 +37,9 @@ const legalLabels: Record<string, [string, string]> = {
 
 // Product policies must describe the corresponding product's actual data practices.
 const productPrivacy: Record<string, string> = {
-  dailyapod: "https://huisang.notion.site/Privacy-Policy-3174c763eda14336852f7cd94efaa514?pvs=4",
-  tutu: "https://huisang.notion.site/Privacy-Policy-3174c763eda14336852f7cd94efaa514?pvs=4",
-  loglift: "https://github.com/huihuisang/DJI-LogLift/blob/master/docs/PRIVACY.md",
+  dailyapod: "/dailyapod/privacy/",
+  tutu: "/tutu/privacy/",
+  loglift: "/loglift/privacy/",
   typenote: "/typenote/privacy/",
   nameplate: "/nameplate/privacy/",
   deskdeck: "/macspacey/privacy/",
@@ -76,7 +76,11 @@ export function ProductStoryFooter({
   const [privacyLabel, termsLabel] = legalLabels[locale] || legalLabels.en;
   const isLegal = (href: string) => /(?:privacy|licens|stdeula|terms)/i.test(href);
   const legalLinks = resourceLinks.filter((link) => isLegal(link.href));
-  const privacyHref = productPrivacy[id];
+  const hasResources = ["dailyapod", "tutu", "loglift"].includes(id);
+  const suffix = locale === "zh-Hans" ? "zh-hans/" : "";
+  const policySuffix = id === "loglift" && ["ja", "ko"].includes(locale) ? locale + "/" : suffix;
+  const privacyHref = hasResources ? productPrivacy[id] + policySuffix : productPrivacy[id];
+  const supportHref = hasResources ? `/${id}/support/${suffix}` : helpHref;
   if (privacyHref && !legalLinks.some((link) => /privacy/i.test(link.href))) {
     legalLinks.push({ href: privacyHref, label: privacyLabel });
   }
@@ -125,9 +129,9 @@ export function ProductStoryFooter({
                 <li>
                   <a href={guideHref}>{guideLabel || copy.allGuides}</a>
                 </li>
-                {helpHref && (
+                {supportHref && !resourceLinks.some((link) => link.href === supportHref) && (
                   <li>
-                    <a href={helpHref}>{nav.contact}</a>
+                    <a href={supportHref}>{nav.contact}</a>
                   </li>
                 )}
                 {faqHref && (

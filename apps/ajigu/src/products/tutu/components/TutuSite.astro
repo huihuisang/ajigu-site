@@ -21,11 +21,14 @@ const suffix = locale === "en" ? "" : `${locale.toLowerCase()}/`;
 const helpHref = `/tutu/help/${suffix}`;
 const links = [
   {
-    href: "https://huisang.notion.site/Privacy-Policy-3174c763eda14336852f7cd94efaa514",
+    href: `/tutu/privacy/${locale === "zh-Hans" ? "zh-hans/" : ""}`,
     label: copy.privacy,
   },
   { href: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/", label: copy.terms },
-  { href: `/${suffix}contact/`, label: getCopy(locale).contact },
+  {
+    href: `/tutu/support/${locale === "zh-Hans" ? "zh-hans/" : ""}`,
+    label: getCopy(locale).contact,
+  },
 ];
 ---
 
