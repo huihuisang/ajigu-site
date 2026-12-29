@@ -1,17 +1,12 @@
 ---
 import { migrateContent } from "@ajigu/site-kit/urls";
+import { explicitLanguageHref } from "@ajigu/site-kit/scripts/language";
 import pages from "../content/home.json";
 import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
-import { SiteHeader } from "@ajigu/site-kit/components/SiteHeader";
-import { GalleryCard } from "@ajigu/site-kit/components/GalleryCard";
-import { DisplayTitle } from "@ajigu/site-kit/components/DisplayTitle";
-import { SiteFooter } from "@ajigu/site-kit/components/SiteFooter";
 import { getCopy } from "@ajigu/site-kit/copy";
 
 import gallery from "../content/gallery.json";
-import productFacts from "../content/product-facts.json";
 import { moodskGallerySummary } from "../products/moodsk/content/preview";
-import { tutuStorePreview } from "../products/tutu/content/store-preview";
 import "../styles/gallery.css";
 
 interface Props {
@@ -22,70 +17,190 @@ if (page.route === "/") {
   page.metadata.meta.push({ name: "msvalidate.01", content: "129050CA0BEC2B2BE82090E3DB19531C" });
 }
 const copy = getCopy(page.locale);
-const availabilityDate = (id: keyof typeof productFacts) => {
-  const facts = productFacts[id];
-  return facts.releaseDate ?? ("publicBetaDate" in facts ? facts.publicBetaDate : "");
+const labels = {
+  en: ["Our apps", "Explore", "Previous app", "Next app"],
+  "zh-Hans": ["作品", "了解更多", "上一个应用", "下一个应用"],
+  "zh-Hant": ["作品", "瞭解更多", "上一個應用程式", "下一個應用程式"],
+  ja: ["アプリ", "詳しく見る", "前のアプリ", "次のアプリ"],
+  ko: ["앱", "자세히 보기", "이전 앱", "다음 앱"],
 };
-const featuredProduct = "deskdeck";
-const products = page.products.toSorted(
-  (left, right) =>
-    Number(right.id === featuredProduct) - Number(left.id === featuredProduct) ||
-    availabilityDate(right.id as keyof typeof productFacts).localeCompare(
-      availabilityDate(left.id as keyof typeof productFacts),
-    ),
-);
+const [work, more, previous, next] = labels[page.locale as keyof typeof labels];
+const codes = ["EN", "简", "繁", "JA", "KO"];
+const language = page.languages.findIndex((item) => item.code === page.locale);
+const split =
+  page.locale === "ko" ? page.headline.lastIndexOf(" ") : page.headline.search(/[.，、]/) + 1;
+const order = [
+  "dailyapod",
+  "gosleep",
+  "moodsk",
+  "walkbox",
+  "deskdeck",
+  "typenote",
+  "tutu",
+  "loglift",
+  "nameplate",
+];
+const products = page.products
+  .toSorted((a, b) => order.indexOf(a.id) - order.indexOf(b.id))
+  .map((p) => ({
+    ...p,
+    description: p.id === "moodsk" ? moodskGallerySummary(page.locale) : p.description,
+    shot: "/gallery/" + gallery[p.id as keyof typeof gallery].file,
+  }));
+const center = products.findIndex((p) => p.id === "deskdeck");
+const current = products[center];
+const list = products.slice(center).concat(products.slice(0, center));
 ---
 
 <SiteLayout metadata={page.metadata} locale={page.locale} languages={page.languages} gallery>
   <a class="studio-skip" href="#main">
     {copy.skip}
   </a>
-  <SiteHeader
-    client:load
-    name="ajigu"
-    icon="/assets/logo.webp"
-    route={page.route}
-    home
-    minimal
-    copy={copy}
-    languages={page.languages}
-    language={page.locale}
-  />
-  <main id="main" class="gallery-main studio-shell">
-    <section class="gallery-intro" id="studio" data-enter>
+  <header class="studio-nav">
+    <a class="logo" href={explicitLanguageHref(page.route, page.locale)}>
+      <img src="/assets/logo.webp" alt="" width="46" height="46" />
+      ajigu
+    </a>
+    <nav>
+      <a href="#apps">{work}</a>
+      <a href={page.route + "explore/"}>{copy.explore}</a>
+      <a href={page.route + "contact/"}>{copy.contact} ↗</a>
+      <div id="picker" data-index={language}>
+        <button
+          class="language-switcher"
+          id="trigger"
+          aria-label="Language"
+          aria-expanded="false"
+          aria-haspopup="menu"
+          aria-controls="languages"
+        >
+          <b class="language-label">
+            {codes[language].split("").map((c, i) => (
+              <span style={{ animationDelay: i * 45 + "ms" }}>{c}</span>
+            ))}
+          </b>
+          <svg width="12" height="8" viewBox="0 0 12 8">
+            <path d="M1 1l5 5 5-5" stroke="currentColor" fill="none" stroke-width="1.4" />
+          </svg>
+        </button>
+        <div id="languages" role="menu" aria-label="Language" hidden>
+          <svg id="scene" aria-hidden="true" viewBox="0 0 210 68"></svg>
+          {page.languages.map(({ href, code, label }, i) => (
+            <a
+              role="menuitem"
+              data-language={code}
+              lang={code}
+              href={explicitLanguageHref(href, code)}
+              aria-current={i === language ? "page" : undefined}
+            >
+              <small aria-hidden="true">{codes[i]}</small>
+              {label}
+            </a>
+          ))}
+        </div>
+      </div>
+    </nav>
+  </header>
+  <noscript>
+    <style is:inline>
+      #picker,
+      #arc,
+      #prev,
+      #next {
+        display: none !important;
+      }
+    </style>
+    <div class="language-fallback">
+      {page.languages.map(({ href, code, label }) => (
+        <a lang={code} href={explicitLanguageHref(href, code)}>
+          {label}
+        </a>
+      ))}
+    </div>
+  </noscript>
+  <main id="main">
+    <section class="gallery-intro" id="studio">
       <h1>
-        <DisplayTitle text={page.headline} />
+        <span>
+          {page.headline.slice(0, split)}
+          <svg aria-hidden="true" viewBox="0 0 56 56">
+            <path d="M5 22L11 5 M19 30Q30 16 39 14 M26 43L48 40" />
+          </svg>
+        </span>
+        <em>{page.headline.slice(split).trim()}</em>
       </h1>
-      <p>{page.about}</p>
+      <p id="about">{page.about}</p>
     </section>
-    <section id="apps" class="work-gallery" aria-label={copy.work}>
-      {products.map((product) => (
-        <GalleryCard
-          id={product.id}
-          name={product.name}
-          href={product.url}
-          platform={product.platform}
-          description={
-            product.id === "moodsk" ? moodskGallerySummary(page.locale) : product.description
-          }
-          media={
-            product.id === "tutu"
-              ? { screenshots: tutuStorePreview(page.locale).featuredScreenshots }
-              : { file: gallery[product.id as keyof typeof gallery].file }
-          }
-          facts={productFacts[product.id as keyof typeof productFacts]}
-          copy={copy.gallery}
-        />
+    <div id="arc" role="group" aria-label={work}>
+      {products.map((p, j) => {
+        const x = j - center;
+        return (
+          <button
+            style={{ "--x": x, "--y": x * x }}
+            class:list={[{ far: Math.abs(x) > 2 }]}
+            aria-pressed={x === 0}
+            data-id={p.id}
+          >
+            <img
+              draggable="false"
+              src={"/studio/icons/" + p.id + ".webp"}
+              width="256"
+              height="256"
+              alt={p.name}
+            />
+          </button>
+        );
+      })}
+    </div>
+    <section id="feature">
+      <div class="controls">
+        <button id="prev" aria-label={previous}>
+          ←
+        </button>
+        <a id="name" aria-live="polite" href={current.url}>
+          {current.name}
+        </a>
+        <button id="next" aria-label={next}>
+          →
+        </button>
+      </div>
+      <p id="desc">{current.description}</p>
+      <a id="open" href={current.url}>
+        {more} ↗
+      </a>
+      <a id="art" href={current.url}>
+        <img width="1600" height="1200" draggable="false" src={current.shot} alt={current.name} />
+      </a>
+    </section>
+    <section id="works">
+      <h2 id="apps">
+        {work}
+        <sup>{String(products.length).padStart(2, "0")}</sup>
+      </h2>
+      {list.map((p) => (
+        <a
+          class="row"
+          href={p.url}
+          data-product-id={p.id}
+          data-description={p.description}
+          data-shot={p.shot}
+          aria-label={p.name}
+        >
+          <img src={"/studio/icons/" + p.id + ".webp"} width="44" height="44" alt="" />
+          {p.name}
+          <small class="gallery-platform">{p.platform}</small>
+          <b aria-hidden="true">↗</b>
+        </a>
       ))}
     </section>
   </main>
-  <div id="contact">
-    <SiteFooter
-      appIds={products.map(({ id }) => id)}
-      signatureLabel={copy.signatureLabel}
-      client:load
-      links={page.contactLinks}
-      locale={page.locale}
-    />
-  </div>
+  <footer>
+    <div class="footer-inner">
+      <span>© ajigu studio</span>
+      <a href={page.route + "contact/"}>{copy.contact} ↗</a>
+    </div>
+  </footer>
 </SiteLayout>
+<script>
+  import "./home-gallery.js";
+</script>

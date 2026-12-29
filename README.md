@@ -20,11 +20,13 @@ Its five localized detail pages link to the published 0.1.1 release. It has no
 legacy domain or redirect output. The reusable onboarding workflow is in
 `.agents/skills/ajigu-add-product/SKILL.md`.
 
-The studio homepage uses a responsive gallery of complete front-view device
-mockups. Inputs, template licenses and export instructions are in `design/mockups`.
+The studio homepage pairs an arc of app icons with a selected product preview.
+Visitors can select an icon, swipe or use the arrow keys. The product index
+and language links also work without JavaScript. Each locale uses its own
+product names and links from `apps/ajigu/src/content/home.json`.
+Inputs, template licenses and export instructions are in `design/mockups`.
 Native app icon provenance remains in `packages/site-kit/icons/sources.json`;
-that manifest is excluded from public output. Gallery captions and product
-navigation use the shared `AppIcon` component for size, corners and shadow.
+that manifest is excluded from public output.
 
 ## Design system
 

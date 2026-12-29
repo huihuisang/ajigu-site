@@ -1,0 +1,135 @@
+import { saveLanguagePreference } from "@ajigu/site-kit/scripts/language";
+const $ = (id) => document.getElementById(id);
+const arc = [...$("arc").children];
+const products = arc.map((button) =>
+  document.querySelector('[data-product-id="' + button.dataset.id + '"]'),
+);
+let i = arc.findIndex((b) => b.getAttribute("aria-pressed") === "true");
+arc.forEach((b, j) => (b.onclick = () => choose(j)));
+function choose(k) {
+  i = (k + arc.length) % arc.length;
+  const x = products[i];
+  arc.forEach((b, j) => {
+    const d =
+      ((j - i + arc.length + Math.floor(arc.length / 2)) % arc.length) - Math.floor(arc.length / 2);
+    if (Math.abs(Number(b.style.getPropertyValue("--x")) - d) > 4) {
+      b.style.transition = "none";
+      b.style.opacity = "0";
+      b.getBoundingClientRect();
+      requestAnimationFrame(() => {
+        b.getBoundingClientRect();
+        b.style.transition = "";
+        b.style.opacity = "";
+      });
+    }
+    b.style.setProperty("--x", d);
+    b.style.setProperty("--y", d * d);
+    b.classList.toggle("far", Math.abs(d) > 2);
+    b.setAttribute("aria-pressed", !d);
+  });
+  for (const id of ["open", "art", "name"]) $(id).setAttribute("href", x.getAttribute("href"));
+  $("name").textContent = x.getAttribute("aria-label");
+  $("desc").textContent = x.dataset.description;
+
+  $("art").firstElementChild.src = x.dataset.shot;
+  $("art").firstElementChild.alt = x.getAttribute("aria-label");
+  $("art").style.setProperty(
+    "--wash",
+    [
+      "#948bcc",
+      "#b7c7e9",
+      "#a1ceec",
+      "#ffe196",
+      "#ffce89",
+      "#f2bd69",
+      "#b5d4fe",
+      "#b5c4cd",
+      "#ffae74",
+    ][i],
+  );
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
+    for (const id of ["name", "desc", "art"])
+      $(id).animate(
+        [
+          { opacity: 0, transform: "translateY(10px)" },
+          { opacity: 1, transform: "none" },
+        ],
+        { duration: 410, easing: "ease-out" },
+      );
+}
+$("prev").onclick = () => choose(i - 1);
+$("next").onclick = () => choose(i + 1);
+
+const picker = $("picker"),
+  trigger = $("trigger"),
+  panel = $("languages"),
+  language = Number(picker.dataset.index);
+const paths = [
+  "M55 68V47L64 43V68M75 68V36H87V68M98 68V23L105 9L112 23V68M97 24H113M98 40H112M124 68V36H137V68M144 68V49H162V68",
+  "M49 68V55H161V68M63 55V44H147V55M54 44Q92 39 105 26Q118 39 156 44ZM75 44V55M135 44V55M92 55V68M118 55V68M105 26V19",
+  "M68 68V46H83V68M95 68L92 52H118L115 68M96 52L93 39H117L114 52M97 39L94 26H116L113 39M100 26V18H110V26M105 18V7M127 68V38H141V68",
+  "M22 68L88 13H107L171 68M67 31L81 35L93 27L105 34L117 29L131 34M138 68V43M166 68V43M127 39Q152 45 177 39M130 48H174",
+  "M45 68Q105 15 165 68M102 42L102 24H108V42M99 24V17H111V24ZM105 17V4M63 68V57H147V68M54 57Q87 57 105 46Q123 57 156 57M81 57V68M129 57V68",
+];
+function scene(n) {
+  if ($("scene").dataset.id === String(n)) return;
+  $("scene").dataset.id = n;
+  $("scene").innerHTML =
+    '<circle cx="140" cy="25" r="13" fill="#ffd778"/><path d="M0 68Q35 14 103 61Q162 21 210 68" fill="#f4ecdb"/><g stroke="#66533d" fill="#fffaf0" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="' +
+    paths[n] +
+    '"/>' +
+    (n === 0 ? '<circle cx="105" cy="32" r="5" fill="#ffdf92"/><path d="M105 29v3l2 1"/>' : "") +
+    "</g>";
+}
+
+const buttons = [...panel.querySelectorAll("a")];
+buttons.forEach((b, n) => {
+  b.onpointerenter = b.onfocus = () => scene(n);
+  b.onclick = () => saveLanguagePreference(b.dataset.language);
+});
+function closePicker() {
+  panel.hidden = true;
+  trigger.setAttribute("aria-expanded", "false");
+}
+trigger.onclick = () => {
+  if (!panel.hidden) return closePicker();
+  panel.hidden = false;
+  trigger.setAttribute("aria-expanded", "true");
+  scene(language);
+  buttons[language].focus({ preventScroll: true });
+};
+picker.onkeydown = (e) => {
+  if (e.key === "Escape") {
+    closePicker();
+    trigger.focus();
+  }
+  if (["ArrowDown", "ArrowUp"].includes(e.key)) {
+    e.preventDefault();
+    if (panel.hidden) return trigger.click();
+    buttons[
+      (buttons.indexOf(document.activeElement) + (e.key === "ArrowDown" ? 1 : 4)) % 5
+    ].focus();
+  }
+};
+document.addEventListener("pointerdown", (e) => {
+  if (!picker.contains(e.target)) closePicker();
+});
+document.addEventListener("focusin", (e) => {
+  if (!picker.contains(e.target)) closePicker();
+});
+
+document.addEventListener("keydown", (e) => {
+  if (picker.contains(e.target) || e.altKey || e.metaKey || e.ctrlKey) return;
+  if (e.key === "ArrowLeft") choose(i - 1);
+  if (e.key === "ArrowRight") choose(i + 1);
+});
+for (const el of [$("arc"), $("feature")]) {
+  let start;
+  el.ontouchstart = (e) => (start = e.touches[0]);
+  el.ontouchend = (e) => {
+    const end = e.changedTouches[0],
+      dx = start.clientX - end.clientX;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(start.clientY - end.clientY))
+      choose(i + Math.sign(dx));
+  };
+}

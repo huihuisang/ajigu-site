@@ -28,14 +28,14 @@ try {
   await page.goto(preview.origins.ajigu + "/zh-hans/", { waitUntil: "networkidle" });
   for (const width of [320, 360, 640, 687, 688, 1011, 1012, 1335, 1336, 1384, 1920]) {
     await page.setViewportSize({ width, height: 900 });
-    const metric = await page.locator(".work-gallery").evaluate((el) => ({
+    const metric = await page.locator("#works").evaluate((el) => ({
       width: el.getBoundingClientRect().width,
-      columns: getComputedStyle(el).gridTemplateColumns.split(" ").length,
+      entries: el.querySelectorAll("[data-product-id]").length,
       overflow: document.documentElement.scrollWidth > innerWidth,
     }));
     assert.equal(metric.overflow, false);
     assert.ok(metric.width <= 1360);
-    assert.equal(metric.columns, width > 760 ? 2 : 1);
+    assert.equal(metric.entries, 9);
     widths.push({ viewport: width, ...metric });
   }
   await page.setViewportSize({ width: 1200, height: 900 });
@@ -198,7 +198,7 @@ try {
     ]) {
       await page.setViewportSize({ width, height: 900 });
       const grid = await page.locator(".story-guide-grid").evaluate((el) => ({
-        columns: getComputedStyle(el).gridTemplateColumns.split(" ").length,
+        entries: el.querySelectorAll("[data-product-id]").length,
         overflow: document.documentElement.scrollWidth > innerWidth,
       }));
       assert.deepEqual(grid, { columns, overflow: false });

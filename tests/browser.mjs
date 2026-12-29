@@ -1,3 +1,4 @@
+import { migrateURL } from "../packages/site-kit/config/urls.mjs";
 import { visitProduct } from "./product-navigation.mjs";
 import assert from "node:assert/strict";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -129,126 +130,58 @@ try {
         assert.match(await page.locator("#hero h1").textContent(), /Rec\.709/);
       }
       if (galleryPage) {
-        assert.equal(await page.locator(".work-tile").count(), 9);
-        assert.deepEqual(
-          await page
-            .locator(".work-tile")
-            .evaluateAll((tiles) => tiles.map((tile) => tile.dataset.productId)),
-          [
-            "deskdeck",
-            "walkbox",
-            "loglift",
-            "gosleep",
-            "tutu",
-            "moodsk",
-            "nameplate",
-            "typenote",
-            "dailyapod",
-          ],
-          `${entry.route}: featured product, then newest availability dates first`,
+        const home = homePages.find(({ locale }) => locale === entry.language);
+        const rows = page.locator("#works .row[data-product-id]");
+        const icons = page.locator("#arc button img");
+        await expect(rows).toHaveCount(home.products.length);
+        await expect(icons).toHaveCount(home.products.length);
+        const iconPaths = await icons.evaluateAll((images) =>
+          images.map((image) => new URL(image.src).pathname),
         );
-        const clipped = await page.locator(".gallery-card").evaluateAll((cards) =>
-          cards.flatMap((card) => {
-            const box = card.getBoundingClientRect();
-            return [
-              ...card.querySelectorAll(
-                '[data-slot="card-title"],[data-slot="card-description"],.gallery-platform,.gallery-release,.gallery-pricing',
-              ),
-            ]
-              .filter((item) => {
-                const bounds = item.getBoundingClientRect();
-                return bounds.bottom > box.bottom + 1 || bounds.right > box.right + 1;
-              })
-              .map((item) => item.textContent);
-          }),
-        );
-        assert.deepEqual(clipped, [], `${entry.route}@${width}: clipped gallery copy`);
-
-        assert.equal(await page.locator(".gallery-mockup").count(), 9);
-        const tutu = page.locator('[data-product-id="tutu"]');
-        await expect(tutu).toHaveAttribute("href", `https://ajigu.com/tutu${entry.route}`);
-        const card = homePages
-          .find(({ locale }) => locale === entry.language)
-          .products.find(({ id }) => id === "tutu");
-        await expect(tutu.locator(".gallery-platform")).toHaveText(card.platform);
-        const summary = card.description
-          .replace(/<br\s*\/?>|\n/gi, " ")
-          .trim()
-          .replace(/[.!。！]$/u, "");
-        assert.match(summary, /\S/);
-        await expect(tutu.locator('[data-slot="card-description"]')).toHaveText(summary);
-        const mediaLocale = entry.language === "en" ? "en-US" : entry.language;
-        assert.deepEqual(
-          await tutu
-            .locator(".gallery-stage img")
-            .evaluateAll((images) => images.map((image) => image.getAttribute("src"))),
-          ["mosaic", "erase", "annotation"].map(
-            (mode) => `/tutu/assets/app-store-1.1/${mediaLocale}/${mode}.webp`,
-          ),
-        );
-        assert.deepEqual(
-          await page
-            .locator(".gallery-mockup")
-            .evaluateAll((items) => items.map((el) => getComputedStyle(el).transform)),
-          Array(9).fill("none"),
-        );
-
-        const grid = await page
-          .locator(".work-gallery")
-          .evaluate((el) => getComputedStyle(el).gridTemplateColumns.split(" ").length);
-        assert.equal(grid, width > 760 ? 2 : 1);
-        assert.equal(await page.locator(".gallery-release time").count(), 7);
-        assert.equal(await page.locator(".gallery-pricing").count(), 7);
-        assert.equal(await page.locator(".gallery-summary .gallery-platform").count(), 9);
-        assert.equal(await page.locator(".gallery-summary .gallery-pricing").count(), 7);
-        assert.equal(
-          await page
-            .locator(".gallery-details .gallery-platform,.gallery-details .gallery-pricing")
-            .count(),
-          0,
-        );
-        const positions = await page.locator(".gallery-card").evaluateAll((cards) =>
-          cards.map((card) => {
-            const box = card.getBoundingClientRect();
-            const bounds = (selector) => card.querySelector(selector).getBoundingClientRect();
-            return {
-              row: Math.round(box.top),
-              bottom: box.bottom,
-              width: box.width,
-              descriptionGap:
-                bounds('[data-slot="card-description"]').top - bounds(".gallery-summary").bottom,
-              metadataGap: bounds(".gallery-meta").top - bounds('[data-slot="card-title"]').bottom,
-              footerBottom: bounds(".gallery-details").bottom,
-              title: card.querySelector('[data-slot="card-title"]').textContent,
-            };
-          }),
-        );
-        for (const [index, position] of positions.entries()) {
-          assert.ok(
-            Math.abs(position.descriptionGap - 16) < 1,
-            `${entry.route}@${width}: description spacing`,
-          );
-          assert.ok(
-            Math.abs(position.metadataGap - 8) < 1,
-            `${entry.route}@${width}: metadata spacing`,
-          );
-          assert.ok(
-            position.footerBottom <= position.bottom,
-            `${entry.route}@${width}: footer clipping`,
-          );
-          const row = positions.filter(({ row }) => row === position.row);
-          for (const sibling of row)
-            assert.ok(
-              Math.abs(sibling.bottom - position.bottom) < 1,
-              `${entry.route}@${width}: card row alignment`,
-            );
-          if (index === 0 && width > 760) {
-            assert.ok(
-              position.width > positions[1].width * 1.9,
-              `${entry.route}@${width}: lead card spans both columns`,
-            );
-          }
+        const byId = new Map(home.products.map((product) => [product.id, product]));
+        for (const product of home.products) {
+          const row = page.locator(`#works .row[data-product-id="${product.id}"]`);
+          await expect(row).toHaveAccessibleName(product.name);
+          await expect(row.locator(".gallery-platform")).toHaveText(product.platform);
+          await expect(row).toHaveAttribute("href", migrateURL(product.url));
+          assert.ok(iconPaths.includes(`/studio/icons/${product.id}.webp`));
         }
+        const feature = page.locator("#feature");
+        const checkSelection = async (id) => {
+          const product = byId.get(id);
+          await expect(feature.locator("#name")).toHaveText(product.name);
+          const row = page.locator(`#works .row[data-product-id="${id}"]`);
+          const description = await row.getAttribute("data-description");
+          assert.match(description, /\S/);
+          await expect(feature.locator("#desc")).toHaveText(description);
+          for (const selector of ["#name", "#open", "#art"]) {
+            const href = await feature.locator(selector).evaluate((link) => link.href);
+            assert.equal(href, new URL(migrateURL(product.url), page.url()).href);
+          }
+          await expect(feature.locator("#art img")).toHaveAttribute(
+            "src",
+            `/gallery/${id}-mockup.webp`,
+          );
+          await expect(page.locator('#arc button[aria-pressed="true"] img')).toHaveAttribute(
+            "src",
+            `/studio/icons/${id}.webp`,
+          );
+        };
+        await checkSelection("deskdeck");
+        await feature.locator("#prev").click();
+        await checkSelection("walkbox");
+        await feature.locator("#next").click();
+        await checkSelection("deskdeck");
+        const visited = new Set();
+        for (let index = 0; index < home.products.length; index++) {
+          await feature.locator("#next").click();
+          const id = await page.locator('#arc button[aria-pressed="true"]').getAttribute("data-id");
+          if (index === 0) assert.equal(id, "typenote");
+          await checkSelection(id);
+          visited.add(id);
+        }
+        assert.deepEqual(visited, new Set(byId.keys()));
+        await checkSelection("deskdeck");
       }
       if (!galleryPage) {
         const screenshots = page.locator(".product-art img");
@@ -288,25 +221,27 @@ try {
           }[entry.language],
         );
       }
-      const icons = await page.locator(".app-icon").evaluateAll((elements) =>
-        elements.map((el) => {
-          const style = getComputedStyle(el);
-          return {
-            width: parseFloat(style.width),
-            height: parseFloat(style.height),
-            radius: style.borderRadius,
-            shadow: style.boxShadow,
-            loaded: el.querySelector("img").naturalWidth > 0,
-          };
-        }),
-      );
-      assert.ok(icons.length > 0);
-      for (const icon of icons) {
-        assert.equal(icon.width, icon.height);
-        assert.equal(icon.width, galleryPage ? 64 : 32);
-        assert.equal(icon.radius, "22%");
-        assert.notEqual(icon.shadow, "none");
-        assert.equal(icon.loaded, true);
+      if (!galleryPage) {
+        const icons = await page.locator(".app-icon").evaluateAll((elements) =>
+          elements.map((el) => {
+            const style = getComputedStyle(el);
+            return {
+              width: parseFloat(style.width),
+              height: parseFloat(style.height),
+              radius: style.borderRadius,
+              shadow: style.boxShadow,
+              loaded: el.querySelector("img").naturalWidth > 0,
+            };
+          }),
+        );
+        assert.ok(icons.length > 0);
+        for (const icon of icons) {
+          assert.equal(icon.width, icon.height);
+          assert.equal(icon.width, 32);
+          assert.equal(icon.radius, "22%");
+          assert.notEqual(icon.shadow, "none");
+          assert.equal(icon.loaded, true);
+        }
       }
       if (entry.route.includes("/nameplate/about/")) {
         const cta = page.locator(".product-actions a[data-slot=button]");
@@ -461,7 +396,6 @@ try {
     await page.goto(preview.origins.ajigu + homeRoute, { waitUntil: "networkidle" });
     const card = page.locator('[data-product-id="walkbox"]');
     await expect(card).toHaveAccessibleName(detail.heading);
-    await expect(card.locator(".gallery-release")).toHaveText(/\S/);
     await expect(card.locator("time,.gallery-pricing")).toHaveCount(0);
     await card.click();
     await page.waitForURL(preview.origins.ajigu + detail.route);
@@ -625,7 +559,7 @@ try {
   await expect(page.locator("#desktop-demo")).toHaveCount(0);
   await expect(page.locator(".tool-shots img")).toHaveCount(6);
   await page.goto(preview.origins.ajigu + "/zh-hans/", { waitUntil: "networkidle" });
-  assert.equal(await page.locator(".work-tile").count(), 9);
+  assert.equal(await page.locator("#works .row[data-product-id]").count(), 9);
   assert.equal(await page.locator(".studio-hero,.studio-beliefs").count(), 0);
   await page.locator('[data-product-id="typenote"]').click();
   await page.waitForURL(preview.origins.typenote + "/?lang=zh");

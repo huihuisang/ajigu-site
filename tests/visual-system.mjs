@@ -54,92 +54,92 @@ try {
             corner: s.getPropertyValue("corner-shape"),
           };
         };
-        const grid = document.querySelector(".work-gallery"),
-          nav = document.querySelector(".studio-nav");
+        const nav = document.querySelector(".studio-nav");
+        const title = document.querySelector(".gallery-intro h1");
+        const intro = document.querySelector(".gallery-intro p");
+        const icons = [...document.querySelectorAll("#arc button")].filter(
+          (button) =>
+            getComputedStyle(button).visibility !== "hidden" && button.getClientRects().length,
+        );
         return {
           overflow: document.documentElement.scrollWidth > innerWidth,
-          columns: getComputedStyle(grid).gridTemplateColumns.split(" ").length,
-          gap: parseFloat(getComputedStyle(grid).gap),
-          grid: box(grid),
           nav: box(nav),
-          navPadding: getComputedStyle(nav).paddingInlineStart,
-          headline: document.querySelector("h1").textContent.replace(/\s+/g, " ").trim(),
-          title: style(document.querySelector("h1")),
-          emphasis: style(
-            document.querySelector("h1 .display-emphasis") || document.querySelector("h1"),
-          ),
-          body: style(document.querySelector(".gallery-intro p")),
-          background: getComputedStyle(document.body).backgroundColor,
+          headline: title.textContent,
+          title: { ...box(title), ...style(title) },
+          body: { ...box(intro), ...style(intro) },
           controls: [...nav.querySelectorAll("a, button")]
             .filter((e) => e.getClientRects().length)
             .map(box),
-          cards: [...document.querySelectorAll(".gallery-card")].map((card) => ({
-            ...box(card),
-            ...style(card),
-            stage: box(card.querySelector(".gallery-stage")),
-            stageBackground: getComputedStyle(card.querySelector(".gallery-stage")).backgroundColor,
-            image: box(card.querySelector(".gallery-mockup")),
-            imageLoaded: [...card.querySelectorAll(".gallery-stage img")].every(
-              (image) => image.naturalWidth > 0,
-            ),
-            icon: box(card.querySelector(".app-icon")),
-            summary: box(card.querySelector(".gallery-summary")),
-            name: box(card.querySelector('[data-slot="card-title"]')),
-            metadata: box(card.querySelector(".gallery-meta")),
-            description: box(card.querySelector('[data-slot="card-description"]')),
-            release: box(card.querySelector(".gallery-release")),
+          icons: icons.map((button) => ({
+            ...box(button),
+            selected: button.getAttribute("aria-pressed") === "true",
+            loaded: button.querySelector("img").naturalWidth > 0,
+          })),
+          name: box(document.querySelector("#name")),
+          prev: box(document.querySelector("#prev")),
+          next: box(document.querySelector("#next")),
+          preview: box(document.querySelector("#art img")),
+          previewLoaded: document.querySelector("#art img").naturalWidth > 0,
+          rows: [...document.querySelectorAll("#works .row[data-product-id]")].map((row) => ({
+            ...box(row),
+            icon: box(row.querySelector("img")),
+            platform: box(row.querySelector(".gallery-platform")),
+            clipped: row.scrollWidth > row.clientWidth + 1,
           })),
         };
       });
-      assert.equal(result.overflow, false, `${entry.locale}@${width}: page overflow`);
-      assert.equal(result.columns, width > 760 ? 2 : 1);
-      assert.equal(result.gap, width > 760 ? 16 : 12);
-      assert.equal(result.background, "rgb(255, 255, 255)");
-      assert.equal(result.headline, entry.headline);
-      assert.match(result.body.font, /Open Sans Variable/);
-      assert.match(result.title.font, entry.locale === "en" ? /EB Garamond/ : /Open Sans Variable/);
-      if (entry.locale === "en") assert.match(result.emphasis.font, /Cormorant Garamond/);
-      const gutter = width <= 760 ? 16 : Math.max(24, (width - 1360) / 2);
-      assert.ok(Math.abs(result.grid.left - gutter) < 1, `${entry.locale}@${width}: grid gutter`);
-      assert.ok(result.nav.width <= 900 && result.nav.left >= 15);
-      assert.equal(result.navPadding, width <= 640 ? "12px" : "20px");
+      const label = `${entry.locale}@${width}`;
+      assert.equal(result.overflow, false, `${label}: page overflow`);
+      assert.equal(result.headline.replace(/\s/g, ""), entry.headline.replace(/\s/g, ""), label);
+      assert.ok(parseFloat(result.title.size) > parseFloat(result.body.size), label);
+      assert.ok(result.nav.bottom <= result.title.top, `${label}: navigation overlaps headline`);
+      assert.ok(result.title.bottom <= result.body.top, `${label}: headline overlaps intro`);
       for (const control of result.controls) {
         assert.ok(
-          control.left >= result.nav.left && control.right <= result.nav.right,
-          `${entry.locale}@${width}: navigation clipping`,
+          control.left >= -1 && control.right <= width + 1,
+          `${label}: navigation clipping`,
         );
       }
-      for (const card of result.cards) {
-        assert.equal(card.radius, width <= 620 ? "24px" : "28px");
-        assert.ok(card.imageLoaded);
-        assert.equal(card.stageBackground, "rgba(0, 0, 0, 0)");
-        assert.equal(card.icon.width, 64, `${entry.locale}@${width}: app icon size`);
-        assert.equal(card.icon.height, 64);
-        assert.ok(Math.abs(card.name.left - card.icon.right - 16) < 1);
-        assert.ok(Math.abs(card.metadata.left - card.name.left) < 1);
-        assert.ok(Math.abs(card.metadata.top - card.name.bottom - 8) < 1);
-        assert.ok(Math.abs(card.description.top - card.summary.bottom - 16) < 1);
-        assert.ok(Math.abs(card.description.left - card.summary.left) < 1);
-        assert.ok(card.release.top >= card.description.bottom + 15);
-        for (const content of [card.name, card.metadata, card.description, card.release]) {
-          assert.ok(content.left >= card.left && content.right <= card.right);
-          assert.ok(content.top >= card.top && content.bottom <= card.bottom);
-        }
+      const selected = result.icons.filter((icon) => icon.selected);
+      assert.equal(selected.length, 1, label);
+      assert.ok(
+        Math.abs(selected[0].left + selected[0].right - width) < 2,
+        `${label}: selected icon centered`,
+      );
+      assert.ok(result.icons.length >= 5 && result.icons.length <= entry.products.length, label);
+      if (width >= 1024) assert.equal(result.icons.length, entry.products.length, label);
+      for (const icon of result.icons) {
+        assert.ok(icon.loaded && icon.width > 0, label);
+        assert.ok(icon.left >= -1 && icon.right <= width + 1, `${label}: icon clipped`);
+        assert.ok(icon.top >= result.body.bottom, `${label}: icon overlaps intro`);
+      }
+      assert.ok(
+        result.prev.right <= result.name.left && result.name.right <= result.next.left,
+        `${label}: feature controls overlap`,
+      );
+      assert.ok(result.previewLoaded && result.preview.width > 0, label);
+      assert.ok(result.preview.top > result.name.bottom, label);
+      assert.equal(result.rows.length, entry.products.length, label);
+      for (const [i, row] of result.rows.entries()) {
         assert.ok(
-          Math.abs(card.image.width - card.stage.width) < 1 &&
-            Math.abs(card.image.height - card.stage.height) < 1,
-          `${entry.locale}@${width}: media stays inside its frame`,
+          !row.clipped && row.left >= 0 && row.right <= width + 1,
+          `${label}: row ${i} clipped`,
         );
+        assert.ok(
+          row.top >= (i ? result.rows[i - 1] : result.preview).bottom - 1,
+          `${label}: row ${i} overlaps content`,
+        );
+        assert.ok(row.icon.width > 0 && row.icon.right < row.platform.left, label);
+        assert.ok(Math.abs(row.icon.left - result.rows[0].icon.left) < 1, label);
       }
-      if (width > 760) assert.ok(Math.abs(result.cards[0].width - result.grid.width) < 1);
       matrix.push({ locale: entry.locale, width, ...result });
       if ([390, 1440].includes(width) && ["en", "zh-Hans"].includes(entry.locale)) {
         await page.screenshot({
           path: path.join(evidence, `home-${entry.locale}-${width}.jpg`),
           fullPage: true,
         });
-        await page.locator('[data-product-id="gosleep"] .gallery-caption').screenshot({
-          path: path.join(evidence, `caption-${entry.locale}-${width}.jpg`),
+        await page.locator('#works [data-product-id="gosleep"]').screenshot({
+          path: path.join(evidence, `row-${entry.locale}-${width}.jpg`),
         });
       }
     }
@@ -178,7 +178,7 @@ try {
     JSON.stringify({ matrix, fonts, playingStyle, errors }, null, 2) + "\n",
   );
   console.log(
-    `${matrix.length} visual-system cases passed; local fonts, type, spacing, cards and navigation verified.`,
+    `${matrix.length} visual-system cases passed; local fonts, type, spacing, icon arc, index and navigation verified.`,
   );
 } finally {
   await browser.close();
