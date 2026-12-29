@@ -68,7 +68,7 @@ if (updated) {
 const archive = guideArchiveContent($);
 const locale = $("html").attr("lang") || catalogLocale;
 const guide = { ...entry, title: archive.title };
-const product = storyProduct(id);
+const product = storyProduct(id, locale);
 const catalog = productGuides(id, catalogLocale);
 const source = productSource(id, locale);
 const languages =

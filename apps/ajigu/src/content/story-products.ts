@@ -20,16 +20,19 @@ export const storyProducts = {
   typenote: ["TypeNote", ["Mac"]],
   loglift: ["LogLift", ["Mac"]],
   deskdeck: ["MacSpacey", ["Mac"]],
-  walkbox: ["走走看", ["iPhone"]],
+  walkbox: [walkbox[0].heading, ["iPhone"]],
   nameplate: ["Nameplate Studio", ["Web"]],
 } as const;
 export type StoryProduct = keyof typeof storyProducts;
 export const storyProductIds = Object.keys(storyProducts) as StoryProduct[];
 
-export function storyProduct(id: StoryProduct): ProductIdentity {
+export function storyProduct(id: StoryProduct, locale = "en"): ProductIdentity {
   return {
     id,
-    name: storyProducts[id][0],
+    name:
+      id === "walkbox"
+        ? (walkbox.find((page) => page.locale === normalizeLocale(locale)) ?? walkbox[0]).heading
+        : storyProducts[id][0],
     icon: `/studio/icons/${id}.webp`,
     art: `/studio/products/${id}-mockup.webp`,
   };

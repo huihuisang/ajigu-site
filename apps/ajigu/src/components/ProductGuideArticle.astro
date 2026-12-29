@@ -17,7 +17,7 @@ interface Props {
 }
 const { guide } = Astro.props;
 const { id, locale } = guide;
-const product = storyProduct(id);
+const product = storyProduct(id, locale);
 const source = productSource(id, locale);
 const catalog = productGuides(id, locale);
 const markdown = guide.markdown;

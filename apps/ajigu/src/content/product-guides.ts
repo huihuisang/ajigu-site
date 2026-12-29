@@ -5,7 +5,7 @@ import { guideIndexContent } from "@ajigu/site-kit/guide-indexes";
 import { normalizeLocale } from "@ajigu/site-kit/copy";
 import { getStoryCopy } from "@ajigu/site-kit/story-copy";
 import type { GuideCatalog, GuideEntry, LanguageLink } from "@ajigu/site-kit/models";
-import { productSource, storyProductIds, storyProducts, type StoryProduct } from "./story-products";
+import { productSource, storyProductIds, storyProduct, type StoryProduct } from "./story-products";
 import { tutuGuides } from "../products/tutu/content/guides";
 import { tutuEditorialRoutes, tutuGuideLocales } from "../products/tutu/content/editorials";
 import { extraGuides } from "./dailyapod-extra-guides";
@@ -481,7 +481,7 @@ export function productGuides(id: StoryProduct, requestedLocale: string): GuideC
   const href = catalogPath(id, locale);
   const copy = getStoryCopy(locale);
   const product = productSource(id, locale);
-  let title = `${storyProducts[id][0]} · ${copy.guides}`;
+  let title = `${storyProduct(id, locale).name} · ${copy.guides}`;
   let description = product.intro;
   let version: string | undefined;
   const generated = generatedGuides(id, locale);

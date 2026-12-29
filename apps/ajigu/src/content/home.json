@@ -68,7 +68,7 @@
       },
       {
         "id": "walkbox",
-        "name": "走走看",
+        "name": "WalkBox",
         "url": "/walkbox/",
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
@@ -807,7 +807,7 @@
       },
       {
         "id": "walkbox",
-        "name": "走走看",
+        "name": "ウォークボックス",
         "url": "/walkbox/ja/",
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",
@@ -1046,7 +1046,7 @@
       },
       {
         "id": "walkbox",
-        "name": "走走看",
+        "name": "워크박스",
         "url": "/walkbox/ko/",
         "art": "walkbox-mockup.webp",
         "icon": "walkbox.webp",

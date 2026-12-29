@@ -460,10 +460,12 @@ try {
     const homeRoute = detail.route.slice("/walkbox".length);
     await page.goto(preview.origins.ajigu + homeRoute, { waitUntil: "networkidle" });
     const card = page.locator('[data-product-id="walkbox"]');
+    await expect(card).toHaveAccessibleName(detail.heading);
     await expect(card.locator(".gallery-release")).toHaveText(/\S/);
     await expect(card.locator("time,.gallery-pricing")).toHaveCount(0);
     await card.click();
     await page.waitForURL(preview.origins.ajigu + detail.route);
+    await expect(page).toHaveTitle(detail.metadata.title);
     await expect(page.locator("html")).toHaveAttribute("lang", detail.locale);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       "href",

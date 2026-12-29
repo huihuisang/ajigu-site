@@ -19,7 +19,7 @@ interface Props {
   locale: string;
 }
 const { id, locale } = Astro.props;
-const product = storyProduct(id);
+const product = storyProduct(id, locale);
 const source = productSource(id, locale);
 const catalog = productGuides(id, locale);
 const copy = getStoryCopy(locale);

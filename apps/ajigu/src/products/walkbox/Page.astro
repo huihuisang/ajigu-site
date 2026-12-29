@@ -15,7 +15,7 @@ const { page } = Astro.props;
   page={page}
   catalog={productGuides("walkbox", page.locale)}
   platforms={storyProducts.walkbox[1]}
-  product={product}
+  product={{ ...product, name: page.heading }}
 >
   <p slot="workflow-media" class="walkbox-caption">
     {page.previewCaption}
