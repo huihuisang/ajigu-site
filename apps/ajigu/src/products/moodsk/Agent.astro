@@ -1,0 +1,348 @@
+---
+import { LinkButton } from "@ajigu/ui/components/link-button";
+import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
+import { productGuides } from "../../content/product-guides";
+import { resourceMetadata } from "../../content/resource-meta";
+import { productSource, storyProduct } from "../../content/story-products";
+import { agentCopy, moodskAgentPath } from "./content/agent";
+import type pages from "./content/pages.json";
+
+interface Props {
+  page: (typeof pages)[number];
+}
+
+const { page } = Astro.props;
+const locale = page.locale as keyof typeof agentCopy;
+const copy = agentCopy[locale];
+const route = moodskAgentPath(page.route);
+const product = storyProduct("moodsk");
+const source = productSource("moodsk", locale);
+const languages = page.languages.map((language) => ({
+  ...language,
+  href: moodskAgentPath(language.href),
+}));
+const metadata = resourceMetadata({
+  route,
+  title: copy.title,
+  description: copy.intro,
+  languages,
+  product: "moodsk",
+});
+---
+
+<ProductStoryLayout
+  {product}
+  {metadata}
+  {locale}
+  {route}
+  {languages}
+  productRoute={source.route}
+  intro={source.intro}
+  guideHref={productGuides("moodsk", locale).href}
+>
+  <main id="main" class="agent">
+    <div class="intro">
+      <div class="pair" aria-hidden="true">
+        <img width="80" height="80" src="/studio/icons/moodsk.webp" alt="" />
+        <svg viewBox="0 0 78 30" width="78" height="30">
+          <path
+            d="M3 15h72"
+            stroke="#c3bbc0"
+            stroke-dasharray="1 7"
+            stroke-width="3"
+            stroke-linecap="round"
+          />
+          <path d="M39 2Q40 14 52 15Q40 16 39 28Q38 16 26 15Q38 14 39 2" fill="#efae37" />
+        </svg>
+        <div class="console">
+          <svg viewBox="0 0 48 48" width="48" height="48">
+            <path
+              d="M8 12l12 12L8 36M24 36h15"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="4.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+      </div>
+      <h1>{copy.title}</h1>
+      <p>{copy.intro}</p>
+      <a class="skill" href="/moodsk/assets/agent/SKILL.md" download="SKILL.md">
+        <svg
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+        </svg>
+        {copy.skill}
+      </a>
+      <small>{copy.status}</small>
+    </div>
+    <section>
+      <h2>{copy.setup}</h2>
+      <div>
+        <p class="note">{copy.availability}</p>
+        <ol>
+          {copy.steps.map((text, i) => (
+            <li>
+              <span aria-hidden="true">{i + 1}</span>
+              {text}
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+    <section>
+      <h2>{copy.commands}</h2>
+      <div>
+        <p>{copy.example}</p>
+        <div class="terminal">
+          <div class="bar">
+            <span aria-hidden="true"></span>
+            <button hidden data-done={copy.copied}>
+              {copy.copy}
+            </button>
+          </div>
+          <pre><code>{'moodsk status --json\nmoodsk theme search "ocean"\nmoodsk theme apply THEME_ID'}</code></pre>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>{copy.permissions}</h2>
+      <p>{copy.control}</p>
+    </section>
+    <div id="download">
+      <LinkButton {...page.actions[0]} />
+    </div>
+  </main>
+</ProductStoryLayout>
+<script>
+  const button = document.querySelector<HTMLButtonElement>(".terminal button");
+  const code = document.querySelector<HTMLElement>(".terminal code");
+  if (button && code && navigator.clipboard) {
+    button.hidden = false;
+    const label = button.textContent;
+    button.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(code.textContent ?? "");
+        button.textContent = button.dataset.done ?? label;
+        setTimeout(() => (button.textContent = label), 1800);
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(code);
+        window.getSelection()?.removeAllRanges();
+        window.getSelection()?.addRange(range);
+      }
+    };
+  }
+</script>
+<style>
+  .agent {
+    width: min(88%, 880px);
+    margin: auto;
+    color: #25262a;
+    font: 16px/1.8 var(--font-body);
+    padding-block: clamp(64px, 8vw, 106px) 80px;
+  }
+  .intro {
+    text-align: center;
+    margin: auto;
+    padding-bottom: clamp(56px, 8vw, 94px);
+  }
+  .pair {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 32px;
+  }
+  .pair img,
+  .console {
+    width: clamp(64px, 8vw, 86px);
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 24%;
+    box-shadow:
+      0 8px 16px -6px #25375945,
+      0 1px 2px #202b3824;
+    transition: transform 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.5);
+  }
+  .pair img {
+    transform: rotate(-9deg);
+  }
+  .console {
+    transform: rotate(9deg);
+    display: grid;
+    place-items: center;
+    color: white;
+    background: linear-gradient(150deg, #484b52, #14151a 80%);
+    border: 3px solid #d8d9db;
+    box-shadow:
+      inset 0 1px 2px #fff4,
+      0 9px 18px -6px #13192860;
+  }
+  .pair:hover :is(img, .console) {
+    transform: translateY(-5px);
+  }
+  .agent h1,
+  .agent h2 {
+    font-family: var(--font-body);
+    font-weight: 650;
+    letter-spacing: -0.045em;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  .agent h1 {
+    font-size: clamp(32px, 6vw, 60px);
+  }
+  .agent h2 {
+    font-size: clamp(22px, 3vw, 28px);
+  }
+  .agent p,
+  .agent li {
+    color: #565960;
+    text-wrap: pretty;
+  }
+  .intro p {
+    max-width: 36em;
+    margin: 18px auto 28px;
+    font-size: clamp(16px, 1.6vw, 19px);
+    line-height: 1.7;
+    text-wrap: balance;
+  }
+  .agent .skill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 48px;
+    padding: 10px 24px;
+    color: white;
+    background: #24252a;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 550;
+    transition: transform 0.2s;
+  }
+  .skill:hover {
+    transform: translateY(-2px);
+  }
+  .intro small {
+    display: block;
+    margin-top: 14px;
+    color: #72747a;
+    font-size: 13px;
+  }
+  .intro small:before {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin: 0 8px 2px 0;
+    background: #efb039;
+    border-radius: 50%;
+  }
+  .agent section {
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    gap: 24px;
+    padding: 48px 0;
+    border-top: 1px solid #e8e7e5;
+  }
+  .agent section div {
+    min-width: 0;
+  }
+  .agent ol {
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 20px;
+  }
+  .agent li {
+    display: flex;
+    gap: 14px;
+  }
+  .agent li span {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #f1f2f4;
+    color: #3d424b;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .terminal {
+    margin-top: 20px;
+    border-radius: 16px;
+    color: #f4f6fb;
+    background: #202127;
+    padding: 14px 18px 22px;
+  }
+  .bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 24px;
+    margin-bottom: 14px;
+  }
+  .bar span {
+    margin-left: 14px;
+    width: 9px;
+    height: 9px;
+    background: #ffbd46;
+    box-shadow:
+      -14px 0 #ff635e,
+      14px 0 #32c950;
+    border-radius: 50%;
+  }
+  .bar button {
+    color: #eee;
+    font-size: 13px;
+    cursor: pointer;
+    padding: 6px 0 6px 12px;
+  }
+  .terminal pre {
+    overflow: auto;
+    font:
+      clamp(12px, 2vw, 14px)/2 ui-monospace,
+      monospace;
+  }
+  #download {
+    text-align: center;
+  }
+  @media (max-width: 690px) {
+    .agent section {
+      grid-template-columns: 1fr;
+      gap: 18px;
+      padding: 34px 0;
+    }
+    .agent {
+      font-size: 15px;
+    }
+    .intro {
+      padding-bottom: 44px;
+    }
+    .pair {
+      margin-bottom: 26px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pair img,
+    .console,
+    .skill {
+      transition: none !important;
+    }
+  }
+</style>

@@ -72,6 +72,7 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
     ...tutuGuides.flat(),
     ...["", "zh-hans/", "zh-hant/", "ja/", "ko/"].map((locale) => `/tutu/shortcuts/${locale}`),
     ...moodskGuides.flat(),
+    ...["", "zh-hans/", "ja/", "ko/"].map((locale) => `/moodsk/${locale}agent/`),
     ...["apod-iphone-wallpaper", "apod-image-copyright"].flatMap((slug) =>
       ["", "zh-hans/", "zh-hant/", "ja/", "ko/"].map((locale) => `/dailyapod/guides/${slug}/${locale}`)
     ),

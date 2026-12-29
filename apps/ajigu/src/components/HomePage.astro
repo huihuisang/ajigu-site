@@ -2,6 +2,7 @@
 import { migrateContent } from "@ajigu/site-kit/urls";
 import { explicitLanguageHref } from "@ajigu/site-kit/scripts/language";
 import pages from "../content/home.json";
+import { FooterIconPlay } from "@ajigu/site-kit/components/FooterIconPlay";
 import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
 import { getCopy } from "@ajigu/site-kit/copy";
 
@@ -194,6 +195,9 @@ const list = products.slice(center).concat(products.slice(0, center));
       ))}
     </section>
   </main>
+  <div class="studio-shell">
+    <FooterIconPlay client:visible locale={page.locale} appIds={list.map((app) => app.id)} />
+  </div>
   <footer>
     <div class="footer-inner">
       <span>© ajigu studio</span>

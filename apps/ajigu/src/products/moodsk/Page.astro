@@ -12,6 +12,7 @@ import type pages from "./content/pages.json";
 import product from "./content/product.json";
 import story from "./content/story.json";
 import { filmSources } from "./content/film";
+import { agentCopy, moodskAgentPath } from "./content/agent";
 import { moodskFeaturePreviews } from "./content/preview";
 
 interface Props {
@@ -121,6 +122,11 @@ const metadata = {
       <Fragment slot="actions">
         <LinkButton {...storeAction} />
         <LinkButton href="#features" label={copy.featureAction} variant="outline" />
+        <LinkButton
+          href={moodskAgentPath(Astro.props.page.route)}
+          label={agentCopy[locale].link}
+          variant="ghost"
+        />
       </Fragment>
       <div slot="art" class="moodsk-hero-art">
         <div class="film-stage">
