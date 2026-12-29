@@ -21,9 +21,12 @@ const languageScript = languageRedirectScript(languages);
     {languageScript && <script is:inline set:html={languageScript} />}
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{metadata.title}</title>
-    {metadata.meta.map((tag) => (
-      <meta {...tag} />
-    ))}
+    <meta name="theme-color" content="#fffefb" />
+    {metadata.meta
+      .filter((tag) => tag.name !== "theme-color")
+      .map((tag) => (
+        <meta {...tag} />
+      ))}
     {metadata.links.map((tag) => (
       <link {...tag} />
     ))}

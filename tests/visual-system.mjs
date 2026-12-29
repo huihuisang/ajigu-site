@@ -55,6 +55,11 @@ try {
           };
         };
         const nav = document.querySelector(".studio-nav");
+        for (const element of [document.body, document.querySelector(".studio-design")]) {
+          if (getComputedStyle(element).backgroundColor !== "rgb(255, 254, 251)") {
+            throw new Error("Unexpected page background");
+          }
+        }
         const footer = document.querySelector("footer");
         const links = [...footer.querySelectorAll("a")];
         for (const row of document.querySelectorAll("#works .row")) {

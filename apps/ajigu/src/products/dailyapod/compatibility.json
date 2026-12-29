@@ -91,7 +91,7 @@
   ],
   "compatibility": {
     "006457a8747962bd1d5a650d6b9a5365.txt": "6a87e643fe97d21bc41409193907568cb2856c231e6beb791e251b3f81dd11e0",
-    "404.html": "85a347df64d398f7c566a6352b7a9ad2d101b5051e8727ae4ff95714e9a9052b",
+    "404.html": "a3bf5d085280bef8bfc9e437bae4723b7958484d6ca2f05f05043e7cf33c645f",
     "CNAME": "1169c0097ae0ad4fd5ff40b78d5cad3f236ddd76d73aebed0394ac5a817451ac",
     "assets/ajigu-logo.png": "ce5eadb6f5a41f24c93400c052442943806ab9dde08297da16e7c6cbd8d1cc27",
     "assets/app-icon.png": "c5dea1f1d56dd3a23beaad966939cc113ff3914ff1ebbc7aca8310b84c7dea55",
@@ -130,7 +130,7 @@
     "reveal.js": "d39bdd6eaffb046f0a102031c097c3d0107ea4de7f04989406bb1a13972d94dd",
     "robots.txt": "a97065c870f98e0474cdec349f10b5f305455a7998e7265251ab04e1be94ee4b",
     "sitemap.xml": "2a393b2684009ae6eb639f6cd516f6af96f5fb140db8c2e0f3e6c4baf0f0ac88",
-    "styles.css": "16824b0fc289e13dbdafdc2c5e1271ad60cca5707969a3e37123c17e5e9178d6"
+    "styles.css": "eb44ba9d7a225662efaa90b6d1827a2da7440e34cf722332377caf4e874ef654"
   },
   "legacyStudio": {
     "studio/style.css": "626b5c4ff0b19f0c339816a6b785231182e55bdb0f19dd2dddbb9efa101415fa",

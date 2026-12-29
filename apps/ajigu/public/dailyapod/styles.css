@@ -280,8 +280,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent-2); out
 .related-guides h2 { font-size: 1.5rem; margin-bottom: 24px; }
 .related-guides h3 { font-size: 1.15rem; }
 @media (prefers-color-scheme: light) {
-  :root { color-scheme: light; --bg: #f8f9fd; --bg-soft: #eef0f8; --ink: #182036; --muted: #505b73; --card: #fff; --line: #d8deeb; --accent: #5e4cc4; --accent-2: #006e73; }
-  .stars { background: radial-gradient(1200px 600px at 80% -10%, rgba(139,124,246,.08), transparent 60%), var(--bg); }
+  :root { color-scheme: light; --bg: #fffefb; --bg-soft: #eef0f8; --ink: #182036; --muted: #505b73; --card: #fff; --line: #d8deeb; --accent: #5e4cc4; --accent-2: #006e73; }
+  .stars { background: var(--bg); }
   .button.primary { background: linear-gradient(120deg, #aaa0ff, #70e0d9); }
 }
 @media (max-width: 760px) {
