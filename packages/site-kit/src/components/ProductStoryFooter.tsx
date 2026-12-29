@@ -1,7 +1,6 @@
 import type { LanguageLink, Link } from "../models";
 import { AppIcon } from "./AppIcon";
 import { StudioSignature } from "./StudioSignature";
-import { FooterIconPlay } from "./FooterIconPlay";
 import { getCopy } from "../copy";
 import { getStoryCopy } from "../story-copy";
 import { explicitLanguageHref, saveLanguagePreference } from "../scripts/language";
@@ -187,7 +186,6 @@ export function ProductStoryFooter({
             </div>
           </div>
         </div>
-        {landing && <FooterIconPlay locale={locale} productId={id} />}
         <div className="story-footer-bottom">
           <div className="footer-signature">
             <p>{copyright || `© 2026 ${name}`}</p>
