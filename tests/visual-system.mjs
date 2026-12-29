@@ -172,6 +172,32 @@ try {
       }
     }
   }
+  // Delay one preview so a later selection finishes first.
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  const slow = "**/gallery/typenote-mockup.webp";
+  let release;
+  const gate = new Promise((resolve) => {
+    release = resolve;
+  });
+  await page.route(slow, async (route) => {
+    await gate;
+    await route.continue();
+  });
+  await page.goto(preview.origins.ajigu + "/", { waitUntil: "domcontentloaded" });
+  await page.waitForSelector("#art img");
+  await page.locator("#next").click();
+  assert.equal(await page.locator("#art img").getAttribute("src"), "/gallery/deskdeck-mockup.webp");
+  assert.equal(await page.locator("#art").evaluate((el) => el.getAnimations().length), 0);
+  await page.locator("#next").click();
+  await page.waitForSelector('#art img[src="/gallery/tutu-mockup.webp"]');
+  const loaded = page.waitForResponse(slow);
+  release();
+  await (await loaded).finished();
+  await page.waitForLoadState("networkidle");
+  assert.equal(await page.locator("#art img").getAttribute("src"), "/gallery/tutu-mockup.webp");
+  assert.equal(await page.locator("#name").innerText(), "TUTU");
+  await page.unroute(slow);
+  await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto(preview.origins.typenote + "/?lang=en", { waitUntil: "networkidle" });
   await page.waitForFunction(() => !document.querySelector('[data-note="3"]').disabled);
   const playingStyle = await page.locator('[data-note="3"]').evaluate(

@@ -6,7 +6,19 @@ const products = arc.map((button) =>
 );
 let i = arc.findIndex((b) => b.getAttribute("aria-pressed") === "true");
 arc.forEach((b, j) => (b.onclick = () => choose(j)));
-function choose(k) {
+let displayed = i;
+let selection = 0;
+function warmNeighbors() {
+  for (const offset of [-1, 1]) {
+    const image = new Image();
+    image.fetchPriority = "low";
+    image.src = products[(displayed + offset + products.length) % products.length].dataset.shot;
+  }
+}
+warmNeighbors();
+
+async function choose(k) {
+  const request = ++selection;
   i = (k + arc.length) % arc.length;
   const x = products[i];
   arc.forEach((b, j) => {
@@ -27,12 +39,32 @@ function choose(k) {
     b.classList.toggle("far", Math.abs(d) > 2);
     b.setAttribute("aria-pressed", !d);
   });
+  const art = $("art");
+  if (i === displayed) {
+    art.removeAttribute("aria-busy");
+    return;
+  }
+
+  // Keep the visible screenshot, title and links together until the next frame is ready.
+  art.setAttribute("aria-busy", "true");
+  const preview = new Image(1600, 1200);
+  preview.alt = x.getAttribute("aria-label");
+  preview.src = x.dataset.shot;
+  try {
+    await preview.decode();
+  } catch {
+    if (request === selection) choose(displayed);
+    return;
+  }
+  if (request !== selection) return;
+  displayed = i;
+  art.replaceChildren(preview);
+  art.removeAttribute("aria-busy");
+  warmNeighbors();
   for (const id of ["open", "art", "name"]) $(id).setAttribute("href", x.getAttribute("href"));
   $("name").textContent = x.getAttribute("aria-label");
   $("desc").textContent = x.dataset.description;
 
-  $("art").firstElementChild.src = x.dataset.shot;
-  $("art").firstElementChild.alt = x.getAttribute("aria-label");
   $("art").style.setProperty(
     "--wash",
     [
@@ -48,7 +80,7 @@ function choose(k) {
     ][i],
   );
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
-    for (const id of ["name", "desc", "art"])
+    for (const id of ["name", "desc"])
       $(id).animate(
         [
           { opacity: 0, transform: "translateY(10px)" },
