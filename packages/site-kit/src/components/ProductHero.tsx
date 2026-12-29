@@ -61,7 +61,7 @@ export function ProductHero({
           art
         ) : (
           <img
-            src={`/studio/products/${id}-mockup.webp`}
+            src={`/gallery/${id}-mockup.webp`}
             alt={name}
             width="1600"
             height="1200"

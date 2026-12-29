@@ -7,7 +7,7 @@ const pictures = [
     width: 1206,
     height: 2622,
   })),
-  { src: "/studio/products/dailyapod-mockup.webp", width: 1600, height: 1200 },
+  { src: "/gallery/dailyapod-mockup.webp", width: 1600, height: 1200 },
   ...["moon", "moon-widget", "moon-countdown"].map((view) => ({
     src: `/studio/screens/dailyapod-${view}.webp`,
     width: 1206,

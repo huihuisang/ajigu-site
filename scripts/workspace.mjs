@@ -40,7 +40,13 @@ export async function preparePublic(name) {
     ]) {
       await cp(path.join(locations.root, entry), path.join(locations.public, entry), {
         recursive: true,
-        filter: (source) => !source.startsWith(path.join(locations.root, "nameplate/about")),
+        filter: (source) =>
+          !source.startsWith(path.join(locations.root, "nameplate/about")) &&
+          // The editor consumes the WebP templates. Keep their PNG masters in source only.
+          !(
+            path.dirname(source) === path.join(locations.root, "nameplate/assets/templates") &&
+            source.endsWith(".png")
+          ),
       });
     }
     for (const folder of ["gallery", "explore", "macspacey"]) {
@@ -55,11 +61,21 @@ export async function preparePublic(name) {
       recursive: true,
     });
   }
-  await cp(
-    path.join(locations.root, "apps/ajigu/public/gallery"),
-    path.join(locations.public, "studio/products"),
-    { recursive: true },
-  );
+  // Keep URLs used by earlier product pages, without mirroring the entire gallery.
+  for (const file of [
+    "dailyapod-mockup.webp",
+    "loglift-mockup.webp",
+    "nameplate-mockup.webp",
+    "typenote-mockup.webp",
+    "walkbox-mockup.webp",
+    "gosleep-report.webp",
+    "moodsk-current.webp",
+  ]) {
+    await cp(
+      path.join(locations.root, "apps/ajigu/public/gallery", file),
+      path.join(locations.public, "studio/products", file),
+    );
+  }
   await cp(
     path.join(locations.root, "design/mockups/screens"),
     path.join(locations.public, "studio/screens"),

@@ -345,7 +345,7 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
         guide.title,
         guide.description,
         guide.steps,
-        "/studio/products/gosleep-report.webp",
+        "/gallery/gosleep-report.webp",
         undefined,
         true,
       ),
@@ -530,7 +530,7 @@ export function productGuides(id: StoryProduct, requestedLocale: string): GuideC
         href: target,
         cover:
           id === "gosleep"
-            ? "/studio/products/gosleep-report.webp"
+            ? "/gallery/gosleep-report.webp"
             : "/studio/screens/typenote-library.webp",
         title: $("h1").first().text(),
         description: summary,

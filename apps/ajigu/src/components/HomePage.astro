@@ -56,6 +56,8 @@ const products = page.products
     description: p.id === "moodsk" ? moodskGallerySummary(page.locale) : p.description,
     shot: "/gallery/" + gallery[p.id as keyof typeof gallery].file,
   }));
+const previewSources = (shot: string) =>
+  `${shot.replace("/gallery/", "/gallery/compact/")} 900w, ${shot} 1600w`;
 const center = products.findIndex((p) => p.id === "deskdeck");
 const current = products[center];
 const list = products.slice(center).concat(products.slice(0, center));
@@ -183,7 +185,15 @@ const platforms = [
         {more} ↗
       </a>
       <a id="art" href={current.url}>
-        <img width="1600" height="1200" draggable="false" src={current.shot} alt={current.name} />
+        <img
+          width="1600"
+          height="1200"
+          draggable="false"
+          src={current.shot}
+          srcset={previewSources(current.shot)}
+          sizes="(max-width: 700px) 95vw, 810px"
+          alt={current.name}
+        />
       </a>
     </section>
     <section id="works">
@@ -198,6 +208,7 @@ const platforms = [
           data-product-id={p.id}
           data-description={p.description}
           data-shot={p.shot}
+          data-srcset={previewSources(p.shot)}
           aria-label={p.name}
         >
           <img src={"/studio/icons/" + p.id + ".webp"} width="44" height="44" alt="" />

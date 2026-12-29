@@ -10,6 +10,11 @@ test("gallery mockups retain a transparent canvas", async () => {
   const gallery = await readJSON("apps/ajigu/src/content/gallery.json");
   for (const [product, { file }] of Object.entries(gallery)) {
     const bytes = await readFile(new URL(`apps/ajigu/public/gallery/${file}`, root));
+    const compact = await readFile(new URL(`apps/ajigu/public/gallery/compact/${file}`, root));
+    assert.ok(compact.length < bytes.length, product);
+    assert.equal(compact.readUIntLE(24, 3) + 1, 900);
+    assert.equal(compact.readUIntLE(27, 3) + 1, 675);
+    assert.ok(compact[20] & 0x10, product);
     assert.equal(bytes.subarray(12, 16).toString(), "VP8X", product);
     assert.ok(bytes[20] & 0x10, `${product}: missing WebP alpha channel`);
   }

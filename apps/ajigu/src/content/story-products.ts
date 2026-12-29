@@ -34,7 +34,7 @@ export function storyProduct(id: StoryProduct, locale = "en"): ProductIdentity {
         ? (walkbox.find((page) => page.locale === normalizeLocale(locale)) ?? walkbox[0]).heading
         : storyProducts[id][0],
     icon: `/studio/icons/${id}.webp`,
-    art: `/studio/products/${id}-mockup.webp`,
+    art: `/gallery/${id}-mockup.webp`,
   };
 }
 

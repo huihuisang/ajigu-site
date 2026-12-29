@@ -64,7 +64,7 @@ export default function Onboarding({ locale }: { locale: string }) {
     >
       <img
         className="showcase-fallback"
-        src="/studio/products/moodsk-current.webp"
+        src="/gallery/moodsk-current.webp"
         alt="Moodsk on Mac"
         width="1600"
         height="1200"
