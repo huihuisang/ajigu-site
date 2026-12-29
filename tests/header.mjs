@@ -74,7 +74,7 @@ const inspect = (page) =>
       linkGroup: storyLinks ? box(storyLinks) : null,
       action: action ? box(action) : null,
       footerLanguages: footerLanguages ? box(footerLanguages) : null,
-      footer: box(document.querySelector(".footer-inner")),
+      footer: box(document.querySelector(".footer-inner, .studio-colophon")),
       nav: box(nav),
       trigger: trigger ? box(trigger) : null,
       language: trigger?.textContent,
