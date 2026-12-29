@@ -1,3 +1,4 @@
+import { includesPage } from "./verification-targets.mjs";
 import { visitProduct } from "./product-navigation.mjs";
 import assert from "node:assert/strict";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -192,7 +193,7 @@ try {
   const context = await browser.newContext({ locale: "en-US", reducedMotion: "reduce" });
   const page = await context.newPage();
   page.on("pageerror", (error) => errors.push(error.message));
-  for (const entry of cases) {
+  for (const entry of cases.filter(includesPage)) {
     for (const width of [1440, 1024, 768, 640, 390, 320]) {
       await page.setViewportSize({ width, height: 960 });
       await visitProduct(page, preview.origins[entry.site], entry.route);
@@ -244,10 +245,12 @@ try {
   await context.close();
   const plain = await browser.newContext({ javaScriptEnabled: false });
   const pagePlain = await plain.newPage();
-  for (const entry of cases.filter((entry) => /^en(?:-|$)/.test(entry.language))) {
+  for (const entry of cases
+    .filter(includesPage)
+    .filter((entry) => /^en(?:-|$)/.test(entry.language))) {
     for (const width of [1440, 320]) {
       await pagePlain.setViewportSize({ width, height: 960 });
-      await pagePlain.goto(preview.origins[entry.site] + entry.route, { waitUntil: "networkidle" });
+      await pagePlain.goto(preview.origins[entry.site] + entry.route, { waitUntil: "load" });
       fallback.push({ ...entry, width, ...(await inspect(pagePlain, entry, width)) });
       if (entry.site === "tutu") await pagePlain.locator("footer #faq").click();
       assert.ok(await pagePlain.locator(".faq-static article").count());

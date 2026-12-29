@@ -29,11 +29,14 @@ test("the push guard requires the verified commit for every main update", async 
   const hook = fileURLToPath(new URL("../scripts/release/pre-push", import.meta.url));
   const sha = "a".repeat(40);
   const update = (branch) => `HEAD ${sha} refs/heads/${branch} ${"0".repeat(40)}\n`;
-  const check = (input, verified = "") =>
-    spawnSync("sh", [hook], { input, env: { ...process.env, AJIGU_VERIFIED_MAIN: verified } })
-      .status;
+  const check = (input, verified = "", base = "0".repeat(40)) =>
+    spawnSync("sh", [hook], {
+      input,
+      env: { ...process.env, AJIGU_VERIFIED_MAIN: verified, AJIGU_VERIFIED_BASE: base },
+    }).status;
   assert.equal(check(update("dev")), 0);
   assert.equal(check(update("dev") + update("main")), 1);
   assert.equal(check(update("main"), "b".repeat(40)), 1);
+  assert.equal(check(update("main"), sha, "b".repeat(40)), 1);
   assert.equal(check(update("main"), sha), 0);
 });

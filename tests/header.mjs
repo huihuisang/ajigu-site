@@ -1,3 +1,5 @@
+import { ready } from "./product-navigation.mjs";
+import { includesPage } from "./verification-targets.mjs";
 import assert from "node:assert/strict";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -94,7 +96,7 @@ const inspect = (page) =>
     };
   });
 try {
-  for (const entry of cases) {
+  for (const entry of cases.filter(includesPage)) {
     for (const width of [320, 390, 1440]) {
       const context = await browser.newContext({
         viewport: { width, height: 960 },
@@ -122,7 +124,7 @@ try {
         const before = await inspect(page);
         assert.equal(before.fallback, 0, "Fallback links do not flash before hydration");
         release();
-        await page.waitForLoadState("networkidle");
+        await ready(page);
         if (!before.story) {
           assert.ok(before.trigger);
           await page.getByRole("button", { name: "Language", exact: true }).click();

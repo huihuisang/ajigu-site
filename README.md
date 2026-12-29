@@ -96,6 +96,18 @@ Running verification alone never pushes or unlocks a future push.
 `pnpm verify:core` checks peers, formatting, types, unit tests, the build and
 its output. Local `pnpm verify` also runs `pnpm verify:browser` for browser,
 layout, visual, header, contact, locale, store and redirect checks.
+Browser suites run in up to three workers. An ordinary `pnpm verify` runs
+all eight. For releases, the verifier compares the committed candidate with
+the exact origin/main commit using a NUL-delimited diff. Every release runs
+the entire core pipeline. Changes confined to known homepage, contact or
+product files run the union of their browser checks. Product checks include
+the homepage, and changes to product pages.json also check languages and
+redirects. New, removed, renamed, shared and unrecognized files, including
+test and build scripts, trigger all suites. The push hook rejects a changed
+remote base or candidate. To time the same checks without pushing, run
+`bash scripts/release/verify.sh BASE_SHA CANDIDATE_SHA` with two full commit
+IDs in the colocated repository. The first must be an ancestor of the second.
+
 GitHub Actions runs only the frozen install and `pnpm verify:core` before
 uploading the verified artifact for Pages. The local guard prevents accidental
 pushes in configured clones. It cannot enforce policy on other clones, GitHub

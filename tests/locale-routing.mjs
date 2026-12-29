@@ -98,26 +98,26 @@ async function verify(page, target, language) {
 try {
   for (const entry of cases) {
     const { context, page } = await createContext(entry);
-    await page.goto(preview.origins.ajigu + entry.route, { waitUntil: "networkidle" });
+    await page.goto(preview.origins.ajigu + entry.route, { waitUntil: "load" });
     await verify(page, entry.target, entry.language);
     matrix.push({ ...entry, url: page.url(), passed: true });
     await context.close();
   }
   for (const denied of [false, true]) {
     const { context, page } = await createContext({ browser: "ja-JP", denied });
-    await page.goto(preview.origins.ajigu + "/", { waitUntil: "networkidle" });
+    await page.goto(preview.origins.ajigu + "/", { waitUntil: "load" });
     await verify(page, "/ja/", "ja");
     await page.getByRole("button", { name: "Language", exact: true }).click();
     await page.locator('[role="menuitem"][data-language="en"]').click();
     await verify(page, "/?lang=en", "en");
     if (!denied) {
       assert.equal(await page.evaluate(() => localStorage.getItem("ajigu-language")), "en");
-      await page.goto(preview.origins.ajigu + "/", { waitUntil: "networkidle" });
+      await page.goto(preview.origins.ajigu + "/", { waitUntil: "load" });
       await verify(page, "/", "en");
       await page.getByRole("button", { name: "Language", exact: true }).click();
       await page.locator('[role="menuitem"][data-language="ja"]').click();
       await verify(page, "/ja/", "ja");
-      await page.goto(preview.origins.ajigu + "/gosleep/", { waitUntil: "networkidle" });
+      await page.goto(preview.origins.ajigu + "/gosleep/", { waitUntil: "load" });
       await verify(page, "/gosleep/ja/", "ja");
     }
     await context.close();

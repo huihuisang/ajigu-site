@@ -1,13 +1,14 @@
-// Autoplay can keep a video range request open after the page is ready.
+// Wait for eagerly hydrated controls, without waiting for unrelated video requests.
+export async function ready(page) {
+  await page.waitForLoadState("load");
+  await page.waitForFunction(() => !document.querySelector('astro-island[client="load"][ssr]'));
+  await page.evaluate(() => document.fonts.ready);
+}
 export async function visitProduct(page, origin, route) {
-  const film = route.startsWith("/macspacey/");
-  const response = await page.goto(origin + route, {
-    waitUntil: film ? "load" : "networkidle",
-  });
-  if (film) {
-    await page.locator("#film img").evaluate(async (poster) => {
-      await Promise.all([document.fonts.ready, poster.decode()]);
-    });
+  const response = await page.goto(origin + route);
+  await ready(page);
+  if (route.startsWith("/macspacey/")) {
+    await page.locator("#film img").evaluate((poster) => poster.decode());
   }
   return response;
 }

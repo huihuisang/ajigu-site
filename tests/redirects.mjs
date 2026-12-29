@@ -37,7 +37,7 @@ try {
         const pathname = new URL(old).pathname;
         const target = migrateURL(old, site);
         await page.goto(preview.redirectOrigins[site] + pathname, { waitUntil: "commit" });
-        await page.waitForURL(target, { waitUntil: "networkidle" });
+        await page.waitForURL(target, { waitUntil: "load" });
         assert.equal(await page.locator("h1").count(), 1);
         assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"), target);
         results.push({ site, from: old, to: page.url(), javaScriptEnabled });
@@ -52,7 +52,7 @@ try {
         await page.goto(preview.redirectOrigins[site] + route + query + "#faq", {
           waitUntil: "commit",
         });
-        await page.waitForURL(target, { waitUntil: "networkidle" });
+        await page.waitForURL(target, { waitUntil: "load" });
         assert.equal(page.url(), target);
         if (site === "typenote")
           await page.waitForFunction(() => document.documentElement.lang === "zh-Hans");
@@ -62,7 +62,7 @@ try {
     if (javaScriptEnabled) {
       const target = origin + "/moodsk/not-a-page/?ref=a%2Fb#unknown";
       await page.goto(preview.redirectOrigins.moodsk + "/not-a-page/?ref=a%2Fb#unknown");
-      await page.waitForURL(target, { waitUntil: "networkidle" });
+      await page.waitForURL(target, { waitUntil: "load" });
       results.push({ site: "moodsk", unknownPath: true, to: page.url(), javaScriptEnabled });
       await page.goto(
         preview.origins.gosleep + "/support/?lang=ja&tag=a&tag=b&empty=&ref=a%2Fb#contact",
@@ -70,7 +70,7 @@ try {
       await page.waitForURL(
         preview.origins.gosleep + "/ja/support/?lang=ja&tag=a&tag=b&empty=&ref=a%2Fb#contact",
         {
-          waitUntil: "networkidle",
+          waitUntil: "load",
         },
       );
       assert.equal(await page.locator("html").getAttribute("lang"), "ja");

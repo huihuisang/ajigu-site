@@ -1,3 +1,4 @@
+import { includesPage, includesProduct, homeOnly } from "./verification-targets.mjs";
 import { migrateURL } from "../packages/site-kit/config/urls.mjs";
 import { visitProduct } from "./product-navigation.mjs";
 import assert from "node:assert/strict";
@@ -48,7 +49,7 @@ const walkboxPages = JSON.parse(
     "utf8",
   ),
 );
-try {
+async function run() {
   const context = await browser.newContext({ locale: "en-US" });
   const page = await context.newPage();
   page.on("pageerror", (error) => errors.push(error.message));
@@ -94,7 +95,7 @@ try {
     );
     cases.push(...pages.map(({ route, locale }) => ({ site, route, language: locale })));
   }
-  for (const entry of cases) {
+  for (const entry of cases.filter(includesPage)) {
     for (const width of [1440, 768, 390]) {
       if (process.env.STUDIO_TRACE) console.log(`Checking ${entry.site}${entry.route} @ ${width}`);
       await page.setViewportSize({ width, height: width === 390 ? 844 : 960 });
@@ -257,7 +258,9 @@ try {
         await page.evaluate(async () => {
           for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight) {
             scrollTo({ top: y, behavior: "instant" });
-            await new Promise((resolve) => setTimeout(resolve, 60));
+            await new Promise((resolve) =>
+              requestAnimationFrame(() => requestAnimationFrame(resolve)),
+            );
           }
           scrollTo({ top: 0, behavior: "instant" });
           await Promise.race([
@@ -291,9 +294,19 @@ try {
       matrix.push({ ...entry, width, ...metric });
     }
   }
-  const products = ["moodsk", "gosleep", "dailyapod", "tutu"];
+  if (homeOnly) {
+    assert.deepEqual(externalFonts, []);
+    assert.deepEqual(errors, []);
+    await writeFile(
+      path.join(evidence, "results.json"),
+      JSON.stringify({ matrix, errors, externalFonts }, null, 2),
+    );
+    console.log(matrix.length + " homepage viewport and interaction checks passed.");
+    return;
+  }
+  const products = ["moodsk", "gosleep", "dailyapod", "tutu"].filter(includesProduct);
   await page.emulateMedia({ reducedMotion: "reduce" });
-  for (const detail of deskdeckPages) {
+  for (const detail of includesProduct("deskdeck") ? deskdeckPages : []) {
     const home = detail.route.slice("/macspacey".length);
     const suffix = "?from=bookmark#showcase";
     await page.goto(preview.origins.ajigu + "/deskdeck" + home + suffix, { waitUntil: "commit" });
@@ -346,9 +359,9 @@ try {
     );
   }
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  for (const detail of logliftPages) {
+  for (const detail of includesProduct("loglift") ? logliftPages : []) {
     const homeRoute = detail.route.slice("/loglift".length);
-    await page.goto(preview.origins.ajigu + homeRoute, { waitUntil: "networkidle" });
+    await page.goto(preview.origins.ajigu + homeRoute);
     await page.locator('[data-product-id="loglift"]').click();
     await page.waitForURL(preview.origins.ajigu + detail.route);
     assert.equal(await page.locator("html").getAttribute("lang"), detail.locale);
@@ -391,9 +404,9 @@ try {
     assert.equal(await page.locator("html").getAttribute("lang"), next.locale);
     matrix.push({ site: "ajigu", route: detail.route, logliftNavigation: "passed" });
   }
-  for (const detail of walkboxPages) {
+  for (const detail of includesProduct("walkbox") ? walkboxPages : []) {
     const homeRoute = detail.route.slice("/walkbox".length);
-    await page.goto(preview.origins.ajigu + homeRoute, { waitUntil: "networkidle" });
+    await page.goto(preview.origins.ajigu + homeRoute);
     const card = page.locator('[data-product-id="walkbox"]');
     await expect(card).toHaveAccessibleName(detail.heading);
     await expect(card.locator("time,.gallery-pricing")).toHaveCount(0);
@@ -441,7 +454,7 @@ try {
     viewport: { width: 320, height: 800 },
   });
   const policyPage = await privacy.newPage();
-  for (const detail of walkboxPages) {
+  for (const detail of includesProduct("walkbox") ? walkboxPages : []) {
     await policyPage.goto(preview.origins.ajigu + detail.route);
     await policyPage.locator('footer a[href="/walkbox/privacy/"]').click();
     await expect(policyPage.locator("html")).toHaveAttribute("lang", "zh-Hans");
@@ -467,16 +480,13 @@ try {
       const route = "/" + file.slice(0, -10);
       for (const width of [1440, 390]) {
         await page.setViewportSize({ width, height: 900 });
-        assert.equal(
-          (await page.goto(preview.origins[site] + route, { waitUntil: "networkidle" })).status(),
-          200,
-        );
+        assert.equal((await page.goto(preview.origins[site] + route)).status(), 200);
         assert.equal(await page.locator("h1").count(), 1, `${site}${route}: H1`);
         assert.ok((await page.locator("body").innerText()).length > 100);
         matrix.push({ site, route, width, compatibility: "passed" });
       }
     }
-    await page.goto(preview.origins.ajigu + "/zh-hans/", { waitUntil: "networkidle" });
+    await page.goto(preview.origins.ajigu + "/zh-hans/");
     await page.locator(`[data-product-id="${site}"]`).click();
     await page.waitForURL(preview.origins[site] + "/zh-hans/");
     await page.locator('footer.site-footer a[href="https://ajigu.com/"]').first().click();
@@ -558,7 +568,7 @@ try {
   await expect(page.locator("#features")).toBeInViewport();
   await expect(page.locator("#desktop-demo")).toHaveCount(0);
   await expect(page.locator(".tool-shots img")).toHaveCount(6);
-  await page.goto(preview.origins.ajigu + "/zh-hans/", { waitUntil: "networkidle" });
+  await page.goto(preview.origins.ajigu + "/zh-hans/");
   assert.equal(await page.locator("#works .row[data-product-id]").count(), 9);
   assert.equal(await page.locator(".studio-hero,.studio-beliefs").count(), 0);
   await page.locator('[data-product-id="typenote"]').click();
@@ -607,7 +617,7 @@ try {
   for (const route of ["/nameplate/", "/nameplate/zh-hans/"]) {
     for (const width of [1440, 390]) {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto(preview.origins.ajigu + route, { waitUntil: "networkidle" });
+      await page.goto(preview.origins.ajigu + route);
       assert.equal(await page.locator("#cardCanvas").getAttribute("width"), "2362");
       assert.ok(await page.locator("#downloadButton").isVisible());
       matrix.push({ site: "ajigu", route, width, editor: "passed" });
@@ -629,7 +639,7 @@ try {
   ]) {
     for (const width of [1440, 390]) {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto(preview.origins.typenote + route, { waitUntil: "networkidle" });
+      await page.goto(preview.origins.typenote + route);
       assert.equal(await page.locator("h1").count(), 1);
       assert.equal(
         await page.locator('link[rel="canonical"]').getAttribute("href"),
@@ -726,6 +736,9 @@ try {
   console.log(
     `${matrix.length} page/viewport checks, React interactions, language boundaries, editor export and static contracts passed.`,
   );
+}
+try {
+  await run();
 } finally {
   await browser.close();
   await preview.close();

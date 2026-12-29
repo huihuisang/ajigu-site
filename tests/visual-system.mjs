@@ -30,7 +30,7 @@ try {
   for (const entry of pages) {
     for (const width of [320, 390, 620, 760, 761, 1024, 1440, 1920]) {
       await page.setViewportSize({ width, height: 960 });
-      await page.goto(preview.origins.ajigu + entry.route, { waitUntil: "networkidle" });
+      await page.goto(preview.origins.ajigu + entry.route, { waitUntil: "load" });
       await page.evaluate(() => document.fonts.ready);
       const result = await page.evaluate(() => {
         const box = (e) => {
@@ -203,7 +203,7 @@ try {
   assert.equal(await page.locator("#name").innerText(), "TUTU");
   await page.unroute(slow);
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await page.goto(preview.origins.typenote + "/?lang=en", { waitUntil: "networkidle" });
+  await page.goto(preview.origins.typenote + "/?lang=en", { waitUntil: "load" });
   await page.waitForFunction(() => !document.querySelector('[data-note="3"]').disabled);
   const playingStyle = await page.locator('[data-note="3"]').evaluate(
     (button) =>

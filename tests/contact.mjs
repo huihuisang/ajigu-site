@@ -66,7 +66,7 @@ try {
           page.on("console", (message) => {
             if (message.type() === "error") errors.push(message.text());
           });
-          await page.goto(preview.origins.ajigu + home.route, { waitUntil: "networkidle" });
+          await page.goto(preview.origins.ajigu + home.route, { waitUntil: "load" });
           await page.locator(`header a[href="${home.route}contact/"]`).click();
           await page.waitForURL(`**${home.route}contact/`);
           assert.match(await page.title(), /ajigu/);

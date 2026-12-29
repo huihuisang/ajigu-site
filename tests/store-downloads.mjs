@@ -1,3 +1,4 @@
+import { includesProduct } from "./verification-targets.mjs";
 import assert from "node:assert/strict";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -21,6 +22,7 @@ try {
     ["gosleep", "6799618137"],
     ["tutu", "6480340301"],
   ]) {
+    if (!includesProduct(product)) continue;
     const pages = JSON.parse(
       await readFile(
         new URL(`../apps/ajigu/src/products/${product}/content/pages.json`, import.meta.url),
@@ -47,7 +49,7 @@ try {
           });
         });
         await page.goto(preview.origins.ajigu + productPath(product, entry.route), {
-          waitUntil: "networkidle",
+          waitUntil: "load",
         });
         const primary = page.locator(".product-actions a").first();
         assert.ok(await primary.isVisible());

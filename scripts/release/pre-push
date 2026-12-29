@@ -7,6 +7,10 @@ while read -r local_ref local_oid remote_ref remote_oid; do
     echo "Blocked main update. Run pnpm release:main to verify and push the main bookmark." >&2
     exit 1
   fi
+  if [ "$remote_oid" != "${AJIGU_VERIFIED_BASE:-}" ]; then
+    echo "Blocked main update. Remote main changed since verification." >&2
+    exit 1
+  fi
   case "$remote_oid" in
     *[!0]*) git merge-base --is-ancestor "$remote_oid" "$local_oid" || {
       echo "Blocked non-fast-forward main update." >&2
