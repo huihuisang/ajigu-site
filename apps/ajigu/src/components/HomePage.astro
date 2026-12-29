@@ -173,13 +173,15 @@ const platforms = [
             aria-pressed={x === 0}
             data-id={p.id}
           >
-            <img
-              draggable="false"
-              src={"/studio/icons/" + p.id + ".webp"}
-              width="256"
-              height="256"
-              alt={p.name}
-            />
+            <span class="gallery-icon">
+              <img
+                draggable="false"
+                src={"/studio/icons/" + p.id + ".webp"}
+                width="256"
+                height="256"
+                alt={p.name}
+              />
+            </span>
           </button>
         );
       })}
@@ -228,7 +230,9 @@ const platforms = [
           data-srcset={previewSources(p.shot)}
           aria-label={p.name}
         >
-          <img src={"/studio/icons/" + p.id + ".webp"} width="44" height="44" alt="" />
+          <span class="gallery-icon">
+            <img src={"/studio/icons/" + p.id + ".webp"} width="44" height="44" alt="" />
+          </span>
           {p.name}
           <small class="gallery-platform">{p.platform}</small>
           <b aria-hidden="true">↗</b>

@@ -116,7 +116,7 @@ try {
           previewLoaded: document.querySelector("#art img").naturalWidth > 0,
           rows: [...document.querySelectorAll("#works .row[data-product-id]")].map((row) => ({
             ...box(row),
-            icon: box(row.querySelector("img")),
+            icon: box(row.querySelector(".gallery-icon")),
             platform: box(row.querySelector(".gallery-platform")),
             clipped: row.scrollWidth > row.clientWidth + 1,
           })),

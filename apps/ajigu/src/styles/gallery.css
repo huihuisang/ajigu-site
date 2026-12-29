@@ -138,8 +138,9 @@
     outline-offset: 6px;
     border-radius: 24%;
   }
-  #arc img,
-  .row img {
+  .gallery-icon {
+    overflow: hidden;
+    aspect-ratio: 1;
     width: 100%;
     display: block;
     border-radius: 23%;
@@ -149,11 +150,19 @@
     transition: transform 0.4s cubic-bezier(0.2, 1.6, 0.4, 1);
     pointer-events: none;
   }
-  #arc button:hover img,
-  #arc button:focus-visible img {
+  .gallery-icon img {
+    display: block;
+    width: 100%;
+  }
+  /* MacSpacey has 25px of transparent padding on each side of its 256px canvas. */
+  :is([data-id="deskdeck"], [data-product-id="deskdeck"]) .gallery-icon img {
+    transform: scale(1.25);
+  }
+  #arc button:hover .gallery-icon,
+  #arc button:focus-visible .gallery-icon {
     transform: translateY(-10px) scale(1.09);
   }
-  #arc button[aria-pressed="true"] img {
+  #arc button[aria-pressed="true"] .gallery-icon {
     transform: scale(1.23);
     box-shadow:
       0 2px 4px #37261016,
@@ -271,7 +280,7 @@
     letter-spacing: -0.04em;
     transition: 0.3s;
   }
-  .row img {
+  .row .gallery-icon {
     width: 44px;
   }
   .row small {
@@ -284,7 +293,7 @@
     font: 23px Arial;
     transition: 0.3s;
   }
-  .row:hover img {
+  .row:hover .gallery-icon {
     transform: rotate(-9deg) scale(1.12);
   }
   .row:hover b {
@@ -491,7 +500,7 @@
       font-size: 21px;
       gap: 10px;
     }
-    .row img {
+    .row .gallery-icon {
       width: 34px;
     }
     .row small {
