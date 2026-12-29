@@ -18,6 +18,9 @@ interface Props {
   page: (typeof pages)[number];
 }
 const page = migrateContent(Astro.props.page);
+if (page.route === "/") {
+  page.metadata.meta.push({ name: "msvalidate.01", content: "129050CA0BEC2B2BE82090E3DB19531C" });
+}
 const copy = getCopy(page.locale);
 const availabilityDate = (id: keyof typeof productFacts) => {
   const facts = productFacts[id];
