@@ -181,6 +181,14 @@ async function run() {
           assert.ok(iconPaths.includes(`/studio/icons/${product.id}.webp`));
         }
         const feature = page.locator("#feature");
+        const galleryPositions = () =>
+          page.evaluate(() =>
+            ["#art", "#works"].map((selector) => {
+              const rect = document.querySelector(selector).getBoundingClientRect();
+              return rect.top + window.scrollY;
+            }),
+          );
+        const initialPositions = await galleryPositions();
         const checkSelection = async (id) => {
           const product = byId.get(id);
           await expect(feature.locator("#name")).toHaveText(product.name);
@@ -188,6 +196,7 @@ async function run() {
           const description = await row.getAttribute("data-description");
           assert.match(description, /\S/);
           await expect(feature.locator("#desc")).toHaveText(description);
+          assert.deepEqual(await galleryPositions(), initialPositions, `${id}: gallery shifted`);
           for (const selector of ["#name", "#open", "#art"]) {
             const href = await feature.locator(selector).evaluate((link) => link.href);
             assert.equal(href, new URL(migrateURL(product.url), page.url()).href);

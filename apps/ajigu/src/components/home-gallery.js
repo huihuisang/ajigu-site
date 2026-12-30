@@ -88,6 +88,8 @@ async function choose(k) {
   }
   if (request !== selection) return;
   displayed = i;
+  const previous = art.firstElementChild;
+  art.parentElement.querySelector(":scope > img")?.remove();
   art.replaceChildren(preview);
   art.removeAttribute("aria-busy");
   scheduleRotation();
@@ -97,15 +99,17 @@ async function choose(k) {
   $("desc").textContent = x.dataset.description;
 
   art.style.setProperty("--wash", x.dataset.wash);
-  if (!reducedMotion.matches)
+  if (!reducedMotion.matches) {
+    previous.alt = "";
+    previous.setAttribute("aria-hidden", "true");
+    art.after(previous);
+    const timing = { duration: 360, easing: "ease-in-out" };
+    const fade = previous.animate({ opacity: [1, 0] }, timing);
+    fade.onfinish = fade.oncancel = () => previous.remove();
+    preview.animate({ opacity: [0, 1] }, timing);
     for (const id of ["name", "desc"])
-      $(id).animate(
-        [
-          { opacity: 0, transform: "translateY(10px)" },
-          { opacity: 1, transform: "none" },
-        ],
-        { duration: 410, easing: "ease-out" },
-      );
+      $(id).animate({ opacity: [0, 1] }, { duration: 260, easing: "ease-out" });
+  }
 }
 $("prev").onclick = () => choose(i - 1);
 $("next").onclick = () => choose(i + 1);

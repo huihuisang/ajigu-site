@@ -198,21 +198,28 @@ const platforms = [
           →
         </button>
       </div>
-      <p id="desc">{current.description}</p>
+      <div class="feature-description">
+        <p id="desc">{current.description}</p>
+        {products.map((product) => (
+          <span aria-hidden="true">{product.description}</span>
+        ))}
+      </div>
       <a id="open" href={current.url}>
         {more} ↗
       </a>
-      <a id="art" href={current.url} style={{ "--wash": current.wash }}>
-        <img
-          width="1600"
-          height="1200"
-          draggable="false"
-          src={current.shot}
-          srcset={previewSources(current.shot)}
-          sizes="(max-width: 700px) 95vw, 810px"
-          alt={current.name}
-        />
-      </a>
+      <div class="preview-frame">
+        <a id="art" href={current.url} style={{ "--wash": current.wash }}>
+          <img
+            width="1600"
+            height="1200"
+            draggable="false"
+            src={current.shot}
+            srcset={previewSources(current.shot)}
+            sizes="(max-width: 700px) 95vw, 810px"
+            alt={current.name}
+          />
+        </a>
+      </div>
     </section>
     <section id="works">
       <h2 id="apps">

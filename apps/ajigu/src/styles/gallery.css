@@ -211,19 +211,31 @@
   #name:hover {
     color: #806249;
   }
-  #desc {
+  .feature-description {
     width: 80%;
     max-width: 430px;
     margin: 15px auto 0;
     color: #716c65;
     line-height: 1.62;
+    display: grid;
+  }
+  .feature-description > * {
+    grid-area: 1 / 1;
+    margin: 0;
     text-wrap: balance;
   }
-  #art {
-    display: block;
+  .feature-description span {
+    visibility: hidden;
+  }
+  .preview-frame {
+    aspect-ratio: 4 / 3;
     position: relative;
     margin: 0 auto;
     width: min(95%, 810px);
+  }
+  #art {
+    display: block;
+    height: 100%;
   }
   #art:before {
     content: "";
@@ -233,13 +245,19 @@
     opacity: 0.46;
   }
   #art img {
+    height: 100%;
     display: block;
     position: relative;
     width: 100%;
-    transition: transform 0.45s;
+    object-fit: contain;
   }
-  #art:hover img {
-    transform: translateY(-7px);
+  .preview-frame > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    pointer-events: none;
   }
   #open {
     display: inline-block;
@@ -482,11 +500,11 @@
     #name {
       text-wrap: balance;
     }
-    #desc {
+    .feature-description {
       font-size: 14px;
       width: 85%;
     }
-    #art {
+    .preview-frame {
       width: 102%;
       margin-left: -1%;
     }
@@ -625,8 +643,7 @@
   }
   #arc img,
   .row img,
-  .logo img,
-  #art img {
+  .logo img {
     height: auto;
   }
   #arc button {
