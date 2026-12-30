@@ -11,15 +11,15 @@
       "source": "assets/favicon.png",
       "output": "assets/favicon.webp",
       "encoding": "lossless",
-      "sourceBytes": 7744,
-      "outputBytes": 6190
+      "sourceBytes": 3921,
+      "outputBytes": 2806
     },
     {
       "source": "assets/logo.png",
       "output": "assets/logo.webp",
       "encoding": "lossless",
-      "sourceBytes": 76265,
-      "outputBytes": 51050
+      "sourceBytes": 35873,
+      "outputBytes": 25268
     },
     {
       "source": "assets/moodsk-icon.png",
@@ -60,8 +60,8 @@
       "source": "nameplate/assets/ajigu-logo.png",
       "output": "nameplate/assets/ajigu-logo.webp",
       "encoding": "lossless",
-      "sourceBytes": 23745,
-      "outputBytes": 17600
+      "sourceBytes": 10060,
+      "outputBytes": 6944
     },
     {
       "source": "nameplate/assets/favicon-32.png",

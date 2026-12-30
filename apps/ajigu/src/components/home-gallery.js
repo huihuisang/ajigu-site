@@ -24,7 +24,29 @@ function warmNeighbors() {
 }
 warmNeighbors();
 
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+let rotationTimer;
+function scheduleRotation() {
+  clearTimeout(rotationTimer);
+  if (
+    document.hidden ||
+    reducedMotion.matches ||
+    $("art").hasAttribute("aria-busy") ||
+    document.activeElement?.matches("#feature a")
+  )
+    return;
+  rotationTimer = setTimeout(() => {
+    if (!reducedMotion.matches && !document.hidden) choose(i + 1);
+  }, 5000);
+}
+document.addEventListener("visibilitychange", scheduleRotation);
+reducedMotion.addEventListener("change", scheduleRotation);
+$("feature").addEventListener("focusin", scheduleRotation);
+$("feature").addEventListener("focusout", scheduleRotation);
+scheduleRotation();
+
 async function choose(k) {
+  clearTimeout(rotationTimer);
   const request = ++selection;
   i = (k + arc.length) % arc.length;
   const x = products[i];
@@ -49,6 +71,7 @@ async function choose(k) {
   const art = $("art");
   if (i === displayed) {
     art.removeAttribute("aria-busy");
+    scheduleRotation();
     return;
   }
 
@@ -67,13 +90,14 @@ async function choose(k) {
   displayed = i;
   art.replaceChildren(preview);
   art.removeAttribute("aria-busy");
+  scheduleRotation();
   warmNeighbors();
   for (const id of ["open", "art", "name"]) $(id).setAttribute("href", x.getAttribute("href"));
   $("name").textContent = x.getAttribute("aria-label");
   $("desc").textContent = x.dataset.description;
 
   art.style.setProperty("--wash", x.dataset.wash);
-  if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
+  if (!reducedMotion.matches)
     for (const id of ["name", "desc"])
       $(id).animate(
         [

@@ -96,6 +96,34 @@ async function run() {
     );
     cases.push(...pages.map(({ route, locale }) => ({ site, route, language: locale })));
   }
+  if (includesProduct("home")) {
+    const gallery = await browser.newPage({ reducedMotion: "no-preference" });
+    await gallery.clock.install();
+    await gallery.goto(preview.origins.ajigu + "/");
+    const selected = gallery.locator('#arc button[aria-pressed="true"]');
+    const expectProduct = async (id) => {
+      await expect(selected).toHaveAttribute("data-id", id);
+      await expect(gallery.locator("#art img")).toHaveAttribute(
+        "src",
+        `/gallery/${id}-mockup.webp`,
+      );
+    };
+    await expectProduct(worksOrder[0]);
+    await gallery.clock.fastForward(5000);
+    await expectProduct(worksOrder[1]);
+    await gallery.clock.fastForward(3000);
+    await gallery.locator("#prev").click();
+    await expectProduct(worksOrder[0]);
+    await gallery.clock.fastForward(3000);
+    await expectProduct(worksOrder[0]);
+    await gallery.clock.fastForward(2000);
+    await expectProduct(worksOrder[1]);
+    await gallery.emulateMedia({ reducedMotion: "reduce" });
+    await gallery.waitForFunction(() => matchMedia("(prefers-reduced-motion: reduce)").matches);
+    await gallery.clock.fastForward(6000);
+    await expectProduct(worksOrder[1]);
+    await gallery.close();
+  }
   for (const entry of cases.filter(includesPage)) {
     for (const width of [1440, 768, 390]) {
       if (process.env.STUDIO_TRACE) console.log(`Checking ${entry.site}${entry.route} @ ${width}`);

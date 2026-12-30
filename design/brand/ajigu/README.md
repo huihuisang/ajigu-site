@@ -2,7 +2,7 @@
 
 The user designated the supplied plush chick as ajigu's official mascot on 2026-11-02.
 
-## Assets
+## Historical mascot assets
 
 | File | Use |
 | --- | --- |
@@ -20,7 +20,7 @@ Both generated assets use the built-in image generation tool. They are project f
 
 ## Website assets
 
-Website icons are resized from `reference.png`, not from the generated sheet. Keep aspect ratio and transparency. Do not stretch, repaint or crop the character.
+Since 2026-12-29 the website uses the supplied `cat-box.jpg` studio logo. Preserve its white background and original framing. Do not stretch, repaint or crop the character.
 
 - `assets/logo.png` and `assets/logo.webp`: 256px square studio logo.
 - `assets/favicon.png` and `assets/favicon.webp`: 64px square favicon.
@@ -34,9 +34,9 @@ The product app icons and product favicons remain separate from the studio ident
 To rebuild the square PNG variants, run from the repository root:
 
 ```sh
-magick design/brand/ajigu/reference.png -resize 240x240 -gravity center -background none -extent 256x256 assets/logo.png
-magick design/brand/ajigu/reference.png -resize 120x120 -gravity center -background none -extent 128x128 nameplate/assets/ajigu-logo.png
-magick design/brand/ajigu/reference.png -resize 60x60 -gravity center -background none -extent 64x64 assets/favicon.png
+magick design/brand/ajigu/cat-box.jpg -resize 256x -strip PNG24:assets/logo.png
+magick design/brand/ajigu/cat-box.jpg -resize 128x -strip PNG24:nameplate/assets/ajigu-logo.png
+magick design/brand/ajigu/cat-box.jpg -resize 64x -strip PNG24:assets/favicon.png
 node scripts/build-images.mjs
 ```
 
