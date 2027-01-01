@@ -51,42 +51,82 @@ def window_image(source, inset):
     return window
 
 
+def apod_widget_layout(item, template):
+    home, sky, widget_source = item["screens"]
+    canvas = Image.new("RGBA", SIZE)
+
+    def phone(source, height):
+        device = device_image(template, source, item["screenBackground"])
+        device.thumbnail((SIZE[0], height), Image.Resampling.LANCZOS)
+        return device
+
+    def place(layer, cx, cy):
+        x, y = cx - layer.width // 2, cy - layer.height // 2
+        shadow = Image.new("L", SIZE)
+        shadow.paste(layer.getchannel("A"), (x, y + 16))
+        shade = Image.new("RGBA", SIZE)
+        shade.paste((10, 12, 23, 58), (0, 0, *SIZE), shadow.filter(ImageFilter.GaussianBlur(21)))
+        canvas.alpha_composite(shade)
+        canvas.alpha_composite(layer, (x, y))
+
+    place(phone(sky, 855).rotate(8, Image.Resampling.BICUBIC, expand=True), 352, 602)
+    place(phone(widget_source, 905).rotate(-6, Image.Resampling.BICUBIC, expand=True), 1282, 602)
+    place(phone(home, 1060), 790, 590)
+    return canvas
+
+
+def render_product(product, item, templates):
+    if item.get("layout") == "apod-widget":
+        return apod_widget_layout(item, templates[item["template"]])
+    canvas = Image.new("RGBA", SIZE, (0, 0, 0, 0))
+    count = len(item["screens"])
+    precomposed = item.get("precomposed", False)
+    if precomposed and (count != 1 or item["template"] is not None):
+        raise ValueError(f"{product}: expected one complete device composition")
+    cell_width = (SIZE[0] - 180) // count
+    devices = []
+    for source in item["screens"]:
+        if precomposed:
+            device = Image.open(ROOT / source).convert("RGBA")
+        elif item.get("artwork"):
+            device = Image.open(ROOT / source).convert("RGBA")
+            device = ImageOps.contain(device, (970, 970), Image.Resampling.LANCZOS)
+            mask = Image.new("L", device.size)
+            ImageDraw.Draw(mask).rounded_rectangle((0, 0, device.width, device.height), radius=device.width * 0.22, fill=255)
+            device.putalpha(ImageChops.multiply(device.getchannel("A"), mask))
+        elif item["template"] is None:
+            device = window_image(source, item.get("windowInset", 0))
+        else:
+            device = device_image(templates[item["template"]], source, item["screenBackground"])
+        device.thumbnail((cell_width - (22 if count > 1 else 0), 970), Image.Resampling.LANCZOS)
+        devices.append(device)
+    gap = 36
+    x = (SIZE[0] - sum(device.width for device in devices) - gap * (count - 1)) // 2
+    for device in devices:
+        y = (SIZE[1] - device.height) // 2
+        if item.get("template") is None and not item.get("artwork") and not precomposed:
+            shadow = Image.new("L", SIZE)
+            shadow.paste(device.getchannel("A"), (x, y + 22))
+            shadow = shadow.filter(ImageFilter.GaussianBlur(28))
+            canvas.paste((20, 23, 30, 48), (0, 0, *SIZE), shadow)
+        canvas.alpha_composite(device, (x, y))
+        x += device.width + gap
+    return canvas
+
+
 def main():
     templates = json.loads((DESIGN / "templates.json").read_text())
     products = json.loads((DESIGN / "products.json").read_text())
     outputs, gallery = {}, {}
     for product, item in products.items():
-        canvas = Image.new("RGBA", SIZE, (0, 0, 0, 0))
-        count = len(item["screens"])
-        cell_width = (SIZE[0] - 180) // count
-        devices = []
-        for source in item["screens"]:
-            if item.get("artwork"):
-                device = Image.open(ROOT / source).convert("RGBA")
-                device = ImageOps.contain(device, (970, 970), Image.Resampling.LANCZOS)
-                mask = Image.new("L", device.size)
-                ImageDraw.Draw(mask).rounded_rectangle((0, 0, device.width, device.height), radius=device.width * 0.22, fill=255)
-                device.putalpha(ImageChops.multiply(device.getchannel("A"), mask))
-            elif item["template"] is None:
-                device = window_image(source, item.get("windowInset", 0))
-            else:
-                device = device_image(templates[item["template"]], source, item["screenBackground"])
-            device.thumbnail((cell_width - (22 if count > 1 else 0), 970), Image.Resampling.LANCZOS)
-            devices.append(device)
-        gap = 36
-        x = (SIZE[0] - sum(device.width for device in devices) - gap * (count - 1)) // 2
-        for device in devices:
-            y = (SIZE[1] - device.height) // 2
-            if item.get("template") is None and not item.get("artwork"):
-                shadow = Image.new("L", SIZE)
-                shadow.paste(device.getchannel("A"), (x, y + 22))
-                shadow = shadow.filter(ImageFilter.GaussianBlur(28))
-                canvas.paste((20, 23, 30, 48), (0, 0, *SIZE), shadow)
-            canvas.alpha_composite(device, (x, y))
-            x += device.width + gap
         filename = f"{product}-mockup.webp"
+        canvas = render_product(product, item, templates)
         target = OUTPUT / filename
         canvas.save(target, quality=92, method=6)
+        if item.get("precomposed") or item.get("layout") == "apod-widget":
+            compact = canvas.resize((900, 675), Image.Resampling.LANCZOS)
+            (OUTPUT / "compact").mkdir(exist_ok=True)
+            compact.save(OUTPUT / "compact" / filename, quality=88, method=6)
         gallery[product] = {"file": filename, "width": SIZE[0], "height": SIZE[1]}
         outputs[product] = {
             "file": str(target.relative_to(ROOT)),

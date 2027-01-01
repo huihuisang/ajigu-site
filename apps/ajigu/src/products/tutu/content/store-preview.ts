@@ -7,9 +7,5 @@ export function tutuStorePreview(locale: string) {
     height: 1304,
   });
 
-  return {
-    directory,
-    screenshot,
-    featuredScreenshots: [screenshot("mosaic"), screenshot("erase"), screenshot("annotation")],
-  };
+  return { directory, screenshot };
 }

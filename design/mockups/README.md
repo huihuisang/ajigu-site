@@ -5,7 +5,11 @@ Set `template` to `null` in `products.json` to omit device hardware. The optiona
 `windowInset` excludes the thin desktop rim outside a captured window, in source pixels.
 Gallery tiles using device mockups display one complete WebP image. Device frames,
 masks and screenshots are production inputs here; they are not browser layers.
-The TUTU tile shares the localized App Store previews from its product page.
+The TUTU tile and product hero share `screens/tutu-devices.webp`. The original
+article layout combines native iPad, Mac and iPhone captures. Its background
+and headings are omitted. Set `precomposed` to `true` with one transparent
+composition and a null template to preserve the device frames and shadows
+when exporting both regular and compact tiles.
 The exported WebP canvas is transparent. CSS supplies the surrounding surface;
 do not flatten a background color into the device artwork.
 
@@ -28,16 +32,19 @@ these checked-in images and do not need Python or a mockup service. Existing
 public image URLs remain available.
 
 TypeNote and DailyApod screenshots were captured from fresh native builds without
-editing their sources. DailyApod leads with its normal APOD home, followed by
-the real SkyView and SolarSystemView. The APOD home was captured on 2026-11-01
+editing their sources. DailyApod's `apod-widget` layout uses the APOD home,
+SkyView and the full iPhone Home Screen with the extra-large portrait APOD
+widget, in that input order. Keep the status bar, search and Dock visible
+when using the original capture from DailyApod's App Store assets. The Moon calendar, countdown and Solar System remain
+available in the interactive gallery. The APOD home was captured on 2026-11-01
 from version 2.6.8 (287), with live content and its original credit. Both Light
 and Dark appearances were inspected; Light was selected for readable text.
 The product screenshot selector also includes native Discoveries, APOD search
 results for `Nebula`, and a Favorites list populated through the native controls.
 These screenshots use live content from the same 2.6.8 (287) build.
 The older media fixtures with mismatched titles were excluded. Nameplate uses a
-fresh browser capture. TUTU's retained iPad mockup uses its verified native
-screenshot. Go Sleep and Moodsk reuse the previously verified native screenshots.
+fresh browser capture. TUTU's earlier iPad screenshot remains available at its
+original URL. Go Sleep and Moodsk reuse the previously verified native screenshots.
 
 LogLift uses a lossless capture of the installed 0.1.0 (1) app's camera-selection
 home, taken on 2026-11-02 in Simplified Chinese with Dark appearance. The app was

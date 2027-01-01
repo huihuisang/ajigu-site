@@ -20,6 +20,22 @@ test("gallery mockups retain a transparent canvas", async () => {
   }
 });
 
+test("DailyApod uses the APOD home, sky and the full Home Screen with the APOD widget", async () => {
+  const { dailyapod } = await readJSON("design/mockups/products.json");
+  const { dailyapod: output } = await readJSON("design/mockups/outputs.json");
+  const screens = await readJSON("design/mockups/screens.json");
+  assert.deepEqual(screens[dailyapod.screens[2]].size, [590, 1280]);
+  assert.equal(dailyapod.layout, "apod-widget");
+  assert.deepEqual(
+    dailyapod.screens,
+    ["home", "sky", "widget-xl"].map((name) => `design/mockups/screens/dailyapod-${name}.webp`),
+  );
+  assert.deepEqual(
+    output.screens.map(({ file }) => file),
+    dailyapod.screens,
+  );
+});
+
 test("desktop previews use a single window without device hardware", async () => {
   const products = await readJSON("design/mockups/products.json");
   const outputs = await readJSON("design/mockups/outputs.json");

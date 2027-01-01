@@ -228,12 +228,15 @@ async function run() {
       }
       if (!galleryPage) {
         const screenshots = page.locator(".product-art img");
-        assert.equal(await screenshots.count(), tutuPage || entry.site === "gosleep" ? 3 : 1);
+        assert.equal(await screenshots.count(), entry.site === "gosleep" ? 3 : 1);
         assert.ok(
           await screenshots.evaluateAll((images) => images.every((img) => img.naturalWidth > 0)),
         );
       }
       if (tutuPage) {
+        const devices = page.locator("#hero .product-art img");
+        await expect(devices).toHaveAttribute("src", "/studio/screens/tutu-devices.webp");
+        await expect(devices).toHaveAttribute("alt", tutuCopy[entry.language].devicesAlt);
         const heading = await page.locator("main h1").textContent();
         assert.equal(heading, tutuCopy[entry.language].heroHeading);
         await expect(page.locator("#hero .product-note")).toHaveText(

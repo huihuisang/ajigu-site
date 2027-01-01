@@ -83,6 +83,21 @@
       }
     }
   },
+  "design/mockups/screens/tutu-devices.webp": {
+    "sha256": "5625fff09d1603a0ebe458cfef0200b43152dc5279fefc6b914ed70acc50f86f",
+    "size": [
+      2640,
+      1280
+    ],
+    "product": "tutu",
+    "proof": {
+      "capture": "TUTU, 2026-12-29. Native iPad, Mac and iPhone screenshots rendered with the original article layout, omitting the gradient and headings. Device positions, overlap and shadows are unchanged.",
+      "posterSHA256": "874bf9cd2b3a91193dae1778d4c0239779dd4011722626c7420a2b963b9bd21f",
+      "iPadSHA256": "0ce5411e3ba09767d4d2d730d05c4fc0590d348710aa081abac64dd8b4b20f35",
+      "macSHA256": "3d96117115d8c54f6fafa3d638aef329aae5d342c3c0eb742af5a1b9d8ed28f2",
+      "iPhoneSHA256": "56fec5c631f2cb3ca623418cbe64c8b0598664af47a457de0eb7f583d03d7ab0"
+    }
+  },
   "design/mockups/screens/tutu-ipad.webp": {
     "sha256": "c4046f15c57e8fb04b29feba8c6cc797a9c52099eb104819dea61fa73222ad27",
     "size": [
@@ -309,6 +324,19 @@
     "proof": {
       "capture": "DeskDeck preview renderer 77f48628 with Moodsk Sunlit Apartment artwork and isolated sample items, 2026-12-16.",
       "sourceSHA256": "f983b9f03b1ac329eecd806cd109bb5e297b835968e65db8c742404d10c40525"
+    }
+  },
+  "design/mockups/screens/dailyapod-widget-xl.webp": {
+    "sha256": "5b77a48423310a6af3ba2a23f2d23a4843fe0433e8c07d20972bda428e6fe4d7",
+    "size": [
+      590,
+      1280
+    ],
+    "product": "dailyapod",
+    "proof": {
+      "capture": "User-supplied iPhone Home Screen, 2026-11-26. Extra-large portrait APOD widget showing Harvest Moon with Erupting Mount Etna. Full 590 × 1280 JPEG converted to lossless WebP, including the status bar, search and Dock.",
+      "sourceFile": "DailyApod/Tools/AppStoreScreenshots/public/screenshots/apple/iphone/en-US/widget-home-screen.jpg",
+      "sourceSHA256": "b696f3aaf798bc3025d7f4844232298bb7e7a328c022ba4cb731140893e6edda"
     }
   },
   "design/mockups/screens/dailyapod-moon.webp": {

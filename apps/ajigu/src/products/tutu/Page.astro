@@ -54,8 +54,7 @@ const metadata = {
     return tag;
   }),
 };
-const { directory: media, screenshot, featuredScreenshots } = tutuStorePreview(locale);
-const modeDescriptions = [copy.modeAlt.blur, copy.modeAlt.remove, copy.modeAlt.annotate];
+const { directory: media, screenshot } = tutuStorePreview(locale);
 const featureItems = [
   [copy.remove],
   [copy.text, screenshot("text-erase")],
@@ -101,16 +100,15 @@ const features = featureItems.map(([title, image], i) => ({
         />
       </Fragment>
       <ReviewProof slot="proof" {locale} data={storeReviews} label={labels.ratings} />
-      <div slot="art" class="story-hero-art tutu-store-art">
-        {featuredScreenshots.map((image, i) => (
-          <img
-            {...image}
-            alt={modeDescriptions[i]}
-            decoding="async"
-            fetchpriority={i === 1 ? "high" : undefined}
-          />
-        ))}
-      </div>
+      <img
+        slot="art"
+        src="/studio/screens/tutu-devices.webp"
+        width="2640"
+        height="1280"
+        alt={copy.devicesAlt}
+        decoding="async"
+        fetchpriority="high"
+      />
     </ProductHero>
 
     <ProductPlatforms slot="platforms" {locale} platforms={["iPhone", "iPad", "Mac"]} />
@@ -179,17 +177,3 @@ const features = featureItems.map(([title, image], i) => ({
     </section>
   </ProductStory>
 </TutuSite>
-
-<style>
-  .tutu-store-art img {
-    width: min(32%, 218px);
-  }
-
-  @media (max-width: 639px) {
-    .tutu-store-art {
-      left: auto;
-      width: 100%;
-      transform: none;
-    }
-  }
-</style>

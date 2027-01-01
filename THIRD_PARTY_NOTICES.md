@@ -27,6 +27,8 @@ M. Livio and the Hubble 20th Anniversary Team (STScI), as credited by
 https://science.nasa.gov/image-detail/hubble-mystic-mountains-visible-light/.
 The date-picker background and the APOD share and credit screenshots show Webb’s First Deep Field, credited to NASA, ESA,
 CSA and STScI. The widget cover reuses the existing DailyApod website image.
+The DailyApod gallery and product hero use an extra-large APOD widget from a
+user-supplied Home Screen screenshot showing “Harvest Moon with Erupting Mount Etna”.
 The TUTU guide artwork under `guide-editorial/2026-12-06/`,
 `guide-editorial/2026-12-07/`, `guide-editorial/2026-12-10/`,
 `guide-editorial/2026-12-11/`, `guide-editorial/2026-12-12/`,
@@ -55,9 +57,10 @@ as website runtime assets.
 The TUTU guide media derives from the TUTU project’s existing sample photos,
 fictional chat, and app walkthrough captures. Guide pages link to Apple’s user
 documentation for system Photos and Markup features.
-The TUTU landing page and homepage gallery card use localized iOS 1.1.0 App Store
-exports from the TUTU project's four-modes set. The Store layouts and preview
-titles are localized.
+The TUTU landing page hero and homepage gallery use the TUTU project's
+December 29, 2026 article composition of native iPad, Mac and iPhone screenshots.
+The feature tour and preview video use localized iOS 1.1.0 App Store exports
+from the TUTU project's four-modes set. The Store layouts and preview titles are localized.
 The underlying editor screens are captured in Simplified Chinese. The product
 shots use generated example photos with edits made in TUTU.
 The expanded TUTU guides reuse these screenshots, matching editor outcomes

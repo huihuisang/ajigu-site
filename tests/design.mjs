@@ -4,6 +4,7 @@ import path from "node:path";
 import { chromium } from "@playwright/test";
 import { startPreview } from "../scripts/preview-workspace.mjs";
 import { sites, legacySites } from "../packages/site-kit/config/paths.mjs";
+import tutuGuides from "../apps/ajigu/src/products/tutu/content/editorial-media.json" with { type: "json" };
 const output = process.env.TASK_ARTIFACT_DIR;
 if (!output) throw new Error("Run design checks through task-artifacts.");
 const evidence = path.join(output, "design");
@@ -106,6 +107,39 @@ try {
   const recordVideo = (request) => {
     if (new URL(request.url()).pathname.endsWith("/preview.mp4")) videoRequests.push(request.url());
   };
+  async function openFromGallery(product, route, capture) {
+    await page.goto(preview.origins.ajigu + route, { waitUntil: "networkidle" });
+    await page.locator(`#arc [data-id="${product}"]`).click();
+    const mockup = `/gallery/${product}-mockup.webp`;
+    await page.locator(`#art img[src="${mockup}"]`).waitFor();
+    const art = page.locator("#art");
+    if (product === "tutu")
+      assert.equal(await art.evaluate((el) => el.style.getPropertyValue("--wash")), "transparent");
+    if (capture) {
+      await page.mouse.move(0, 0);
+      await page.locator("#feature").screenshot({
+        path: path.join(evidence, `${product}-gallery-${capture}.png`),
+        animations: "disabled",
+      });
+    }
+    await art.click();
+    await page.waitForURL(preview.origins[product] + route.split("?")[0]);
+    const devices = page.locator("#hero .product-art img");
+    assert.deepEqual(
+      await devices.evaluate(async (image) => {
+        await image.decode();
+        return [image.getAttribute("src"), image.naturalWidth, image.naturalHeight];
+      }),
+      product === "tutu" ? ["/studio/screens/tutu-devices.webp", 2640, 1280] : [mockup, 1600, 1200],
+    );
+    if (capture) {
+      await page.evaluate(() => document.fonts.ready);
+      await page.screenshot({
+        path: path.join(evidence, `${product}-devices-${capture}.png`),
+        animations: "disabled",
+      });
+    }
+  }
   page.on("request", recordVideo);
   for (const [route, language] of [
     ["/?lang=en", "en-US"],
@@ -114,28 +148,12 @@ try {
     ["/ja/", "ja"],
     ["/ko/", "ko"],
   ]) {
-    await page.goto(preview.origins.tutu + route, { waitUntil: "networkidle" });
+    await openFromGallery("dailyapod", route, language === "zh-Hans" && "mobile");
+    await openFromGallery("tutu", route, language === "zh-Hans" && "mobile");
     const source = `/tutu/assets/app-store-1.1/${language}`;
-    const shots = page.locator(".tutu-store-art img");
-    assert.deepEqual(
-      await shots.evaluateAll((images) =>
-        Promise.all(
-          images.map(async (image) => {
-            await image.decode();
-            return [image.getAttribute("src"), image.naturalWidth, image.naturalHeight];
-          }),
-        ),
-      ),
-      ["mosaic", "erase", "annotation"].map((shot) => [`${source}/${shot}.webp`, 600, 1304]),
-    );
     const watch = page.locator("tutu-app-preview a");
     assert.equal(await watch.getAttribute("href"), `${source}/preview.mp4`);
     assert.equal(videoRequests.length, 0, "App preview video loads before interaction");
-    if (language === "zh-Hans") {
-      await page.locator("#hero").screenshot({
-        path: path.join(evidence, "tutu-app-store-hero-mobile.png"),
-      });
-    }
     await watch.click();
     const player = page.locator("tutu-app-preview dialog");
     assert.ok(await player.isVisible());
@@ -155,8 +173,8 @@ try {
   }
   page.off("request", recordVideo);
   await page.setViewportSize({ width: 1440, height: 1120 });
-  await page.goto(preview.origins.tutu + "/zh-hans/", { waitUntil: "networkidle" });
-  await page.locator("#hero").screenshot({ path: path.join(evidence, "tutu-app-store-hero.png") });
+  await openFromGallery("dailyapod", "/zh-hans/", "desktop");
+  await openFromGallery("tutu", "/zh-hans/", "desktop");
   await page.locator("#features .compare-viewport").screenshot({
     path: path.join(evidence, "tutu-app-store-comparison.png"),
   });
@@ -188,8 +206,9 @@ try {
     assert.equal(await page.locator(".story-breadcrumb [aria-current=page]").count(), 1);
     assert.equal(await page.locator(".story-topic-panel a").count(), 7);
     const cards = page.locator(".story-guide-card");
-    assert.equal(await cards.count(), 8);
-    assert.equal(await cards.locator("h2 + p + p time").count(), 8);
+    const slugs = Object.keys(tutuGuides);
+    assert.equal(await cards.count(), slugs.length);
+    assert.equal(await cards.locator("h2 + p + p time").count(), slugs.length);
     for (const [width, columns] of [
       [1200, 3],
       [768, 2],
@@ -198,13 +217,17 @@ try {
     ]) {
       await page.setViewportSize({ width, height: 900 });
       const grid = await page.locator(".story-guide-grid").evaluate((el) => ({
-        entries: el.querySelectorAll("[data-product-id]").length,
+        columns: getComputedStyle(el).gridTemplateColumns.split(" ").length,
         overflow: document.documentElement.scrollWidth > innerWidth,
       }));
       assert.deepEqual(grid, { columns, overflow: false });
     }
     await page.setViewportSize({ width: 1200, height: 900 });
     const links = await cards.locator("a").evaluateAll((anchors) => anchors.map((a) => a.href));
+    assert.deepEqual(
+      links.map((href) => new URL(href).pathname).sort(),
+      slugs.map((slug) => `/tutu/guides/${slug}/${suffix}`).sort(),
+    );
     for (const target of hotLinks)
       assert.ok(links.some((href) => new URL(href).pathname === target));
     for (const href of new Set(links)) assert.ok((await page.request.get(href)).ok());
@@ -224,10 +247,7 @@ try {
   assert.ok(await page.locator("#gallery [data-gallery-demo]").isVisible());
   await page.goto(preview.origins.moodsk + "/zh-hans/", { waitUntil: "networkidle" });
   assert.equal(await page.locator(".film-stage video, .film-stage iframe").count(), 0);
-  await page
-    .locator(".film-sources button")
-    .last()
-    .evaluate((button) => button.click());
+  await page.locator('.film-sources button[data-player=""]').evaluate((button) => button.click());
   for (const link of await page.locator(".film-chapters a").all()) {
     const start = Number(await link.getAttribute("data-start"));
     await link.click();

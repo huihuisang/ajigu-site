@@ -23,17 +23,18 @@
   "dailyapod": {
     "template": "apple-iphone-15-pro-black-titanium",
     "screenBackground": "#030407",
+    "layout": "apod-widget",
     "screens": [
       "design/mockups/screens/dailyapod-home.webp",
       "design/mockups/screens/dailyapod-sky.webp",
-      "design/mockups/screens/dailyapod-solar.webp"
+      "design/mockups/screens/dailyapod-widget-xl.webp"
     ]
   },
   "tutu": {
-    "template": "apple-ipadpro11-spacegrey",
-    "screenBackground": "#141414",
+    "template": null,
+    "precomposed": true,
     "screens": [
-      "design/mockups/screens/tutu-ipad.webp"
+      "design/mockups/screens/tutu-devices.webp"
     ]
   },
   "nameplate": {
