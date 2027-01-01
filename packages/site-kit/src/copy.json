@@ -72,7 +72,8 @@
         "free": "Free",
         "freemium": "Free · In-app purchases",
         "preview": "Free preview",
-        "paidExport": "Free to try · Paid export"
+        "paidExport": "Free to try · Paid export",
+        "oneTime": "Free trial · One-time purchase"
       },
       "releaseEstimate": "Estimated from deployment history",
       "beta": "Beta"
@@ -143,7 +144,8 @@
         "free": "免费",
         "freemium": "免费下载 · 含内购",
         "preview": "免费预览版",
-        "paidExport": "免费试用 · 导出付费"
+        "paidExport": "免费试用 · 导出付费",
+        "oneTime": "免费试用 · 买断制"
       },
       "releaseEstimate": "根据部署历史推测",
       "beta": "测试版"
@@ -214,7 +216,8 @@
         "free": "免費",
         "freemium": "免費下載 · 含內購",
         "preview": "免費預覽版",
-        "paidExport": "免費試用 · 匯出付費"
+        "paidExport": "免費試用 · 匯出付費",
+        "oneTime": "免費試用 · 買斷制"
       },
       "releaseEstimate": "根據部署歷史推測",
       "beta": "測試版"
@@ -285,7 +288,8 @@
         "free": "無料",
         "freemium": "無料 · アプリ内課金あり",
         "preview": "無料プレビュー版",
-        "paidExport": "無料で試用 · 保存は有料"
+        "paidExport": "無料で試用 · 保存は有料",
+        "oneTime": "無料体験 · 買い切り"
       },
       "releaseEstimate": "デプロイ履歴からの推定",
       "beta": "ベータ版"
@@ -356,7 +360,8 @@
         "free": "무료",
         "freemium": "무료 · 앱 내 구입",
         "preview": "무료 프리뷰",
-        "paidExport": "무료 체험 · 저장은 유료"
+        "paidExport": "무료 체험 · 저장은 유료",
+        "oneTime": "무료 체험 · 일회성 결제"
       },
       "releaseEstimate": "배포 기록을 바탕으로 추정",
       "beta": "베타"
@@ -435,7 +440,8 @@
         "free": "Kostenlos",
         "freemium": "Kostenlos · In-App-Käufe",
         "preview": "Kostenlose Vorschau",
-        "paidExport": "Kostenlos testen · Export kostenpflichtig"
+        "paidExport": "Kostenlos testen · Export kostenpflichtig",
+        "oneTime": "Kostenlos testen · Einmalkauf"
       },
       "releaseEstimate": "Aus dem Bereitstellungsverlauf geschätzt",
       "beta": "Beta"
@@ -514,7 +520,8 @@
         "free": "Gratuit",
         "freemium": "Gratuit · Achats intégrés",
         "preview": "Aperçu gratuit",
-        "paidExport": "Essai gratuit · Export payant"
+        "paidExport": "Essai gratuit · Export payant",
+        "oneTime": "Essai gratuit · Achat unique"
       },
       "releaseEstimate": "Estimation basée sur les déploiements",
       "beta": "Bêta"

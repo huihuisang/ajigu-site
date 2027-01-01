@@ -131,7 +131,7 @@ test("gallery facts cover each product and all localized pricing labels", async 
   assert.equal(facts.nameplate.releaseDateEstimated, true);
   assert.equal(facts.loglift.pricing, "free");
   assert.equal(facts.walkbox.releasePending, true);
-  assert.equal(facts.deskdeck.releaseStatus, "beta");
+  assert.equal(facts.deskdeck.pricing, "oneTime");
   assert.equal(facts.tutu.pricing, "paidExport");
   for (const id of ["moodsk", "gosleep", "dailyapod"]) {
     assert.equal(facts[id].pricing, "freemium");

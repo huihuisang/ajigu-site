@@ -10,7 +10,7 @@ const preview = await startPreview({
 const browser = await chromium.launch({ channel: "chrome", headless: true });
 try {
   const page = await browser.newPage();
-  const url = "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg";
+  const url = "https://downloads.ajigu.com/deskdeck/releases/1.0.0/MacSpacey-1.0.0-8.dmg";
   for (const locale of ["", "zh-hans/", "zh-hant/", "ja/", "ko/"]) {
     for (const route of [`/macspacey/${locale}`, `/macspacey/guides/switch-spaces/${locale}`]) {
       await page.goto(preview.origins.ajigu + route);
@@ -26,8 +26,8 @@ try {
     }
     await page.goto(preview.origins.ajigu + `/${locale}`);
     const card = page.locator('[data-product-id="deskdeck"]');
-    assert.match(await card.locator(".gallery-release").innerText(), /\S/);
-    assert.match(await card.innerText(), /30/);
+    assert.equal(await card.getAttribute("aria-label"), "MacSpacey");
+    assert.match(await card.getAttribute("data-description"), /30/);
     assert.equal(await card.getAttribute("href"), `/macspacey/${locale}`);
   }
   const response = await page.request.get(

@@ -4,9 +4,9 @@ import { readFile } from "node:fs/promises";
 
 const read = async (path) =>
   JSON.parse(await readFile(new URL(`../${path}`, import.meta.url), "utf8"));
-const download = "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg";
+const download = "https://downloads.ajigu.com/deskdeck/releases/1.0.0/MacSpacey-1.0.0-8.dmg";
 
-test("MacSpacey beta and pricing are consistent in all locales", async () => {
+test("MacSpacey download and pricing are consistent in all locales", async () => {
   const pages = await read("apps/ajigu/src/products/deskdeck/content/pages.json");
   const home = await read("apps/ajigu/src/content/home.json");
   assert.deepEqual(
@@ -17,8 +17,10 @@ test("MacSpacey beta and pricing are consistent in all locales", async () => {
     const closing = page.sections.find(({ id }) => id === "download");
     const faq = page.sections.find(({ id }) => id === "faq");
     assert.equal(closing.links[0].href, download);
+    assert.equal(closing.links[1].href, "https://www.creem.io/product/prod_1mBqmblLmGvrN4Wh9F4J7w");
+    assert.match(closing.body, /MACSTART/);
     for (const content of [closing.body, faq.questions.map(({ answer }) => answer).join(" ")]) {
-      assert.match(content, /29\.99/);
+      assert.match(content, /14\.99/);
       assert.match(content, /1\.x/);
       assert.match(content, /30/);
     }

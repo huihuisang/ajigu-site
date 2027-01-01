@@ -86,12 +86,13 @@
     "note": "Date the public TestFlight invitation appeared on ajigu.com. App Store release and pricing are pending."
   },
   "deskdeck": {
-    "releaseDate": null,
-    "pricing": null,
-    "releasePending": false,
-    "checkedAt": "2026-12-27",
-    "sources": ["https://ajigu.com/macspacey/"],
-    "note": "Public beta; 30 free switches. Planned one-time price US$29.99 for version 1.x on up to three Macs, plus applicable tax. Payments are not currently accepted.",
-    "releaseStatus": "beta"
+    "releaseDate": "2027-01-01",
+    "pricing": "oneTime",
+    "checkedAt": "2027-01-01",
+    "sources": [
+      "https://ajigu.com/macspacey/",
+      "https://downloads.ajigu.com/deskdeck/releases/1.0.0/release.json"
+    ],
+    "note": "30 free switches. US$14.99 including tax for one Mac and all 1.x updates."
   }
 }

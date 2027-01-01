@@ -1,0 +1,42 @@
+{
+  "en": {
+    "buy": "Buy a license",
+    "offer": "Launch offer · Use MACSTART at checkout to pay US$9.99."
+  },
+  "zh-Hans": {
+    "buy": "购买许可证",
+    "offer": "首发价 9.99 美元，结账时输入优惠码 MACSTART。"
+  },
+  "zh-Hant": {
+    "buy": "購買授權",
+    "offer": "首發價 9.99 美元，結帳時輸入優惠碼 MACSTART。"
+  },
+  "ja": {
+    "buy": "ライセンスを購入",
+    "offer": "発売記念価格は9.99米ドル。購入時に MACSTART を入力してください。"
+  },
+  "ko": {
+    "buy": "라이선스 구매",
+    "offer": "출시 특가 US$9.99 · 결제 시 MACSTART 코드를 입력하세요."
+  },
+  "de": {
+    "buy": "Lizenz kaufen",
+    "offer": "Zum Start 9,99 US$ mit dem Code MACSTART an der Kasse."
+  },
+  "fr": {
+    "buy": "Acheter une licence",
+    "offer": "Offre de lancement à 9,99 $US avec le code MACSTART au paiement."
+  },
+  "es": {
+    "buy": "Comprar licencia",
+    "offer": "Precio de lanzamiento de 9,99 USD con el código MACSTART al pagar."
+  },
+  "pt-BR": {
+    "buy": "Comprar licença",
+    "offer": "Preço de lançamento de US$ 9,99 com o código MACSTART no pagamento."
+  },
+  "it": {
+    "buy": "Acquista licenza",
+    "offer": "Prezzo di lancio di 9,99 USD con il codice MACSTART al pagamento."
+  }
+}

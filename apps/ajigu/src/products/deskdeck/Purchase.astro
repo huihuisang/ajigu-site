@@ -1,0 +1,27 @@
+---
+import { LinkButton } from "@ajigu/ui/components/link-button";
+import copy from "./content/launch.json";
+import pages from "./content/pages.json";
+const { locale } = Astro.props;
+const text = copy[locale as keyof typeof copy];
+const href = pages[0].sections.find((s) => s.id === "download")!.links![1].href;
+---
+
+<LinkButton label={text.buy} href={href} variant="secondary" />
+{
+  <strong data-launch hidden style="flex-basis:100%;font-size:0.95rem">
+    {text.offer}
+  </strong>
+}
+<script>
+  const end = Date.parse("2027-01-15T13:00:00Z");
+  function refreshOffer() {
+    for (const note of document.querySelectorAll<HTMLElement>("[data-launch]")) {
+      note.hidden = Date.now() >= end;
+    }
+  }
+  refreshOffer();
+  if (end > Date.now()) setTimeout(refreshOffer, end - Date.now() + 100);
+  window.addEventListener("pageshow", refreshOffer);
+  document.addEventListener("visibilitychange", refreshOffer);
+</script>

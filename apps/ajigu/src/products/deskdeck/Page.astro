@@ -1,5 +1,5 @@
 ---
-import ReleaseVote from "./ReleaseVote.astro";
+import Purchase from "./Purchase.astro";
 import ProductFilm from "@ajigu/site-kit/layouts/ProductFilm.astro";
 import ProductLanding from "@ajigu/site-kit/layouts/ProductLanding.astro";
 import { productGuides } from "../../content/product-guides";
@@ -42,7 +42,7 @@ const controls = ["search-panel", "binding"];
   catalog={productGuides("deskdeck", page.locale)}
   platforms={storyProducts.deskdeck[1]}
 >
-  <ReleaseVote slot="hero-action" locale={page.locale} />
+  <Purchase slot="hero-action" locale={page.locale} />
   <BlogLink slot="after-features" locale={page.locale} />
   <div slot="hero-art" id="film">
     <ProductFilm

@@ -188,22 +188,26 @@
           },
           {
             "question": "Is there a free trial?",
-            "answer": "<p>The beta includes 30 free desktop switches.</p>"
+            "answer": "<p>Try 30 desktop switches for free.</p>"
           },
           {
-            "question": "How much will MacSpacey cost?",
-            "answer": "<p>The planned price is US$29.99 one-time for version 1.x on up to 3 Macs, plus applicable tax. Payments are not currently accepted.</p>"
+            "question": "How much does MacSpacey cost?",
+            "answer": "<p>Pay US$14.99 once for one Mac, including tax and all 1.x updates.</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "Download beta",
-        "body": "<p>Download the beta for macOS 14 or later. It includes 30 free switches.</p><p><strong>Pricing:</strong> Planned price: US$29.99 one-time for version 1.x on up to 3 Macs, plus applicable tax. Payments are not currently accepted.</p>",
+        "title": "MacSpacey 1.0.0",
+        "body": "<p>macOS 14+ · Try 30 desktop switches for free.</p><p>Pay US$14.99 once for one Mac, including tax and all 1.x updates.</p><p data-launch hidden><strong>Launch offer · Use MACSTART at checkout to pay US$9.99.</strong></p>",
         "links": [
           {
-            "href": "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
-            "label": "Download beta"
+            "label": "Download for Mac",
+            "href": "https://downloads.ajigu.com/deskdeck/releases/1.0.0/MacSpacey-1.0.0-8.dmg"
+          },
+          {
+            "label": "Buy a license",
+            "href": "https://www.creem.io/product/prod_1mBqmblLmGvrN4Wh9F4J7w"
           }
         ]
       }
@@ -532,22 +536,26 @@
           },
           {
             "question": "可以免费试用吗？",
-            "answer": "<p>测试版包含 30 次免费桌面切换。</p>"
+            "answer": "<p>可免费切换桌面 30 次。</p>"
           },
           {
-            "question": "MacSpacey 的价格是多少？",
-            "answer": "<p>计划售价为一次性 29.99 美元，适用于最多 3 台 Mac 的 1.x 版本；适用税费另计。目前暂不收款。</p>"
+            "question": "MacSpacey 多少钱？",
+            "answer": "<p>含税 14.99 美元，一次买断，限 1 台 Mac，包含所有 1.x 更新。</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "下载测试版",
-        "body": "<p>下载适用于 macOS 14 或更高版本的测试版，免费体验 30 次切换。</p><p><strong>价格:</strong> 计划售价为一次性 29.99 美元，适用于最多 3 台 Mac 的 1.x 版本；适用税费另计。目前暂不收款。</p>",
+        "title": "MacSpacey 1.0.0",
+        "body": "<p>macOS 14+ · 可免费切换桌面 30 次。</p><p>含税 14.99 美元，一次买断，限 1 台 Mac，包含所有 1.x 更新。</p><p data-launch hidden><strong>首发价 9.99 美元，结账时输入优惠码 MACSTART。</strong></p>",
         "links": [
           {
-            "href": "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
-            "label": "下载测试版"
+            "label": "下载 Mac 版",
+            "href": "https://downloads.ajigu.com/deskdeck/releases/1.0.0/MacSpacey-1.0.0-8.dmg"
+          },
+          {
+            "label": "购买许可证",
+            "href": "https://www.creem.io/product/prod_1mBqmblLmGvrN4Wh9F4J7w"
           }
         ]
       }
@@ -876,22 +884,26 @@
           },
           {
             "question": "可以免費試用嗎？",
-            "answer": "<p>測試版包含 30 次免費桌面切換。</p>"
+            "answer": "<p>可免費切換桌面 30 次。</p>"
           },
           {
-            "question": "MacSpacey 的價格是多少？",
-            "answer": "<p>計畫售價為一次性 29.99 美元，適用於最多 3 台 Mac 的 1.x 版本；適用稅費另計。目前暫不收款。</p>"
+            "question": "MacSpacey 售價是多少？",
+            "answer": "<p>含稅 14.99 美元，一次買斷，限 1 台 Mac，包含所有 1.x 更新。</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "下載測試版",
-        "body": "<p>下載適用於 macOS 14 或以上版本的測試版，免費體驗 30 次切換。</p><p><strong>價格:</strong> 計畫售價為一次性 29.99 美元，適用於最多 3 台 Mac 的 1.x 版本；適用稅費另計。目前暫不收款。</p>",
+        "title": "MacSpacey 1.0.0",
+        "body": "<p>macOS 14+ · 可免費切換桌面 30 次。</p><p>含稅 14.99 美元，一次買斷，限 1 台 Mac，包含所有 1.x 更新。</p><p data-launch hidden><strong>首發價 9.99 美元，結帳時輸入優惠碼 MACSTART。</strong></p>",
         "links": [
           {
-            "href": "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
-            "label": "下載測試版"
+            "label": "下載 Mac 版",
+            "href": "https://downloads.ajigu.com/deskdeck/releases/1.0.0/MacSpacey-1.0.0-8.dmg"
+          },
+          {
+            "label": "購買授權",
+            "href": "https://www.creem.io/product/prod_1mBqmblLmGvrN4Wh9F4J7w"
           }
         ]
       }
@@ -1220,22 +1232,26 @@
           },
           {
             "question": "無料で試せますか？",
-            "answer": "<p>ベータ版ではデスクトップを30回無料で切り替えられます。</p>"
+            "answer": "<p>デスクトップを30回無料で切り替えられます。</p>"
           },
           {
-            "question": "MacSpacey の価格はいくらですか？",
-            "answer": "<p>予定価格は買い切り US$29.99。バージョン 1.x を最大3台の Mac で使用できます。適用される税金は別途かかります。現在は決済を受け付けていません。</p>"
+            "question": "MacSpacey の価格は？",
+            "answer": "<p>Mac 1台につき税込14.99米ドルの買い切りで、1.x の全アップデートが含まれます。</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "ベータ版をダウンロード",
-        "body": "<p>macOS 14 以降向けのベータ版をダウンロード。30回まで無料で切り替えられます。</p><p><strong>価格:</strong> 予定価格は買い切り US$29.99。バージョン 1.x を最大3台の Mac で使用できます。適用される税金は別途かかります。現在は決済を受け付けていません。</p>",
+        "title": "MacSpacey 1.0.0",
+        "body": "<p>macOS 14+ · デスクトップを30回無料で切り替えられます。</p><p>Mac 1台につき税込14.99米ドルの買い切りで、1.x の全アップデートが含まれます。</p><p data-launch hidden><strong>発売記念価格は9.99米ドル。購入時に MACSTART を入力してください。</strong></p>",
         "links": [
           {
-            "href": "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
-            "label": "ベータ版をダウンロード"
+            "label": "Mac 版をダウンロード",
+            "href": "https://downloads.ajigu.com/deskdeck/releases/1.0.0/MacSpacey-1.0.0-8.dmg"
+          },
+          {
+            "label": "ライセンスを購入",
+            "href": "https://www.creem.io/product/prod_1mBqmblLmGvrN4Wh9F4J7w"
           }
         ]
       }
@@ -1564,22 +1580,26 @@
           },
           {
             "question": "무료로 체험할 수 있나요?",
-            "answer": "<p>베타에서 데스크탑을 30회 무료로 전환할 수 있습니다.</p>"
+            "answer": "<p>데스크탑을 30회 무료로 전환할 수 있습니다.</p>"
           },
           {
             "question": "MacSpacey 가격은 얼마인가요?",
-            "answer": "<p>예정 가격은 일회성 US$29.99이며, 최대 3대의 Mac에서 1.x 버전을 사용할 수 있습니다. 해당 세금은 별도입니다. 현재 결제는 받지 않습니다.</p>"
+            "answer": "<p>Mac 1대당 세금 포함 US$14.99로 한 번만 결제하면 모든 1.x 업데이트를 받을 수 있습니다.</p>"
           }
         ]
       },
       {
         "id": "download",
-        "title": "베타 다운로드",
-        "body": "<p>macOS 14 이상용 베타를 다운로드하세요. 30회 무료로 전환할 수 있습니다.</p><p><strong>가격:</strong> 예정 가격은 일회성 US$29.99이며, 최대 3대의 Mac에서 1.x 버전을 사용할 수 있습니다. 해당 세금은 별도입니다. 현재 결제는 받지 않습니다.</p>",
+        "title": "MacSpacey 1.0.0",
+        "body": "<p>macOS 14+ · 데스크탑을 30회 무료로 전환할 수 있습니다.</p><p>Mac 1대당 세금 포함 US$14.99로 한 번만 결제하면 모든 1.x 업데이트를 받을 수 있습니다.</p><p data-launch hidden><strong>출시 특가 US$9.99 · 결제 시 MACSTART 코드를 입력하세요.</strong></p>",
         "links": [
           {
-            "href": "https://ajigu.com/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
-            "label": "베타 다운로드"
+            "label": "Mac용 다운로드",
+            "href": "https://downloads.ajigu.com/deskdeck/releases/1.0.0/MacSpacey-1.0.0-8.dmg"
+          },
+          {
+            "label": "라이선스 구매",
+            "href": "https://www.creem.io/product/prod_1mBqmblLmGvrN4Wh9F4J7w"
           }
         ]
       }
