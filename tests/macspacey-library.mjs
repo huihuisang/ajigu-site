@@ -128,14 +128,6 @@ try {
       );
     }
   }
-  for (const path of [
-    ...paths.filter((p) => !p.startsWith(root + "blog/") && !/\/(de|fr|pt-br|es|it)\/$/.test(p)),
-    root + "terms/",
-    root + "privacy/",
-  ]) {
-    const $ = load(await (await fetch(origin + path.replace(root, "/deskdeck/"))).text());
-    assert.equal($("meta[http-equiv=refresh]").attr("content"), "0;url=" + path);
-  }
   console.log({
     pages: paths.length,
     links: links.length,

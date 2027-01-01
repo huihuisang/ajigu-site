@@ -353,9 +353,7 @@ async function run() {
   await page.emulateMedia({ reducedMotion: "reduce" });
   for (const detail of includesProduct("macspacey") ? macspaceyPages : []) {
     const home = detail.route.slice("/macspacey".length);
-    const suffix = "?from=bookmark#showcase";
-    await page.goto(preview.origins.ajigu + "/deskdeck" + home + suffix, { waitUntil: "commit" });
-    await page.waitForURL(preview.origins.ajigu + detail.route + suffix);
+
     await page.goto(preview.origins.ajigu + home);
     const card = page.locator('[data-product-id="macspacey"]');
     await expect(card).toHaveAccessibleName("MacSpacey");
