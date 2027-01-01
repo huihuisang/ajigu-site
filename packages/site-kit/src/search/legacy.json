@@ -1,0 +1,59 @@
+{
+  "/gosleep/de/support/": {
+    "description": "Hilfe zu Go Sleep auf dem iPhone. Prüfe die Aufnahme, lies deinen Nachtbericht und erfahre, wie du iCloud, geteilte Clips und dein Abo verwaltest."
+  },
+  "/gosleep/en-gb/privacy/": {
+    "title": "Privacy Policy for Go Sleep in the UK"
+  },
+  "/gosleep/en-gb/support/": {
+    "description": "Troubleshoot missing recordings, check what Snore Load means and manage iCloud sync, shared clips or your Go Sleep subscription on iPhone.",
+    "title": "Go Sleep UK — Recording and subscription support"
+  },
+  "/gosleep/fr/support/": {
+    "description": "Retrouvez vos enregistrements Go Sleep, consultez le rapport de nuit et gérez la synchronisation iCloud, les extraits partagés et votre abonnement."
+  },
+  "/gosleep/ja/privacy/": {
+    "description": "ぐっすりがマイクの音声を扱う仕組みと、iPhone に保存される録音やレポートについて説明します。iCloud 同期やクリップの公開を選んだ場合のデータの扱い、削除方法も確認できます。"
+  },
+  "/gosleep/ja/support/": {
+    "description": "朝になっても録音が見つからないときの確認手順や、夜間レポートの見方を紹介します。ぐっすりの iCloud 同期、公開クリップ、サブスクリプションの管理方法とお問い合わせ先も確認できます。",
+    "title": "ぐっすり Go Sleep の録音サポート"
+  },
+  "/gosleep/ko/privacy/": {
+    "description": "잘자 앱이 마이크 소리를 처리하는 방식과 아이폰에 저장되는 녹음 및 보고서의 범위를 확인하세요. iCloud 동기화나 소리 공개를 선택했을 때 공유되는 정보와 기록 삭제 방법도 설명합니다."
+  },
+  "/gosleep/ko/support/": {
+    "description": "아침에 녹음이 보이지 않거나 수면 보고서에 데이터가 부족하다고 표시될 때 확인할 항목을 알아보세요. 잘자 앱의 iCloud 동기화, 구독 관리, 기록 삭제 방법과 문의처도 안내합니다.",
+    "title": "잘자 Go Sleep 사용 지원 및 녹음 문제 해결"
+  },
+  "/gosleep/support/": {
+    "description": "Get help with Go Sleep on iPhone. Check recording settings, understand your night report, manage iCloud sync or subscriptions and contact support."
+  },
+  "/gosleep/zh-hans/privacy/": {
+    "description": "了解睡好 Go Sleep 如何使用麦克风，哪些录音片段和睡眠报告会保存在 iPhone 上，以及开启 iCloud 同步或公开分享片段时会处理哪些数据。查看管理与删除记录的方法。",
+    "title": "睡好 Go Sleep 隐私政策与录音数据管理"
+  },
+  "/gosleep/zh-hans/support/": {
+    "description": "早上找不到睡眠录音，或夜间报告显示数据不足？查看睡好 Go Sleep 的麦克风设置和录音步骤，了解鼾声指标、iCloud 同步、订阅管理及删除记录的方法。",
+    "title": "睡好 Go Sleep 支持与录音问题排查"
+  },
+  "/gosleep/zh-hant/privacy/": {
+    "description": "瞭解睡好 Go Sleep 如何使用麥克風、在 iPhone 上儲存錄音片段及夜間報告，以及選用 iCloud 同步或公開分享片段時會處理哪些資料。查看如何管理與刪除紀錄。",
+    "title": "睡好 Go Sleep 隱私權政策與錄音資料管理"
+  },
+  "/gosleep/zh-hant/support/": {
+    "description": "找不到昨晚的錄音，或睡眠報告顯示資料不足？查看睡好 Go Sleep 的錄音設定與常見問題，瞭解如何解讀鼾聲指標、設定 iCloud 同步、管理訂閱及刪除紀錄。",
+    "title": "睡好 Go Sleep 支援與常見問題"
+  },
+  "/moodsk/ja/about/": {
+    "description": "Moodskを開発する独立スタジオajiguについて紹介。Mac上でのアイコン編集や適用、Appleのサービスを通じた購入、サポートの情報を確認できます。"
+  },
+  "/moodsk/ko/about/": {
+    "description": "Moodsk를 만든 독립 스튜디오 ajigu와 로컬 아이콘 편집, 구매 및 지원 정보를 알아보세요. 아이콘 렌더링과 적용은 Mac에서 처리하고, 구매는 Apple 서비스가 처리합니다.",
+    "title": "Moodsk와 ajigu 소개"
+  },
+  "/moodsk/zh-hans/about/": {
+    "description": "了解开发 Moodsk 的独立工作室 ajigu，以及 Mac 文件夹图标的本地编辑与应用方式。这里还介绍通过 Apple 服务购买和获取产品支持的相关信息。",
+    "title": "关于 Moodsk 与 ajigu"
+  }
+}

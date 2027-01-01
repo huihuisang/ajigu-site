@@ -1,0 +1,381 @@
+{
+  "/macspacey/blog/different-icons-per-desktop/": {
+    "description": "Can each Mac desktop show different icons? Compare changing icon appearance, hiding clutter and organizing separate sets of files by task.",
+    "title": "Different icons on each Mac desktop | MacSpacey"
+  },
+  "/macspacey/blog/different-icons-per-desktop/de/": {
+    "title": "Andere Symbole auf Mac-Schreibtischen | MacSpacey"
+  },
+  "/macspacey/blog/different-icons-per-desktop/es/": {
+    "title": "Iconos distintos en cada escritorio Mac | MacSpacey"
+  },
+  "/macspacey/blog/different-icons-per-desktop/fr/": {
+    "title": "Des icônes différentes par bureau Mac | MacSpacey"
+  },
+  "/macspacey/blog/different-icons-per-desktop/it/": {
+    "title": "Icone diverse per ogni scrivania Mac | MacSpacey"
+  },
+  "/macspacey/blog/different-icons-per-desktop/ja/": {
+    "description": "Macのデスクトップごとに異なるアイコンを表示できる？アイコンの見た目、表示の整理、作業別のファイル切り替えを区別し、少数のサンプルで配置を確認します。"
+  },
+  "/macspacey/blog/different-icons-per-desktop/ko/": {
+    "description": "Mac의 데스크탑마다 다른 아이콘을 표시할 수 있을까요? 아이콘 모양 변경, 화면 정리, 작업별 파일 전환의 차이를 살펴보고 샘플 파일로 배치를 확인해 보세요."
+  },
+  "/macspacey/blog/different-icons-per-desktop/zh-hans/": {
+    "description": "Mac 的多个桌面能否显示不同图标？先区分更换图标外观、隐藏桌面杂物和按任务切换文件这几种需求，再选择合适的方法，避免误删重要文件。也能先用测试文件检查效果。"
+  },
+  "/macspacey/blog/different-icons-per-desktop/zh-hant/": {
+    "description": "Mac 的多個桌面能否顯示不同圖示？先分清更換圖示外觀、隱藏桌面雜物與依工作切換檔案的需求，再用少量測試檔案確認配置和切換結果。避免誤刪重要檔案。"
+  },
+  "/macspacey/blog/ja/": {
+    "description": "Macの仮想デスクトップに関する記事を紹介。ウインドウとファイルの整理方法やツールの違いを比べ、仕事とプライベートに合った使い方を探せます。"
+  },
+  "/macspacey/blog/ko/": {
+    "description": "Mac 가상 데스크탑 활용 글을 살펴보세요. 윈도우와 파일을 정리하는 방법 및 도구별 차이를 비교하고 업무, 프로젝트와 일상에 맞는 사용법을 찾아봅니다."
+  },
+  "/macspacey/blog/mac-vs-windows-virtual-desktops/": {
+    "title": "Mac vs Windows virtual desktops | MacSpacey"
+  },
+  "/macspacey/blog/mac-vs-windows-virtual-desktops/de/": {
+    "title": "Virtuelle Desktops: Mac vs. Windows | MacSpacey"
+  },
+  "/macspacey/blog/mac-vs-windows-virtual-desktops/es/": {
+    "title": "Escritorios virtuales: Mac y Windows | MacSpacey"
+  },
+  "/macspacey/blog/mac-vs-windows-virtual-desktops/fr/": {
+    "title": "Bureaux virtuels : Mac et Windows | MacSpacey"
+  },
+  "/macspacey/blog/mac-vs-windows-virtual-desktops/it/": {
+    "description": "Confronta Mission Control e Visualizzazione attività: crea scrivanie, cambia finestra e scopri cosa succede ai file visibili.",
+    "title": "Desktop virtuali: Mac e Windows | MacSpacey"
+  },
+  "/macspacey/blog/mac-vs-windows-virtual-desktops/ja/": {
+    "description": "WindowsからMacに移る人向けに、タスクビューとMission Controlの仮想デスクトップを比較。作成や切り替え、全画面アプリ、ファイル表示の違いを確認します。"
+  },
+  "/macspacey/blog/mac-vs-windows-virtual-desktops/ko/": {
+    "description": "Windows에서 Mac으로 옮길 때 작업 보기와 Mission Control의 가상 데스크탑을 비교해 보세요. 생성과 전환 단축키, 전체 화면 앱과 파일 표시의 차이를 알아봅니다."
+  },
+  "/macspacey/blog/mac-vs-windows-virtual-desktops/pt-br/": {
+    "title": "Mesas virtuais: Mac e Windows | MacSpacey"
+  },
+  "/macspacey/blog/mac-vs-windows-virtual-desktops/zh-hans/": {
+    "description": "从 Windows 换到 Mac，比较任务视图和调度中心的虚拟桌面用法：了解如何创建桌面、使用快捷键左右切换，以及全屏应用和桌面文件会如何显示。"
+  },
+  "/macspacey/blog/mac-vs-windows-virtual-desktops/zh-hant/": {
+    "description": "從 Windows 換到 Mac 時，先比較工作檢視與指揮中心：了解建立虛擬桌面、使用快速鍵切換、全螢幕 App 和桌面檔案顯示方式的差異。"
+  },
+  "/macspacey/blog/macspacey-vs-infinidesk/": {
+    "title": "MacSpacey vs. InfiniDesk | MacSpacey"
+  },
+  "/macspacey/blog/macspacey-vs-infinidesk/es/": {
+    "title": "MacSpacey frente a InfiniDesk | MacSpacey"
+  },
+  "/macspacey/blog/macspacey-vs-infinidesk/fr/": {
+    "title": "MacSpacey ou InfiniDesk sur Mac ? | MacSpacey"
+  },
+  "/macspacey/blog/macspacey-vs-infinidesk/it/": {
+    "description": "Confronta come MacSpacey e InfiniDesk cambiano i file visibili e si integrano con gli spazi macOS per organizzare i progetti.",
+    "title": "MacSpacey e InfiniDesk a confronto | MacSpacey"
+  },
+  "/macspacey/blog/macspacey-vs-infinidesk/ja/": {
+    "description": "MacSpaceyとInfiniDeskは、macOSのスペースに合わせて表示するファイルを切り替えられます。プロジェクトの識別や複数ディスプレイでの使い方を比較します。"
+  },
+  "/macspacey/blog/macspacey-vs-infinidesk/ko/": {
+    "description": "MacSpacey와 InfiniDesk는 macOS 공간 전환에 맞춰 보이는 파일을 바꿀 수 있습니다. 프로젝트 구분과 다중 디스플레이 사용, 복귀 경험을 비교해 보세요."
+  },
+  "/macspacey/blog/macspacey-vs-infinidesk/pt-br/": {
+    "title": "MacSpacey ou InfiniDesk no Mac? | MacSpacey"
+  },
+  "/macspacey/blog/macspacey-vs-infinidesk/zh-hans/": {
+    "description": "MacSpacey 和 InfiniDesk 都能配合系统桌面切换文件。通过同一份项目比较空间识别、多显示器使用和返回项目时的恢复体验，找到适合自己的方式。"
+  },
+  "/macspacey/blog/macspacey-vs-infinidesk/zh-hant/": {
+    "description": "MacSpacey 與 InfiniDesk 都能配合系統桌面切換檔案。比較空間辨識、多螢幕使用及返回專案時的恢復體驗，透過實際測試選擇適合的工作方式。"
+  },
+  "/macspacey/blog/mission-control-vs-macspacey/": {
+    "description": "Compare how Mission Control organizes windows and how MacSpacey changes visible desktop files when you switch between projects on a Mac.",
+    "title": "Mission Control vs. MacSpacey | MacSpacey"
+  },
+  "/macspacey/blog/mission-control-vs-macspacey/de/": {
+    "title": "Mission Control oder MacSpacey? | MacSpacey"
+  },
+  "/macspacey/blog/mission-control-vs-macspacey/es/": {
+    "title": "Mission Control o MacSpacey | MacSpacey"
+  },
+  "/macspacey/blog/mission-control-vs-macspacey/fr/": {
+    "title": "Mission Control ou MacSpacey ? | MacSpacey"
+  },
+  "/macspacey/blog/mission-control-vs-macspacey/it/": {
+    "title": "Mission Control o MacSpacey? | MacSpacey"
+  },
+  "/macspacey/blog/mission-control-vs-macspacey/ja/": {
+    "description": "Mission Controlはウインドウを整理し、MacSpaceyは表示するデスクトップファイルを切り替えます。複数の作業を分けるときの役割と組み合わせ方を比べます。"
+  },
+  "/macspacey/blog/mission-control-vs-macspacey/ko/": {
+    "description": "Mission Control과 MacSpacey는 여러 Mac 데스크탑을 어떻게 다르게 관리할까요? 윈도우 정리와 표시되는 파일 전환의 역할을 비교하고 함께 쓰는 방법을 알아봅니다."
+  },
+  "/macspacey/blog/mission-control-vs-macspacey/pt-br/": {
+    "title": "Mission Control ou MacSpacey? | MacSpacey"
+  },
+  "/macspacey/blog/mission-control-vs-macspacey/zh-hant/": {
+    "description": "Mission Control 和 MacSpacey 如何管理多個 Mac 桌面？比較前者切換視窗與後者切換桌面檔案的不同用途，並了解兩者如何配合專案使用。"
+  },
+  "/macspacey/blog/same-files-on-every-desktop/de/": {
+    "title": "Gleiche Dateien auf Mac-Schreibtischen? | MacSpacey"
+  },
+  "/macspacey/blog/same-files-on-every-desktop/es/": {
+    "title": "Mismos archivos en cada escritorio Mac | MacSpacey"
+  },
+  "/macspacey/blog/same-files-on-every-desktop/fr/": {
+    "title": "Mêmes fichiers sur chaque bureau Mac ? | MacSpacey"
+  },
+  "/macspacey/blog/same-files-on-every-desktop/it/": {
+    "title": "Stessi file su ogni scrivania Mac? | MacSpacey"
+  },
+  "/macspacey/blog/same-files-on-every-desktop/ja/": {
+    "description": "Macでデスクトップを増やしても同じファイルが表示されるのは、デスクトップフォルダが共有されるためです。削除する前に仕組みと整理方法を確認しましょう。"
+  },
+  "/macspacey/blog/same-files-on-every-desktop/ko/": {
+    "description": "Mac에서 데스크탑을 추가해도 같은 파일이 보이는 이유는 무엇일까요? Spaces는 윈도우를 나누지만 데스크탑 폴더는 공유합니다. 삭제 전에 정리 방법을 확인하세요."
+  },
+  "/macspacey/blog/same-files-on-every-desktop/pt-br/": {
+    "title": "Mesmos arquivos em cada mesa do Mac? | MacSpacey"
+  },
+  "/macspacey/blog/same-files-on-every-desktop/zh-hant/": {
+    "description": "為什麼新增 Mac 桌面後仍看到相同檔案和圖示？Spaces 分開視窗，卻共用桌面檔案夾；刪除任何項目之前，先了解運作方式與整理專案的替代方法。"
+  },
+  "/macspacey/blog/separate-work-desktop/": {
+    "title": "Separate work desktop on Mac | MacSpacey"
+  },
+  "/macspacey/blog/separate-work-desktop/de/": {
+    "title": "Arbeit und Privates am Mac trennen | MacSpacey"
+  },
+  "/macspacey/blog/separate-work-desktop/es/": {
+    "title": "Trabajo y vida personal en Mac | MacSpacey"
+  },
+  "/macspacey/blog/separate-work-desktop/fr/": {
+    "title": "Séparer travail et vie privée sur Mac | MacSpacey"
+  },
+  "/macspacey/blog/separate-work-desktop/ja/": {
+    "description": "1台のMacで仕事用とプライベート用のデスクトップを分ける方法。作業に必要なウインドウやファイルを整理し、画面共有の前に表示内容を確認します。"
+  },
+  "/macspacey/blog/separate-work-desktop/ko/": {
+    "description": "Mac 한 대에서 업무용과 개인용 데스크탑을 나누는 방법을 알아보세요. 필요한 윈도우와 파일을 정리하고 퇴근 후 전환할 때와 화면 공유 전에 표시 내용을 확인합니다."
+  },
+  "/macspacey/blog/separate-work-desktop/pt-br/": {
+    "title": "Trabalho e vida pessoal no Mac | MacSpacey"
+  },
+  "/macspacey/blog/separate-work-desktop/zh-hans/": {
+    "description": "如何在同一台 Mac 上分开工作和个人桌面？从每天开始工作时需要的窗口与文件入手，安排下班后的切换方式，并在屏幕共享之前检查显示的内容。让日常切换更清楚。"
+  },
+  "/macspacey/blog/separate-work-desktop/zh-hant/": {
+    "description": "如何在同一台 Mac 上分開工作與個人桌面？從日常工作的視窗和檔案開始整理，安排下班後的切換方式，並在視訊分享前檢查畫面上的內容。讓日常切換更清楚。"
+  },
+  "/macspacey/blog/zh-hans/": {
+    "description": "阅读 Mac 桌面使用笔记，了解虚拟桌面、窗口分组与文件布局的区别。比较常见工具和使用方式，为工作、项目和个人事务找到合适的桌面整理方法。从实际需求出发。"
+  },
+  "/macspacey/blog/zh-hant/": {
+    "description": "閱讀 Mac 桌面使用筆記，了解虛擬桌面、視窗分組與檔案配置的差異。比較常見工具和使用方式，為工作、專案與個人事務找到適合的整理方法。從實際需求出發。"
+  },
+  "/macspacey/guides/hide-desktop-icons-on-mac/": {
+    "title": "Hide Mac desktop icons without deleting | MacSpacey"
+  },
+  "/macspacey/guides/hide-desktop-icons-on-mac/de/": {
+    "description": "Blenden Sie Symbole für die Bildschirmfreigabe aus, behalten Sie Ihre Dateien im Finder und stellen Sie die Anzeige danach wieder her.",
+    "title": "Mac-Schreibtisch-Symbole ausblenden | MacSpacey"
+  },
+  "/macspacey/guides/hide-desktop-icons-on-mac/es/": {
+    "title": "Ocultar iconos del escritorio Mac | MacSpacey"
+  },
+  "/macspacey/guides/hide-desktop-icons-on-mac/fr/": {
+    "description": "Masquez les icônes avant un partage d’écran, retrouvez vos fichiers dans Finder et rétablissez ensuite leur affichage.",
+    "title": "Masquer les icônes du bureau Mac | MacSpacey"
+  },
+  "/macspacey/guides/hide-desktop-icons-on-mac/it/": {
+    "description": "Nascondi le icone prima di condividere lo schermo, ritrova i file nel Finder e ripristina la visualizzazione dopo la chiamata.",
+    "title": "Nascondere le icone su Mac | MacSpacey"
+  },
+  "/macspacey/guides/hide-desktop-icons-on-mac/ja/": {
+    "description": "画面共有前にMacのデスクトップアイコンを非表示にする方法を紹介。ファイルを削除せずFinderから確認し、共有後にアイコンの表示を元に戻す手順も説明します。"
+  },
+  "/macspacey/guides/hide-desktop-icons-on-mac/ko/": {
+    "description": "화면 공유 전에 Mac 바탕화면 아이콘을 숨기는 방법을 알아보세요. 파일을 삭제하지 않고 Finder에서 확인할 수 있으며, 회의가 끝난 뒤 아이콘 표시를 복원할 수 있습니다."
+  },
+  "/macspacey/guides/hide-desktop-icons-on-mac/pt-br/": {
+    "title": "Ocultar ícones da mesa do Mac | MacSpacey"
+  },
+  "/macspacey/guides/hide-desktop-icons-on-mac/zh-hans/": {
+    "description": "共享屏幕前如何隐藏 Mac 桌面图标，又不删除文件？了解暂时收起桌面内容或只隐藏硬盘图标的方法，从访达确认文件仍在，并在会议后恢复显示。适合视频会议前参考。"
+  },
+  "/macspacey/guides/hide-desktop-icons-on-mac/zh-hant/": {
+    "description": "視訊分享前如何隱藏 Mac 桌面圖示而不刪除檔案？了解暫時收起桌面內容或只隱藏硬碟圖示的方法，從 Finder 確認檔案仍在，並於會議後恢復顯示。"
+  },
+  "/macspacey/guides/ja/": {
+    "description": "Macのデスクトップ整理ガイド。複数のデスクトップの切り替え、画面共有前にアイコンを隠す方法、仕事と個人のファイルを分ける方法を紹介します。"
+  },
+  "/macspacey/guides/ko/": {
+    "description": "Mac 데스크탑 정리 가이드를 살펴보세요. 여러 데스크탑을 전환하고 화면 공유 전에 아이콘을 숨기는 방법과 업무 파일 및 개인 파일을 구분하는 방법을 소개합니다."
+  },
+  "/macspacey/guides/mac-work-personal-profiles/": {
+    "title": "Work and personal profiles on Mac | MacSpacey"
+  },
+  "/macspacey/guides/mac-work-personal-profiles/de/": {
+    "description": "Vergleichen Sie Safari-Profile, Fokus und Benutzerkonten, um Anmeldungen, Mitteilungen und Dateien passend zu trennen.",
+    "title": "Arbeit und Privates auf dem Mac | MacSpacey"
+  },
+  "/macspacey/guides/mac-work-personal-profiles/ja/": {
+    "description": "1台のMacで仕事とプライベートを分ける方法を紹介。Safariのプロファイル、集中モード、デスクトップスペース、ユーザアカウントの用途を比較します。"
+  },
+  "/macspacey/guides/mac-work-personal-profiles/ko/": {
+    "description": "Mac 한 대에서 업무와 개인 생활을 구분하는 방법을 알아보세요. Safari 프로필, 집중 모드, 데스크탑 공간과 사용자 계정의 용도를 비교해 필요한 설정을 선택합니다."
+  },
+  "/macspacey/guides/mac-work-personal-profiles/zh-hans/": {
+    "description": "在同一台 Mac 上分开工作和个人使用：用 Safari 用户场景管理网站登录，并根据需要选择桌面空间、专注模式或独立用户账户，分别整理文件与通知。"
+  },
+  "/macspacey/guides/mac-work-personal-profiles/zh-hant/": {
+    "description": "在同一台 Mac 上分開工作與私人用途：使用 Safari 主題類別管理網站登入，再依需求設定桌面空間、專注模式或獨立使用者帳號，整理檔案與通知。"
+  },
+  "/macspacey/guides/mission-control/": {
+    "title": "Different files on each Mac Space | MacSpacey"
+  },
+  "/macspacey/guides/mission-control/de/": {
+    "description": "Verbinden Sie Mission-Control-Schreibtische mit MacSpacey-Spaces und prüfen Sie den Wechsel zwischen projektbezogenen Dateien.",
+    "title": "Andere Dateien je Mac-Schreibtisch | MacSpacey"
+  },
+  "/macspacey/guides/mission-control/es/": {
+    "title": "Archivos distintos en cada Mac Space | MacSpacey"
+  },
+  "/macspacey/guides/mission-control/fr/": {
+    "description": "Associez des bureaux Mission Control à des espaces MacSpacey pour changer les fichiers affichés selon votre projet.",
+    "title": "Des fichiers différents par bureau Mac | MacSpacey"
+  },
+  "/macspacey/guides/mission-control/it/": {
+    "description": "Associa le scrivanie di Mission Control agli spazi MacSpacey e verifica il cambio dei file visibili per ogni progetto."
+  },
+  "/macspacey/guides/mission-control/pt-br/": {
+    "title": "Arquivos diferentes em cada mesa Mac | MacSpacey"
+  },
+  "/macspacey/guides/mission-control/zh-hans/": {
+    "description": "如何让 Mac 的多个桌面显示不同文件？将调度中心桌面与 MacSpacey 空间关联，让窗口和项目文件随工作场景切换，并用测试文件确认切换结果。"
+  },
+  "/macspacey/guides/mission-control/zh-hant/": {
+    "description": "如何讓 Mac 的多個桌面顯示不同檔案？將 Mission Control 桌面與 MacSpacey 空間連結，讓視窗和專案檔案隨工作情境切換，並用測試檔案確認結果。"
+  },
+  "/macspacey/guides/moodsk-styles/": {
+    "description": "Return to a MacSpacey space to restore its desktop files and saved icon positions, and pick up your project where you left it."
+  },
+  "/macspacey/guides/moodsk-styles/de/": {
+    "description": "Kehren Sie zu einem MacSpacey-Space zurück, um seine Dateien und die gespeicherten Symbolpositionen wiederzufinden.",
+    "title": "Dateien und Symbolpositionen am Mac | MacSpacey"
+  },
+  "/macspacey/guides/moodsk-styles/es/": {
+    "title": "Restaurar archivos e iconos en Mac | MacSpacey"
+  },
+  "/macspacey/guides/moodsk-styles/fr/": {
+    "title": "Retrouver fichiers et icônes sur Mac | MacSpacey"
+  },
+  "/macspacey/guides/moodsk-styles/ja/": {
+    "description": "MacSpaceyのスペースに戻ると、そのスペースのデスクトップファイルと保存されたアイコンの位置を復元できます。プロジェクトの配置を整え、続きから作業しましょう。"
+  },
+  "/macspacey/guides/moodsk-styles/ko/": {
+    "description": "MacSpacey 공간으로 돌아가면 해당 공간의 데스크탑 파일과 저장된 아이콘 위치를 다시 불러올 수 있습니다. 프로젝트별 배치를 정리하고 익숙한 화면에서 작업을 이어가세요."
+  },
+  "/macspacey/guides/moodsk-styles/pt-br/": {
+    "description": "Volte a um espaço do MacSpacey para recuperar os arquivos e a disposição de ícones salva para seu projeto.",
+    "title": "Restaurar arquivos e ícones no Mac | MacSpacey"
+  },
+  "/macspacey/guides/moodsk-styles/zh-hans/": {
+    "description": "切回 MacSpacey 桌面空间时，找回该空间的桌面文件和保存的图标位置。了解如何整理项目布局，并在下次返回时继续使用熟悉的桌面安排。适合按项目整理文件。"
+  },
+  "/macspacey/guides/moodsk-styles/zh-hant/": {
+    "description": "切回 MacSpacey 桌面空間時，找回該空間的桌面檔案和儲存的圖示位置。了解如何整理專案配置，並在下次返回時繼續使用熟悉的桌面安排。適合依專案整理檔案。"
+  },
+  "/macspacey/guides/switch-desktops-on-mac/": {
+    "title": "Switch desktops on Mac and keep their order | MacSpacey"
+  },
+  "/macspacey/guides/switch-desktops-on-mac/de/": {
+    "description": "Wechseln Sie per Tastenkombination zwischen Mac-Schreibtischen und prüfen Sie die Reihenfolge in Mission Control.",
+    "title": "Mac-Schreibtische wechseln und sortieren | MacSpacey"
+  },
+  "/macspacey/guides/switch-desktops-on-mac/fr/": {
+    "description": "Changez de bureau au clavier et vérifiez dans Mission Control les réglages qui modifient l’ordre ou changent d’espace.",
+    "title": "Changer de bureau sur Mac | MacSpacey"
+  },
+  "/macspacey/guides/switch-desktops-on-mac/it/": {
+    "description": "Passa tra le scrivanie con la tastiera e controlla in Mission Control le impostazioni per ordine e cambio automatico.",
+    "title": "Cambiare scrivania sul Mac | MacSpacey"
+  },
+  "/macspacey/guides/switch-desktops-on-mac/ja/": {
+    "description": "Macの仮想デスクトップをControl＋左右矢印で切り替える方法を紹介。Mission Controlでスペースの自動並べ替えやアプリ選択時の移動も確認できます。"
+  },
+  "/macspacey/guides/switch-desktops-on-mac/ko/": {
+    "description": "Control과 좌우 화살표를 사용해 Mac의 여러 데스크탑을 전환하세요. 순서가 자동으로 바뀌거나 앱을 선택할 때 다른 공간으로 이동한다면 Mission Control 설정을 확인합니다."
+  },
+  "/macspacey/guides/switch-desktops-on-mac/zh-hans/": {
+    "description": "使用 Control 加左右方向键在 Mac 的多个桌面之间切换。若桌面顺序经常变化，或选择应用时自动跳转到其他桌面，可检查调度中心的相关设置。"
+  },
+  "/macspacey/guides/switch-desktops-on-mac/zh-hant/": {
+    "description": "使用 Control 加左右方向鍵在 Mac 的多個桌面之間切換。若桌面順序經常變動，或選取 App 時自動跳到其他桌面，可以檢查 Mission Control 的相關設定。"
+  },
+  "/macspacey/guides/switch-spaces/de/": {
+    "description": "Legen Sie Desktop Spaces für verschiedene Projekte an und testen Sie den Wechsel zunächst mit einer Beispieldatei."
+  },
+  "/macspacey/guides/switch-spaces/it/": {
+    "description": "Crea spazi desktop per progetti diversi e verifica prima con un file di prova quali elementi cambiano passando da uno all’altro."
+  },
+  "/macspacey/guides/switch-spaces/ja/": {
+    "description": "デザインや開発など、プロジェクトごとにMacのデスクトップを整理する方法。まずサンプルファイルを使ってスペースを切り替え、表示内容の変化を確かめます。"
+  },
+  "/macspacey/guides/switch-spaces/ko/": {
+    "description": "디자인과 개발처럼 프로젝트마다 Mac 데스크탑 공간을 나누어 보세요. 먼저 예제 파일을 사용해 공간을 오가며 어떤 바탕화면 항목이 바뀌는지 확인한 뒤 정리합니다."
+  },
+  "/macspacey/guides/switch-spaces/zh-hans/": {
+    "description": "如何按项目整理 Mac 桌面？为设计和开发分别创建桌面空间，先用一个测试文件来回切换，观察哪些桌面文件会变化，再根据工作需要整理内容。也方便检查切换结果。"
+  },
+  "/macspacey/guides/switch-spaces/zh-hant/": {
+    "description": "如何依專案整理 Mac 桌面？為設計和開發分別建立桌面空間，先用一個測試檔案來回切換，觀察哪些桌面檔案會變化，再依工作需要整理內容。也方便檢查切換結果。"
+  },
+  "/macspacey/guides/transitions/": {
+    "title": "Mac desktop switching shortcuts | MacSpacey"
+  },
+  "/macspacey/guides/transitions/de/": {
+    "title": "MacSpacey: Projekte per Tastatur finden"
+  },
+  "/macspacey/guides/transitions/es/": {
+    "title": "Buscar proyectos con atajos en MacSpacey"
+  },
+  "/macspacey/guides/transitions/fr/": {
+    "description": "Configurez un raccourci global, recherchez un espace avec ⌘K et vérifiez son aperçu avant de changer."
+  },
+  "/macspacey/guides/transitions/it/": {
+    "description": "Configura una scorciatoia globale, cerca uno spazio con ⌘K e controlla l’anteprima prima di cambiare.",
+    "title": "Cercare progetti con MacSpacey"
+  },
+  "/macspacey/guides/transitions/ja/": {
+    "description": "グローバルショートカットでMacSpaceyを開き、⌘Kでデスクトップスペースを検索します。切り替える前にプレビューでファイルの配置を確認できます。"
+  },
+  "/macspacey/guides/transitions/ko/": {
+    "description": "전역 단축키로 MacSpacey를 열고 ⌘K로 데스크탑 공간을 검색하세요. 전환하기 전에 미리 보기에서 파일 배치를 확인하면 필요한 프로젝트를 찾는 데 도움이 됩니다."
+  },
+  "/macspacey/guides/transitions/pt-br/": {
+    "title": "Buscar projetos por teclado no MacSpacey"
+  },
+  "/macspacey/guides/transitions/zh-hans/": {
+    "description": "设置全局快捷键打开 MacSpacey，再按 ⌘K 搜索桌面空间。切换之前先预览项目中的文件布局，确认找到需要的空间后再切换，减少来回寻找的时间。"
+  },
+  "/macspacey/guides/transitions/zh-hant/": {
+    "description": "設定全域快速鍵開啟 MacSpacey，再按 ⌘K 搜尋桌面空間。切換之前先預覽專案中的檔案配置，確認找到需要的空間後再切換，減少來回尋找的時間。"
+  },
+  "/macspacey/guides/zh-hans/": {
+    "description": "浏览 Mac 桌面整理与切换教程：学习使用多个桌面、在共享屏幕前隐藏图标，以及按项目分开工作和个人文件，找到适合日常使用的设置。也了解窗口与桌面文件的区别。"
+  },
+  "/macspacey/guides/zh-hant/": {
+    "description": "瀏覽 Mac 桌面整理與切換教學：學習使用多個桌面、在分享螢幕前隱藏圖示，以及依專案分開工作和個人檔案，找到適合日常使用的設定。也了解視窗與桌面檔案的差異。"
+  },
+  "/macspacey/zh-hans/": {
+    "description": "用 MacSpacey 为设计、游戏和开发等任务分别整理 Mac 桌面。切回空间时找回对应的文件和保存的图标位置，让项目回到熟悉的布局，继续手头的工作。"
+  },
+  "/macspacey/zh-hant/": {
+    "description": "用 MacSpacey 為設計、遊戲和開發等工作分別整理 Mac 桌面。切回空間時找回對應的檔案和儲存的圖示位置，讓專案回到熟悉的配置，繼續手邊的工作。"
+  }
+}

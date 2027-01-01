@@ -1,0 +1,380 @@
+{
+  "/moodsk/ja/": {
+    "description": "Moodskで壁紙やフォルダアイコン、ウィジェットをコーディネート。Macのデスクトップを水槽に変えて、餌やりや釣りも楽しめます。静止画や動く壁紙をプレビューしたり、自分の写真を読み込んだりできます。"
+  },
+  "/moodsk/ja/tutorials/": {
+    "description": "Macの壁紙、フォルダアイコン、デスクトップウィジェットを設定するためのガイド集。動く壁紙の再生やウィジェットの表示に問題がある場合の対処法も紹介します。"
+  },
+  "/moodsk/ja/tutorials/aurora-wallpaper-on-mac/": {
+    "description": "Mac標準の空撮壁紙から北米のオーロラを探す方法を紹介。動画やライブシーンを使い、作業中のデスクトップでもオーロラを動かし続ける方法も解説します。"
+  },
+  "/moodsk/ja/tutorials/batch-change-folder-icons-on-mac/": {
+    "description": "Macの複数フォルダに同じアイコンをまとめて適用する方法を紹介します。異なるアイコンが必要な場合はフォルダをグループに分け、変更後の結果を確認しましょう。"
+  },
+  "/moodsk/ja/tutorials/change-folder-icons-on-mac/": {
+    "description": "Finderで好きな画像をMacのフォルダアイコンに設定する方法と、Moodskの無料カラーアイコンを使う方法を紹介します。実際の表示も確認できます。"
+  },
+  "/moodsk/ja/tutorials/choose-a-mac-folder-icon-tool/": {
+    "description": "Macのフォルダアイコンを変える方法を用途別に比較。Finderでの変更、アイコンファイルの変換、エディターでのデザイン作成から選び方を紹介します。"
+  },
+  "/moodsk/ja/tutorials/choose-a-mac-live-wallpaper-app/": {
+    "description": "Macの動く壁紙アプリを選ぶ際に、ロック画面への対応、動画の取り込み、ライブシーン、複数ディスプレイへの対応や価格を比較するポイントを紹介します。"
+  },
+  "/moodsk/ja/tutorials/compare-mac-live-wallpaper-apps/": {
+    "description": "Backdrop、Wallper、WallspaceなどのMac壁紙アプリを比較。切り替え前に、同じ期間の料金や普段使う再生機能を確認する方法を紹介します。"
+  },
+  "/moodsk/ja/tutorials/folder-color-system-on-mac/": {
+    "description": "Macのプロジェクトフォルダを4色で整理する方法を紹介。Finderタグは検索に、アイコンの色は見分けるために使い、Moodskの無料アイコンを適用します。"
+  },
+  "/moodsk/ja/tutorials/folder-icons-with-text/": {
+    "description": "Moodskでフォルダアイコンの文字を編集し、小さなサイズでの見え方を確認する方法を紹介。適用や書き出しにAll Accessが必要な操作も説明します。"
+  },
+  "/moodsk/ja/tutorials/live-wallpaper-multiple-monitors/": {
+    "description": "Macの複数ディスプレイに同じ動く壁紙を設定する方法と、画面ごとに別の背景を選ぶ方法を紹介。縦横比や画面ごとのトリミングも確認できます。画面の配置に合わせて選びましょう。"
+  },
+  "/moodsk/ja/tutorials/live-wallpaper-scenes-on-mac/": {
+    "description": "Macのデスクトップにライブシーンを設定する方法を紹介します。シーンの色や動く速さ、描画品質を調整し、適用や停止を行う手順を確認できます。元の壁紙に戻す手順も確認できます。"
+  },
+  "/moodsk/ja/tutorials/mac-automatically-change-wallpaper/": {
+    "description": "Mac標準の設定を使い、時刻や外観に応じて壁紙を変える方法を紹介します。写真のローテーションやAppleの空撮壁紙のシャッフルも確認できます。"
+  },
+  "/moodsk/ja/tutorials/mac-desktop-after-rainmeter/": {
+    "description": "WindowsのRainmeterからMacに移ったときのデスクトップ作りを紹介。ウィジェット、動く壁紙、画面配置を組み合わせて必要な情報を表示します。"
+  },
+  "/moodsk/ja/tutorials/mac-desktop-customization-compatibility/": {
+    "description": "古いmacOSやIntel Macで壁紙やウィジェットを選ぶ前に、機種、チップ、OSのバージョンを確認。利用できる標準機能から試す方法を紹介します。"
+  },
+  "/moodsk/ja/tutorials/mac-desktop-scene-ideas/": {
+    "description": "動く壁紙にフォルダの色とコンパクトなウィジェットを組み合わせる、Macデスクトップの5つのアイデアを紹介。普段のウィンドウを開いた状態でも見やすさを確認します。"
+  },
+  "/moodsk/ja/tutorials/mac-desktop-stopwatch-focus-timer/": {
+    "description": "Macのデスクトップにストップウォッチや集中タイマーを置き、アプリのウィンドウを開かずに操作する方法を紹介。開始、一時停止、リセットの手順も確認できます。"
+  },
+  "/moodsk/ja/tutorials/mac-desktop-system-status-widgets/": {
+    "description": "Macのストレージ、メモリ、バッテリー、ネットワークをデスクトップで確認する方法を紹介。詳細な調査にはmacOSのシステムツールも利用できます。"
+  },
+  "/moodsk/ja/tutorials/mac-desktop-widgets-not-showing/": {
+    "description": "Macのデスクトップウィジェットが表示されない、または薄く見えるときの確認方法を紹介。表示設定、保存済みの構成、外部ディスプレイも確認します。"
+  },
+  "/moodsk/ja/tutorials/mac-external-drive-folder-icons/": {
+    "description": "外付けドライブへのコピーやiCloud同期後もMacのカスタムフォルダアイコンが残るか、テスト用フォルダで確認。別のMacへのダウンロード後も見比べます。"
+  },
+  "/moodsk/ja/tutorials/mac-folder-icon-not-changing/": {
+    "description": "Macのフォルダアイコンが変わらないときは、Finderの情報ウィンドウ、画像、変更権限を確認。Dockやサイドバーでの表示の違いも解説します。"
+  },
+  "/moodsk/ja/tutorials/mac-gif-as-wallpaper/": {
+    "description": "GIF を MP4 のループ動画に変換し、Mac のデスクトップ壁紙に設定します。フレームのタイミングを保って書き出し、再生を確認する方法を紹介します。"
+  },
+  "/moodsk/ja/tutorials/mac-live-wallpaper-battery/": {
+    "description": "Macの動く壁紙による負荷を、静止画、動画、ライブシーンで比較する方法を紹介。アクティビティモニタを使い、同じMacで再現できる条件を整えます。"
+  },
+  "/moodsk/ja/tutorials/mac-live-wallpaper-lock-screen/": {
+    "description": "Macのロック画面、スクリーンセーバ、作業中のデスクトップで動く壁紙を使う方法を整理。標準の空撮壁紙と自分の動画の使い分けを紹介します。iPhoneのLive Photoを動画素材に使う方法も紹介します。"
+  },
+  "/moodsk/ja/tutorials/mac-live-wallpaper-native-and-open-source/": {
+    "description": "macOS標準の空撮壁紙と、オープンソースのAerialやPhospheneを紹介。デスクトップ、スクリーンセーバ、ロック画面での使い方を比較します。"
+  },
+  "/moodsk/ja/tutorials/mac-live-wallpaper-nature-scenes/": {
+    "description": "海、雨、オーロラ、雪をイメージしたMacの動く壁紙を探す方法を紹介。Appleの空撮映像、手持ちの動画、ライブシーンから好みの背景を選べます。"
+  },
+  "/moodsk/ja/tutorials/mac-live-wallpaper-not-moving/": {
+    "description": "Macの壁紙が動かないときは、壁紙の種類、モーション設定、全画面表示やスリープ復帰後の状態を確認。外部ディスプレイでの問題も切り分けます。再生アプリの設定も見直します。"
+  },
+  "/moodsk/ja/tutorials/mac-live-wallpaper-permissions/": {
+    "description": "Macの動く壁紙アプリが求める権限を確認。選択した動画を開く操作と、他のファイルや画面コンテンツへのアクセスを許可する操作の違いを説明します。"
+  },
+  "/moodsk/ja/tutorials/mac-screen-saver-after-update/": {
+    "description": "macOSの更新後にスクリーンセーバが見つからない場合の確認方法を紹介。システム設定での表示、開始までの時間、他社製スクリーンセーバの対応を調べます。"
+  },
+  "/moodsk/ja/tutorials/mac-wallpaper-across-two-monitors/": {
+    "description": "1 枚の壁紙を 2 台の Mac ディスプレイにまたがって表示するために、各画面に合う画像を切り出し、左右の境界を合わせる方法を紹介します。"
+  },
+  "/moodsk/ja/tutorials/mac-wallpaper-for-each-space/": {
+    "description": "MacのMission Controlで操作スペースごとに異なる静止壁紙を設定する方法を紹介。スペースを切り替えて表示を確認し、共有設定も見直します。"
+  },
+  "/moodsk/ja/tutorials/mac-wallpaper-resolution/": {
+    "description": "Macの壁紙に適した画像サイズを、ディスプレイの実際のピクセル数と縦横比から選ぶ方法を紹介。画面ごとのトリミングや画像のぼやけも確認します。"
+  },
+  "/moodsk/ja/tutorials/mac-weather-calendar-moon-widgets/": {
+    "description": "Macのデスクトップに天気、カレンダー、月相を表示する方法を紹介。天気の都市を設定し、月相ウィジェットの推定値と正確な情報の調べ方を確認します。"
+  },
+  "/moodsk/ja/tutorials/macbook-neo-desktop-colors/": {
+    "description": "MacBook Neoのシルバー、ブラッシュ、シトラス、インディゴに合う壁紙やフォルダの色、ウィジェットの組み合わせを紹介。画面上の読みやすさも確認します。"
+  },
+  "/moodsk/ja/tutorials/rain-wallpaper-on-mac/": {
+    "description": "Moodskの「窓の雨」や自分で撮った雨の動画を使い、Macのデスクトップに雨を降らせる方法を紹介。壁紙の動きが止まったときの確認方法も解説します。"
+  },
+  "/moodsk/ja/tutorials/restore-default-folder-icon-on-mac/": {
+    "description": "Macのフォルダアイコンを初期状態に戻す方法を紹介。Finderで1つずつカスタム画像を取り除く手順と、Moodskでデスクトップの複数フォルダを確認する方法を説明します。"
+  },
+  "/moodsk/ja/tutorials/video-wallpaper-on-mac/": {
+    "description": "自分のMP4やMOV動画をMacのデスクトップ壁紙としてループ再生する方法を紹介。動画の選び方、プレビューの確認、元の壁紙への戻し方を説明します。"
+  },
+  "/moodsk/ko/tutorials/": {
+    "description": "Mac 배경화면과 폴더 아이콘, 데스크탑 위젯을 설정하는 방법을 살펴보세요. 움직이는 배경화면의 재생이나 위젯 표시 문제를 해결하는 가이드도 제공합니다."
+  },
+  "/moodsk/ko/tutorials/add-widgets-to-mac-desktop/": {
+    "description": "Mac 데스크탑에 기본 위젯을 추가하거나 저장한 Moodsk 디자인을 선택하는 방법을 알아보세요. 직접 재생과 일시 정지를 할 수 있는 이동형 위젯도 살펴봅니다."
+  },
+  "/moodsk/ko/tutorials/aurora-wallpaper-on-mac/": {
+    "description": "Mac 기본 항공 영상에서 북미 오로라를 찾고, 동영상이나 실시간 장면으로 작업 중에도 오로라가 데스크탑에서 움직이게 하는 방법을 알아보세요."
+  },
+  "/moodsk/ko/tutorials/batch-change-folder-icons-on-mac/": {
+    "description": "여러 Mac 폴더에 같은 아이콘을 한꺼번에 적용하고 변경된 항목을 확인하는 방법을 알아보세요. 서로 다른 아이콘이 필요하면 폴더를 그룹별로 나누어 작업할 수 있습니다."
+  },
+  "/moodsk/ko/tutorials/choose-a-mac-folder-icon-tool/": {
+    "description": "Mac 폴더 아이콘을 바꿀 때 Finder, 파일 변환 도구, 디자인 편집기 중 무엇을 선택할지 알아보세요. 아이콘 변환과 일괄 내보내기가 필요한 경우도 비교합니다."
+  },
+  "/moodsk/ko/tutorials/choose-a-mac-live-wallpaper-app/": {
+    "description": "Mac 라이브 배경화면 앱을 고르기 전에 잠금 화면과 다중 모니터 지원, 동영상 소스, 실시간 장면을 비교해 보세요. 가격과 체험 조건도 함께 확인합니다."
+  },
+  "/moodsk/ko/tutorials/choose-mac-desktop-widgets/": {
+    "description": "macOS 위젯 갤러리와 저장한 Moodsk 디자인, 직접 조작할 수 있는 이동형 위젯을 비교해 보세요. 정보를 확인할지 데스크탑에서 조작할지에 따라 선택할 수 있습니다."
+  },
+  "/moodsk/ko/tutorials/compare-mac-live-wallpaper-apps/": {
+    "description": "Backdrop, Wallper, Wallspace의 Mac 배경화면 기능을 비교해 보세요. 앱을 바꾸기 전에 같은 사용 기간의 비용과 꼭 필요한 재생 기능을 확인하는 방법을 소개합니다."
+  },
+  "/moodsk/ko/tutorials/folder-icons-with-text/": {
+    "description": "Moodsk에서 폴더 아이콘에 글자를 넣고 작은 크기에서 읽기 쉬운지 미리 확인해 보세요. 디자인을 적용하거나 내보낼 때 All Access가 필요한 작업도 알아봅니다."
+  },
+  "/moodsk/ko/tutorials/live-wallpaper-multiple-monitors/": {
+    "description": "Mac의 여러 모니터에 같은 라이브 배경화면을 적용하거나 화면마다 다른 장면을 설정해 보세요. 각 디스플레이의 비율과 잘리는 부분을 확인하는 방법도 소개합니다."
+  },
+  "/moodsk/ko/tutorials/live-wallpaper-scenes-on-mac/": {
+    "description": "Mac 데스크탑에 실시간 장면을 적용하고 색상, 움직임 속도와 렌더링 품질을 조정하는 방법을 알아보세요. 장면을 중지하고 기존 배경화면으로 돌아가는 방법도 살펴봅니다."
+  },
+  "/moodsk/ko/tutorials/mac-automatically-change-wallpaper/": {
+    "description": "Mac 기본 설정으로 시간이나 화면 모드에 따라 배경화면을 바꾸는 방법을 알아보세요. 사진을 순환하거나 Apple 항공 영상을 무작위로 표시하는 설정도 소개합니다."
+  },
+  "/moodsk/ko/tutorials/mac-desktop-after-rainmeter/": {
+    "description": "Windows에서 Rainmeter를 사용하다 Mac으로 옮겼나요? 자주 보던 정보와 필요한 조작을 정리한 뒤 macOS 위젯, 라이브 배경화면과 화면 배치로 데스크탑을 꾸며 보세요."
+  },
+  "/moodsk/ko/tutorials/mac-desktop-customization-compatibility/": {
+    "description": "오래된 macOS나 Intel Mac에서 배경화면과 위젯을 고르기 전에 모델, 칩과 시스템 버전을 확인해 보세요. 이미 사용할 수 있는 기본 기능부터 살펴보는 방법을 소개합니다."
+  },
+  "/moodsk/ko/tutorials/mac-desktop-scene-ideas/": {
+    "description": "라이브 장면과 폴더 색상, 작은 위젯을 조합한 다섯 가지 Mac 데스크탑 아이디어를 살펴보세요. 평소 사용하는 창을 열어 둔 상태에서도 잘 보이는지 확인할 수 있습니다."
+  },
+  "/moodsk/ko/tutorials/mac-desktop-stopwatch-focus-timer/": {
+    "description": "Mac 데스크탑에 스톱워치나 집중 타이머를 놓고 앱 창을 열지 않은 채 조작하는 방법을 알아보세요. 시작, 일시 정지와 재설정에 필요한 컨트롤도 확인합니다."
+  },
+  "/moodsk/ko/tutorials/mac-desktop-system-status-widgets/": {
+    "description": "Mac 데스크탑에 저장 공간, 메모리, 배터리와 네트워크 상태 위젯을 추가하는 방법을 알아보세요. 더 자세한 정보가 필요할 때 macOS 시스템 도구를 활용하는 방법도 소개합니다."
+  },
+  "/moodsk/ko/tutorials/mac-desktop-widgets-not-showing/": {
+    "description": "Mac 데스크탑 위젯이 보이지 않거나 흐리게 표시될 때 확인할 설정을 알아보세요. 데스크탑 표시 옵션과 저장된 구성, 위젯이 놓인 디스플레이를 차례로 점검합니다."
+  },
+  "/moodsk/ko/tutorials/mac-external-drive-folder-icons/": {
+    "description": "테스트 폴더로 Mac 사용자 설정 아이콘이 외장 드라이브 복사와 재연결, iCloud 동기화 후에도 유지되는지 확인해 보세요. 다른 Mac에 다운로드된 결과도 비교합니다."
+  },
+  "/moodsk/ko/tutorials/mac-folder-icon-not-changing/": {
+    "description": "Mac 폴더 아이콘이 바뀌지 않을 때 Finder 정보 창, 복사한 이미지와 폴더 권한을 확인해 보세요. Dock과 Finder 사이드바에서 보이는 방식의 차이도 살펴봅니다."
+  },
+  "/moodsk/ko/tutorials/mac-gif-as-wallpaper/": {
+    "description": "GIF 전체를 MP4 반복 영상으로 내보내고 Mac 데스크탑 배경화면으로 설정하는 방법을 알아보세요. QuickTime Player에서 재생을 확인한 뒤 Moodsk에 적용합니다."
+  },
+  "/moodsk/ko/tutorials/mac-live-wallpaper-battery/": {
+    "description": "Mac에서 정지 이미지, 동영상과 실시간 배경의 부담을 비교하는 방법을 알아보세요. 같은 기기와 조건에서 활성 상태 보기를 확인하고 재생 부담을 줄이는 방법도 살펴봅니다."
+  },
+  "/moodsk/ko/tutorials/mac-live-wallpaper-lock-screen/": {
+    "description": "Mac 잠금 화면, 화면 보호기와 작업 중인 데스크탑에서 움직이는 배경을 사용하는 방법을 알아보세요. 기본 항공 영상과 직접 준비한 동영상의 용도도 비교합니다."
+  },
+  "/moodsk/ko/tutorials/mac-live-wallpaper-native-and-open-source/": {
+    "description": "macOS 기본 항공 배경화면과 오픈소스 도구 Aerial, Phosphene을 살펴보세요. 데스크탑, 화면 보호기와 잠금 화면에서 각각 어떻게 사용할 수 있는지 비교합니다."
+  },
+  "/moodsk/ko/tutorials/mac-live-wallpaper-nature-scenes/": {
+    "description": "바다, 비, 오로라와 눈을 테마로 Mac 움직이는 배경화면을 꾸며 보세요. Apple 항공 영상, 직접 준비한 동영상과 실시간 장면 중 원하는 분위기에 맞는 소스를 고릅니다."
+  },
+  "/moodsk/ko/tutorials/mac-live-wallpaper-not-moving/": {
+    "description": "Mac 배경화면이 움직이지 않을 때 배경화면 종류와 동작 설정을 확인해 보세요. 전체 화면, 잠자기에서 깨어난 뒤의 상태와 외부 디스플레이 문제도 살펴봅니다."
+  },
+  "/moodsk/ko/tutorials/mac-live-wallpaper-permissions/": {
+    "description": "Mac 라이브 배경화면 앱이 요청하는 권한을 살펴보세요. 선택한 동영상 열기와 다른 파일 또는 화면 콘텐츠 접근을 구분하고, 필요한 권한만 허용하는 방법을 알아봅니다."
+  },
+  "/moodsk/ko/tutorials/mac-screen-saver-after-update/": {
+    "description": "macOS 업데이트 후 화면 보호기를 찾을 수 없다면 시스템 설정에서 미리 보고 시작 시간을 확인해 보세요. 디스플레이 잠자기 설정과 타사 화면 보호기의 호환성도 점검합니다."
+  },
+  "/moodsk/ko/tutorials/mac-wallpaper-across-two-monitors/": {
+    "description": "하나의 이미지를 두 Mac 디스플레이 크기에 맞게 각각 잘라 배경화면으로 설정해 보세요. 좌우 화면의 경계를 맞추고 이어지는 부분이 자연스러운지도 확인합니다."
+  },
+  "/moodsk/ko/tutorials/mac-wallpaper-for-each-space/": {
+    "description": "Mac Mission Control에서 데스크탑 공간마다 다른 정지 배경화면을 설정하는 방법을 알아보세요. 공간을 전환해 결과를 확인하고 모든 공간에 적용하는 설정도 점검합니다."
+  },
+  "/moodsk/ko/tutorials/mac-wallpaper-resolution/": {
+    "description": "Mac 디스플레이의 실제 픽셀 크기와 화면 비율에 맞춰 배경화면을 고르는 방법을 알아보세요. 화면마다 이미지를 자르고 흐릿하게 보이는 원인을 확인할 수 있습니다."
+  },
+  "/moodsk/ko/tutorials/mac-weather-calendar-moon-widgets/": {
+    "description": "Mac 데스크탑에 날씨, 달력과 달의 위상을 표시하는 방법을 알아보세요. 날씨를 볼 도시를 설정하고 달 위젯의 추정값과 정확한 정보가 필요할 때의 확인 방법도 살펴봅니다."
+  },
+  "/moodsk/ko/tutorials/macbook-neo-desktop-colors/": {
+    "description": "실버, 블러시, 시트러스, 인디고 MacBook Neo에 어울리는 배경화면과 폴더 색상, 위젯을 골라 보세요. 기기 색상에 맞춰 꾸민 뒤 화면의 글자가 잘 보이는지도 확인합니다."
+  },
+  "/moodsk/ko/tutorials/rain-wallpaper-on-mac/": {
+    "description": "Moodsk의 ‘유리창의 비’ 장면이나 직접 촬영한 빗방울 영상을 Mac 배경화면으로 사용하는 방법을 알아보세요. 비가 움직이지 않을 때 확인할 설정도 소개합니다."
+  },
+  "/moodsk/ko/tutorials/restore-default-folder-icon-on-mac/": {
+    "description": "Mac 폴더 아이콘을 기본 상태로 되돌리는 방법을 알아보세요. Finder에서 한 폴더의 사용자 설정 이미지를 제거하거나 Moodsk에서 데스크탑 폴더들을 확인할 수 있습니다."
+  },
+  "/moodsk/ko/tutorials/video-wallpaper-on-mac/": {
+    "description": "직접 준비한 MP4나 MOV를 Mac 데스크탑 배경화면으로 반복 재생하는 방법을 알아보세요. 영상 선택과 미리보기를 확인하고 원래 배경화면으로 돌아갈 수도 있습니다."
+  },
+  "/moodsk/tutorials/compare-mac-live-wallpaper-apps/": {
+    "title": "Backdrop, Wallper and Wallspace Compared | Moodsk"
+  },
+  "/moodsk/tutorials/live-wallpaper-multiple-monitors/": {
+    "title": "Live Wallpaper on Multiple Mac Monitors | Moodsk"
+  },
+  "/moodsk/tutorials/mac-desktop-customization-compatibility/": {
+    "title": "Desktop Customization on Older Macs | Moodsk"
+  },
+  "/moodsk/tutorials/mac-desktop-scene-ideas/": {
+    "title": "Five Mac Live Wallpaper Desktop Ideas | Moodsk"
+  },
+  "/moodsk/tutorials/mac-desktop-stopwatch-focus-timer/": {
+    "title": "Mac Desktop Stopwatch and Focus Timer | Moodsk"
+  },
+  "/moodsk/tutorials/mac-desktop-system-status-widgets/": {
+    "title": "Mac Storage, Memory, Battery and Network | Moodsk"
+  },
+  "/moodsk/tutorials/mac-external-drive-folder-icons/": {
+    "title": "Mac Folder Icons on External Drives and iCloud | Moodsk"
+  },
+  "/moodsk/tutorials/mac-live-wallpaper-native-and-open-source/": {
+    "title": "Built-in and Open-Source Mac Live Wallpaper | Moodsk"
+  },
+  "/moodsk/tutorials/mac-live-wallpaper-nature-scenes/": {
+    "title": "Mac Ocean, Rain, Aurora and Snow Wallpaper | Moodsk"
+  },
+  "/moodsk/tutorials/mac-live-wallpaper-permissions/": {
+    "title": "Mac Live Wallpaper App Permissions | Moodsk"
+  },
+  "/moodsk/tutorials/mac-wallpaper-across-two-monitors/": {
+    "description": "Crop a single image for two Mac displays and align the seam to create one continuous wallpaper."
+  },
+  "/moodsk/tutorials/mac-weather-calendar-moon-widgets/": {
+    "title": "Mac Weather, Calendar and Moon Widgets | Moodsk"
+  },
+  "/moodsk/zh-hans/": {
+    "description": "用 Moodsk 搭配 Mac 壁纸、文件夹图标和小组件，探索成套桌面主题、动态场景与光标特效。也可以把桌面变成霓虹鱼缸，体验投喂和钓鱼的乐趣。"
+  },
+  "/moodsk/zh-hans/tutorials/": {
+    "description": "设置 Mac 墙纸，换文件夹图标，添加桌面小组件，并排查动效和显示问题。按实际用途比较 macOS 小组件图库、Moodsk 已保存的设计，以及能直接操作的自由桌面组件。"
+  },
+  "/moodsk/zh-hans/tutorials/add-widgets-to-mac-desktop/": {
+    "description": "添加系统小组件、套用已保存的 Moodsk 设计，或放置能实时操作的自由组件。进入 macOS 的编辑小组件界面，添加匹配尺寸的 Moodsk 小组件，再右键编辑，选择已保存的配置。"
+  },
+  "/moodsk/zh-hans/tutorials/aurora-wallpaper-on-mac/": {
+    "description": "在 Mac 的地球航拍中找到北美极光，了解什么时候会动，也可以用视频或实时场景让桌面持续播放。想在工作时也看到极光在窗口背后流动，可以用自己有权使用的短片，或用实时场景搭一套极光配色。"
+  },
+  "/moodsk/zh-hans/tutorials/batch-change-folder-icons-on-mac/": {
+    "description": "为多个 Mac 文件夹应用同一图标：先确认选中的文件夹，再执行批量更换并检查结果。需要不同图标时，可以按项目用途分组，逐组应用并核对每个文件夹的显示效果。"
+  },
+  "/moodsk/zh-hans/tutorials/change-folder-icons-on-mac/": {
+    "description": "用自己的图片替换 Mac 文件夹图标，或通过 Moodsk 的免费颜色图标为文件夹做标记。了解访达与 Moodsk 的操作步骤，再检查桌面中的实际效果。"
+  },
+  "/moodsk/zh-hans/tutorials/choose-a-mac-folder-icon-tool/": {
+    "description": "按用途选择 Mac 文件夹图标工具：单个文件夹可用访达，转换图标文件和制作成套设计则有不同工具。还需分清名称相近的 Folder Colorizer 产品。"
+  },
+  "/moodsk/zh-hans/tutorials/choose-a-mac-live-wallpaper-app/": {
+    "description": "选择 Mac 动态壁纸应用前，比较系统航拍、视频库与实时场景的播放方式，确认锁屏和多显示器支持，再按实际使用周期核对价格、试用条件与素材兼容性。"
+  },
+  "/moodsk/zh-hans/tutorials/choose-mac-desktop-widgets/": {
+    "description": "按实际用途比较 macOS 小组件图库、Moodsk 已保存的设计，以及能直接操作的自由桌面组件。有两块屏时，可以让普通应用窗口保持打开，先试两块屏上的操作，再拔插外接屏确认布局是否符合预期。"
+  },
+  "/moodsk/zh-hans/tutorials/compare-mac-live-wallpaper-apps/": {
+    "description": "比较 Backdrop、Wallper 和 Wallspace 的 Mac 壁纸功能。切换之前，按相同使用周期核算费用，并测试自己离不开的播放功能。"
+  },
+  "/moodsk/zh-hans/tutorials/customize-mac-desktop/": {
+    "description": "用壁纸、文件夹图标和小组件搭配 Mac 桌面。跟着教程尝试泳池派对主题，也可以用自己的壁纸和免费图标打造一套适合日常工作的布局，并检查窗口打开后的效果。"
+  },
+  "/moodsk/zh-hans/tutorials/folder-color-system-on-mac/": {
+    "description": "为 Mac 项目文件夹建立一套容易辨认的颜色规则：用 Finder 标签查找、用图标颜色区分，再通过 Moodsk 的免费颜色图标逐个应用。"
+  },
+  "/moodsk/zh-hans/tutorials/folder-icons-with-text/": {
+    "description": "在 Moodsk 编辑文件夹图标文字，预览小尺寸下的可读性，并了解应用和导出设计的付费范围。设置完成后回到访达，检查文字在实际文件夹上的效果。"
+  },
+  "/moodsk/zh-hans/tutorials/live-wallpaper-multiple-monitors/": {
+    "description": "给 Mac 的所有显示器设置同一段动态壁纸，或分别为每块屏幕选择不同的视频和场景。设置后检查横屏、竖屏的比例和裁切，调整画面构图并预览实际播放效果。"
+  },
+  "/moodsk/zh-hans/tutorials/live-wallpaper-scenes-on-mac/": {
+    "description": "为 Mac 桌面选择实时动画场景，调整配色、动画速度和渲染质量，再将场景应用到桌面。了解如何预览不同动效，以及停止播放并切回原来的桌面壁纸。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-automatically-change-wallpaper/": {
+    "description": "分别设置日夜外观、照片轮换和 Apple 航拍随机播放。如果想让工作时的背景持续动起来，可以用 Moodsk 的实时场景绘制动画，或用视频壁纸循环一段短片。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-desktop-after-rainmeter/": {
+    "description": "把原桌面拆成信息、互动和动态背景，再用 Mac 上实际可用的功能搭配。Rainmeter 本身面向 Windows，现有皮肤也可能依赖仅在 Windows 上能用的插件或字体。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-desktop-customization-compatibility/": {
+    "description": "为旧版 macOS 或 Intel Mac 选择壁纸和小组件前，先在系统信息中核对机型、芯片与系统版本。试用已有的系统功能，再检查所选应用的安装要求。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-desktop-scene-ideas/": {
+    "description": "用原创场景、文件夹颜色和少量组件搭出不同工作氛围。新 MacBook 也可以先保留同样的布局，只选一套和机身颜色协调的配色，再看文字是否够清楚。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-desktop-stopwatch-focus-timer/": {
+    "description": "在 Mac 桌面放置秒表或专注计时器，无需打开应用窗口即可开始、暂停和重置。先确定需要计时还是追踪截止时间，再比较系统计时器和自由组件的操作方式。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-desktop-system-status-widgets/": {
+    "description": "在 Mac 桌面添加存储、内存、电池或网络状态组件，随时查看常用信息。需要更详细的数据时，再用 macOS 系统工具检查 CPU、内存和磁盘空间。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-desktop-widgets-not-showing/": {
+    "description": "检查桌面显示、淡化选项、已保存的配置与自由组件所在的显示器。如果 Moodsk 小组件显示设置提示，右键小组件并选择编辑，再选之前在 Moodsk 保存的配置。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-external-drive-folder-icons/": {
+    "description": "使用测试文件夹验证 Mac 自定义图标在外接盘复制、重连和 iCloud 同步后是否保留。等待另一台 Mac 下载完成，再检查完整往返过程的结果。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-folder-icon-not-changing/": {
+    "description": "Mac 文件夹图标没有更换成功时，检查访达简介窗口、剪贴板内容和目标文件夹权限。也要区分程序坞、访达侧边栏与普通文件夹的显示方式。如果系统升级后外观发生变化，也可回到访达窗口重新检查。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-gif-as-wallpaper/": {
+    "description": "先将 GIF 的完整动画导出为 MP4 循环，在 QuickTime Player 中检查帧和播放效果，再导入 Moodsk 的视频壁纸，让动画在 Mac 桌面播放。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-live-wallpaper-battery/": {
+    "description": "用同一台 Mac 对比静态、视频和实时场景，找到适合自己屏幕的设置。实际耗电和素材、帧率、屏幕尺寸、显示器数量有关，也取决于桌面被盖住时应用会不会继续播放。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-live-wallpaper-lock-screen/": {
+    "description": "按锁定解锁、空闲屏保或登录后的桌面三种场景挑选设置。把视频传到 Mac，用 QuickTime Player 检查后再导入支持视频的桌面壁纸应用。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-live-wallpaper-native-and-open-source/": {
+    "description": "按桌面、屏保和锁屏用途，比较系统航拍、Aerial 与 Phosphene。Phosphene 的项目说明写明，它在 macOS 26 及以后能从墙纸设置中选择视频，也说明了对私有框架的依赖。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-live-wallpaper-nature-scenes/": {
+    "description": "在系统航拍、自己的视频和原创实时场景中选一种合适的动效。想要真实风景，可以先在系统设置 > 墙纸里预览 Apple 的景观、水下和地球航拍。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-live-wallpaper-not-moving/": {
+    "description": "先区分系统壁纸和持续动画，再检查减弱动态效果、全屏与唤醒状态。只有外接屏不动时，可以先在主屏测试一个内置实时场景，区分问题来自素材、显示器还是当前桌面会话。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-live-wallpaper-permissions/": {
+    "description": "了解 Mac 动态壁纸应用可能请求的权限：打开选中的视频、读取其他文件和录制屏幕分别意味着什么。检查应用实际需要访问的内容，再决定是否允许可选权限。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-screen-saver-after-update/": {
+    "description": "macOS 升级后找不到屏幕保护程序？先在系统设置中找到并预览屏保，检查闲置启动时间和显示器休眠设置，再排查第三方屏保的兼容性。教程还介绍系统墙纸、屏保和持续动态桌面之间的区别。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-wallpaper-across-two-monitors/": {
+    "description": "从一张原图裁出左右两份，让画面在两块屏之间接起来。两台同为 1920 × 1080 的显示器左右摆放时，可以从 3840 × 1080 的图开始，在第 1920 像素切成左、右两张，再分别设置到相应屏幕上。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-wallpaper-for-each-space/": {
+    "description": "在 Mac 调度中心切换桌面空间，为每个空间分别设置静态壁纸。选择图片前检查是否启用了所有空间共享壁纸，完成后切换空间确认背景是否符合预期。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-wallpaper-resolution/": {
+    "description": "根据 Mac 显示器的实际像素尺寸和宽高比选择壁纸。先查看屏幕分辨率，再按比例裁切原图；检查每块屏幕的实际显示效果，排查壁纸图片模糊的原因。"
+  },
+  "/moodsk/zh-hans/tutorials/mac-weather-calendar-moon-widgets/": {
+    "description": "在 Mac 桌面显示天气、日历和月相：为天气选择城市，安排日期或日历，并了解月相组件提供的估算值。需要精确升起时间时，可查询对应地点的天文资料。"
+  },
+  "/moodsk/zh-hans/tutorials/macbook-neo-desktop-colors/": {
+    "description": "给银色、桃粉色、柑橘黄色或靛蓝色的 MacBook Neo 选墙纸、文件夹强调色和小组件。Apple 列出的 MacBook Neo 内建屏幕原生分辨率为 2408 × 1506。"
+  },
+  "/moodsk/zh-hans/tutorials/photo-widget-on-mac/": {
+    "description": "在 Moodsk 选择照片、保存配置，再到 macOS 编辑小组件里选中它。区分预览和桌面实际图片，排查照片不对或裁切不合适。macOS 原生小组件使用受支持的尺寸选项，不是可以任意拉伸宽高的图片窗口。"
+  },
+  "/moodsk/zh-hans/tutorials/rain-wallpaper-on-mac/": {
+    "description": "用 Moodsk 的「窗雨」让桌面持续下雨，或把自己隔窗拍的雨滴剪成循环视频。如果 Moodsk 预览会动、桌面却静止，核对选中的显示器，以及系统设置 > 辅助功能 > 显示 > 减弱动态效果。"
+  },
+  "/moodsk/zh-hans/tutorials/restore-default-folder-icon-on-mac/": {
+    "description": "在访达中移除单个文件夹的自定义图标，或在 Moodsk 中检查并批量恢复桌面文件夹。打开工具，找到重置桌面文件夹图标并点击重置按钮，阅读确认提示后再授予桌面访问权限。"
+  },
+  "/moodsk/zh-hans/tutorials/video-wallpaper-on-mac/": {
+    "description": "在 Mac 桌面静音循环播放自己的 MP4 或 MOV，随时切回原来的壁纸。如果你的 Moodsk 版本还没有视频入口，可以先通过系统和开源方案找兼容的播放方式。"
+  }
+}

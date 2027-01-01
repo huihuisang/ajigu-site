@@ -427,7 +427,7 @@ try {
         }
       }
       if (pathname === "/dailyapod/guides/nasa-picture-on-my-birthday/") {
-        const title = "NASA APOD on Your Birthday: Find the Picture by Date";
+        const title = "Find NASA’s APOD on Your Birthday";
         assert.equal($("h1").text(), title);
         assert.equal($("title").text(), title + " | DailyApod");
         assert.equal($('meta[property="og:title"]').attr("content"), title);

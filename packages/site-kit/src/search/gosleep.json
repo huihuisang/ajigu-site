@@ -1,0 +1,46 @@
+{
+  "/gosleep/": {
+    "description": "Record snoring, sleep talking and other sounds on your iPhone. Start Go Sleep at bedtime, then play short clips and review your night report in the morning."
+  },
+  "/gosleep/de/": {
+    "description": "Mit Go Sleep auf dem iPhone kannst du Schnarchen und Reden im Schlaf aufzeichnen. Höre morgens kurze Clips an und vergleiche deine Berichte."
+  },
+  "/gosleep/en-gb/": {
+    "description": "Use your iPhone to record sounds at night. Listen back to possible snoring and sleep talking, then compare nights in your Go Sleep reports.",
+    "title": "Go Sleep UK — Record snoring and sleep talk on iPhone"
+  },
+  "/gosleep/fr/": {
+    "description": "Enregistrez les bruits nocturnes sur iPhone avec Go Sleep. Réécoutez les extraits de ronflements ou de paroles et comparez vos rapports au réveil."
+  },
+  "/gosleep/guides/night-sounds/": {
+    "title": "Sleep Sounds Explained — Snoring, Sleep Talk and Coughs"
+  },
+  "/gosleep/guides/night-sounds/ja/": {
+    "description": "寝ている間に聞こえるいびき、寝言、夜のせきにはどんな違いがあるのでしょうか。iPhone で気になる音を記録し、朝に短いクリップを聞き返す方法を紹介します。"
+  },
+  "/gosleep/guides/night-sounds/zh-hans/": {
+    "description": "睡觉时录到的声音是打鼾、说梦话，还是夜间咳嗽？了解几种常见睡眠声音的区别，看看怎样用 iPhone 记录夜间片段、回放可疑时段，并留意可能混入录音的环境声。"
+  },
+  "/gosleep/guides/no-sleep-recordings/": {
+    "title": "No Sleep Recordings in the Morning? | Go Sleep"
+  },
+  "/gosleep/guides/partner-snoring-recordings/": {
+    "title": "Who Was Snoring, You or Your Partner? | Go Sleep"
+  },
+  "/gosleep/guides/snoring-sleeping-position-notes/": {
+    "description": "Compare snoring across nights by keeping notes on sleep position, microphone placement and background noise. Learn what a recording can tell you.",
+    "title": "Snoring on Your Side or Back? What to Track | Go Sleep"
+  },
+  "/gosleep/guides/voice-memos-vs-sleep-recorder-iphone/": {
+    "title": "Voice Memos vs. Sleep Recorders on iPhone | Go Sleep"
+  },
+  "/gosleep/ja/": {
+    "description": "寝ている間のいびきや寝言が気になるときは、就寝前に iPhone で Go Sleep の録音を開始しましょう。朝に気になる音の短いクリップを再生し、夜ごとのレポートを見比べられます。"
+  },
+  "/gosleep/zh-hans/": {
+    "description": "想听听自己睡觉时有没有打鼾或说梦话？睡前在 iPhone 上开启睡好 Go Sleep，早晨回放可能的鼾声、梦话和咳嗽片段，结合夜间报告比较不同夜晚的声音变化。"
+  },
+  "/gosleep/zh-hant/": {
+    "description": "想知道自己睡覺時有沒有打呼或說夢話？睡前在 iPhone 上開啟睡好 Go Sleep，早上回聽可能的鼾聲、夢話與咳嗽片段，對照每晚的報告，看看哪些時段較常出現聲音。"
+  }
+}

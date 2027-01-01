@@ -86,6 +86,8 @@ export async function checkBuild() {
   }
   assert.deepEqual([...urls].sort(), [...new Set(expectedURLs)].sort());
   assert.equal(new Set(urls).size, urls.length);
+  const titles = new Set();
+  const descriptions = new Set();
   for (const url of urls) {
     assert.equal(new URL(url).origin, origin);
     const html = await readFile(urlFile(locations.site, new URL(url).pathname), "utf8"),
@@ -97,6 +99,20 @@ export async function checkBuild() {
       [url],
     );
     assert.equal($("h1").length, 1, url);
+    for (const [selector, seen, min, max] of [
+      ["title", titles, 10, 60],
+      ['meta[name="description"]', descriptions, 70, 160],
+    ]) {
+      const element = $(selector);
+      assert.equal(element.length, 1, url + " " + selector);
+      const value = (selector === "title" ? element.text() : element.attr("content") || "").trim();
+      assert(
+        value.length >= min && value.length <= max,
+        url + " " + selector + " length " + value.length,
+      );
+      assert(!seen.has(value), url + " duplicate " + selector);
+      seen.add(value);
+    }
     for (const text of $("script[type='application/ld+json']")
       .map((_, el) => $(el).html())
       .get())

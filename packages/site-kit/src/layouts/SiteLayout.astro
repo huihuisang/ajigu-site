@@ -1,5 +1,6 @@
 ---
 import "@ajigu/ui/styles/global.css";
+import { searchMetadata } from "../search/metadata";
 import type { Metadata } from "../models";
 import type { LanguageLink } from "../models";
 import { languageRedirectScript } from "../scripts/language";
@@ -10,7 +11,8 @@ interface Props {
   gallery?: boolean;
   languages?: LanguageLink[];
 }
-const { metadata, locale, product, gallery = false, languages = [] } = Astro.props;
+const { metadata: original, locale, product, gallery = false, languages = [] } = Astro.props;
+const metadata = searchMetadata(original);
 const languageScript = languageRedirectScript(languages);
 ---
 
