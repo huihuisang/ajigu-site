@@ -13,8 +13,8 @@ import { gosleepGuides } from "../products/gosleep/content/guides";
 import { correctTypeNoteGuide } from "./typenote-guide-presentation";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
-import desktopGuides from "../products/deskdeck/content/guides.json";
-import deskdeck from "../products/deskdeck/content/pages.json";
+import desktopGuides from "../products/macspacey/content/guides.json";
+import macspacey from "../products/macspacey/content/pages.json";
 import nameplate from "./nameplate.json";
 import {
   birthdayGuideDescription,
@@ -43,7 +43,7 @@ const languagesById: Record<StoryProduct, string[]> = {
   nameplate: ["en", "zh-Hans"],
   loglift: ["en", "zh-Hans", "zh-Hant", "ja", "ko"],
   walkbox: ["en", "zh-Hans", "zh-Hant", "ja", "ko"],
-  deskdeck: ["en", "zh-Hans", "zh-Hant", "ja", "ko"],
+  macspacey: ["en", "zh-Hans", "zh-Hant", "ja", "ko"],
 };
 const labels: Record<string, string> = {
   en: "English",
@@ -53,7 +53,7 @@ const labels: Record<string, string> = {
   ko: "한국어",
 };
 const localePath = (locale: string) => (locale === "en" ? "" : `${locale.toLowerCase()}/`);
-const guideRoot = (id: StoryProduct) => (id === "deskdeck" ? "/macspacey" : `/${id}`);
+const guideRoot = (id: StoryProduct) => `/${id}`;
 export function catalogPath(id: StoryProduct, locale: string) {
   const root =
     id === "moodsk"
@@ -391,8 +391,8 @@ export function generatedGuides(id: StoryProduct, locale: string): GeneratedGuid
       },
     ];
   }
-  if (id === "deskdeck") {
-    const page = deskdeck.find((p) => p.locale === locale) || deskdeck[0];
+  if (id === "macspacey") {
+    const page = macspacey.find((p) => p.locale === locale) || macspacey[0];
     const tutorials = page.tutorials.map(({ slug, title, description, steps, cover }, index) => ({
       ...item(slug, title, description, steps, cover),
       slug,
@@ -487,7 +487,7 @@ export function productGuides(id: StoryProduct, requestedLocale: string): GuideC
   const generated = generatedGuides(id, locale);
   let entries: GuideEntry[] = generated;
 
-  if (id === "deskdeck") ({ title, description } = desktopDirectoryCopy[locale]);
+  if (id === "macspacey") ({ title, description } = desktopDirectoryCopy[locale]);
   if (id === "moodsk" && (locale === "ja" || locale === "ko")) {
     ({ title, description } = moodskDirectoryCopy[locale]);
   }
@@ -549,7 +549,7 @@ export function productGuides(id: StoryProduct, requestedLocale: string): GuideC
     version,
     entries,
     featured:
-      id === "deskdeck"
+      id === "macspacey"
         ? generated.filter(({ slug }) =>
             ["switch-spaces", "hide-desktop-icons-on-mac", "mac-work-personal-profiles"].includes(
               slug ?? "",

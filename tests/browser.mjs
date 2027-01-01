@@ -38,9 +38,9 @@ const logliftPages = JSON.parse(
     "utf8",
   ),
 );
-const deskdeckPages = JSON.parse(
+const macspaceyPages = JSON.parse(
   await readFile(
-    new URL("../apps/ajigu/src/products/deskdeck/content/pages.json", import.meta.url),
+    new URL("../apps/ajigu/src/products/macspacey/content/pages.json", import.meta.url),
     "utf8",
   ),
 );
@@ -67,7 +67,7 @@ async function run() {
       externalFonts.push(request.url());
   });
   const cases = [
-    ...[...logliftPages, ...walkboxPages, ...deskdeckPages].map(({ route, locale }) => ({
+    ...[...logliftPages, ...walkboxPages, ...macspaceyPages].map(({ route, locale }) => ({
       site: "ajigu",
       route,
       language: locale,
@@ -351,13 +351,13 @@ async function run() {
   }
   const products = ["moodsk", "gosleep", "dailyapod", "tutu"].filter(includesProduct);
   await page.emulateMedia({ reducedMotion: "reduce" });
-  for (const detail of includesProduct("deskdeck") ? deskdeckPages : []) {
+  for (const detail of includesProduct("macspacey") ? macspaceyPages : []) {
     const home = detail.route.slice("/macspacey".length);
     const suffix = "?from=bookmark#showcase";
     await page.goto(preview.origins.ajigu + "/deskdeck" + home + suffix, { waitUntil: "commit" });
     await page.waitForURL(preview.origins.ajigu + detail.route + suffix);
     await page.goto(preview.origins.ajigu + home);
-    const card = page.locator('[data-product-id="deskdeck"]');
+    const card = page.locator('[data-product-id="macspacey"]');
     await expect(card).toHaveAccessibleName("MacSpacey");
     await card.click();
     await page.waitForURL(preview.origins.ajigu + detail.route);

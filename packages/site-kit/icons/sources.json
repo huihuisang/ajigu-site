@@ -190,14 +190,14 @@
     "proof": "Original icon from the WalkBox iOS project."
   },
   {
-    "product": "deskdeck",
+    "product": "macspacey",
     "role": "icon",
     "source": "../../App/DeskSpace/Resources/AppIcon.icon/Assets/Artwork.png",
     "sourceSHA256": "45f805ddba8ca16986b9929505a17fa320f00e933899d8c766f745f39ea018fd",
-    "file": "packages/site-kit/icons/deskdeck.webp",
+    "file": "packages/site-kit/icons/macspacey.webp",
     "sha256": "40da4a3c6e737395b8b3c202a0156dbf78fa9f116c8087bc7b8aea39485ba0de",
     "width": 256,
     "height": 256,
-    "proof": "DeskDeck macOS AppIcon.icon (117152c). Extracted icon_128x128@2x.png from the compiled AppIcon.icns with iconutil and encoded as lossless WebP."
+    "proof": "MacSpacey macOS AppIcon.icon (117152c). Extracted icon_128x128@2x.png from the compiled AppIcon.icns with iconutil and encoded as lossless WebP."
   }
 ]

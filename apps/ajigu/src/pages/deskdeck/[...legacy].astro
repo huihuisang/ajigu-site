@@ -1,12 +1,12 @@
 ---
-import pages from "../../products/deskdeck/content/pages.json";
+import pages from "../../products/macspacey/content/pages.json";
 import { guideArticles, guideDirectories } from "../../content/product-guides";
 
 export function getStaticPaths() {
   const destinations = [
     ...pages.map(({ route }) => route),
     ...[...guideDirectories, ...guideArticles]
-      .filter(({ id }) => id === "deskdeck")
+      .filter(({ id }) => id === "macspacey")
       .map(({ href }) => href),
     "/macspacey/privacy/",
     "/macspacey/terms/",

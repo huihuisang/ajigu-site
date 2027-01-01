@@ -1,6 +1,6 @@
 ---
-import { translations, copy as desktopCopy, pathFor } from "../products/deskdeck/library";
-import BlogLink from "../products/deskdeck/BlogLink.astro";
+import { translations, copy as desktopCopy, pathFor } from "../products/macspacey/library";
+import BlogLink from "../products/macspacey/BlogLink.astro";
 import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
 import {
   productGuides,
@@ -33,7 +33,7 @@ const translated = guideArticles.filter(
 );
 const entry = catalog.entries.find(({ href }) => href === guide.href) ?? guide;
 const languages =
-  id === "deskdeck"
+  id === "macspacey"
     ? translations("guides", guide.slug)
     : id === "moodsk" && guide.slug
       ? moodskArticleLanguages(guide.slug)
@@ -50,9 +50,9 @@ const metadata = resourceMetadata({
   description: guide.description,
   languages,
   product: id,
-  image: id === "moodsk" || id === "deskdeck" ? guide.cover : undefined,
+  image: id === "moodsk" || id === "macspacey" ? guide.cover : undefined,
   structuredData:
-    guide.updated || id === "deskdeck"
+    guide.updated || id === "macspacey"
       ? [
           {
             "@context": "https://schema.org",
@@ -71,7 +71,7 @@ const metadata = resourceMetadata({
 
 <ProductStoryLayout
   blog={
-    id === "deskdeck"
+    id === "macspacey"
       ? { label: desktopCopy(locale).blog, href: pathFor(locale, "blog") }
       : undefined
   }
@@ -119,6 +119,6 @@ const metadata = resourceMetadata({
         ))}
       </ol>
     )}
-    {id === "deskdeck" && <BlogLink locale={locale} slug={guide.slug} />}
+    {id === "macspacey" && <BlogLink locale={locale} slug={guide.slug} />}
   </GuideArticleLayout>
 </ProductStoryLayout>

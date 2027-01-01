@@ -18,7 +18,7 @@ function tags(html, name) {
 test("every sitemap URL has matching canonical and share metadata", async () => {
   const sitemap = await readFile(new URL("sitemap.xml", root), "utf8");
   const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url);
-  const generated = (await Promise.all(["loglift", "walkbox", "deskdeck"].map(async (product) =>
+  const generated = (await Promise.all(["loglift", "walkbox", "macspacey"].map(async (product) =>
     JSON.parse(await readFile(new URL(`apps/ajigu/src/products/${product}/content/pages.json`, root), "utf8"))
   ))).flat();
   const tutuLegacySitemap = await readFile(new URL("apps/ajigu/public/tutu/sitemap.xml", root), "utf8");
@@ -42,7 +42,7 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
     return ["ja", "ko"].includes(locale) ? [`/moodsk/${prefix}tutorials/`, ...routes] : routes;
   }));
   const desktopGuides = JSON.parse(
-    await readFile(new URL("apps/ajigu/src/products/deskdeck/content/guides.json", root), "utf8"),
+    await readFile(new URL("apps/ajigu/src/products/macspacey/content/guides.json", root), "utf8"),
   );
   const desktopPages = generated.filter((page) => page.route.startsWith("/macspacey/"));
   for (const { slug, translations } of desktopGuides) {
@@ -51,7 +51,7 @@ test("every sitemap URL has matching canonical and share metadata", async () => 
       assert.ok(title && description && steps.length && steps.every((step) => step.title && step.body), slug);
     }
   }
-  const library = new URL("apps/ajigu/src/products/deskdeck/content/library/", root);
+  const library = new URL("apps/ajigu/src/products/macspacey/content/library/", root);
   const editorial = await Promise.all((await readdir(library)).map(async (file) => {
     const data = JSON.parse(await readFile(new URL(file, library), "utf8"));
     const locale = file.slice(0,-5);

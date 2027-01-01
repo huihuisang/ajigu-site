@@ -100,6 +100,22 @@ export async function preparePublic(name) {
     await mkdir(path.dirname(destination), { recursive: true });
     await cp(path.join(locations.root, "packages/site-kit/media", file), destination);
   }
+  // Preserve image and video links in cached pages and existing social previews.
+  for (const asset of [
+    "studio/media/macspacey",
+    "studio/icons/macspacey.webp",
+    "gallery/macspacey-mockup.webp",
+    "gallery/compact/macspacey-mockup.webp",
+    ...(await readdir(path.join(locations.public, "studio/screens")))
+      .filter((file) => file.startsWith("macspacey-"))
+      .map((file) => `studio/screens/${file}`),
+  ]) {
+    await cp(
+      path.join(locations.public, asset),
+      path.join(locations.public, asset.replace("macspacey", "deskdeck")),
+      { recursive: true },
+    );
+  }
   for (const site of Object.keys(legacySites)) {
     const productPublic = path.join(locations.root, "apps/ajigu/public", site);
     const generated = new Set(guideIndexes[site]);

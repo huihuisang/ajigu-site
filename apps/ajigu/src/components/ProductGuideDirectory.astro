@@ -1,6 +1,6 @@
 ---
-import { translations, copy as desktopCopy, pathFor } from "../products/deskdeck/library";
-import BlogLink from "../products/deskdeck/BlogLink.astro";
+import { translations, copy as desktopCopy, pathFor } from "../products/macspacey/library";
+import BlogLink from "../products/macspacey/BlogLink.astro";
 import ProductStoryLayout from "@ajigu/site-kit/layouts/ProductStoryLayout.astro";
 import { GuideCards } from "@ajigu/site-kit/components/GuideCards";
 import { LinkButton } from "@ajigu/ui/components/link-button";
@@ -23,7 +23,7 @@ const product = storyProduct(id, locale);
 const source = productSource(id, locale);
 const catalog = productGuides(id, locale);
 const copy = getStoryCopy(locale);
-const languages = id === "deskdeck" ? translations("guides") : guideLanguages(id);
+const languages = id === "macspacey" ? translations("guides") : guideLanguages(id);
 const tutuLocale = tutuGuideLocale(locale);
 const localizedTutu = id === "tutu" && (tutuLocale === "ja" || tutuLocale === "ko");
 const tutuCopy = story[tutuLocale];
@@ -67,7 +67,7 @@ const metadata = resourceMetadata({
 
 <ProductStoryLayout
   blog={
-    id === "deskdeck"
+    id === "macspacey"
       ? { label: desktopCopy(locale).blog, href: pathFor(locale, "blog") }
       : undefined
   }
@@ -99,7 +99,7 @@ const metadata = resourceMetadata({
       <h1>{catalog.title}</h1>
       <p>{catalog.description}</p>
     </header>
-    {id === "deskdeck" && <BlogLink locale={locale} />}
+    {id === "macspacey" && <BlogLink locale={locale} />}
     {id === "moodsk" && (
       <nav class="guide-languages" aria-label={copy.language}>
         {languages.map(({ code, label, href }) => (

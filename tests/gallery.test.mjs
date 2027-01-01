@@ -39,7 +39,7 @@ test("DailyApod uses the APOD home, sky and the full Home Screen with the APOD w
 test("desktop previews use a single window without device hardware", async () => {
   const products = await readJSON("design/mockups/products.json");
   const outputs = await readJSON("design/mockups/outputs.json");
-  for (const id of ["typenote", "moodsk", "nameplate", "loglift", "deskdeck"]) {
+  for (const id of ["typenote", "moodsk", "nameplate", "loglift", "macspacey"]) {
     assert.equal(products[id].template, null, id);
     assert.equal(outputs[id].template, null, id);
     assert.equal(products[id].screens.length, 1, id);
@@ -61,7 +61,7 @@ test("gallery assets retain source provenance and verified output bytes", async 
     "nameplate",
     "loglift",
     "walkbox",
-    "deskdeck",
+    "macspacey",
   ];
   assert.deepEqual(Object.keys(gallery).sort(), products.sort());
   for (const product of products) {
@@ -131,7 +131,7 @@ test("gallery facts cover each product and all localized pricing labels", async 
   assert.equal(facts.nameplate.releaseDateEstimated, true);
   assert.equal(facts.loglift.pricing, "free");
   assert.equal(facts.walkbox.releasePending, true);
-  assert.equal(facts.deskdeck.pricing, "oneTime");
+  assert.equal(facts.macspacey.pricing, "oneTime");
   assert.equal(facts.tutu.pricing, "paidExport");
   for (const id of ["moodsk", "gosleep", "dailyapod"]) {
     assert.equal(facts[id].pricing, "freemium");

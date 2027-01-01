@@ -30,11 +30,11 @@ test("homepage, contact and product changes select the union of affected checks"
     modified(
       contact,
       home,
-      "public/gallery/compact/deskdeck-mockup.webp",
+      "public/gallery/compact/macspacey-mockup.webp",
       "src/products/tutu/Page.astro",
     ),
   );
-  assert.deepEqual(result.targets, ["deskdeck", "home", "tutu"]);
+  assert.deepEqual(result.targets, ["home", "macspacey", "tutu"]);
   assert.deepEqual(result.suites, [
     "browser",
     "layout",

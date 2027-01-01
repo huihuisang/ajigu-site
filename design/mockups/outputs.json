@@ -119,14 +119,14 @@
       }
     ]
   },
-  "deskdeck": {
-    "file": "apps/ajigu/public/gallery/deskdeck-mockup.webp",
+  "macspacey": {
+    "file": "apps/ajigu/public/gallery/macspacey-mockup.webp",
     "sha256": "909ae3b751614a8499ccbe7742f5d4928c33dcbeb8d00469a07a455a695f4037",
     "background": "transparent",
     "template": null,
     "screens": [
       {
-        "file": "packages/site-kit/media/deskdeck/panel.webp",
+        "file": "packages/site-kit/media/macspacey/panel.webp",
         "sha256": "8e79bece0db45b967a06920d3892dda4c5b15a7146e87d11f51e43c951907696"
       }
     ]

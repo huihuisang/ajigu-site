@@ -832,7 +832,7 @@
 }
 
 @media (min-width: 381px) and (max-width: 480px) {
-  .product-deskdeck .studio-header--with-home .studio-product-brand {
+  .product-macspacey .studio-header--with-home .studio-product-brand {
     font-size: 16px;
     gap: var(--space-1);
   }

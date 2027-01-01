@@ -5,5 +5,5 @@ export function includesPage({ site = "ajigu", route }) {
   if (site !== "ajigu") return includesProduct(site);
   const prefix = route.split("/")[1];
   if (["", "zh-hans", "zh-hant", "ja", "ko"].includes(prefix)) return includesProduct("home");
-  return includesProduct(prefix === "macspacey" ? "deskdeck" : prefix);
+  return includesProduct(prefix);
 }

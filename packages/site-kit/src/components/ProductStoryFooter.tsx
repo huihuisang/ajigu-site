@@ -42,7 +42,7 @@ const productPrivacy: Record<string, string> = {
   loglift: "/loglift/privacy/",
   typenote: "/typenote/privacy/",
   nameplate: "/nameplate/privacy/",
-  deskdeck: "/macspacey/privacy/",
+  macspacey: "/macspacey/privacy/",
 };
 
 export function ProductStoryFooter({
@@ -86,7 +86,7 @@ export function ProductStoryFooter({
   }
   if (!legalLinks.some((link) => /(?:terms|stdeula)/i.test(link.href))) {
     const href =
-      id === "deskdeck"
+      id === "macspacey"
         ? "/macspacey/terms/"
         : id === "tutu"
           ? "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
@@ -141,7 +141,7 @@ export function ProductStoryFooter({
                     </a>
                   </li>
                 )}
-                {id === "deskdeck" &&
+                {id === "macspacey" &&
                   !resourceLinks.some(({ href }) => href === "mailto:support@ajigu.com") && (
                     <li>
                       <a href="mailto:support@ajigu.com">support@ajigu.com</a>

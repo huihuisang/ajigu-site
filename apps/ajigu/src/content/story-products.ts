@@ -7,7 +7,7 @@ import dailyapod from "../products/dailyapod/content/pages.json";
 import tutu from "../products/tutu/content/pages.json";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
-import deskdeck from "../products/deskdeck/content/pages.json";
+import macspacey from "../products/macspacey/content/pages.json";
 import nameplate from "./nameplate.json";
 import translations from "../products/typenote/content/translations.json";
 import { release } from "../products/typenote/content/product";
@@ -19,7 +19,7 @@ export const storyProducts = {
   dailyapod: ["DailyApod", ["iPhone", "iPad", "Mac", "Apple Vision Pro"]],
   typenote: ["TypeNote", ["Mac"]],
   loglift: ["LogLift", ["Mac"]],
-  deskdeck: ["MacSpacey", ["Mac"]],
+  macspacey: ["MacSpacey", ["Mac"]],
   walkbox: [walkbox[0].heading, ["iPhone"]],
   nameplate: ["Nameplate Studio", ["Web"]],
 } as const;
@@ -38,7 +38,7 @@ export function storyProduct(id: StoryProduct, locale = "en"): ProductIdentity {
   };
 }
 
-const pageData = { moodsk, gosleep, dailyapod, tutu, loglift, walkbox, deskdeck };
+const pageData = { moodsk, gosleep, dailyapod, tutu, loglift, walkbox, macspacey };
 export function productSource(
   id: StoryProduct,
   language: string,
@@ -62,8 +62,8 @@ export function productSource(
       action: { href: release, label: t.hero.cta1, external: true },
     };
   }
-  if (id === "deskdeck") {
-    const page = deskdeck.find((item) => item.locale === locale) || deskdeck[0];
+  if (id === "macspacey") {
+    const page = macspacey.find((item) => item.locale === locale) || macspacey[0];
     const contact = page.sections.find((section) => section.id === "download")!.links![0];
     return { route: page.route, intro: page.intro, action: contact };
   }

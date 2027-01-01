@@ -31,7 +31,7 @@
         },
         {
           "property": "og:image",
-          "content": "https://ajigu.com/studio/media/deskdeck/tasks.webp"
+          "content": "https://ajigu.com/studio/media/macspacey/tasks.webp"
         },
         {
           "name": "twitter:card",
@@ -41,7 +41,7 @@
       "links": [
         {
           "rel": "icon",
-          "href": "/studio/icons/deskdeck.webp"
+          "href": "/studio/icons/macspacey.webp"
         },
         {
           "rel": "canonical",
@@ -235,7 +235,7 @@
         "title": "How to organize your Mac desktop by project",
         "description": "Create project-specific desktops on Mac for design and development. Try the switch with a sample file before bringing in an entire project.",
         "slug": "switch-spaces",
-        "cover": "/studio/media/deskdeck/design.webp",
+        "cover": "/studio/media/macspacey/design.webp",
         "steps": [
           {
             "title": "Start with the Mac desktop clutter you already have",
@@ -259,7 +259,7 @@
         "title": "Different desktop files for each Space on your Mac",
         "description": "Give Desktop 1 your design files and Desktop 2 your build notes. Mission Control switches the windows while MacSpacey switches the visible desktop items.",
         "slug": "mission-control",
-        "cover": "/studio/media/deskdeck/panel.webp",
+        "cover": "/studio/media/macspacey/panel.webp",
         "steps": [
           {
             "title": "Set up multiple desktops on Mac",
@@ -283,7 +283,7 @@
         "title": "Restore desktop files and icon positions",
         "description": "Return to a space to bring back its files and saved layout.",
         "slug": "moodsk-styles",
-        "cover": "/studio/media/deskdeck/development.webp",
+        "cover": "/studio/media/macspacey/development.webp",
         "steps": [
           {
             "title": "Arrange your desktop",
@@ -303,7 +303,7 @@
         "title": "Mac desktop switching shortcuts: search, preview and switch",
         "description": "Set up hotkeys for fast desktop workspace switching on Mac. Open MacSpacey with a global shortcut, then use ⌘K to find a project and check the preview.",
         "slug": "transitions",
-        "cover": "/studio/media/deskdeck/search-panel.webp",
+        "cover": "/studio/media/macspacey/search-panel.webp",
         "steps": [
           {
             "title": "How to set up hotkeys",
@@ -379,7 +379,7 @@
         },
         {
           "property": "og:image",
-          "content": "https://ajigu.com/studio/media/deskdeck/tasks.webp"
+          "content": "https://ajigu.com/studio/media/macspacey/tasks.webp"
         },
         {
           "name": "twitter:card",
@@ -389,7 +389,7 @@
       "links": [
         {
           "rel": "icon",
-          "href": "/studio/icons/deskdeck.webp"
+          "href": "/studio/icons/macspacey.webp"
         },
         {
           "rel": "canonical",
@@ -583,7 +583,7 @@
         "title": "如何按项目整理 Mac 桌面",
         "description": "给设计和开发各留一张桌面。用一个测试文件来回切换，先看清哪些文件会跟着变化。",
         "slug": "switch-spaces",
-        "cover": "/studio/media/deskdeck/design.webp",
+        "cover": "/studio/media/macspacey/design.webp",
         "steps": [
           {
             "title": "记住当前桌面的一个细节",
@@ -607,7 +607,7 @@
         "title": "让 Mac 每个桌面显示不同的文件",
         "description": "桌面 1 放设计文档，桌面 2 放构建记录。调度中心负责切换窗口，MacSpacey 负责切换桌面文件。",
         "slug": "mission-control",
-        "cover": "/studio/media/deskdeck/panel.webp",
+        "cover": "/studio/media/macspacey/panel.webp",
         "steps": [
           {
             "title": "准备两个容易辨认的桌面",
@@ -631,7 +631,7 @@
         "title": "恢复桌面文件和图标位置",
         "description": "返回空间，即可找回文件和保存的布局。",
         "slug": "moodsk-styles",
-        "cover": "/studio/media/deskdeck/development.webp",
+        "cover": "/studio/media/macspacey/development.webp",
         "steps": [
           {
             "title": "整理桌面",
@@ -651,7 +651,7 @@
         "title": "Mac 桌面切换快捷键，先预览再切换",
         "description": "用全局快捷键打开 MacSpacey，再按 ⌘K 搜索桌面空间。切换前可以先看文件布局。",
         "slug": "transitions",
-        "cover": "/studio/media/deskdeck/search-panel.webp",
+        "cover": "/studio/media/macspacey/search-panel.webp",
         "steps": [
           {
             "title": "设置全局快捷键",
@@ -727,7 +727,7 @@
         },
         {
           "property": "og:image",
-          "content": "https://ajigu.com/studio/media/deskdeck/tasks.webp"
+          "content": "https://ajigu.com/studio/media/macspacey/tasks.webp"
         },
         {
           "name": "twitter:card",
@@ -737,7 +737,7 @@
       "links": [
         {
           "rel": "icon",
-          "href": "/studio/icons/deskdeck.webp"
+          "href": "/studio/icons/macspacey.webp"
         },
         {
           "rel": "canonical",
@@ -931,7 +931,7 @@
         "title": "如何依專案整理 Mac 桌面",
         "description": "為設計和開發各留一張桌面。用一個測試檔案來回切換，先看清哪些檔案會跟著變化。",
         "slug": "switch-spaces",
-        "cover": "/studio/media/deskdeck/design.webp",
+        "cover": "/studio/media/macspacey/design.webp",
         "steps": [
           {
             "title": "記住目前桌面的一個細節",
@@ -955,7 +955,7 @@
         "title": "讓 Mac 每個桌面顯示不同的檔案",
         "description": "桌面 1 放設計文件，桌面 2 放建置記錄。指揮中心負責切換視窗，MacSpacey 負責切換桌面檔案。",
         "slug": "mission-control",
-        "cover": "/studio/media/deskdeck/panel.webp",
+        "cover": "/studio/media/macspacey/panel.webp",
         "steps": [
           {
             "title": "準備兩個容易辨認的桌面",
@@ -979,7 +979,7 @@
         "title": "還原桌面檔案和圖示位置",
         "description": "返回空間，即可找回檔案和儲存的佈局。",
         "slug": "moodsk-styles",
-        "cover": "/studio/media/deskdeck/development.webp",
+        "cover": "/studio/media/macspacey/development.webp",
         "steps": [
           {
             "title": "整理桌面",
@@ -999,7 +999,7 @@
         "title": "Mac 桌面切換快速鍵，先預覽再切換",
         "description": "用全域快速鍵開啟 MacSpacey，再按 ⌘K 搜尋桌面空間。切換前可以先確認檔案配置。",
         "slug": "transitions",
-        "cover": "/studio/media/deskdeck/search-panel.webp",
+        "cover": "/studio/media/macspacey/search-panel.webp",
         "steps": [
           {
             "title": "設定全域快速鍵",
@@ -1075,7 +1075,7 @@
         },
         {
           "property": "og:image",
-          "content": "https://ajigu.com/studio/media/deskdeck/tasks.webp"
+          "content": "https://ajigu.com/studio/media/macspacey/tasks.webp"
         },
         {
           "name": "twitter:card",
@@ -1085,7 +1085,7 @@
       "links": [
         {
           "rel": "icon",
-          "href": "/studio/icons/deskdeck.webp"
+          "href": "/studio/icons/macspacey.webp"
         },
         {
           "rel": "canonical",
@@ -1279,7 +1279,7 @@
         "title": "Macのデスクトップをプロジェクトごとに整理する",
         "description": "デザインと開発でデスクトップを使い分けます。まずはサンプルファイルで切り替えを試しましょう。",
         "slug": "switch-spaces",
-        "cover": "/studio/media/deskdeck/design.webp",
+        "cover": "/studio/media/macspacey/design.webp",
         "steps": [
           {
             "title": "現在の配置を確認する",
@@ -1303,7 +1303,7 @@
         "title": "Macのデスクトップごとに違うファイルを表示する",
         "description": "デスクトップ1に仕様書、デスクトップ2にビルド記録を表示します。ウインドウはMission Control、ファイルはMacSpaceyで切り替えます。",
         "slug": "mission-control",
-        "cover": "/studio/media/deskdeck/panel.webp",
+        "cover": "/studio/media/macspacey/panel.webp",
         "steps": [
           {
             "title": "デスクトップを2つ用意する",
@@ -1327,7 +1327,7 @@
         "title": "ファイルとアイコンの位置を復元する",
         "description": "スペースに戻ると、ファイルと保存した配置が戻ります。",
         "slug": "moodsk-styles",
-        "cover": "/studio/media/deskdeck/development.webp",
+        "cover": "/studio/media/macspacey/development.webp",
         "steps": [
           {
             "title": "デスクトップを整える",
@@ -1347,7 +1347,7 @@
         "title": "ショートカットでMacのデスクトップを検索して切り替える",
         "description": "グローバルショートカットでMacSpaceyを開き、⌘Kでスペースを検索します。切り替える前に配置を確認できます。",
         "slug": "transitions",
-        "cover": "/studio/media/deskdeck/search-panel.webp",
+        "cover": "/studio/media/macspacey/search-panel.webp",
         "steps": [
           {
             "title": "パネルのショートカットを設定する",
@@ -1423,7 +1423,7 @@
         },
         {
           "property": "og:image",
-          "content": "https://ajigu.com/studio/media/deskdeck/tasks.webp"
+          "content": "https://ajigu.com/studio/media/macspacey/tasks.webp"
         },
         {
           "name": "twitter:card",
@@ -1433,7 +1433,7 @@
       "links": [
         {
           "rel": "icon",
-          "href": "/studio/icons/deskdeck.webp"
+          "href": "/studio/icons/macspacey.webp"
         },
         {
           "rel": "canonical",
@@ -1627,7 +1627,7 @@
         "title": "Mac 데스크탑을 프로젝트별로 정리하기",
         "description": "디자인과 개발에 각각 다른 데스크탑을 사용하세요. 먼저 예제 파일 하나로 전환을 시험해 보세요.",
         "slug": "switch-spaces",
-        "cover": "/studio/media/deskdeck/design.webp",
+        "cover": "/studio/media/macspacey/design.webp",
         "steps": [
           {
             "title": "현재 배치 확인하기",
@@ -1651,7 +1651,7 @@
         "title": "Mac 데스크탑마다 다른 파일 표시하기",
         "description": "데스크탑 1에는 기획서를, 데스크탑 2에는 빌드 기록을 표시합니다. Mission Control은 윈도우를, MacSpacey는 데스크탑 파일을 전환합니다.",
         "slug": "mission-control",
-        "cover": "/studio/media/deskdeck/panel.webp",
+        "cover": "/studio/media/macspacey/panel.webp",
         "steps": [
           {
             "title": "두 데스크탑 준비하기",
@@ -1675,7 +1675,7 @@
         "title": "파일과 아이콘 위치 복원하기",
         "description": "공간으로 돌아가 파일과 저장된 배치를 다시 불러옵니다.",
         "slug": "moodsk-styles",
-        "cover": "/studio/media/deskdeck/development.webp",
+        "cover": "/studio/media/macspacey/development.webp",
         "steps": [
           {
             "title": "데스크탑 정리",
@@ -1695,7 +1695,7 @@
         "title": "Mac 데스크탑 전환 단축키로 검색하고 미리 보기",
         "description": "전역 단축키로 MacSpacey를 열고 ⌘K로 공간을 검색합니다. 전환 전에 파일 배치를 확인할 수 있습니다.",
         "slug": "transitions",
-        "cover": "/studio/media/deskdeck/search-panel.webp",
+        "cover": "/studio/media/macspacey/search-panel.webp",
         "steps": [
           {
             "title": "패널 단축키 설정하기",

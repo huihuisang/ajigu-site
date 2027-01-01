@@ -39,8 +39,8 @@ const title =
 const description =
   article?.description ?? (productPage ? info.intro : isBlog ? words.blogIntro : words.guideIntro);
 const cover = (key: string) =>
-  isBlog ? "/studio/media/deskdeck/" + topics[key].cover + ".webp" : guideCovers[key];
-const image = article ? cover(slug) : "/studio/media/deskdeck/tasks.webp";
+  isBlog ? "/studio/media/macspacey/" + topics[key].cover + ".webp" : guideCovers[key];
+const image = article ? cover(slug) : "/studio/media/macspacey/tasks.webp";
 const site = "https://ajigu.com";
 const related = article ? (isBlog ? topics[slug].guides : blogFor(slug)) : [];
 const category = isBlog ? words.blog : words.guide;

@@ -1,7 +1,7 @@
 [
   {
     "slug": "switch-desktops-on-mac",
-    "cover": "/studio/media/deskdeck/binding.webp",
+    "cover": "/studio/media/macspacey/binding.webp",
     "updated": "2026-12-28",
     "translations": {
       "en": {
@@ -138,7 +138,7 @@
   },
   {
     "slug": "hide-desktop-icons-on-mac",
-    "cover": "/studio/media/deskdeck/styles.webp",
+    "cover": "/studio/media/macspacey/styles.webp",
     "updated": "2026-12-28",
     "translations": {
       "en": {
@@ -275,7 +275,7 @@
   },
   {
     "slug": "mac-work-personal-profiles",
-    "cover": "/studio/media/deskdeck/gaming.webp",
+    "cover": "/studio/media/macspacey/gaming.webp",
     "updated": "2026-12-28",
     "translations": {
       "en": {

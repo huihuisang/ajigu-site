@@ -16,14 +16,14 @@ import DailyApodPage from "../products/dailyapod/Page.astro";
 import TutuPage from "../products/tutu/Page.astro";
 import LogLiftPage from "../products/loglift/Page.astro";
 import WalkBoxPage from "../products/walkbox/Page.astro";
-import DeskDeckPage from "../products/deskdeck/Page.astro";
+import MacSpaceyPage from "../products/macspacey/Page.astro";
 import moodsk from "../products/moodsk/content/pages.json";
 import gosleep from "../products/gosleep/content/pages.json";
 import dailyapod from "../products/dailyapod/content/pages.json";
 import tutu from "../products/tutu/content/pages.json";
 import loglift from "../products/loglift/content/pages.json";
 import walkbox from "../products/walkbox/content/pages.json";
-import deskdeck from "../products/deskdeck/content/pages.json";
+import macspacey from "../products/macspacey/content/pages.json";
 import ProductGuideDirectory from "../components/ProductGuideDirectory.astro";
 import ProductGuideArticle from "../components/ProductGuideArticle.astro";
 import ArchivedGuideArticle from "../components/ArchivedGuideArticle.astro";
@@ -32,8 +32,8 @@ import { tutuEditorialRoutes } from "../products/tutu/content/editorials";
 import { archivedGuideRoutes, guideDirectories, guideArticles } from "../content/product-guides";
 import { productPath } from "@ajigu/site-kit/urls";
 // Keep the shared site styles before the library’s product navigation styles.
-import LibraryPage from "../products/deskdeck/LibraryPage.astro";
-import { readingRoutes } from "../products/deskdeck/routes";
+import LibraryPage from "../products/macspacey/LibraryPage.astro";
+import { readingRoutes } from "../products/macspacey/routes";
 
 export function getStaticPaths() {
   return [
@@ -99,9 +99,9 @@ export function getStaticPaths() {
       params: { route: page.route.slice(1, -1) },
       props: { logliftPage: page },
     })),
-    ...deskdeck.map((page) => ({
+    ...macspacey.map((page) => ({
       params: { route: page.route.slice(1, -1) },
-      props: { deskdeckPage: page },
+      props: { macspaceyPage: page },
     })),
     ...walkbox.map((page) => ({
       params: { route: page.route.slice(1, -1) },
@@ -124,7 +124,7 @@ const {
   tutuPage,
   logliftPage,
   walkboxPage,
-  deskdeckPage,
+  macspaceyPage,
   directory,
   guide,
   archive,
@@ -146,7 +146,7 @@ const {
 {tutuPage && <TutuPage page={tutuPage} />}
 {logliftPage && <LogLiftPage page={logliftPage} />}
 {walkboxPage && <WalkBoxPage page={walkboxPage} />}
-{deskdeckPage && <DeskDeckPage page={deskdeckPage} />}
+{macspaceyPage && <MacSpaceyPage page={macspaceyPage} />}
 
 {directory && <ProductGuideDirectory id={directory.id} locale={directory.locale} />}
 {guide && <ProductGuideArticle {guide} />}

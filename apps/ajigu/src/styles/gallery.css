@@ -155,7 +155,7 @@
     width: 100%;
   }
   /* MacSpacey has 25px of transparent padding on each side of its 256px canvas. */
-  :is([data-id="deskdeck"], [data-product-id="deskdeck"]) .gallery-icon img {
+  :is([data-id="macspacey"], [data-product-id="macspacey"]) .gallery-icon img {
     transform: scale(1.25);
   }
   #arc button:hover .gallery-icon,

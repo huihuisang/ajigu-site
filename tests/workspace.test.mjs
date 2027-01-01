@@ -38,13 +38,13 @@ test("studio language clusters retain reciprocal metadata and product entries", 
         "tutu",
         "nameplate",
         "walkbox",
-        "deskdeck",
+        "macspacey",
       ],
     );
-    const deskdeck = page.products.find((product) => product.id === "deskdeck");
-    assert.equal(deskdeck.url, `/macspacey${page.route}`);
-    assert.equal(deskdeck.platform, "macOS");
-    assert.ok(deskdeck.description.trim());
+    const macspacey = page.products.find((product) => product.id === "macspacey");
+    assert.equal(macspacey.url, `/macspacey${page.route}`);
+    assert.equal(macspacey.platform, "macOS");
+    assert.ok(macspacey.description.trim());
     const loglift = page.products.find((product) => product.id === "loglift");
     assert.equal(loglift.url, `/loglift${page.route}`);
     assert.equal(loglift.platform, "macOS");

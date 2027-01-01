@@ -277,52 +277,52 @@
       ]
     }
   },
-  "design/mockups/screens/deskdeck-art.webp": {
+  "design/mockups/screens/macspacey-art.webp": {
     "sha256": "206d8f3cdff3e892f995ad0cec769016f95c7b016a267cc2a0df3b03d0eac1f8",
     "size": [
       1410,
       1410
     ],
-    "product": "deskdeck",
+    "product": "macspacey",
     "proof": {
-      "source": "https://deskdeck.ajigu.com/en",
-      "capture": "Official DeskDeck Desktop Space previews artwork, captured 2026-12-15 in Chrome at 1440x960, 2x. Padded for the gallery mask. Not a native app screenshot.",
+      "source": "https://macspacey.ajigu.com/en",
+      "capture": "Official MacSpacey Desktop Space previews artwork, captured 2026-12-15 in Chrome at 1440x960, 2x. Padded for the gallery mask. Not a native app screenshot.",
       "sourceSHA256": "076b660646cacc0e7f7a01c91c05b8d68e81d615bfb8db8e315464aca627765d"
     }
   },
-  "design/mockups/screens/deskdeck-design.webp": {
+  "design/mockups/screens/macspacey-design.webp": {
     "sha256": "dbfe6aa50b726b5e82eb382977653812c067ad655437ee0493a048ac8404bf47",
     "size": [
       2200,
       1560
     ],
-    "product": "deskdeck",
+    "product": "macspacey",
     "proof": {
-      "capture": "Native DesktopSpaceMenu with isolated sample data, DeskDeck 0.1.0 (6) Debug, commit 0e52ac3, 2026-12-15. NSHostingView bitmap capture in a temporary test build using bundled onboarding wallpapers.",
+      "capture": "Native DesktopSpaceMenu with isolated sample data, MacSpacey 0.1.0 (6) Debug, commit 0e52ac3, 2026-12-15. NSHostingView bitmap capture in a temporary test build using bundled onboarding wallpapers.",
       "sourceSHA256": "93e7176356428dd516cca3ff25ef993875874ba1993e2bca21b3659598764235"
     }
   },
-  "design/mockups/screens/deskdeck-writing.webp": {
+  "design/mockups/screens/macspacey-writing.webp": {
     "sha256": "b1bef719de463a2bd06cb9e0e868e0ab6beb1bc06d060b489fc6643232f24450",
     "size": [
       2200,
       1560
     ],
-    "product": "deskdeck",
+    "product": "macspacey",
     "proof": {
-      "capture": "Native DesktopSpaceMenu with isolated sample data, DeskDeck 0.1.0 (6) Debug, commit 0e52ac3, 2026-12-15. NSHostingView bitmap capture in a temporary test build using bundled onboarding wallpapers.",
+      "capture": "Native DesktopSpaceMenu with isolated sample data, MacSpacey 0.1.0 (6) Debug, commit 0e52ac3, 2026-12-15. NSHostingView bitmap capture in a temporary test build using bundled onboarding wallpapers.",
       "sourceSHA256": "55d6da6555c829a81f24aa177955e040b3802d8e6382f44fd7535ab7f7876831"
     }
   },
-  "design/mockups/screens/deskdeck-moodsk.webp": {
+  "design/mockups/screens/macspacey-moodsk.webp": {
     "sha256": "532a1516c1d238ea1595a2ea20a46f06ed03a2a9be397b21b7f23823c58e57c6",
     "size": [
       1920,
       1080
     ],
-    "product": "deskdeck",
+    "product": "macspacey",
     "proof": {
-      "capture": "DeskDeck preview renderer 77f48628 with Moodsk Sunlit Apartment artwork and isolated sample items, 2026-12-16.",
+      "capture": "MacSpacey preview renderer 77f48628 with Moodsk Sunlit Apartment artwork and isolated sample items, 2026-12-16.",
       "sourceSHA256": "f983b9f03b1ac329eecd806cd109bb5e297b835968e65db8c742404d10c40525"
     }
   },
@@ -378,13 +378,13 @@
       "sourceFile": "moon-widget-small-en.png"
     }
   },
-  "packages/site-kit/media/deskdeck/panel.webp": {
+  "packages/site-kit/media/macspacey/panel.webp": {
     "sha256": "8e79bece0db45b967a06920d3892dda4c5b15a7146e87d11f51e43c951907696",
     "size": [
       1920,
       1283
     ],
-    "product": "deskdeck",
+    "product": "macspacey",
     "proof": {
       "capture": "MacSpacey 0.1.0 (6), cc545c52. Native menu panel on macOS 27.3 in Tart with sample files and bundled onboarding wallpapers, 2026-12-28.",
       "sourceSHA256": "e4c1100a20bb0cbc97eb51981b82de10d9a397dc87aee703be0338779beafc15"

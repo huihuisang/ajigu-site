@@ -1,7 +1,7 @@
 // Only modified, known leaf files can narrow verification. A rename is a delete + add.
 const products = new Set([
   "dailyapod",
-  "deskdeck",
+  "macspacey",
   "gosleep",
   "loglift",
   "moodsk",

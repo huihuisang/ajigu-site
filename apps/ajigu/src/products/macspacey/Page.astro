@@ -30,7 +30,7 @@ const page = {
     ],
   },
 };
-const base = "/studio/media/deskdeck/";
+const base = "/studio/media/macspacey/";
 const desktops = ["design", "gaming", "development"];
 const controls = ["search-panel", "binding"];
 ---
@@ -39,8 +39,8 @@ const controls = ["search-panel", "binding"];
   page={page}
   blog={{ label: copy(page.locale).blog, href: pathFor(page.locale, "blog") }}
   product={product}
-  catalog={productGuides("deskdeck", page.locale)}
-  platforms={storyProducts.deskdeck[1]}
+  catalog={productGuides("macspacey", page.locale)}
+  platforms={storyProducts.macspacey[1]}
 >
   <Purchase slot="hero-actions" locale={page.locale} actions={page.actions} />
   <Purchase slot="closing-actions" locale={page.locale} />

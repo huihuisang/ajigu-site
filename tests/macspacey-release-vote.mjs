@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { chromium, expect } from "@playwright/test";
 import { startPreview } from "../scripts/preview-workspace.mjs";
-import labels from "../apps/ajigu/src/products/deskdeck/content/launch.json" with { type: "json" };
+import labels from "../apps/ajigu/src/products/macspacey/content/launch.json" with { type: "json" };
 
 const preview = await startPreview({ ports: { ajigu: 0 }, quiet: true });
 const root = preview.origins.ajigu + "/macspacey/";

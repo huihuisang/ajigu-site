@@ -58,10 +58,10 @@
       "design/mockups/screens/walkbox-arrival.webp"
     ]
   },
-  "deskdeck": {
+  "macspacey": {
     "template": null,
     "screens": [
-      "packages/site-kit/media/deskdeck/panel.webp"
+      "packages/site-kit/media/macspacey/panel.webp"
     ],
     "windowInset": 5
   }

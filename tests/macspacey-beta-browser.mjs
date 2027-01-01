@@ -25,7 +25,7 @@ try {
       assert.equal(await page.locator('#download a[href$=".dmg"]').getAttribute("href"), url);
     }
     await page.goto(preview.origins.ajigu + `/${locale}`);
-    const card = page.locator('[data-product-id="deskdeck"]');
+    const card = page.locator('[data-product-id="macspacey"]');
     assert.equal(await card.getAttribute("aria-label"), "MacSpacey");
     assert.match(await card.getAttribute("data-description"), /\b100\b/);
     assert.equal(await card.getAttribute("href"), `/macspacey/${locale}`);

@@ -196,7 +196,7 @@ try {
     const route = "/macspacey/" + suffix;
     if (["en", "zh-Hans", "zh-Hant", "ja", "ko"].includes(code)) {
       await page.goto(origin + "/" + suffix);
-      await page.locator('[data-product-id="deskdeck"]').click();
+      await page.locator('[data-product-id="macspacey"]').click();
       await page.waitForURL(origin + route);
     } else await page.goto(origin + route);
     const blog = "/macspacey/blog/" + suffix;
