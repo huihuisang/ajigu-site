@@ -27,8 +27,15 @@ try {
     await page.goto(preview.origins.ajigu + `/${locale}`);
     const card = page.locator('[data-product-id="deskdeck"]');
     assert.equal(await card.getAttribute("aria-label"), "MacSpacey");
-    assert.match(await card.getAttribute("data-description"), /30/);
+    assert.match(await card.getAttribute("data-description"), /\b100\b/);
     assert.equal(await card.getAttribute("href"), `/macspacey/${locale}`);
+    await card.click();
+    await page.waitForURL(preview.origins.ajigu + `/macspacey/${locale}`);
+    assert.match(await page.locator("#download").innerText(), /\b100\b/);
+  }
+  for (const locale of ["de", "fr", "es", "it", "pt-br"]) {
+    await page.goto(preview.origins.ajigu + `/macspacey/${locale}/`);
+    assert.match(await page.locator("#download").innerText(), /\b100\b/);
   }
   const response = await page.request.get(
     preview.origins.ajigu + "/macspacey/downloads/MacSpacey-1.0.0-8.dmg",

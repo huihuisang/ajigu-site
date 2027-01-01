@@ -9,6 +9,10 @@ const download = "https://ajigu.com/macspacey/downloads/MacSpacey-1.0.0-8.dmg";
 test("MacSpacey download and pricing are consistent in all locales", async () => {
   const pages = await read("apps/ajigu/src/products/deskdeck/content/pages.json");
   const home = await read("apps/ajigu/src/content/home.json");
+  const landing = await read("apps/ajigu/src/products/deskdeck/content/landing.json");
+  for (const { trial } of Object.values(landing)) assert.match(trial, /\b100\b/);
+  const facts = await read("apps/ajigu/src/content/product-facts.json");
+  assert.match(facts.deskdeck.note, /100 free switches/);
   assert.deepEqual(
     pages.map(({ locale }) => locale),
     ["en", "zh-Hans", "zh-Hant", "ja", "ko"],
@@ -22,7 +26,7 @@ test("MacSpacey download and pricing are consistent in all locales", async () =>
     for (const content of [closing.body, faq.questions.map(({ answer }) => answer).join(" ")]) {
       assert.match(content, /14\.99/);
       assert.match(content, /1\.x/);
-      assert.match(content, /30/);
+      assert.match(content, /\b100\b/);
     }
     assert.ok(page.footerLinks.some(({ href }) => href === "/macspacey/privacy/"));
     assert.ok(page.footerLinks.some(({ href }) => href === "/macspacey/terms/"));
@@ -31,6 +35,6 @@ test("MacSpacey download and pricing are consistent in all locales", async () =>
       .find(({ locale }) => locale === page.locale)
       .products.find(({ id }) => id === "deskdeck");
     assert.equal(card.url, page.route);
-    assert.match(card.description, /30/);
+    assert.match(card.description, /\b100\b/);
   }
 });

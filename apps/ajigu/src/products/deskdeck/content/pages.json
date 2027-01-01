@@ -188,7 +188,7 @@
           },
           {
             "question": "Is there a free trial?",
-            "answer": "<p>Try 30 desktop switches for free.</p>"
+            "answer": "<p>Try 100 desktop switches for free.</p>"
           },
           {
             "question": "How much does MacSpacey cost?",
@@ -199,7 +199,7 @@
       {
         "id": "download",
         "title": "MacSpacey 1.0.0",
-        "body": "<p>macOS 14+ · Try 30 desktop switches for free.</p><p>Pay US$14.99 once for one Mac, including tax and all 1.x updates.</p>",
+        "body": "<p>macOS 14+ · Try 100 desktop switches for free.</p><p>Pay US$14.99 once for one Mac, including tax and all 1.x updates.</p>",
         "links": [
           {
             "label": "Download for Mac",
@@ -536,7 +536,7 @@
           },
           {
             "question": "可以免费试用吗？",
-            "answer": "<p>可免费切换桌面 30 次。</p>"
+            "answer": "<p>可免费切换桌面 100 次。</p>"
           },
           {
             "question": "MacSpacey 多少钱？",
@@ -547,7 +547,7 @@
       {
         "id": "download",
         "title": "MacSpacey 1.0.0",
-        "body": "<p>macOS 14+ · 可免费切换桌面 30 次。</p><p>含税 14.99 美元，一次买断，限 1 台 Mac，包含所有 1.x 更新。</p>",
+        "body": "<p>macOS 14+ · 可免费切换桌面 100 次。</p><p>含税 14.99 美元，一次买断，限 1 台 Mac，包含所有 1.x 更新。</p>",
         "links": [
           {
             "label": "下载 Mac 版",
@@ -884,7 +884,7 @@
           },
           {
             "question": "可以免費試用嗎？",
-            "answer": "<p>可免費切換桌面 30 次。</p>"
+            "answer": "<p>可免費切換桌面 100 次。</p>"
           },
           {
             "question": "MacSpacey 售價是多少？",
@@ -895,7 +895,7 @@
       {
         "id": "download",
         "title": "MacSpacey 1.0.0",
-        "body": "<p>macOS 14+ · 可免費切換桌面 30 次。</p><p>含稅 14.99 美元，一次買斷，限 1 台 Mac，包含所有 1.x 更新。</p>",
+        "body": "<p>macOS 14+ · 可免費切換桌面 100 次。</p><p>含稅 14.99 美元，一次買斷，限 1 台 Mac，包含所有 1.x 更新。</p>",
         "links": [
           {
             "label": "下載 Mac 版",
@@ -1232,7 +1232,7 @@
           },
           {
             "question": "無料で試せますか？",
-            "answer": "<p>デスクトップを30回無料で切り替えられます。</p>"
+            "answer": "<p>デスクトップを100回無料で切り替えられます。</p>"
           },
           {
             "question": "MacSpacey の価格は？",
@@ -1243,7 +1243,7 @@
       {
         "id": "download",
         "title": "MacSpacey 1.0.0",
-        "body": "<p>macOS 14+ · デスクトップを30回無料で切り替えられます。</p><p>Mac 1台につき税込14.99米ドルの買い切りで、1.x の全アップデートが含まれます。</p>",
+        "body": "<p>macOS 14+ · デスクトップを100回無料で切り替えられます。</p><p>Mac 1台につき税込14.99米ドルの買い切りで、1.x の全アップデートが含まれます。</p>",
         "links": [
           {
             "label": "Mac 版をダウンロード",
@@ -1580,7 +1580,7 @@
           },
           {
             "question": "무료로 체험할 수 있나요?",
-            "answer": "<p>데스크탑을 30회 무료로 전환할 수 있습니다.</p>"
+            "answer": "<p>데스크탑을 100회 무료로 전환할 수 있습니다.</p>"
           },
           {
             "question": "MacSpacey 가격은 얼마인가요?",
@@ -1591,7 +1591,7 @@
       {
         "id": "download",
         "title": "MacSpacey 1.0.0",
-        "body": "<p>macOS 14+ · 데스크탑을 30회 무료로 전환할 수 있습니다.</p><p>Mac 1대당 세금 포함 US$14.99로 한 번만 결제하면 모든 1.x 업데이트를 받을 수 있습니다.</p>",
+        "body": "<p>macOS 14+ · 데스크탑을 100회 무료로 전환할 수 있습니다.</p><p>Mac 1대당 세금 포함 US$14.99로 한 번만 결제하면 모든 1.x 업데이트를 받을 수 있습니다.</p>",
         "links": [
           {
             "label": "Mac용 다운로드",
