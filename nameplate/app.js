@@ -249,7 +249,7 @@ const localeMetadata = {
   en: {
     path: "/nameplate/",
     title: "Nameplate Studio — Free Printable Desk Nameplate Maker",
-    description: "Create folded desk nameplates for free. Edit names, fonts, and colors, preview in 3D, and export PNG cards or a batch from CSV and Excel. Files stay in your browser.",
+    description: "Make free folded desk nameplates. Customize fonts and colors, preview in 3D and export printable PNGs. Batch process CSV or Excel files in your browser.",
     ogLocale: "en_US",
     currency: "USD",
     sample: "/nameplate/examples/attendees.csv",

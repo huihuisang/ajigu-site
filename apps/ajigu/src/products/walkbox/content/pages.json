@@ -7,7 +7,7 @@
       "meta": [
         {
           "name": "description",
-          "content": "WalkBox is an iPhone walking app that chooses a nearby mystery destination. Pick a distance and place type, follow directions, and discover the destination on arrival. Available in TestFlight beta."
+          "content": "Take a mystery walk with WalkBox on iPhone. Pick a distance and place type, follow turn-by-turn directions and discover your destination when you arrive."
         },
         {
           "property": "og:title",
@@ -15,7 +15,7 @@
         },
         {
           "property": "og:description",
-          "content": "WalkBox is an iPhone walking app that chooses a nearby mystery destination. Pick a distance and place type, follow directions, and discover the destination on arrival. Available in TestFlight beta."
+          "content": "Take a mystery walk with WalkBox on iPhone. Pick a distance and place type, follow turn-by-turn directions and discover your destination when you arrive."
         },
         {
           "property": "og:url",

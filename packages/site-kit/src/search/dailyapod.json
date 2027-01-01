@@ -1,0 +1,100 @@
+{
+  "/dailyapod/": {
+    "description": "Explore NASA’s Astronomy Picture of the Day on iPhone with DailyApod. Search by date, save favourites and put a new space image on your Home Screen."
+  },
+  "/dailyapod/guides/apod-image-copyright/": {
+    "title": "Can You Use NASA APOD Images for Free? | DailyApod"
+  },
+  "/dailyapod/guides/apod-image-copyright/ja/": {
+    "description": "NASA の APOD で見つけた画像をブログやスライドに使いたいときは、どこを確認すればよいのでしょうか。作品ごとのクレジットや撮影者、利用条件の確認先を紹介します。"
+  },
+  "/dailyapod/guides/apod-image-copyright/ko/": {
+    "description": "NASA APOD에 실린 우주 사진을 블로그나 발표 자료에 쓰고 싶다면 사진마다 표시된 저작자와 출처를 먼저 확인하세요. 원본 링크에서 사용 조건과 허가 문의처를 찾는 방법을 설명합니다."
+  },
+  "/dailyapod/guides/apod-image-copyright/zh-hans/": {
+    "description": "NASA 每日天文图可以直接放在博客或演示文稿里吗？跟着实例在 APOD 页面查找图片署名，辨认摄影师和来源链接，了解在转载之前应该去哪里核对使用条件和授权信息。"
+  },
+  "/dailyapod/guides/apod-image-copyright/zh-hant/": {
+    "description": "NASA 每日天文圖可以直接放在部落格或簡報裡嗎？跟著範例查看 APOD 的影像署名、拍攝者和來源連結，瞭解如何在轉載或分享前查詢該張作品的使用條件與授權資訊。"
+  },
+  "/dailyapod/guides/apod-iphone-wallpaper/ja/": {
+    "description": "NASA の APOD で見つけた天文写真を iPhone の壁紙に設定する手順です。画像を保存して縦長の画面に合わせ、ロック画面の時計やホーム画面のアイコンと重ならない構図を選びます。"
+  },
+  "/dailyapod/guides/apod-iphone-wallpaper/ko/": {
+    "description": "NASA APOD에서 마음에 드는 천체 사진을 골라 아이폰 배경화면으로 설정해 보세요. 사진을 저장하고 세로 화면에 맞춰 구도를 조정한 다음 잠금 화면 시계가 별이나 행성을 가리지 않는지 확인합니다."
+  },
+  "/dailyapod/guides/apod-iphone-wallpaper/zh-hans/": {
+    "description": "想把 NASA 每日天文图设为 iPhone 壁纸？从 APOD 中选择适合竖屏的照片，保存到「照片」，调整锁定屏幕的裁剪范围和时钟位置，再预览主屏幕上图标与星空的搭配。"
+  },
+  "/dailyapod/guides/apod-iphone-wallpaper/zh-hant/": {
+    "description": "想把 NASA 每日天文圖設為 iPhone 桌布？從 APOD 選一張適合直向螢幕的星空照片，儲存到「照片」後調整裁切範圍，預覽鎖定畫面的時鐘和主畫面圖示是否遮住主體。"
+  },
+  "/dailyapod/guides/apod-widget-iphone/ja/": {
+    "description": "iPhone のホーム画面に DailyApod ウィジェットを追加し、今日の天文写真やお気に入りを表示する方法を紹介します。一覧に出ない場合や画像が更新されないときの確認手順も掲載しています。"
+  },
+  "/dailyapod/guides/apod-widget-iphone/zh-hans/": {
+    "description": "在 iPhone 主屏幕添加 DailyApod 小组件，选择每天更新的 NASA 天文图、随机图片或自己的收藏。若组件列表中找不到应用，或图片空白、更新缓慢，可按步骤检查设置。"
+  },
+  "/dailyapod/guides/apod-widget-iphone/zh-hant/": {
+    "description": "在 iPhone 主畫面加入 DailyApod 小工具，選擇每天更新的 NASA 天文圖、隨機圖片或自己的收藏。若清單中找不到小工具，或圖片空白、遲遲沒有更新，可依步驟檢查設定。"
+  },
+  "/dailyapod/guides/find-apod-by-date/ja/": {
+    "description": "特定の日に NASA が公開した天文写真を APOD で探す手順です。撮影日と掲載日の違いを確認し、日付がずれる場合や画像が見つからない場合は、時差やアーカイブの収録期間も調べてみましょう。"
+  },
+  "/dailyapod/guides/find-apod-by-date/ko/": {
+    "description": "특정 날짜에 NASA가 공개한 천체 사진을 찾는 방법입니다. APOD에서 연도와 월, 일을 선택한 뒤 촬영일과 게시일을 구분하고, 결과가 하루씩 다르거나 없다면 시차와 자료 제공 기간을 확인하세요."
+  },
+  "/dailyapod/guides/find-apod-by-date/zh-hans/": {
+    "description": "想找某一天 NASA 发布的天文图？用年、月、日在 APOD 档案中查找原始页面，分清图片的拍摄日期和发布日期。遇到日期差一天或查不到图片时，再核对时区和档案起始时间。"
+  },
+  "/dailyapod/guides/find-apod-by-date/zh-hant/": {
+    "description": "想找特定日期的 NASA 天文圖？用年、月、日在 APOD 歷史檔案查詢當天的頁面，分辨影像的拍攝日期與發布日期。若結果差了一天或找不到圖片，可再核對時區與收錄範圍。"
+  },
+  "/dailyapod/guides/ja/": {
+    "description": "DailyApod で NASA の今日の天文写真を楽しむためのガイドです。誕生日の画像を探す方法から、写真の解説や出典の読み方、iPhone のウィジェット設定まで紹介します。"
+  },
+  "/dailyapod/guides/ko/": {
+    "description": "DailyApod로 NASA 오늘의 천체 사진을 감상하는 방법을 알아보세요. 생일에 공개된 우주 사진을 찾고 설명과 출처를 읽거나 아이폰 홈 화면에 위젯을 추가하는 과정을 안내합니다."
+  },
+  "/dailyapod/guides/nasa-picture-on-my-birthday/ja/": {
+    "description": "誕生日に NASA が公開した天文写真を探してみませんか。生年月日で APOD のアーカイブを検索する手順と、誕生月と日だけで調べるハッブル宇宙望遠鏡の結果との違いを説明します。"
+  },
+  "/dailyapod/guides/nasa-picture-on-my-birthday/ko/": {
+    "description": "내 생일에 NASA가 공개한 우주 사진을 찾고 싶다면 APOD에서 태어난 연도와 날짜를 검색해 보세요. 생일의 월과 일만 이용하는 허블 망원경 검색 결과와 어떻게 다른지도 알아봅니다."
+  },
+  "/dailyapod/guides/nasa-picture-on-my-birthday/zh-hans/": {
+    "description": "生日当天 NASA 发布了哪张宇宙照片？用出生年月日查询 APOD 历史档案，再对照哈勃望远镜的生日查询工具，了解为什么两者的结果不同，以及查不到出生年份时还能怎么找。"
+  },
+  "/dailyapod/guides/nasa-picture-on-my-birthday/zh-hant/": {
+    "description": "生日當天 NASA 發布了哪張宇宙照片？用出生年月日查詢 APOD 歷史檔案，再比對哈伯太空望遠鏡的生日查詢工具，瞭解為什麼兩者的結果不同，以及找不到出生年份時有哪些選擇。"
+  },
+  "/dailyapod/guides/what-is-apod/": {
+    "title": "What Is NASA’s Astronomy Picture of the Day? | DailyApod"
+  },
+  "/dailyapod/guides/what-is-apod/ja/": {
+    "description": "NASA の APOD はどんなサイトでしょうか。毎日選ばれる天文写真や映像と天文学者による解説の楽しみ方、撮影者のクレジットや過去の画像を見つける方法を紹介します。"
+  },
+  "/dailyapod/guides/what-is-apod/ko/": {
+    "description": "NASA의 오늘의 천체 사진 APOD는 어떤 서비스일까요? 매일 선정되는 우주 사진과 영상, 천문학자가 쓴 해설을 읽는 법부터 사진을 찍은 사람과 이전 게시물을 찾는 방법까지 알아보세요."
+  },
+  "/dailyapod/guides/what-is-apod/zh-hans/": {
+    "description": "NASA 每日天文图 APOD 是什么，为什么有时展示的却是一段视频？认识每天精选的宇宙影像和天文学家撰写的解说，了解如何查看作者署名、图片出处以及往期天文图。"
+  },
+  "/dailyapod/guides/what-is-apod/zh-hant/": {
+    "description": "NASA 每日天文圖 APOD 是什麼？認識每天精選的宇宙影像與天文學家撰寫的解說，看看為什麼有時會出現影片，並瞭解如何查看影像署名、原始出處與歷史天文圖。"
+  },
+  "/dailyapod/guides/zh-hans/": {
+    "description": "第一次使用 DailyApod？从认识 NASA 每日天文图开始，按日期找出生日当天的宇宙影像，了解图片说明和出处，再跟着教程把喜欢的天文图放进 iPhone 主屏幕小组件。",
+    "title": "DailyApod 使用教程与 NASA 每日天文图指南"
+  },
+  "/dailyapod/guides/zh-hant/": {
+    "description": "第一次使用 DailyApod 嗎？從認識 NASA 每日天文圖開始，依日期尋找生日當天的宇宙影像，瞭解圖片說明和出處，再跟著教學把喜歡的天文圖加入 iPhone 主畫面小工具。",
+    "title": "DailyApod 使用教學與 NASA 每日天文圖指南"
+  },
+  "/dailyapod/zh-hans/": {
+    "description": "用 DailyApod 在 iPhone 上浏览 NASA 每日天文图和中文介绍，按生日或纪念日查找历史影像，收藏喜欢的星云和星系，还可以把每日图片、随机图片或收藏放到主屏幕小组件。"
+  },
+  "/dailyapod/zh-hant/": {
+    "description": "用 DailyApod 在 iPhone 上瀏覽 NASA 每日天文圖與說明，依生日或紀念日搜尋歷史影像，收藏喜歡的星雲和星系，還能透過主畫面小工具欣賞每日、隨機或收藏的圖片。"
+  }
+}

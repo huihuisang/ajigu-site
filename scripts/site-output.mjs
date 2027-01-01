@@ -1,4 +1,5 @@
 import { load } from "cheerio";
+import legacySnippets from "../packages/site-kit/src/search/legacy.json" with { type: "json" };
 import { cp, mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import {
@@ -70,6 +71,27 @@ export function rewriteHTML(source, site) {
       );
     } else $(element).html(migrateText(text, site));
   });
+  // Static support, privacy and about pages do not use the Astro layout.
+  const canonical = $('link[rel="canonical"]').attr("href");
+  const snippet = canonical && legacySnippets[new URL(canonical, origin).pathname];
+  if (snippet?.title) {
+    $("title").text(snippet.title);
+    $('meta[property="og:title"], meta[name="twitter:title"]').attr("content", snippet.title);
+  }
+  if (snippet?.description)
+    $(
+      'meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]',
+    ).attr("content", snippet.description);
+  if (site === "gosleep") {
+    $('a[href="https://github.com/huihuisang/snorz-site"]').attr(
+      "href",
+      "https://github.com/huihuisang",
+    );
+    $('a[href="https://github.com/huihuisang/snorz-site/security/advisories/new"]').attr(
+      "href",
+      "mailto:support@ajigu.com?subject=Go%20Sleep%20Private%20Report",
+    );
+  }
   return $.html();
 }
 export function rewriteStatic(source, site, filename) {

@@ -1,0 +1,200 @@
+{
+  "/tutu/": {
+    "description": "Mark people, objects or unwanted text in a photo and let TUTU fill the selected area with on-device AI on iPhone, iPad or Mac."
+  },
+  "/tutu/guides/annotate-screenshot-iphone/zh-hans/": {
+    "description": "在 iPhone 截图上添加箭头、圆圈、编号和放大镜，了解系统「标记」与 TUTU 的使用方法。保存后检查文字、隐私遮挡和实际发送的截图副本。"
+  },
+  "/tutu/guides/blur-part-of-picture-iphone/zh-hans/": {
+    "description": "在 iPhone 上给照片局部模糊或给截图打码，遮住姓名、电话号码等私人信息。制作单独的分享副本，发送前重新打开文件，仔细检查遮挡是否完整。"
+  },
+  "/tutu/guides/blur-part-of-screenshot-mac/ja/": {
+    "description": "Macのスクリーンショットに写った個人情報を隠す方法。TUTUで一部にモザイクをかける手順と、プレビューで塗りつぶす手順を紹介し、保存した画像も確認します。"
+  },
+  "/tutu/guides/blur-part-of-screenshot-mac/zh-hans/": {
+    "description": "在 Mac 上遮住截图中的姓名、号码等隐私信息：用 TUTU 给局部打码，或在「预览」中添加实心矩形。保存后重新打开图片，仔细检查遮挡是否完整。"
+  },
+  "/tutu/guides/change-photo-date-time-iphone/ja/": {
+    "description": "iPhoneの「写真」で、スキャンや取り込みによってずれた写真の撮影日時を変更する方法。修正後にライブラリを確認し、正しい日付順で写真を探します。"
+  },
+  "/tutu/guides/change-photo-date-time-iphone/ko/": {
+    "description": "아이폰 사진 앱에서 스캔하거나 가져온 이미지의 촬영 날짜와 시간을 수정하는 방법을 알아보세요. 변경한 사진을 보관함에서 올바른 날짜로 다시 찾는 과정도 살펴봅니다."
+  },
+  "/tutu/guides/change-photo-date-time-iphone/zh-hans/": {
+    "description": "在 iPhone「照片」中修改图片的拍摄日期和时间，纠正扫描或导入后出现的日期偏差。调整后重新检查照片图库，确认能按正确的拍摄时间找到图片。"
+  },
+  "/tutu/guides/combine-iphone-screenshots-into-one-pdf/ja/": {
+    "description": "iPhoneの「プレビュー」で複数のスクリーンショットを1つのPDFにまとめる方法。画像を1枚ずつページに追加し、順番を調整して小さな文字まで確認します。"
+  },
+  "/tutu/guides/combine-iphone-screenshots-into-one-pdf/ko/": {
+    "description": "아이폰 미리보기에서 여러 스크린샷을 PDF 하나로 합치는 방법입니다. 이미지마다 한 페이지씩 추가하고 순서를 바꾼 다음, 업로드 전에 작은 글씨까지 확인하세요."
+  },
+  "/tutu/guides/combine-iphone-screenshots-into-one-pdf/zh-hans/": {
+    "description": "用 iPhone「预览」把多张截图合成一个 PDF，每张图单独占一页。了解如何添加页面、调整顺序，并在提交或分享前放大检查小字和完整页面内容。"
+  },
+  "/tutu/guides/compress-iphone-photo-for-upload/ja/": {
+    "description": "iPhoneで写真を圧縮し、1 MBや2 MBなどのアップロード上限に収める方法。送信前に実際のファイルサイズ、ピクセル数や小さな文字の見え方を確認します。"
+  },
+  "/tutu/guides/compress-iphone-photo-for-upload/ko/": {
+    "description": "아이폰 사진을 1 MB 또는 2 MB 이하로 압축해 업로드 제한에 맞추는 방법입니다. 제출하기 전에 실제 파일 크기와 픽셀 치수, 작은 글씨의 선명도를 확인하세요."
+  },
+  "/tutu/guides/compress-iphone-photo-for-upload/zh-hans/": {
+    "description": "在 iPhone 上压缩照片，满足 1 MB 或 2 MB 的上传大小限制。提交前核对实际文件大小和像素尺寸，放大检查图片中的小字是否仍然清楚可读。"
+  },
+  "/tutu/guides/crop-photo-to-square-iphone/ja/": {
+    "description": "iPhoneの「写真」で画像を正方形にトリミングする方法。構図を整えて被写体の周りに余白を残し、丸いプロフィール画像で端が切れないか投稿前に確認します。"
+  },
+  "/tutu/guides/crop-photo-to-square-iphone/ko/": {
+    "description": "아이폰 사진 앱에서 사진을 정사각형 비율로 자르는 방법입니다. 구도를 살피고 피사체 주위에 여백을 남긴 뒤 원형 프로필에서 잘리는 부분이 없는지 확인하세요."
+  },
+  "/tutu/guides/crop-photo-to-square-iphone/zh-hans/": {
+    "description": "用 iPhone「照片」的正方形预设裁剪图片，调整构图并给主体留出空间。上传前仔细检查圆形头像显示效果，确认人物主体或重要细节没有被边缘裁掉。"
+  },
+  "/tutu/guides/extract-subject-from-photo-iphone/zh-hans/": {
+    "description": "在 iPhone 上从照片中抠出人物、宠物或物品，检查头发和物体的细小边缘，并将主体保存为可重复使用的图片。打开 PNG 核对背景是否保持透明。"
+  },
+  "/tutu/guides/getting-started/": {
+    "description": "Choose a starting mode in TUTU, find saved copies, and use Apple Photos to copy selected color and lighting adjustments across a set."
+  },
+  "/tutu/guides/getting-started/zh-hans/": {
+    "description": "了解如何开始使用 TUTU，选择适合的编辑模式并找到保存后的图片副本。还可以用 Apple「照片」把选定的色彩或光线调整批量应用到多张图片。"
+  },
+  "/tutu/guides/hide-license-plate-iphone-photo/ja/": {
+    "description": "iPhoneの写真で車のナンバープレートを隠す方法。マークアップやTUTUを使い、斜めに写った端やガラスへの映り込みも確認してから画像を投稿します。"
+  },
+  "/tutu/guides/hide-license-plate-iphone-photo/ko/": {
+    "description": "아이폰 사진에서 마크업이나 TUTU로 자동차 번호판을 가리는 방법입니다. 비스듬히 찍힌 모서리와 유리창에 비친 번호까지 살펴보고 게시할 사진을 확인하세요."
+  },
+  "/tutu/guides/hide-license-plate-iphone-photo/zh-hans/": {
+    "description": "用 iPhone「标记」或图图遮住照片里的车牌号码。检查斜拍时容易露出的边角和玻璃反光，重新打开准备发布的图片，确认号码无法辨认后再公开分享。"
+  },
+  "/tutu/guides/hide-qr-code-on-ticket-screenshot-iphone/ja/": {
+    "description": "iPhoneのチケット画面を共有する前に、スクリーンショットのQRコードやバーコードを切り取るか塗りつぶす方法。実際に添付する画像を開いて確認します。"
+  },
+  "/tutu/guides/hide-qr-code-on-ticket-screenshot-iphone/ko/": {
+    "description": "공유하기 전에 아이폰 티켓 스크린샷의 QR 코드와 바코드를 잘라내거나 단색으로 덮으세요. 실제로 보낼 이미지를 열어 노출된 정보가 없는지 다시 확인합니다."
+  },
+  "/tutu/guides/hide-qr-code-on-ticket-screenshot-iphone/zh-hans/": {
+    "description": "分享 iPhone 票券截图前，裁掉或完整遮住二维码和条码，避免票券信息随图片发出。重新打开实际要发送的成品，检查是否还有可辨认的票券内容。"
+  },
+  "/tutu/guides/iphone-copy-subject-not-working/ja/": {
+    "description": "iPhoneの写真を長押ししても被写体の「コピー」や「共有」が出ないときの確認方法。対応機種とiOSを調べ、別の鮮明な元画像でも試してみます。"
+  },
+  "/tutu/guides/iphone-copy-subject-not-working/zh-hans/": {
+    "description": "长按 iPhone 照片主体时没有出现「拷贝」或「分享」？了解如何核对设备和 iOS 版本，换一张清楚的原图测试，并仔细检查抠出的主体边缘。"
+  },
+  "/tutu/guides/iphone-markup-text-moves-after-saving/ja/": {
+    "description": "iPhoneのマークアップで「完了」を押すと文字がずれる場合の対処法。短い横書きの文字と矢印を使い、実際に保存した画像を開いて位置を確認します。"
+  },
+  "/tutu/guides/iphone-markup-text-moves-after-saving/ko/": {
+    "description": "아이폰 마크업에서 완료를 누른 뒤 텍스트 위치가 바뀐다면 저장한 이미지를 열어 확인하세요. 짧은 가로 텍스트와 화살표를 사용하는 방법도 살펴봅니다."
+  },
+  "/tutu/guides/iphone-markup-text-moves-after-saving/zh-hans/": {
+    "description": "iPhone「标记」中的文字点「完成」后移位怎么办？打开保存副本核对位置，尝试使用简短的横排标签和箭头，并检查实际发送的截图副本的文字是否清晰。"
+  },
+  "/tutu/guides/live-photo-to-still-iphone/ja/": {
+    "description": "iPhoneのLive Photosから鮮明な1コマを選び、静止画として保存または共有する方法。元の動きを残したい場合は、保存後に再生できるかも確認します。"
+  },
+  "/tutu/guides/live-photo-to-still-iphone/ko/": {
+    "description": "아이폰 Live Photo에서 원하는 장면을 골라 정지 사진 한 장으로 저장하거나 보내는 방법입니다. 선명한 프레임을 선택하고 원본이 계속 재생되는지도 확인하세요."
+  },
+  "/tutu/guides/live-photo-to-still-iphone/zh-hans/": {
+    "description": "在 iPhone 实况照片中挑选清晰的一帧，了解如何只发送静态图或另存静态副本。处理后检查实际分享的图片，并确认原来的实况照片是否仍能播放。"
+  },
+  "/tutu/guides/make-sticker-from-photo-iphone/zh-hans/": {
+    "description": "在 iPhone 上把照片主体做成贴纸，了解如何添加描边、把贴纸放到另一张照片上，以及查找和管理贴纸收藏。键盘里找不到贴纸时也可按步骤排查。"
+  },
+  "/tutu/guides/put-two-photos-side-by-side-iphone/ja/": {
+    "description": "iPhoneの「ショートカット」で写真2枚を横または縦に並べ、1枚の画像として保存する方法。共有する前に仕上がりを開き、写真の並び順を確認します。"
+  },
+  "/tutu/guides/put-two-photos-side-by-side-iphone/ko/": {
+    "description": "아이폰 단축어로 사진 두 장을 좌우 또는 위아래로 나란히 붙여 한 장으로 만드는 방법입니다. 저장한 결과를 열어 사진 순서와 배치를 확인한 뒤 공유하세요."
+  },
+  "/tutu/guides/put-two-photos-side-by-side-iphone/zh-hans/": {
+    "description": "用 iPhone「快捷指令」把两张照片左右或上下拼在一起，保存成一张图片。了解如何选择排列方式，并在分享前打开成品核对照片的顺序和拼接画面。"
+  },
+  "/tutu/guides/recover-deleted-photo-iphone/ja/": {
+    "description": "iPhoneの「最近削除した項目」から誤って消した写真を復元する方法。戻った画像が元画像か編集後の画像かを確認し、見つからない場合は別の保存先も探します。"
+  },
+  "/tutu/guides/recover-deleted-photo-iphone/ko/": {
+    "description": "아이폰에서 실수로 삭제한 사진을 최근 삭제된 항목에서 복구하는 방법입니다. 돌아온 파일이 원본인지 편집본인지 확인하고 다른 보관 위치도 살펴보세요."
+  },
+  "/tutu/guides/recover-deleted-photo-iphone/zh-hans/": {
+    "description": "在 iPhone「照片」的「最近删除」中查找并恢复误删的照片。找回后确认它是原图还是编辑后的副本；如果没有找到，也可以检查其他保存位置和备份。"
+  },
+  "/tutu/guides/remove-background-from-image-mac/ja/": {
+    "description": "MacのFinderやプレビューで画像から被写体を切り抜き、背景を消して透過PNGにする方法。保存した画像を色付きの背景に重ね、透過が保たれているか確認します。"
+  },
+  "/tutu/guides/remove-background-from-image-mac/ko/": {
+    "description": "Mac의 Finder 또는 미리보기에서 이미지 배경을 제거하고 투명 PNG로 저장하는 방법입니다. 저장한 파일을 색이 있는 배경 위에 올려 투명도가 유지되는지 확인하세요."
+  },
+  "/tutu/guides/remove-background-from-image-mac/zh-hans/": {
+    "description": "在 Mac 上用访达或「预览」移除图片背景、分离主体并保存为透明 PNG。把保存后的文件放到有色背景上，检查边缘和透明区域是否仍然符合预期。"
+  },
+  "/tutu/guides/remove-date-stamp-from-photo-iphone/ja/": {
+    "description": "iPhoneで写真に写り込んだ日付を消す方法。端にある日付はトリミングし、構図を残したいときはTUTUで修正して、色残りや背景のつながりを確認します。"
+  },
+  "/tutu/guides/remove-date-stamp-from-photo-iphone/ko/": {
+    "description": "아이폰 사진에 찍힌 날짜 스탬프를 없애는 방법입니다. 가장자리를 자르거나 TUTU로 날짜를 지운 뒤, 원래 구도와 배경을 살펴보고 지운 자리에 흔적이 남았는지 확인하세요."
+  },
+  "/tutu/guides/remove-date-stamp-from-photo-iphone/zh-hans/": {
+    "description": "去掉 iPhone 照片上的日期戳：日期靠边时可尝试裁剪，想保留完整构图时可用图图消除。保存后重新放大检查数字残留、线条和修补区域的背景纹理。"
+  },
+  "/tutu/guides/remove-objects-from-photo-mac/ja/": {
+    "description": "Macの写真アプリで不要な物をクリーンアップし、小さな点をレタッチする方法。TUTUでFinderの画像を編集する手順と、仕上がりを確認するポイントも紹介します。"
+  },
+  "/tutu/guides/remove-objects-from-photo-mac/zh-hans/": {
+    "description": "了解如何用 Mac「照片」的清理功能移除画面中的杂物，用修饰工具处理小斑点，或在 TUTU 编辑访达中的图片。保存后检查消除位置和导出结果。"
+  },
+  "/tutu/guides/remove-objects-from-photos-iphone/zh-hans/": {
+    "description": "在 iPhone 照片中消除路人和杂物，了解系统「消除」与 TUTU 的使用方法。编辑时可撤销不满意的消除，保存前放大检查画面中的修复位置。"
+  },
+  "/tutu/guides/remove-text-from-picture-iphone/zh-hans/": {
+    "description": "在 iPhone 上去掉图片里的文字或日期水印：靠近边缘时可用「照片」裁剪，想保留完整画面时可用 TUTU 消除数字，并仔细检查修补后的背景纹理。"
+  },
+  "/tutu/guides/save-pdf-page-as-image-iphone/ja/": {
+    "description": "iPhoneの「プレビュー」でPDFの必要な1ページだけをJPEGやPNGの画像に書き出す方法。元のPDFを残し、保存した画像の内容を確認してから共有します。"
+  },
+  "/tutu/guides/save-pdf-page-as-image-iphone/ko/": {
+    "description": "아이폰 미리보기에서 PDF의 필요한 한 페이지만 JPEG 또는 PNG 이미지로 저장하는 방법입니다. 전체 원본 문서는 그대로 보관하고 내보낸 이미지를 확인하세요."
+  },
+  "/tutu/guides/save-pdf-page-as-image-iphone/zh-hans/": {
+    "description": "在 iPhone「预览」中把 PDF 的指定一页保存为 JPEG 或 PNG 图片，保留完整的原始文档。了解导出步骤，并在分享前检查保存的页面。"
+  },
+  "/tutu/guides/save-video-frame-as-photo-iphone/ja/": {
+    "description": "iPhoneの「写真」で動画から好きな1コマを静止画として保存する方法。鮮明な場面を選び、保存した画像を確認してからトリミングや共有をします。"
+  },
+  "/tutu/guides/save-video-frame-as-photo-iphone/ko/": {
+    "description": "아이폰 사진 앱에서 동영상의 원하는 한 장면을 정지 사진으로 저장하는 방법입니다. 선명한 프레임을 고르고 결과를 확인한 다음 이미지를 자르거나 공유하세요."
+  },
+  "/tutu/guides/save-video-frame-as-photo-iphone/zh-hans/": {
+    "description": "在 iPhone「照片」中从拍摄的视频中挑选一帧并保存为静态图片。选择清晰的画面，保存后打开成品，仔细检查照片主体和细节，再根据需要裁剪或分享。"
+  },
+  "/tutu/guides/watermark-photos-iphone/zh-hans/": {
+    "description": "在 iPhone 上为照片添加文字水印或署名，了解如何选择位置、调整文字方向并保留画面主体。保存后重新打开图片，检查水印的可读性和摆放效果。"
+  },
+  "/tutu/guides/zh-hans/": {
+    "description": "跟着 TUTU 学习 iPhone 和 Mac 照片编辑：消除路人和杂物、去掉文字、截图打码、添加水印、标注图片与抠出主体，并检查保存后的成品。"
+  },
+  "/tutu/ja/": {
+    "description": "TUTUで写真に写った人物や物、不要な文字を選ぶと、端末上のAIが選択範囲を補完します。iPhone・iPad・Macで画像を編集できます。"
+  },
+  "/tutu/shortcuts/ja/": {
+    "description": "TUTUの開発版で使えるショートカットとURLスキームの案内。画像を編集画面に渡す方法、写真選択画面を開く方法と、操作上の制限を説明します。"
+  },
+  "/tutu/shortcuts/ko/": {
+    "description": "TUTU 개발 버전의 단축어와 URL 스킴 사용법을 알아보세요. 이미지를 편집기로 전달하거나 사진 선택 화면을 여는 방법과 해당 기능의 제한 사항을 안내합니다."
+  },
+  "/tutu/shortcuts/zh-hans/": {
+    "description": "了解 TUTU 开发版的快捷指令与 URL Scheme：通过「编辑图片」动作打开图片，或用链接打开照片选择器。查看操作步骤、适用状态和功能限制。"
+  },
+  "/tutu/shortcuts/zh-hant/": {
+    "description": "了解 TUTU 開發版的捷徑與 URL Scheme：透過「編輯圖片」動作開啟圖片，或用連結開啟照片選擇器。查看操作步驟、適用狀態與功能限制。"
+  },
+  "/tutu/zh-hans/": {
+    "description": "用 TUTU 圈选照片中的路人、杂物或多余文字，让设备端 AI 填补选中区域。在 iPhone、iPad 和 Mac 上编辑图片，并检查消除后的效果。"
+  },
+  "/tutu/zh-hant/": {
+    "description": "用 TUTU 圈選照片中的路人、雜物或多餘文字，讓裝置端 AI 填補選取的區域。在 iPhone、iPad 和 Mac 上編輯圖片，並檢查移除後的效果。"
+  }
+}

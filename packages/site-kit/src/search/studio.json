@@ -1,0 +1,43 @@
+{
+  "/explore/": {
+    "description": "Try Rainy Night in Fuzhou in your browser. Light the lanterns, turn up the rain and watch reflections change on the wet stones in the alley."
+  },
+  "/ja/contact/": {
+    "description": "ajigu のアプリに関する質問や不具合の報告、機能のご提案、お仕事のご相談を受け付けています。メールと GitHub の連絡先、サポートに伝えると役立つ情報をご確認ください。"
+  },
+  "/ja/explore/": {
+    "description": "ブラウザで遊べる ajigu の実験作品を紹介します。雨の降る福州の路地で四つの提灯を一つずつ灯し、濡れた石畳に映る光の変化を眺めたり、懐中電灯で路地を照らしたりできます。",
+    "title": "福州の雨の夜を体験するブラウザ実験 | ajigu"
+  },
+  "/ko/contact/": {
+    "description": "ajigu 앱을 사용하다가 문제가 생겼거나 새로운 기능을 제안하고 싶으신가요? 이메일과 GitHub에서 문의하는 방법을 확인하고 앱 이름과 기기 정보, 문제 재현 단계를 함께 알려 주세요."
+  },
+  "/ko/explore/": {
+    "description": "브라우저에서 ajigu의 실험 작품을 만나 보세요. 비 내리는 푸저우 골목의 등불 네 개를 켜고 끄며 젖은 돌길에 비친 빛을 살펴보고, 빗소리를 조절하거나 손전등으로 골목을 비춰 보세요.",
+    "title": "브라우저에서 즐기는 푸저우의 비 오는 밤 | ajigu"
+  },
+  "/typenote/": {
+    "description": "Play a note with each keystroke on Mac. TypeNote lives in the menu bar and lets you choose from 128 sounds or type along to a melody of your own."
+  },
+  "/typenote/guides/keyboard-sounds/": {
+    "description": "Set up keyboard sounds on your Mac, try different instruments in TypeNote and learn why the time between a keystroke and a note can vary by device.",
+    "title": "How to Add Keyboard Sounds on Mac | TypeNote"
+  },
+  "/typenote/guides/keyboard-sounds/zh-hans/": {
+    "description": "想给 Mac 键盘加上打字音效？了解如何用 TypeNote 把每次按键变成音符，从 128 种音色中挑选喜欢的声音，并查看不同设备和音频输出为什么会影响响应速度。"
+  },
+  "/zh-hans/contact/": {
+    "description": "遇到啊叽咕应用的使用问题，或想反馈功能建议、洽谈合作？在这里找到联系邮箱和 GitHub 入口。提交问题时附上应用名称、设备型号和复现步骤，方便我们了解情况。"
+  },
+  "/zh-hans/explore/": {
+    "description": "打开浏览器，体验啊叽咕的互动实验《福州的雨夜》。打开三坊七巷里的四盏灯笼，调大雨声，用手电筒照亮小巷，看看湿漉漉的石板路如何映出灯光的变化。",
+    "title": "探索啊叽咕的互动实验｜福州的雨夜"
+  },
+  "/zh-hant/contact/": {
+    "description": "需要 ajigu 的 App 使用協助、想分享功能建議，或有合作提案？在這裡找到電子郵件和 GitHub 聯絡方式。回報問題時可附上 App 名稱、裝置型號和操作步驟。"
+  },
+  "/zh-hant/explore/": {
+    "description": "在瀏覽器裡走進福州三坊七巷，體驗《福州的雨夜》互動場景。試著逐一點亮四盞燈籠，看看石板路上的倒影怎麼變化，再調整雨聲或拿起手電筒，探索巷弄裡的細節。",
+    "title": "探索啊嘰咕互動實驗｜福州的雨夜"
+  }
+}

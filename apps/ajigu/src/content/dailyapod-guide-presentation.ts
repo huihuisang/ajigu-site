@@ -1,6 +1,6 @@
 // Keep changes to current pages separate from the hashed legacy guide import.
 export const birthdayGuidePath = "/dailyapod/guides/nasa-picture-on-my-birthday/";
-export const birthdayGuideTitle = "NASA APOD on Your Birthday: Find the Picture by Date";
+export const birthdayGuideTitle = "Find NASA’s APOD on Your Birthday";
 export const birthdayGuideDescription =
   "Look up the NASA Astronomy Picture of the Day published on your full birth date, or use Hubble’s month-and-day tool for a different result.";
 export const birthdayGuideIntro =

@@ -7,7 +7,7 @@
       "meta": [
         {
           "name": "description",
-          "content": "LogLift converts supported DJI Log footage to Rec.709 on your Mac. Choose the matching camera and recording profile, compare the result, and export a batch locally."
+          "content": "Convert supported DJI Log footage to Rec.709 on Mac with LogLift. Select a camera profile, compare synced previews and batch export HEVC Main10 on macOS 14+."
         },
         {
           "property": "og:title",
@@ -15,7 +15,7 @@
         },
         {
           "property": "og:description",
-          "content": "LogLift converts supported DJI Log footage to Rec.709 on your Mac. Choose the matching camera and recording profile, compare the result, and export a batch locally."
+          "content": "Convert supported DJI Log footage to Rec.709 on Mac with LogLift. Select a camera profile, compare synced previews and batch export HEVC Main10 on macOS 14+."
         },
         {
           "property": "og:url",
@@ -86,7 +86,7 @@
           "applicationCategory": "MultimediaApplication",
           "operatingSystem": "macOS 14 or later",
           "softwareVersion": "0.1.3",
-          "description": "LogLift converts supported DJI Log footage to Rec.709 on your Mac. Choose the matching camera and recording profile, compare the result, and export a batch locally.",
+          "description": "Convert supported DJI Log footage to Rec.709 on Mac with LogLift. Select a camera profile, compare synced previews and batch export HEVC Main10 on macOS 14+.",
           "inLanguage": ["en", "zh-Hans", "ja", "ko"],
           "url": "https://ajigu.com/loglift/",
           "downloadUrl": "https://apps.apple.com/app/id6830011580",

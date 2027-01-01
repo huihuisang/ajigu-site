@@ -362,7 +362,7 @@
         ],
         "links": [
           {
-            "title": "How to blur or hide a license plate in an iPhone photo",
+            "title": "Blur or hide a license plate in iPhone photos",
             "href": "/tutu/guides/hide-license-plate-iphone-photo/"
           }
         ]
@@ -1346,7 +1346,7 @@
     ]
   },
   "remove-location-from-iphone-photos-before-sharing": {
-    "title": "How to remove location from iPhone photos before sharing",
+    "title": "Remove location from iPhone photos before sharing",
     "description": "Turn off location for one photo or a group before sharing from iPhone, then check the outgoing copies for visible clues.",
     "intro": [
       "To share a photo without sending its GPS location, open it in Photos, tap Share → Options, and turn Location off before choosing the recipient. This changes the data sent with that share. Change the saved location separately if you want the photo in your library to stop showing a map."
@@ -1441,7 +1441,7 @@
     ]
   },
   "convert-heic-to-jpg-on-iphone": {
-    "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+    "title": "Convert HEIC to JPG on iPhone before uploading",
     "description": "Export HEIC as JPEG in iPhone Preview and resize a copy by pixel width while keeping the whole photo in the frame.",
     "intro": [
       "If an upload form asks for JPG, export your edited copy as JPEG in the iPhone Preview app and upload the resulting file. JPG and JPEG refer to the same image format. Preview is available on iPhones running iOS 26 or later. This workflow starts with your existing edited photo and leaves a JPEG you can find again in Files."
@@ -1665,7 +1665,7 @@
     ]
   },
   "hide-license-plate-iphone-photo": {
-    "title": "How to blur or hide a license plate in an iPhone photo",
+    "title": "Blur or hide a license plate in iPhone photos",
     "description": "Cover a license plate with iPhone Markup or TUTU, catch reflections and angled corners, and check the still image you plan to post.",
     "intro": [
       "To hide a plate number, crop it out or cover it with a fully opaque rectangle. Blur can soften the look of a parked car in the background, but a few recognizable characters may still give away the number."
@@ -1700,7 +1700,7 @@
         ],
         "links": [
           {
-            "title": "How to remove location from iPhone photos before sharing",
+            "title": "Remove location from iPhone photos before sharing",
             "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/"
           }
         ]
@@ -1830,7 +1830,7 @@
         ],
         "links": [
           {
-            "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+            "title": "Convert HEIC to JPG on iPhone before uploading",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/"
           },
           {
@@ -1897,7 +1897,7 @@
         ],
         "links": [
           {
-            "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+            "title": "Convert HEIC to JPG on iPhone before uploading",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/#resize-jpeg-without-cropping"
           },
           {
@@ -2042,7 +2042,7 @@
         ],
         "links": [
           {
-            "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+            "title": "Convert HEIC to JPG on iPhone before uploading",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/#resize-jpeg-without-cropping"
           }
         ]
@@ -2250,7 +2250,7 @@
         ],
         "links": [
           {
-            "title": "How to remove location from iPhone photos before sharing",
+            "title": "Remove location from iPhone photos before sharing",
             "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/"
           }
         ]
@@ -2512,7 +2512,7 @@
     ]
   },
   "remove-background-from-image-mac": {
-    "title": "How to remove an image background and save a transparent PNG on Mac",
+    "title": "Remove image background to transparent PNG on Mac",
     "description": "Cut out a subject using Finder or Preview, then check whether the saved PNG still has transparency when placed on a colored background.",
     "intro": [
       "Start with Finder → Quick Actions → Remove Background if that action appears for your image. Preview can also remove the background. Save or keep the result as PNG and test it on a colored surface before using it in another document."
