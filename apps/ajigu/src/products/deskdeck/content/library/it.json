@@ -222,6 +222,10 @@
         {
           "title": "Torna allo spazio",
           "body": "Riapri lo spazio iniziale per mostrare i file e ripristinare le posizioni salvate. Per ripristinare la disposizione serve il permesso di automazione del Finder."
+        },
+        {
+          "title": "Verifica la posizione di due icone",
+          "body": "Metti una cartella vuota a sinistra e un documento di prova a destra. Cambia spazio e poi torna al primo. Se entrambi gli elementi ricompaiono in una posizione diversa, apri Impostazioni di Sistema. In Privacy e sicurezza, scegli Automazione e verifica che MacSpacey possa controllare il Finder. Disponi di nuovo le icone e ripeti la prova."
         }
       ]
     },

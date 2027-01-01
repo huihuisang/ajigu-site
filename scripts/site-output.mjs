@@ -46,6 +46,30 @@ export function namespaceNavigation(source, site) {
     }
   });\n`;
 }
+export function addMoodskAbout($, filename) {
+  const copy = {
+    "about/index.html": [
+      "When two project folders have similar names, a small visual cue can make them easier to tell apart. Try applying a different color to just one folder. Open the Finder view you use every day and check whether you can spot it at your normal icon size.",
+      "If an icon looks different from the preview, note where you see the difference, such as the desktop or a particular Finder window. When contacting us, include your macOS and Moodsk versions and the steps you took. You can reproduce the issue with a disposable empty folder to avoid sharing personal filenames or documents.",
+    ],
+    "ja/about/index.html": [
+      "名前の似た仕事用のフォルダが並んでいたら、まず一つだけ色を変えてみてください。いつも使う Finder の表示に戻して、普段のアイコンの大きさでもすぐに見分けられるか確認できます。",
+      "プレビューと実際の見え方が違うときは、デスクトップと Finder のどちらで違いが出るかをお知らせください。macOS と Moodsk のバージョンや、変更するまでの手順があると状況を確認しやすくなります。空のフォルダで試せば、個人のファイル名や書類を共有せずに説明できます。",
+    ],
+    "zh-hans/about/index.html": [
+      "下载文件夹和项目文件夹放在一起时，怎样才能一眼找到今天要用的那个？可以先选一个常用文件夹，试试换上与周围不同的颜色。回到平时使用的访达窗口，把图标调回日常大小，看看能否轻松分辨。若经常同时打开多个项目，还可以给同一类项目约定一种颜色。",
+      "如果预览图和应用后的效果有差异，请告诉我们是在桌面还是访达窗口里看到的，并附上 macOS 和 Moodsk 的版本号、操作步骤和预期效果。建议用一个临时空文件夹重现问题，避免截图中出现真实文件名、客户资料或私人照片。购买相关问题也可以通过上方的联系方式咨询，请勿发送账号密码或付款资料。",
+    ],
+    "ko/about/index.html": [
+      "이름이 비슷한 프로젝트 폴더가 나란히 있으면 자주 쓰는 폴더 하나만 다른 색으로 바꿔 보세요. 평소에 사용하는 Finder 보기로 돌아가 아이콘을 원래 크기로 줄여도 금방 찾을 수 있는지 확인하세요. 여러 프로젝트를 함께 관리한다면 진행 중인 작업과 끝난 작업에 각각 다른 색을 정해 두는 방법도 있습니다.",
+      "미리보기와 적용한 결과가 다를 때는 바탕 화면에서만 그런지, Finder 창에서도 같은 문제가 생기는지 알려 주세요. 사용 중인 macOS와 Moodsk 버전, 아이콘을 선택하고 적용한 순서, 예상한 결과를 함께 적어 주시면 상황을 파악하는 데 도움이 됩니다. 빈 폴더를 새로 만들어 같은 과정을 시도하면 개인 파일 이름이나 문서가 화면에 보이지 않게 예시를 만들 수 있습니다.",
+    ],
+  }[filename];
+  if (!copy) return;
+  const marker = $("#about time").closest("p");
+  for (const text of copy) marker.before($("<p>").addClass("source-note").text(text));
+}
+
 export function rewriteHTML(source, site, filename = "") {
   const $ = load(source);
   $("[href],[src],[poster],[action]").each((_, element) => {
@@ -103,6 +127,7 @@ export function rewriteHTML(source, site, filename = "") {
       "mailto:support@ajigu.com?subject=Go%20Sleep%20Private%20Report",
     );
   }
+  if (site === "moodsk") addMoodskAbout($, filename);
   return $.html();
 }
 export function rewriteStatic(source, site, filename) {

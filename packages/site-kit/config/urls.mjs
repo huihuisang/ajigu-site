@@ -25,6 +25,7 @@ export function productPath(site, value = "/") {
 }
 /** @param {string} value @param {string} [site] */
 export function migrateURL(value, site = "ajigu") {
+  if (site === "moodsk" && value === "/?lang=en") return "/moodsk/?lang=en-GB";
   if (/^https?:\/\//i.test(value)) {
     let url;
     try {

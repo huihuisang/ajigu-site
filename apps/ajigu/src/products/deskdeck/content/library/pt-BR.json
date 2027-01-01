@@ -216,6 +216,10 @@
         {
           "title": "Volte e confira",
           "body": "Retorne para mostrar os arquivos e restaurar as posições salvas. A restauração exige permissão de automação do Finder."
+        },
+        {
+          "title": "Confira a posição de dois ícones",
+          "body": "Coloque uma pasta vazia à esquerda e um documento de teste à direita. Mude de espaço e volte. Se os dois itens reaparecerem fora do lugar, abra os Ajustes do Sistema. Em Privacidade e Segurança, escolha Automação e veja se o MacSpacey pode controlar o Finder. Reorganize os ícones e repita o teste."
         }
       ]
     },

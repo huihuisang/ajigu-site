@@ -18,7 +18,7 @@ import {
   guideIndexContent,
   isArchivedGuide,
 } from "../packages/site-kit/config/guide-indexes.mjs";
-import { files } from "./site-output.mjs";
+import { addMoodskAbout, files } from "./site-output.mjs";
 import { migrateText } from "../packages/site-kit/config/urls.mjs";
 import { experiments } from "../apps/ajigu/src/content/experiments.ts";
 import tutuEn from "../apps/ajigu/src/products/tutu/content/editorial-en.json" with { type: "json" };
@@ -384,6 +384,11 @@ export async function checkBuild() {
           }
         } else {
           const normalize = (text) => text.replace(/\s+/g, "");
+          if (site === "moodsk" && /^(?:(?:ja|ko|zh-hans)\/)?about\/index\.html$/.test(file)) {
+            const before = original("#about p").length;
+            addMoodskAbout(original, file);
+            assert.equal(transformed("#about p").length, before + 2, file);
+          }
           assert.equal(
             normalize(transformed("body").text()),
             normalize(migrateText(original("body").text(), site)),

@@ -1,5 +1,6 @@
 ---
 import { explicitLanguageHref } from "@ajigu/site-kit/scripts/language";
+import BlogLink from "./BlogLink.astro";
 import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
 import "@ajigu/site-kit/layouts/product-story.css";
 import { SiteHeader } from "@ajigu/site-kit/components/SiteHeader";
@@ -27,6 +28,14 @@ interface Props {
 const { locale, section, slug } = Astro.props;
 const words = copy(locale);
 const productPage = section === "product";
+const indexTip =
+  section === "blog"
+    ? "blogTip" in words
+      ? words.blogTip
+      : undefined
+    : "guideTip" in words
+      ? words.guideTip
+      : undefined;
 const isBlog = section === "blog";
 const home = pathFor(locale);
 const route = pathFor(locale, section, slug);
@@ -165,6 +174,7 @@ if (article) metadata.meta.find((tag) => tag.property === "og:type")!.content = 
     <header class="lead">
       <h1>{title}</h1>
       <p>{description}</p>
+      {!productPage && !article && indexTip && <p>{indexTip}</p>}
     </header>
     {productPage ? (
       <section class="reading">
@@ -177,10 +187,9 @@ if (article) metadata.meta.find((tag) => tag.property === "og:type")!.content = 
         <p>{info.filesAnswer}</p>
         <h2>{info.spacesQuestion}</h2>
         <p>{info.spacesAnswer}</p>
+        <BlogLink {locale} directory />
         <div class="further">
-          {nav.map((link) => (
-            <a href={link.href}>{link.label} →</a>
-          ))}
+          <a href={pathFor(locale, "guides")}>{words.guide} →</a>
         </div>
       </section>
     ) : article ? (

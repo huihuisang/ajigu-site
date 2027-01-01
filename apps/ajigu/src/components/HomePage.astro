@@ -22,6 +22,22 @@ if (page.route === "/") {
   page.metadata.meta.push({ name: "msvalidate.01", content: "129050CA0BEC2B2BE82090E3DB19531C" });
 }
 const copy = getCopy(page.locale);
+const resourceNames = {
+  en: ["MacSpacey blog", "TUTU guides", "Moodsk tutorials"],
+  "zh-Hans": ["MacSpacey 博客", "TUTU 使用指南", "Moodsk 教程"],
+  "zh-Hant": ["MacSpacey 部落格", "TUTU 使用指南（簡體中文）", "Moodsk 教學（簡體中文）"],
+  ja: ["MacSpacey ブログ", "TUTU ガイド", "Moodsk チュートリアル"],
+  ko: ["MacSpacey 블로그", "TUTU 사용 안내", "Moodsk 튜토리얼"],
+};
+const names = resourceNames[page.locale as keyof typeof resourceNames];
+const suffix = page.locale === "en" ? "" : page.locale.toLowerCase() + "/";
+const guideSuffix = page.locale === "zh-Hant" ? "zh-hans/" : suffix;
+const resources = [
+  { href: "/macspacey/blog/" + suffix, label: names[0] },
+  { href: "/tutu/guides/" + guideSuffix, label: names[1] },
+  { href: "/moodsk/" + guideSuffix + "tutorials/", label: names[2] },
+];
+
 const availabilityDate = (id: keyof typeof productFacts) => {
   const facts = productFacts[id];
   return facts.releaseDate ?? ("publicBetaDate" in facts ? facts.publicBetaDate : "");
@@ -84,7 +100,7 @@ const products = page.products.toSorted(
       appIds={products.map(({ id }) => id)}
       signatureLabel={copy.signatureLabel}
       client:load
-      links={page.contactLinks}
+      links={[...resources, ...page.contactLinks]}
       locale={page.locale}
     />
   </div>

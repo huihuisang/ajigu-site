@@ -98,6 +98,16 @@ const metadata = resourceMetadata({
     <header class="story-library-heading">
       <h1>{catalog.title}</h1>
       <p>{catalog.description}</p>
+      {id === "walkbox" && locale === "ko" && (
+        <p>
+          처음이라면 집 근처에서 짧게 걸을 수 있는 거리를 선택해 보세요. 오늘은 어떤 곳에 들르고
+          싶은지 생각한 뒤 장소 유형을 고르면 됩니다. 출발한 뒤에는 목적지 이름이 보이지 않아도
+          괜찮아요. 다음에 돌아야 할 방향과 남은 거리를 보면서 걷다가 도착하면 장소가 공개됩니다.
+          아래 가이드에서 출발 화면과 길 안내 화면을 차례로 살펴보세요. 도착한 뒤에는 산책 영수증을
+          열고 기억에 남는 풍경을 사진으로 남기거나 짧은 메모를 적을 수 있어요. 다음에 같은 길을
+          걸을 때 다시 찾아보고 싶은 장면을 기록해 보세요.
+        </p>
+      )}
     </header>
     {id === "deskdeck" && <BlogLink locale={locale} />}
     {id === "moodsk" && (

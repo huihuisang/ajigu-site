@@ -75,3 +75,17 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.report-help {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--hairline);
+  overflow-wrap: anywhere;
+}
+.report-help a {
+  justify-self: start;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}

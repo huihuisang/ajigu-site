@@ -83,8 +83,9 @@ const dates = new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UT
       <p>{text.intro}</p>
     </div>
     <div class="experiment-list">
-      {entries.map(({ date, href, poster, preview, text: translations }, i) => {
+      {entries.map(({ date, href, poster, preview, guide, text: translations }, i) => {
         const { title, description } = translations[locale];
+        const tips = guide?.[locale];
         return (
           <article class="experiment" aria-labelledby={"experiment-" + i}>
             <div class="experiment-media">
@@ -132,6 +133,15 @@ const dates = new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UT
                 <LinkButton href={href} label={text.open} external arrow />
               </div>
             </div>
+            {tips && (
+              <section class="experiment-guide" aria-labelledby={"guide-" + i}>
+                <h3 id={"guide-" + i}>{tips.heading}</h3>
+                {tips.paragraphs.map((paragraph) => (
+                  <p>{paragraph}</p>
+                ))}
+                <a href={page.route + "contact/"}>{tips.feedback}</a>
+              </section>
+            )}
           </article>
         );
       })}
