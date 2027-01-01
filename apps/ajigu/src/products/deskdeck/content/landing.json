@@ -6,7 +6,7 @@
     "filesAnswer": "Verwaltete Dateien bleiben an ihrem ursprünglichen Ort und werden bei Bedarf ausgeblendet. Offene Fenster bleiben unverändert. Für die Positionen der Symbole benötigt MacSpacey die Finder-Automation.",
     "spacesQuestion": "Kann ich Mission Control weiter nutzen?",
     "spacesAnswer": "Verbinden Sie einen normalen Schreibtisch mit einem Projekt. Das funktioniert mit einem Bildschirm oder gemeinsam genutzten Spaces. Vollbild-Apps lassen sich nicht zuordnen.",
-    "trial": "macOS 14+ · 30 kostenlose Wechsel. Einmalig 14,99 US$ für einen Mac, inkl. Steuern und aller 1.x-Updates.",
+    "trial": "macOS 14+ · 100 kostenlose Wechsel. Einmalig 14,99 US$ für einen Mac, inkl. Steuern.",
     "privacy": "Datenschutz",
     "terms": "Nutzungsbedingungen"
   },
@@ -17,7 +17,7 @@
     "filesAnswer": "Les éléments gérés restent à leur emplacement et sont masqués quand ils sont inactifs. Les fenêtres ouvertes restent en place. Autorisez l’automatisation du Finder pour restaurer les positions des icônes.",
     "spacesQuestion": "Puis-je garder Mission Control ?",
     "spacesAnswer": "Associez un bureau standard à un projet sur un écran ou sur des écrans partageant leurs espaces. Une app en plein écran ne peut pas être associée.",
-    "trial": "macOS 14+ · 30 changements gratuits. 14,99 $US TTC en un seul paiement pour un Mac, mises à jour 1.x incluses.",
+    "trial": "macOS 14+ · 100 changements gratuits. 14,99 $US TTC en un seul paiement pour un Mac.",
     "privacy": "Confidentialité",
     "terms": "Conditions d’utilisation"
   },
@@ -28,7 +28,7 @@
     "filesAnswer": "Los elementos gestionados se ocultan en su ubicación original mientras están inactivos. Las ventanas abiertas siguen en su sitio. Autoriza la automatización del Finder para restaurar la posición de los iconos.",
     "spacesQuestion": "¿Puedo usar Mission Control?",
     "spacesAnswer": "Vincula un escritorio normal con un proyecto si usas una pantalla o varias que compartan espacios. Las apps a pantalla completa no se pueden vincular.",
-    "trial": "macOS 14+ · 30 cambios gratis. Pago único de 14,99 USD para un Mac, con impuestos y actualizaciones 1.x incluidos.",
+    "trial": "macOS 14+ · 100 cambios gratis. Pago único de 14,99 USD para un Mac, con impuestos incluidos.",
     "privacy": "Privacidad",
     "terms": "Condiciones de uso"
   },
@@ -39,7 +39,7 @@
     "filesAnswer": "Os itens gerenciados ficam ocultos no local original enquanto estão inativos. As janelas abertas continuam no lugar. Permita a automação do Finder para restaurar as posições dos ícones.",
     "spacesQuestion": "Posso continuar usando o Mission Control?",
     "spacesAnswer": "Vincule uma mesa comum ao projeto em um monitor ou em monitores que compartilham Spaces. Não é possível vincular apps em tela cheia.",
-    "trial": "macOS 14+ · 30 trocas grátis. Pagamento único de US$ 14,99 para um Mac, com impostos e atualizações 1.x inclusos.",
+    "trial": "macOS 14+ · 100 trocas grátis. Pagamento único de US$ 14,99 para um Mac, com impostos inclusos.",
     "privacy": "Privacidade",
     "terms": "Termos de uso"
   },
@@ -50,7 +50,7 @@
     "filesAnswer": "Gli elementi gestiti restano nella posizione originale e vengono nascosti quando non sono attivi. Le finestre aperte rimangono al loro posto. Per ripristinare le posizioni delle icone, autorizza l’automazione del Finder.",
     "spacesQuestion": "Posso usare Mission Control?",
     "spacesAnswer": "Associa una scrivania normale a un progetto con uno schermo o più schermi che condividono gli spazi. Le app a tutto schermo non si possono associare.",
-    "trial": "macOS 14+ · 30 cambi gratuiti. Pagamento unico di 14,99 USD per un Mac, imposte e aggiornamenti 1.x inclusi.",
+    "trial": "macOS 14+ · 100 cambi gratuiti. Pagamento unico di 14,99 USD per un Mac, imposte incluse.",
     "privacy": "Privacy",
     "terms": "Condizioni d’uso"
   }
