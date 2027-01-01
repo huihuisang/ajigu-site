@@ -1237,7 +1237,7 @@
     ]
   },
   "remove-location-from-iphone-photos-before-sharing": {
-    "title": "How to remove location from iPhone photos before sharing",
+    "title": "Remove location from iPhone photos before sharing",
     "description": "Turn off location for one photo or a group before sharing from iPhone, then check the outgoing copies for visible clues.",
     "intro": [
       "To share a photo without sending its GPS location, open it in Photos, tap Share → Options, and turn Location off before choosing the recipient. This changes the data sent with that share. Change the saved location separately if you want the photo in your library to stop showing a map."
@@ -1328,7 +1328,7 @@
     ]
   },
   "convert-heic-to-jpg-on-iphone": {
-    "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+    "title": "Convert HEIC to JPG on iPhone before uploading",
     "description": "Export HEIC as JPEG in iPhone Preview and resize a copy by pixel width while keeping the whole photo in the frame.",
     "intro": [
       "If an upload form asks for JPG, export your edited copy as JPEG in the iPhone Preview app and upload the resulting file. JPG and JPEG refer to the same image format. Preview is available on iPhones running iOS 26 or later. This workflow starts with your existing edited photo and leaves a JPEG you can find again in Files."
@@ -1587,7 +1587,7 @@
         ],
         "links": [
           {
-            "title": "How to remove location from iPhone photos before sharing",
+            "title": "Remove location from iPhone photos before sharing",
             "href": "/tutu/guides/remove-location-from-iphone-photos-before-sharing/"
           }
         ]
@@ -1717,7 +1717,7 @@
         ],
         "links": [
           {
-            "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+            "title": "Convert HEIC to JPG on iPhone before uploading",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/"
           }
         ]
@@ -1780,7 +1780,7 @@
         ],
         "links": [
           {
-            "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+            "title": "Convert HEIC to JPG on iPhone before uploading",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/#resize-jpeg-without-cropping"
           },
           {
@@ -1925,7 +1925,7 @@
         ],
         "links": [
           {
-            "title": "How to convert an iPhone HEIC photo to JPG before uploading",
+            "title": "Convert HEIC to JPG on iPhone before uploading",
             "href": "/tutu/guides/convert-heic-to-jpg-on-iphone/#resize-jpeg-without-cropping"
           }
         ]

@@ -872,7 +872,7 @@
   },
   "annotate-iphone-screenshots-for-bug-reports": {
     "title": "用 iPhone 编号截图写一份能复现的 App 问题报告",
-    "description": "准备清楚的 iPhone 问题截图，并把报错原文贴进反馈，方便客服检索和复现。",
+    "description": "在 iPhone 上反馈应用问题时，怎样截图才能让开发者复现？从出错前的操作到报错画面，逐张遮住隐私信息，用序号和箭头标记点击位置，再复制报错原文，随截图一起提交。",
     "intro": [
       "先截一张问题出现前的画面，再截一张显示结果的画面。截图上的数字和复现步骤用同一套编号，对方就能顺着你的操作找到哪一步出了问题。"
     ],
@@ -1228,7 +1228,7 @@
   },
   "remove-location-from-iphone-photos-before-sharing": {
     "title": "iPhone 分享照片前怎么去掉定位信息？",
-    "description": "在 iPhone 分享单张或多张照片前关闭位置，并检查实际发出的副本有无可见线索。",
+    "description": "在 iPhone 上分享照片前，怎样去掉定位又保留原图的拍摄地点？了解如何为单张或多张照片关闭共享位置，以及怎样从原图移除定位，再检查准备发送的副本里是否露出路牌或门牌。",
     "intro": [
       "在「照片」打开图片，点「分享 → 选项」，关闭「位置」，再选收件人。这会关闭本次分享附带的定位信息。如果想让图库里的这张照片不再显示地图，需要另外修改照片的位置。"
     ],
@@ -1319,7 +1319,7 @@
   },
   "convert-heic-to-jpg-on-iphone": {
     "title": "iPhone 怎么在上传前把 HEIC 照片转成 JPG？",
-    "description": "在 iPhone「预览」把 HEIC 导出为 JPEG，按像素宽度缩小副本并保留完整画面。",
+    "description": "上传照片时只接受 JPG，怎么在 iPhone 上转换 HEIC？把照片存到「文件」，用「预览」导出 JPEG 副本，按像素宽度缩小尺寸并保留完整画面，再检查格式，选对文件上传。",
     "intro": [
       "上传表单只收 JPG 时，用 iPhone「预览」把编辑后的副本导出为 JPEG，再上传导出的文件。JPG 和 JPEG 指同一种图片格式。iOS 26 或更新版本的 iPhone 可以使用「预览」。"
     ],

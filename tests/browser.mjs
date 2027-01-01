@@ -26,6 +26,9 @@ const locale = { en: "en", zh: "zh-Hans", zht: "zh-Hant", ja: "ja", ko: "ko" };
 const tutuCopy = JSON.parse(
   await readFile(new URL("../apps/ajigu/src/products/tutu/content/editor.json", import.meta.url)),
 );
+const homePages = JSON.parse(
+  await readFile(new URL("../apps/ajigu/src/content/home.json", import.meta.url)),
+);
 const logliftPages = JSON.parse(
   await readFile(
     new URL("../apps/ajigu/src/products/loglift/content/pages.json", import.meta.url),
@@ -166,7 +169,10 @@ try {
         await expect(tutu).toHaveAttribute("href", `https://ajigu.com/tutu${entry.route}`);
         await expect(tutu.locator(".gallery-platform")).toHaveText("iPhone · iPad · Mac");
         await expect(tutu.locator('[data-slot="card-description"]')).toHaveText(
-          tutuCopy[entry.language].heroHeading,
+          homePages
+            .find(({ locale }) => locale === entry.language)
+            .products.find(({ id }) => id === "tutu")
+            .description.replace(/[.!。！]$/u, ""),
         );
         const mediaLocale = entry.language === "en" ? "en-US" : entry.language;
         assert.deepEqual(
@@ -250,14 +256,9 @@ try {
       }
       if (tutuPage) {
         const heading = await page.locator("main h1").textContent();
-        const editorModes = {
-          en: /Remove objects.*blur.*annotate.*watermark/,
-          "zh-Hans": /消除.*打码.*标注.*水印/,
-          "zh-Hant": /移除.*遮蔽.*標註.*浮水印/,
-          ja: /消去.*ぼかし.*注釈.*透かし/,
-          ko: /지우기.*모자이크.*주석.*워터마크/,
-        };
-        assert.match(heading, editorModes[entry.language]);
+        const copy = tutuCopy[entry.language];
+        assert.equal(heading, copy.heroHeading);
+        await expect(page.locator("#hero .product-heading > p").last()).toHaveText(copy.heroNote);
         assert.doesNotMatch(heading, /iPhone|iPad|Mac/i);
         assert.match(await page.locator("#hero .product-intro").textContent(), /iPhone.*iPad.*Mac/);
         assert.equal(await page.title(), `${heading} | TUTU`);
@@ -266,7 +267,7 @@ try {
           await page
             .locator("#hero .product-heading > *")
             .evaluateAll((nodes) => nodes.map((el) => el.tagName)),
-          ["H1", "P", "DIV", "A"],
+          ["H1", "P", "DIV", "A", "P"],
         );
         assert.equal(await page.locator(".product-art h2,.product-art a").count(), 0);
         assert.equal(await page.locator("#features h3").count(), 8);
