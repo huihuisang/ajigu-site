@@ -52,6 +52,12 @@
     "description": "Moodsk를 만든 독립 스튜디오 ajigu와 로컬 아이콘 편집, 구매 및 지원 정보를 알아보세요. 아이콘 렌더링과 적용은 Mac에서 처리하고, 구매는 Apple 서비스가 처리합니다.",
     "title": "Moodsk와 ajigu 소개"
   },
+  "/moodsk/privacy/": {
+    "description": "Learn how Moodsk handles files and icon designs on your Mac, what data it stores locally and how purchases are processed."
+  },
+  "/moodsk/support/": {
+    "description": "Set up the Moodsk Finder extension, refresh a folder icon, restore a purchase or find the details to send when asking for Mac support."
+  },
   "/moodsk/zh-hans/about/": {
     "description": "了解开发 Moodsk 的独立工作室 ajigu，以及 Mac 文件夹图标的本地编辑与应用方式。这里还介绍通过 Apple 服务购买和获取产品支持的相关信息。",
     "title": "关于 Moodsk 与 ajigu"

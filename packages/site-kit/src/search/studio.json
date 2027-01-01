@@ -16,8 +16,89 @@
     "description": "브라우저에서 ajigu의 실험 작품을 만나 보세요. 비 내리는 푸저우 골목의 등불 네 개를 켜고 끄며 젖은 돌길에 비친 빛을 살펴보고, 빗소리를 조절하거나 손전등으로 골목을 비춰 보세요.",
     "title": "브라우저에서 즐기는 푸저우의 비 오는 밤 | ajigu"
   },
+  "/loglift/guides/": {
+    "description": "Find out which DJI Log clips work with LogLift on Mac, how to match your camera profile and what to check before exporting a batch in Rec.709."
+  },
+  "/loglift/guides/convert-dji-log/": {
+    "description": "Follow a DJI Log clip through LogLift on Mac. Choose the camera you shot with, match the Log profile and check the Rec.709 export before converting more files."
+  },
+  "/loglift/guides/convert-dji-log/ja/": {
+    "description": "DJI カメラで撮影した Log 動画を Mac の LogLift で変換します。撮影機種とプロファイルを選び、短いクリップで Rec.709 の書き出し結果を確認するまでの手順です。"
+  },
+  "/loglift/guides/convert-dji-log/ko/": {
+    "description": "Mac용 LogLift에서 DJI Log 영상 한 편을 직접 변환해 보세요. 촬영한 카메라와 Log 프로파일을 선택한 다음 짧은 클립을 Rec.709로 내보내 결과를 확인합니다."
+  },
+  "/loglift/guides/convert-dji-log/zh-hans/": {
+    "description": "跟着一个 DJI Log 视频在 Mac 上走完转换流程。打开 LogLift，选择拍摄时使用的相机和 Log 配置，指定输出位置，再检查导出的 Rec.709 短片效果。"
+  },
+  "/loglift/guides/convert-dji-log/zh-hant/": {
+    "description": "用一段 DJI Log 影片跟著操作 LogLift。從選擇拍攝用的相機與 Log 設定開始，在 Mac 上指定儲存位置，匯出 Rec.709 影片後檢查畫面效果。"
+  },
+  "/loglift/guides/ja/": {
+    "description": "Mac で DJI の Log 映像を Rec.709 に変換するための LogLift ガイドです。対応する素材の条件やカメラの選び方、まとめて書き出す前の確認手順を紹介します。"
+  },
+  "/loglift/guides/ko/": {
+    "description": "Mac에서 DJI Log 영상을 Rec.709로 변환하는 LogLift 사용법을 알아보세요. 지원되는 원본 파일과 카메라 설정을 확인하고 여러 클립을 내보내기 전에 점검할 항목을 살펴봅니다."
+  },
+  "/loglift/guides/source-compatibility/zh-hans/": {
+    "description": "为什么有些视频无法导入 LogLift？转换前检查视频和音频轨道数量，确认素材是否使用 HLG 或 PQ。了解有损重新编码会改变什么，以及哪些相机元数据不会保留。"
+  },
+  "/loglift/guides/source-compatibility/zh-hant/": {
+    "description": "LogLift 無法匯入影片時，先檢查視訊軌和音軌數量，確認來源檔是否使用 HLG 或 PQ。了解重新編碼對畫質的影響，以及轉檔時哪些相機資訊和時間碼不會保留。"
+  },
+  "/loglift/guides/zh-hans/": {
+    "description": "用 LogLift 在 Mac 上将 DJI Log 视频转换为 Rec.709。先确认素材的音视频轨道和色彩格式是否兼容，再按拍摄机型选择配置，试转一小段后再批量导出。",
+    "title": "LogLift 使用指南｜DJI Log 视频转换"
+  },
+  "/loglift/guides/zh-hant/": {
+    "description": "在 Mac 上用 LogLift 把 DJI Log 影片轉成 Rec.709。先檢查來源檔的音軌、視訊軌和色彩格式，再依拍攝機型選擇設定，確認試轉結果後再批次輸出。",
+    "title": "LogLift 使用指南｜DJI Log 影片轉檔"
+  },
+  "/loglift/privacy/": {
+    "description": "Learn how LogLift and its Finder extension process videos locally on Mac, store preferences and remember access to the files you select."
+  },
+  "/loglift/privacy/ja/": {
+    "description": "LogLift と Finder 拡張機能が選択した動画を Mac 上で処理する仕組みを説明します。ファイルへのアクセス権や設定の保存先、開発者に送信されない情報を確認できます。"
+  },
+  "/loglift/privacy/ko/": {
+    "description": "LogLift와 Finder 확장 프로그램이 선택한 동영상을 Mac에서 처리하는 방식과 파일 접근 권한, 환경설정의 저장 위치, 개발자에게 전송되지 않는 정보를 확인하세요."
+  },
+  "/loglift/privacy/zh-hans/": {
+    "description": "了解 LogLift 和 Finder 扩展如何在 Mac 本地读取、转换你选择的视频，如何保存相机顺序与文件访问权限，以及哪些音视频内容、文件名和元数据不会上传给开发者。"
+  },
+  "/loglift/support/": {
+    "description": "Having trouble converting DJI footage on Mac? Check your camera model, Log profile and source file, then see what details to send to LogLift support."
+  },
+  "/loglift/support/zh-hans/": {
+    "description": "在 Mac 上使用 LogLift 转换 DJI 视频失败时，先对照拍摄机型检查 Log 配置，再核对源文件格式和轨道。查看联系技术支持时需要提供的素材信息和错误提示。"
+  },
+  "/nameplate/guides/": {
+    "description": "Learn how to make printable folding desk cards in Nameplate Studio. Start with a single name, preview the fold and prepare the card for printing."
+  },
+  "/nameplate/guides/getting-started/": {
+    "description": "Make your first desk nameplate from start to finish. Enter a name, style the text, check both sides in the 3D preview and export a printable PNG."
+  },
+  "/nameplate/guides/getting-started/zh-hans/": {
+    "description": "跟着示例制作一张能立在桌上的姓名牌。输入名字，调整文字的大小和颜色，再用 3D 预览确认折叠后两面的文字方向。确认无误后，导出 PNG 图片用于打印。"
+  },
+  "/nameplate/guides/zh-hans/": {
+    "description": "第一次制作会议桌牌？从输入姓名开始，看看怎样在浏览器里选择样式、调整字号，在预览中检查折叠后的正反面，再把桌牌导出为适合打印的 PNG 图片文件。",
+    "title": "桌牌制作指南｜预览和打印折叠桌牌"
+  },
+  "/nameplate/privacy/": {
+    "description": "Find out how Nameplate handles names, imported lists and print previews in your browser, and what information the website processes when you visit."
+  },
+  "/terms/": {
+    "description": "Read the terms for using ajigu websites and products, including purchases, licenses, support and your rights as a consumer."
+  },
   "/typenote/": {
     "description": "Play a note with each keystroke on Mac. TypeNote lives in the menu bar and lets you choose from 128 sounds or type along to a melody of your own."
+  },
+  "/typenote/guides/": {
+    "description": "Set up keyboard sounds on your Mac with TypeNote. Learn how typing plays the next note in a score, try different instruments and check audio latency."
+  },
+  "/typenote/guides/ja/": {
+    "description": "Mac のキーボードに打鍵音を付ける方法を TypeNote のガイドで紹介します。楽譜を選んでキーを押すたびに音を鳴らす仕組みや、音色の選び方、音の遅延について確認できます。"
   },
   "/typenote/guides/keyboard-sounds/": {
     "description": "Set up keyboard sounds on your Mac, try different instruments in TypeNote and learn why the time between a keystroke and a note can vary by device.",
@@ -25,6 +106,46 @@
   },
   "/typenote/guides/keyboard-sounds/zh-hans/": {
     "description": "想给 Mac 键盘加上打字音效？了解如何用 TypeNote 把每次按键变成音符，从 128 种音色中挑选喜欢的声音，并查看不同设备和音频输出为什么会影响响应速度。"
+  },
+  "/typenote/guides/zh-hans/": {
+    "description": "想让 Mac 键盘在打字时弹出钢琴音符？查看 TypeNote 使用指南，了解如何选择乐谱、按键演奏下一个音符，试用不同音色，并比较键盘音效的延迟表现。"
+  },
+  "/typenote/privacy/": {
+    "description": "Read how TypeNote uses keyboard events to play notes on your Mac, what app data it handles and how those choices affect your privacy."
+  },
+  "/walkbox/guides/": {
+    "description": "Plan a surprise walk with WalkBox for iPhone. Pick a distance and a place type, follow the turns and find out where you’ve arrived at the end."
+  },
+  "/walkbox/guides/first-walk/": {
+    "description": "Take your first WalkBox walk on iPhone. Choose how far to go, check the remaining distance at each turn and add a photo or note to your walk receipt."
+  },
+  "/walkbox/guides/first-walk/ja/": {
+    "description": "WalkBox で初めて散歩する日の操作を画面に沿って説明します。距離を決めて出発し、曲がる方向と残りの距離を確認したら、到着後の記録に写真やひと言を添えてみましょう。"
+  },
+  "/walkbox/guides/first-walk/ko/": {
+    "description": "WalkBox로 첫 산책을 떠나 보세요. 출발 전에 거리를 정하고 이동 중에는 방향과 남은 거리를 확인하세요. 도착한 뒤에는 산책 영수증에 사진을 넣거나 짧은 글을 남길 수 있습니다."
+  },
+  "/walkbox/guides/first-walk/zh-hans/": {
+    "description": "第一次用走走看出门散步，可以跟着图示选好距离和想遇见的地点类型。沿路查看转向提示与剩余距离，到达后打开散步小票，看看自己走到了哪里，再拍张照片或写下一句话。"
+  },
+  "/walkbox/guides/first-walk/zh-hant/": {
+    "description": "第一次使用走走看散步時，跟著畫面選擇距離與想遇見的地點類型，沿途查看轉彎提示及剩餘距離。到達後打開散步小票，揭曉目的地，再拍張照或留下一句話作紀念。"
+  },
+  "/walkbox/guides/ja/": {
+    "description": "iPhone の WalkBox で行き先を到着まで秘密にした散歩を楽しむためのガイドです。歩きたい距離や場所の種類の選び方、道案内の見方、散歩の記録の残し方を紹介します。",
+    "title": "WalkBox で楽しむおまかせ散歩ガイド"
+  },
+  "/walkbox/guides/ko/": {
+    "description": "도착할 때까지 목적지를 모르는 산책을 시작해 보세요. iPhone용 WalkBox에서 걷고 싶은 거리와 장소 유형을 선택하고 길 안내를 따라간 뒤 산책 기록을 남기는 방법을 알아봅니다.",
+    "title": "WalkBox 깜짝 산책 사용 가이드"
+  },
+  "/walkbox/guides/zh-hans/": {
+    "description": "不知道今天去哪儿散步？在 iPhone 上用走走看选择距离和想遇见的地点类型，跟着转向提示出发，到达后再揭晓目的地。指南还介绍怎样用照片和文字记录这次散步。",
+    "title": "走走看使用指南｜在 iPhone 上开始惊喜散步"
+  },
+  "/walkbox/guides/zh-hant/": {
+    "description": "今天想去哪裡散步？打開 iPhone 上的走走看，選好距離和想遇見的地點類型，依照轉彎提示前進，到達後再揭曉目的地。教學也介紹如何用照片與文字留下散步紀錄。",
+    "title": "走走看使用指南｜在 iPhone 上展開驚喜散步"
   },
   "/zh-hans/contact/": {
     "description": "遇到啊叽咕应用的使用问题，或想反馈功能建议、洽谈合作？在这里找到联系邮箱和 GitHub 入口。提交问题时附上应用名称、设备型号和复现步骤，方便我们了解情况。"

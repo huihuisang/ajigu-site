@@ -91,6 +91,15 @@
     "description": "第一次使用 DailyApod 嗎？從認識 NASA 每日天文圖開始，依日期尋找生日當天的宇宙影像，瞭解圖片說明和出處，再跟著教學把喜歡的天文圖加入 iPhone 主畫面小工具。",
     "title": "DailyApod 使用教學與 NASA 每日天文圖指南"
   },
+  "/dailyapod/privacy/": {
+    "description": "See what DailyApod sends to NASA and other media providers when you search by date, open an astronomy picture or watch a video."
+  },
+  "/dailyapod/support/": {
+    "description": "Troubleshoot a missing astronomy picture or widget in DailyApod, check whether a date features a video and learn what to include in a support request."
+  },
+  "/dailyapod/support/zh-hans/": {
+    "description": "DailyApod 每日天文图片加载不出来怎么办？按顺序检查网络、切换日期，确认当天是否发布了视频。遇到小组件不更新时，了解反馈问题需要提供哪些版本和设备信息。"
+  },
   "/dailyapod/zh-hans/": {
     "description": "用 DailyApod 在 iPhone 上浏览 NASA 每日天文图和中文介绍，按生日或纪念日查找历史影像，收藏喜欢的星云和星系，还可以把每日图片、随机图片或收藏放到主屏幕小组件。"
   },

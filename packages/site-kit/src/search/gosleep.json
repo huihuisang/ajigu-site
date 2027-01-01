@@ -12,8 +12,14 @@
   "/gosleep/fr/": {
     "description": "Enregistrez les bruits nocturnes sur iPhone avec Go Sleep. Réécoutez les extraits de ronflements ou de paroles et comparez vos rapports au réveil."
   },
+  "/gosleep/guides/": {
+    "description": "Browse Go Sleep guides to recording sounds at night on iPhone, reviewing individual clips and sharing a short recording with someone you trust."
+  },
   "/gosleep/guides/airdrop-sleep-recording-video-mac/": {
     "title": "AirDrop a Sleep Recording from iPhone to Mac | Go Sleep"
+  },
+  "/gosleep/guides/ja/": {
+    "description": "iPhone で睡眠中のいびきや寝言、咳の音を記録する方法を紹介します。Go Sleep が無音の時間を保存しない仕組みや、朝になってから気になる音だけを聞き返す手順がわかります。"
   },
   "/gosleep/guides/night-sounds/": {
     "title": "Sleep Sounds Explained — Snoring, Sleep Talk and Coughs"
@@ -44,6 +50,9 @@
   },
   "/gosleep/guides/voice-memos-vs-sleep-recorder-iphone/": {
     "title": "Voice Memos vs. Sleep Recorders on iPhone | Go Sleep"
+  },
+  "/gosleep/guides/zh-hans/": {
+    "description": "想知道自己睡着后有没有打鼾、说梦话或咳嗽？查看睡好 Go Sleep 的 iPhone 睡眠录音指南，了解如何跳过整夜的静音，第二天只回听自己关心的声音片段。"
   },
   "/gosleep/ja/": {
     "description": "寝ている間のいびきや寝言が気になるときは、就寝前に iPhone で Go Sleep の録音を開始しましょう。朝に気になる音の短いクリップを再生し、夜ごとのレポートを見比べられます。"

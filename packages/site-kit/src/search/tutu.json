@@ -176,8 +176,24 @@
   "/tutu/guides/zh-hans/": {
     "description": "跟着 TUTU 学习 iPhone 和 Mac 照片编辑：消除路人和杂物、去掉文字、截图打码、添加水印、标注图片与抠出主体，并检查保存后的成品。"
   },
+  "/tutu/help/ja/": {
+    "description": "TUTU のヘルプセンターで、iPhone の写真から不要な物を消す手順や、スクリーンショットに注釈を入れる方法を確認できます。保存や購入の復元に関するよくある質問も紹介します。"
+  },
+  "/tutu/help/ko/": {
+    "description": "TUTU 고객센터에서 아이폰 사진 속 사물을 지우거나 스크린샷에 표시하는 방법을 찾아보세요. 편집한 사진을 저장하거나 구입 항목을 복원할 때 자주 묻는 질문도 확인할 수 있습니다."
+  },
+  "/tutu/help/zh-hans/": {
+    "description": "跟着 TUTU 帮助中心的步骤，在 iPhone 上清理照片杂物、遮挡个人信息并给截图添加标注。还可以查找快捷指令的用法，了解保存照片和恢复会员时的常见问题。"
+  },
+  "/tutu/help/zh-hant/": {
+    "description": "在 TUTU 說明中心查看 iPhone 照片編輯教學，學習移除路人、遮住個人資料並在截圖加上標示。也能查詢捷徑的用法，以及儲存照片和恢復會員資格的常見問題。"
+  },
   "/tutu/ja/": {
     "description": "TUTUで写真に写った人物や物、不要な文字を選ぶと、端末上のAIが選択範囲を補完します。iPhone・iPad・Macで画像を編集できます。"
+  },
+  "/tutu/privacy/zh-hans/": {
+    "description": "查看 TUTU 如何在 iPhone 本地编辑你选择的照片，何时需要相册访问权限，以及 Apple 和 RevenueCat 分别如何处理购买、验证订阅和恢复会员。",
+    "title": "TUTU 隐私政策｜照片权限与购买信息"
   },
   "/tutu/shortcuts/ja/": {
     "description": "TUTUの開発版で使えるショートカットとURLスキームの案内。画像を編集画面に渡す方法、写真選択画面を開く方法と、操作上の制限を説明します。"
@@ -190,6 +206,13 @@
   },
   "/tutu/shortcuts/zh-hant/": {
     "description": "了解 TUTU 開發版的捷徑與 URL Scheme：透過「編輯圖片」動作開啟圖片，或用連結開啟照片選擇器。查看操作步驟、適用狀態與功能限制。"
+  },
+  "/tutu/support/": {
+    "description": "If TUTU cannot open or save a photo on iPhone, check Photos access and the original file. Find out how to report an editing or purchase problem."
+  },
+  "/tutu/support/zh-hans/": {
+    "description": "在 iPhone 上遇到 TUTU 照片打不开、编辑后无法保存或会员购买问题？先检查照片访问权限和原图状态，了解联系技术支持时需要提供哪些信息，方便定位原因。",
+    "title": "TUTU 技术支持｜照片读写与会员问题"
   },
   "/tutu/zh-hans/": {
     "description": "用 TUTU 圈选照片中的路人、杂物或多余文字，让设备端 AI 填补选中区域。在 iPhone、iPad 和 Mac 上编辑图片，并检查消除后的效果。"
