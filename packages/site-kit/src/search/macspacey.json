@@ -372,6 +372,9 @@
   "/macspacey/guides/zh-hant/": {
     "description": "瀏覽 Mac 桌面整理與切換教學：學習使用多個桌面、在分享螢幕前隱藏圖示，以及依專案分開工作和個人檔案，找到適合日常使用的設定。也了解視窗與桌面檔案的差異。"
   },
+  "/macspacey/terms/": {
+    "description": "Review the terms for using MacSpacey on your Mac, including the desktop organizer’s license, purchase conditions and related licensing services."
+  },
   "/macspacey/zh-hans/": {
     "description": "用 MacSpacey 为设计、游戏和开发等任务分别整理 Mac 桌面。切回空间时找回对应的文件和保存的图标位置，让项目回到熟悉的布局，继续手头的工作。"
   },

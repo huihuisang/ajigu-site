@@ -86,9 +86,18 @@ export async function checkBuild() {
   }
   assert.deepEqual([...urls].sort(), [...new Set(expectedURLs)].sort());
   assert.equal(new Set(urls).size, urls.length);
+  // Guide indexes, support pages and policies may be linked outside the sitemap.
+  const canonicalPages = new Set(urls);
+  for (const file of await files(locations.site)) {
+    if (path.basename(file) !== "index.html") continue;
+    const url = new URL(file.slice(0, -"index.html".length), origin + "/").href;
+    if (canonicalPages.has(url)) continue;
+    const $ = load(await readFile(path.join(locations.site, file), "utf8"));
+    if (!$('meta[http-equiv="refresh"]').length) canonicalPages.add(url);
+  }
   const titles = new Set();
   const descriptions = new Set();
-  for (const url of urls) {
+  for (const url of canonicalPages) {
     assert.equal(new URL(url).origin, origin);
     const html = await readFile(urlFile(locations.site, new URL(url).pathname), "utf8"),
       $ = load(html);

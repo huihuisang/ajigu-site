@@ -46,7 +46,7 @@ export function namespaceNavigation(source, site) {
     }
   });\n`;
 }
-export function rewriteHTML(source, site) {
+export function rewriteHTML(source, site, filename = "") {
   const $ = load(source);
   $("[href],[src],[poster],[action]").each((_, element) => {
     for (const attribute of ["href", "src", "poster", "action"]) {
@@ -71,6 +71,17 @@ export function rewriteHTML(source, site) {
       );
     } else $(element).html(migrateText(text, site));
   });
+  // The original Moodsk support and privacy documents lack a canonical link.
+  if (
+    site === "moodsk" &&
+    ["support/index.html", "privacy/index.html"].includes(filename) &&
+    !$('link[rel="canonical"]').length
+  ) {
+    const route = productPath(site, "/" + filename.replace(/index\.html$/, ""));
+    $("<link>")
+      .attr({ rel: "canonical", href: origin + route })
+      .appendTo("head");
+  }
   // Static support, privacy and about pages do not use the Astro layout.
   const canonical = $('link[rel="canonical"]').attr("href");
   const snippet = canonical && legacySnippets[new URL(canonical, origin).pathname];
@@ -95,7 +106,7 @@ export function rewriteHTML(source, site) {
   return $.html();
 }
 export function rewriteStatic(source, site, filename) {
-  if (filename.endsWith(".html")) return rewriteHTML(source, site);
+  if (filename.endsWith(".html")) return rewriteHTML(source, site, filename);
   if (filename.endsWith(".json"))
     return JSON.stringify(migrateContent(JSON.parse(source), site), null, 2) + "\n";
   if (filename.endsWith(".css"))
