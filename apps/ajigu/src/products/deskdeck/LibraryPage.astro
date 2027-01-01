@@ -1,4 +1,5 @@
 ---
+import ReleaseVote from "./ReleaseVote.astro";
 import { explicitLanguageHref } from "@ajigu/site-kit/scripts/language";
 import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
 import "@ajigu/site-kit/layouts/product-story.css";
@@ -170,7 +171,10 @@ if (article) metadata.meta.find((tag) => tag.property === "og:type")!.content = 
       <section class="reading">
         <img src={image} alt="" width="1920" height="1200" />
         <div id="download">
-          <LinkButton label={words.download + " MacSpacey"} href={beta} />
+          <div class="product-actions">
+            <LinkButton label={words.download + " MacSpacey"} href={beta} />
+            <ReleaseVote {locale} />
+          </div>
           <p>{info.trial}</p>
         </div>
         <h2>{info.filesQuestion}</h2>

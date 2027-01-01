@@ -1,0 +1,17 @@
+{
+  "en": ["Launch it soon!", "Voting…", "Thanks for voting!", "Vote failed. Retry"],
+  "zh-Hans": ["赶紧上线", "提交中…", "已收到，谢谢！", "提交失败，点击重试"],
+  "zh-Hant": ["趕快上線", "送出中…", "已收到，謝謝！", "送出失敗，點此重試"],
+  "ja": ["早くリリースして！", "送信中…", "投票ありがとう！", "送信失敗。もう一度試す"],
+  "ko": ["빨리 출시해 주세요", "전송 중…", "투표해 주셔서 감사합니다!", "전송 실패. 다시 시도"],
+  "de": [
+    "Bitte bald veröffentlichen!",
+    "Sende…",
+    "Danke für deine Stimme!",
+    "Fehler. Erneut versuchen"
+  ],
+  "fr": ["Vivement la sortie !", "Envoi…", "Merci pour votre vote !", "Échec. Réessayer"],
+  "es": ["¡Que salga pronto!", "Enviando…", "¡Gracias por votar!", "Error. Volver a intentar"],
+  "pt-BR": ["Lancem logo!", "Enviando…", "Valeu pelo voto!", "Falha. Tentar de novo"],
+  "it": ["Non vedo l’ora!", "Invio…", "Grazie per il voto!", "Errore. Riprova"]
+}

@@ -1,0 +1,74 @@
+---
+import { Button } from "@ajigu/ui/components/button";
+import { Sparkles } from "@ajigu/ui/icons";
+import labels from "./content/release-vote.json";
+
+const { locale } = Astro.props as { locale: string };
+const [label, pending, done, retry] = labels[locale as keyof typeof labels];
+---
+
+<Button
+  id="release-vote"
+  type="button"
+  variant="secondary"
+  className="min-h-11"
+  data-pending={pending}
+  data-done={done}
+  data-retry={retry}
+  hidden
+>
+  <Sparkles aria-hidden="true" />
+  <span aria-live="polite">{label}</span>
+</Button>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>("#release-vote");
+  if (button && import.meta.env.PUBLIC_MACSPACEY_RELEASE_VOTE === "1") {
+    const key = "macspacey.release-vote.v1";
+    const text = button.querySelector("span")!;
+    function show(state: "pending" | "done" | "retry") {
+      button!.disabled = state !== "retry";
+      text.textContent = button!.dataset[state]!;
+    }
+
+    function sync() {
+      if (localStorage.getItem(key) === "done") show("done");
+    }
+
+    async function vote() {
+      // Keep the same ID if the server accepted the vote but the response was lost.
+      const id = localStorage.getItem(key) || crypto.randomUUID();
+      if (id === "done") return;
+      localStorage.setItem(key, id);
+      const response = await fetch("/api/macspacey/release-vote", {
+        method: "POST",
+        body: id,
+        credentials: "omit",
+        referrerPolicy: "no-referrer",
+        redirect: "error",
+        signal: AbortSignal.timeout(8000),
+      });
+      if (response.status !== 204) throw new Error("Vote not acknowledged");
+      localStorage.setItem(key, "done");
+    }
+
+    button.addEventListener("click", async () => {
+      show("pending");
+      try {
+        if (navigator.locks) await navigator.locks.request(key, vote);
+        else await vote();
+        show("done");
+      } catch {
+        show("retry");
+      }
+    });
+    try {
+      sync();
+      window.addEventListener("storage", sync);
+      window.addEventListener("pageshow", sync);
+      button.hidden = false;
+    } catch {
+      // Leave voting hidden when browser storage is blocked.
+    }
+  }
+</script>
