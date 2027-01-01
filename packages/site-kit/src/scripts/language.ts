@@ -55,7 +55,6 @@ export function explicitLanguageHref(href: string, language: string): string {
   const url = new URL(href, "https://ajigu.com");
   // Guide pages use generic English, while these product roots use regional English.
   if (url.origin === "https://ajigu.com") {
-    if (url.pathname === "/gosleep/en-gb/" && language === "en-GB") return href;
     if (language === "en" && url.pathname === "/gosleep/") language = "en-US";
     if (language === "en" && url.pathname === "/moodsk/") language = "en-GB";
   }
