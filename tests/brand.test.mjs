@@ -31,3 +31,23 @@ test("official mascot deliverables retain their recorded PNG dimensions and sour
   assert.deepEqual(footer, await read("nameplate/assets/ajigu-logo.webp"));
   assert.deepEqual(footer, await read("studio/media/ajigu.webp"));
 });
+
+test("studio icons preserve transparency and keep the vector mascot self-contained", async () => {
+  for (const [file, size] of [
+    ["assets/logo.png", 256],
+    ["assets/favicon.png", 64],
+    ["nameplate/assets/ajigu-logo.png", 128],
+  ]) {
+    const png = await read(file);
+    assert.equal(png.readUInt32BE(16), size, file);
+    assert.equal(png.readUInt32BE(20), size, file);
+    assert.equal(png[25], 6, file + " must be RGBA");
+  }
+  const svg = (await read("assets/cat-box.svg")).toString();
+  assert.doesNotMatch(svg, /<image\b|data:image|<foreignObject|<script/i);
+  assert.match(svg, /class="cat-head"/);
+  assert.match(svg, /class="cat-paws"/);
+  for (const [, id] of svg.matchAll(/url\(#([^)]+)\)/g)) {
+    assert.ok(svg.includes(`id="${id}"`), "unresolved SVG reference " + id);
+  }
+});

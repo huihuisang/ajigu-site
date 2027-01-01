@@ -81,7 +81,7 @@ export function SiteHeader({
     <header className={`studio-header${showHomeShortcut ? " studio-header--with-home" : ""}`}>
       {showHomeShortcut && (
         <a className="studio-home-shortcut" href={homeHref} aria-label="ajigu homepage">
-          <img src="/assets/logo.webp" alt="" width="36" height="36" decoding="async" />
+          <img src="/assets/cat-box.svg" alt="" width="36" height="36" decoding="async" />
         </a>
       )}
       <div className={`studio-nav studio-shell${productLinks ? " studio-story-nav" : ""}`}>
@@ -97,7 +97,7 @@ export function SiteHeader({
           ) : (
             <img
               className="studio-brand-icon"
-              src="/assets/logo.webp"
+              src="/assets/cat-box.svg"
               alt=""
               width={36}
               height={36}

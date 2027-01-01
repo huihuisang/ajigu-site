@@ -178,6 +178,38 @@ try {
       }
     }
   }
+  // The header and footer use separate SVG references and independent timelines.
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(preview.origins.ajigu + "/zh-hans/", { waitUntil: "load" });
+  const cats = page.locator(".shy-cat");
+  assert.equal(await cats.count(), 2);
+  assert.deepEqual(await cats.evaluateAll((buttons) => buttons.map((b) => b.disabled)), [
+    true,
+    true,
+  ]);
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  for (const [i, location] of ["header", "footer"].entries()) {
+    const cat = cats.nth(i);
+    await cat.scrollIntoViewIfNeeded();
+    await page.waitForFunction((i) => !document.querySelectorAll(".shy-cat")[i].disabled, i);
+    assert.equal(await cat.locator("image").count(), 0);
+    assert.equal(await cat.locator("clipPath").getAttribute("id"), "kit-" + location + "-opening");
+    await cat.focus();
+    await page.keyboard.press("Enter");
+    const layers = await cat.evaluate((button) =>
+      button.getAnimations({ subtree: true }).map((a) => a.effect.target.getAttribute("class")),
+    );
+    for (const part of ["head", "left", "right", "tail", "spark"]) {
+      assert.ok(layers.includes("cat-" + part), location + " animates " + part);
+    }
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.waitForFunction((i) => {
+      const button = document.querySelectorAll(".shy-cat")[i];
+      return button.disabled && !button.getAnimations({ subtree: true }).length;
+    }, i);
+    await page.emulateMedia({ reducedMotion: "no-preference" });
+  }
+  await page.setViewportSize({ width: 1440, height: 960 });
   // Delay one preview so a later selection finishes first.
   await page.emulateMedia({ reducedMotion: "no-preference" });
   const [first, second, , fourth] = worksOrder;

@@ -21,7 +21,7 @@ export function StudioSignature({ label }: { label: string }) {
     >
       <img
         className="signature-mascot"
-        src="/studio/media/ajigu.webp"
+        src="/assets/cat-box.svg"
         alt=""
         width={24}
         height={24}

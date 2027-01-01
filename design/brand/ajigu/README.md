@@ -20,7 +20,7 @@ Both generated assets use the built-in image generation tool. They are project f
 
 ## Website assets
 
-Since 2026-12-29 the website uses the supplied `cat-box.jpg` studio logo. Preserve its white background and original framing. Do not stretch, repaint or crop the character.
+The website uses the approved transparent microplush logo in `cat-box-microplush.png`. Keep the supplied flat `cat-box.jpg` as a historical reference. The interactive mark in `assets/cat-box.svg` is an independent vector drawing of that design. The two homepage instances in `ShyCat.astro` namespace its paint and clipping references separately. The front panel occludes the continuous cat silhouette. Keep animation pivots in the same 256-unit coordinate space. Check the open box, ear peek and return poses after changing the master. Keep the main wordmark in EB Garamond.
 
 - `assets/logo.png` and `assets/logo.webp`: 256px square studio logo.
 - `assets/favicon.png` and `assets/favicon.webp`: 64px square favicon.
@@ -31,13 +31,6 @@ Since 2026-12-29 the website uses the supplied `cat-box.jpg` studio logo. Preser
 
 The product app icons and product favicons remain separate from the studio identity.
 
-To rebuild the square PNG variants, run from the repository root:
+The public `assets/cat-box.svg` URL serves the same scalable artwork for existing header and signature links.
 
-```sh
-magick design/brand/ajigu/cat-box.jpg -resize 256x -strip PNG24:assets/logo.png
-magick design/brand/ajigu/cat-box.jpg -resize 128x -strip PNG24:nameplate/assets/ajigu-logo.png
-magick design/brand/ajigu/cat-box.jpg -resize 64x -strip PNG24:assets/favicon.png
-node scripts/build-images.mjs
-```
-
-Then sync the 128px attribution copies, update their reviewed compatibility digests and media byte counts, and run the repository checks. Agent runs must use their registered task-artifacts directory.
+Run `node scripts/build-studio-logo.mjs` with ImageMagick and cwebp installed to regenerate the raster variants, byte counts and compatibility hashes. Agent runs use the registered task-artifacts directory. Run the brand and visual-system checks after rebuilding the site.

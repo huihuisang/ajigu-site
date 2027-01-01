@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" aria-hidden="true">
+  <defs>
+    <!-- The lower edge is always behind the solid front panel. -->
+    <clipPath id="kit-opening"><path d="M0 0H256V128L211 128V164H44V128H0Z"/></clipPath>
+    <radialGradient id="kit-base">
+      <stop stop-color="#1e0c06" stop-opacity=".48"/><stop offset="1" stop-color="#190b04" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="kit-lining" x2="0" y2="1">
+      <stop stop-color="#e4ae71"/><stop offset=".32" stop-color="#bd7943"/><stop offset="1" stop-color="#8a4d27"/>
+    </linearGradient>
+    <linearGradient id="kit-inner-left" x2=".9" y2=".32">
+      <stop stop-color="#e7ac6c"/><stop offset=".78" stop-color="#ab6331"/><stop offset="1" stop-color="#814421"/>
+    </linearGradient>
+    <linearGradient id="kit-inner-right" x2=".94" y2=".12">
+      <stop stop-color="#ffdfa4"/><stop offset=".5" stop-color="#e7a55f"/><stop offset="1" stop-color="#a06436"/>
+    </linearGradient>
+    <linearGradient id="kit-sun" gradientUnits="userSpaceOnUse" x1="28" y1="120" x2="38" y2="129">
+      <stop stop-color="#fff9e7"/><stop offset=".65" stop-color="#ffeabf"/>
+      <stop offset=".94" stop-color="#fcd89b"/><stop offset="1" stop-color="#d69c5c"/>
+    </linearGradient>
+    <linearGradient id="kit-shade" gradientUnits="userSpaceOnUse" x1="28" y1="120" x2="38" y2="129">
+      <stop stop-color="#dfaa69"/><stop offset=".68" stop-color="#f1c287"/>
+      <stop offset=".94" stop-color="#fbd79d"/><stop offset="1" stop-color="#bf824a"/>
+    </linearGradient>
+    <linearGradient id="kit-paper" x2=".93" y2=".48">
+      <stop stop-color="#ffedce"/><stop offset=".4" stop-color="#ffe1ae"/>
+      <stop offset=".86" stop-color="#f8ce95"/><stop offset="1" stop-color="#e8b878"/>
+    </linearGradient>
+    <linearGradient id="kit-edges">
+      <stop stop-color="#ffd193"/><stop offset=".005" stop-color="#fff3d6" stop-opacity=".85"/>
+      <stop offset=".019" stop-color="#fff1c8" stop-opacity=".16"/><stop offset=".08" stop-color="#fff1c8" stop-opacity="0"/>
+      <stop offset=".97" stop-color="#b9773f" stop-opacity="0"/><stop offset=".994" stop-color="#b9773f" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#a66a35" stop-opacity=".63"/>
+    </linearGradient>
+    <linearGradient id="kit-rim">
+      <stop stop-color="#fff4dd"/><stop offset=".45" stop-color="#ffe2b4"/><stop offset="1" stop-color="#ffdea2"/>
+    </linearGradient>
+    <linearGradient id="kit-bevel" x2="0" y2="1">
+      <stop stop-color="#fff1ce" stop-opacity=".75"/><stop offset=".035" stop-color="#ffe5ba" stop-opacity="0"/>
+      <stop offset=".94" stop-color="#bc763b" stop-opacity="0"/><stop offset=".988" stop-color="#b27236" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#a5642d" stop-opacity=".68"/>
+    </linearGradient>
+    <path id="kit-panel" d="M38 129H218L217 213Q217 219 211 219H45Q39 219 39 213Z"/>
+    <!-- Mirror the geometry about x=128. Both ends of each fold share the wall's vertices. -->
+    <path id="kit-wall" d="M38 129L56 110V134H39Z"/>
+    <g id="kit-hinge">
+      <path fill="#a2622e" d="M38 129V130.7L9 144Q6 145.38 6 143.5V142L9 141L38 128Z"/>
+      <g transform="matrix(1 -.4586 0 1 9 142.3)" fill="none" stroke="currentColor">
+        <path stroke-width=".36" d="M0 .85Q.82 -.45 1.65 .85T3.3 .85T4.95 .85T6.6 .85T8.25 .85T9.9 .85T11.55 .85T13.2 .85T14.85 .85T16.5 .85T18.15 .85T19.8 .85T21.45 .85T23.1 .85T24.75 .85T26.4 .85T28.05 .85"/>
+        <path stroke-width=".38" d="M-2 .28Q-1 1.8 0 1.54H29"/>
+      </g>
+      <path d="M38 129L56 110L29 120Q27 120.75 25 123L7 140.5Q6 141.5 6 142Q6 143.68 9 142.3Z"/>
+      <path fill="currentColor" opacity=".6" d="M38 129L56 110L56.5 111L38.9 129Z"/>
+    </g>
+    <radialGradient id="kit-fur" cx=".47" cy=".69" r=".72">
+      <stop stop-color="#35190f"/><stop offset=".58" stop-color="#4c2517"/>
+      <stop offset=".85" stop-color="#693723"/><stop offset="1" stop-color="#a65f39"/>
+    </radialGradient>
+    <radialGradient id="kit-paw" cx=".46" cy=".34" r=".69">
+      <stop stop-color="#774028"/><stop offset=".5" stop-color="#542717"/><stop offset=".88" stop-color="#36190f"/><stop offset="1" stop-color="#542b18"/>
+    </radialGradient>
+    <linearGradient id="kit-eye" x2=".3" y2="1">
+      <stop stop-color="#fffdf7"/><stop offset=".7" stop-color="#fff4e3"/><stop offset="1" stop-color="#ebd0b8"/>
+    </linearGradient>
+    <linearGradient id="kit-gold" x2=".4" y2="1">
+      <stop stop-color="#ffcc42"/><stop offset=".6" stop-color="#ffb00d"/><stop offset="1" stop-color="#ed8900"/>
+    </linearGradient>
+    <!-- Rim light follows the silhouette itself, even as the character moves. -->
+    <filter id="kit-velvet" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.5"/>
+      <feOffset dx=".65" dy="1.25" result="inside"/>
+      <feComposite in="SourceAlpha" in2="inside" operator="out" result="rim"/>
+      <feFlood flood-color="#ffb67b" flood-opacity=".73"/>
+      <feComposite in2="rim" operator="in"/>
+      <feComposite in2="SourceGraphic" operator="over"/>
+    </filter>
+    <filter id="kit-raised" x="-30%" y="-40%" width="160%" height="200%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.65" result="blur"/>
+      <feOffset dx="-1.2" dy="-1.6" result="offset"/>
+      <feComposite in="SourceAlpha" in2="offset" operator="out" result="underside"/>
+      <feFlood flood-color="#300e05" flood-opacity=".44"/>
+      <feComposite in2="underside" operator="in"/>
+      <feComposite in2="SourceGraphic" operator="over" result="shaded"/>
+      <feOffset in="blur" dx=".8" dy="1.1" result="inset"/>
+      <feComposite in="SourceAlpha" in2="inset" operator="out" result="edge"/>
+      <feFlood flood-color="#fff5dc" flood-opacity=".31"/>
+      <feComposite in2="edge" operator="in"/>
+      <feComposite in2="shaded" operator="over"/>
+      <feDropShadow dx=".55" dy=".95" stdDeviation=".6" flood-color="#582209" flood-opacity=".53"/>
+      <feDropShadow dx="1.8" dy="2.5" stdDeviation="1.9" flood-color="#4c210e" flood-opacity=".37"/>
+    </filter>
+    <filter id="kit-contact" x="-20%" y="-70%" width="150%" height="280%" color-interpolation-filters="sRGB">
+      <feDropShadow dx=".65" dy="1.1" stdDeviation="1.2" flood-color="#3b1708" flood-opacity=".59"/>
+      <feDropShadow dx="3.4" dy="4" stdDeviation="3.1" flood-color="#361405" flood-opacity=".44"/>
+    </filter>
+    <filter id="kit-fibers" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="1.1 1.48" numOctaves="3"/>
+      <feColorMatrix values="0 0 0 0 .33  0 0 0 0 .14  0 0 0 0 .04  0 0 0 .16 -.073"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="kit-nap" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="1.5" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0" intercept=".18"/></feComponentTransfer>
+      <feComposite in2="SourceGraphic" operator="atop" result="grain"/>
+      <feBlend in="SourceGraphic" in2="grain" mode="soft-light"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="137" cy="218.7" rx="111" ry="5" fill="url(#kit-base)"/>
+  <g filter="url(#kit-nap)">
+    <path fill="url(#kit-lining)" d="M38 129L56 110H200L218 129L217 137H39Z"/>
+    <path fill="url(#kit-rim)" d="M56 110H200L199.5 111H56.5Z"/>
+    <use href="#kit-wall" fill="url(#kit-inner-left)"/>
+    <use href="#kit-hinge" fill="url(#kit-sun)" color="#ffdfa3"/>
+    <g transform="translate(256 0) scale(-1 1)">
+      <use href="#kit-wall" fill="url(#kit-inner-right)"/>
+      <use href="#kit-hinge" fill="url(#kit-shade)" color="#edb775"/>
+    </g>
+
+    <g clip-path="url(#kit-opening)">
+      <g class="cat-tail">
+        <path fill="url(#kit-fur)" filter="url(#kit-velvet)" d="M147 139C170 129 180 111 176 91C172 72 197 73 201 89C208 119 188 148 154 157Z"/>
+      </g>
+      <g class="cat-head">
+        <path fill="url(#kit-fur)" filter="url(#kit-velvet)" d="M63 152C63 120 70 87 82 71C94 55 104 87 120 87C136 87 145 55 158 71C170 87 177 120 177 152C177 177 63 177 63 152Z"/>
+        <g class="cat-look">
+          <g class="cat-eyes" fill="url(#kit-eye)">
+            <ellipse cx="106.5" cy="115.5" rx="4.3" ry="6.7"/>
+            <ellipse cx="133.5" cy="115.5" rx="4.3" ry="6.7"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- A continuous front face with a folded lip and a softly rolled bottom edge. -->
+    <use href="#kit-panel" fill="url(#kit-paper)"/>
+    <use href="#kit-panel" fill="url(#kit-edges)"/>
+    <use href="#kit-panel" fill="url(#kit-bevel)"/>
+    <use href="#kit-panel" filter="url(#kit-fibers)"/>
+    <path fill="url(#kit-rim)" d="M38 129H218L217.98 130.2H38.02Z"/>
+    <!-- Hand-lettered ajigu in raised, rounded strokes. -->
+    <g filter="url(#kit-raised)" fill="none" stroke-width="12.8" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#e95220" d="M79 168C73 150 49 170 56 182C64 193 81 178 79 168L86 184"/>
+      <path stroke="#275fbe" d="M101 169C102 190 102 201 86 201"/>
+      <circle fill="#2f6ac9" cx="100" cy="153" r="6.25"/>
+      <path stroke="#ffaf0a" d="M120 168V182"/>
+      <circle fill="#ffb314" cx="120" cy="152" r="6.25"/>
+      <path stroke="#187454" d="M157 164C154 150 132 159 137 174C143 186 161 174 157 164C160 190 151 204 137 201"/>
+      <path stroke="#e95220" d="M174 164C169 195 199 196 198 164"/>
+    </g>
+
+    <g class="cat-paws" filter="url(#kit-contact)" fill="url(#kit-paw)">
+      <g class="cat-left"><ellipse cx="77.3" cy="133.4" rx="14.5" ry="11.6" filter="url(#kit-velvet)"/></g>
+      <g class="cat-right"><ellipse cx="162.5" cy="133.4" rx="14.5" ry="11.6" filter="url(#kit-velvet)"/></g>
+    </g>
+    <g class="cat-spark" fill="url(#kit-gold)">
+      <path d="M180 54L188 33C194 19 213 31 204 43L191 61C186 68 177 62 180 54Z"/>
+      <path d="M202 63L218 48C228 39 239 55 228 62L209 74C201 78 195 69 202 63Z"/>
+    </g>
+  </g>
+</svg>

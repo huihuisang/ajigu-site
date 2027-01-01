@@ -5,6 +5,7 @@ import pages from "../content/home.json";
 import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
 import { getCopy } from "@ajigu/site-kit/copy";
 
+import ShyCat from "./ShyCat.astro";
 import worksOrder from "../content/works-order.json";
 import gallery from "../content/gallery.json";
 import { moodskGallerySummary } from "../products/moodsk/content/preview";
@@ -105,10 +106,10 @@ const platforms = [
     {copy.skip}
   </a>
   <header class="studio-nav">
-    <a class="logo" href={explicitLanguageHref(page.route, page.locale)}>
-      <img src="/assets/logo.webp" alt="" width="46" height="46" />
-      ajigu
-    </a>
+    <div class="logo">
+      <ShyCat locale={page.locale} />
+      <a href={explicitLanguageHref(page.route, page.locale)}>ajigu</a>
+    </div>
     <nav>
       <a href="#apps">{work}</a>
       <a href={page.route + "explore/"}>{copy.explore}</a>
@@ -266,10 +267,12 @@ const platforms = [
   <footer>
     <div class="studio-directory">
       <div class="studio-signature">
-        <a href="#studio" aria-label="ajigu">
-          <img src="/assets/logo.webp" width="64" height="64" alt="" />
-          ajigu
-        </a>
+        <div class="studio-wordmark">
+          <ShyCat locale={page.locale} placement="footer" />
+          <a href="#studio" aria-label="ajigu">
+            ajigu
+          </a>
+        </div>
         <p>{page.headline}</p>
       </div>
       {platforms.map(({ title, matches }) => (

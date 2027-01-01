@@ -46,6 +46,47 @@
     text-decoration: underline;
     text-underline-offset: 5px;
   }
+  .shy-cat {
+    display: block;
+    flex: none;
+    cursor: pointer;
+    touch-action: manipulation;
+    border-radius: 20%;
+  }
+  .shy-cat svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  .cat-head {
+    transform-origin: 120px 128px;
+  }
+  .shy-cat:disabled {
+    cursor: default;
+  }
+  .shy-cat:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+  .cat-left {
+    transform-origin: 77px 130px;
+  }
+  .cat-right {
+    transform-origin: 163px 130px;
+  }
+  .cat-tail {
+    transform-origin: 159px 140px;
+  }
+  .cat-spark {
+    transform-origin: 188px 80px;
+  }
+  .cat-eyes {
+    transform-origin: 120px 115px;
+  }
+  .cat-look {
+    transition: transform 120ms ease-out;
+  }
   .logo {
     font: 34px "EB Garamond";
     letter-spacing: -2px;
@@ -53,12 +94,8 @@
     align-items: center;
     gap: 8px;
   }
-  .logo img {
+  .logo .shy-cat {
     width: 46px;
-    transition: 0.4s;
-  }
-  .logo:hover img {
-    transform: rotate(-16deg) translateY(-5px);
   }
   main {
     text-align: center;
@@ -367,13 +404,21 @@
     font-weight: 600;
     color: #292620;
   }
-  .studio-signature a {
-    gap: 10px;
+  .studio-wordmark {
+    display: flex;
+    align-items: center;
+    gap: 0.12em;
     font:
       64px/1 "EB Garamond",
       serif;
     letter-spacing: -0.065em;
     color: #292620;
+  }
+  .studio-wordmark .shy-cat {
+    width: 1.2em;
+    height: auto;
+    margin: -0.1em -0.12em;
+    transform: translateY(0.11em);
   }
   .studio-signature a:hover {
     text-decoration: none;
@@ -410,12 +455,8 @@
       grid-column: 1 / -1;
       margin-bottom: 12px;
     }
-    .studio-signature a {
+    .studio-wordmark {
       font-size: 52px;
-    }
-    .studio-signature img {
-      width: 52px;
-      height: auto;
     }
   }
   @media (max-width: 700px) {
@@ -449,7 +490,7 @@
       font-size: 27px;
       gap: 4px;
     }
-    .logo img {
+    .logo .shy-cat {
       width: 37px;
     }
     header.studio-nav nav {
@@ -642,8 +683,7 @@
     --wash: #ffce89;
   }
   #arc img,
-  .row img,
-  .logo img {
+  .row img {
     height: auto;
   }
   #arc button {
@@ -672,7 +712,7 @@
     .logo {
       font-size: 24px;
     }
-    .logo img {
+    .logo .shy-cat {
       width: 31px;
     }
   }

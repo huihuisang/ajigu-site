@@ -1,0 +1,25 @@
+---
+import artwork from "../../../../assets/cat-box.svg?raw";
+const labels = {
+  en: "Play hide-and-seek with the cat",
+  "zh-Hans": "和小猫捉迷藏",
+  "zh-Hant": "和小貓捉迷藏",
+  ja: "猫とかくれんぼ",
+  ko: "고양이와 숨바꼭질",
+};
+const { locale, placement = "header" } = Astro.props;
+// Keep paint and clip references local to each instance of the shared drawing.
+const svg = artwork.replaceAll("kit-", `kit-${placement}-`);
+---
+
+<button
+  type="button"
+  class="shy-cat"
+  aria-label={labels[locale as keyof typeof labels]}
+  disabled
+  set:html={svg}
+/>
+
+<script>
+  import "./shy-cat.js";
+</script>
