@@ -1,27 +1,283 @@
 ---
-import { LinkButton } from "@ajigu/ui/components/link-button";
+import { ArrowUpRight, Check, Columns2, Copy, Download, Play } from "@ajigu/ui/icons";
 import copy from "./content/launch.json";
 import pages from "./content/pages.json";
-const { locale } = Astro.props;
+interface Props {
+  locale: string;
+  actions?: { href: string; label: string }[];
+  download?: string;
+}
+const { locale, actions, download } = Astro.props;
 const text = copy[locale as keyof typeof copy];
-const href = pages[0].sections.find((s) => s.id === "download")!.links![1].href;
+const page = pages.find((p) => p.locale === locale) ?? pages[0];
+const [installer, checkout] = page.sections.find((s) => s.id === "download")!.links!;
+const price = (amount: number) =>
+  new Intl.NumberFormat(locale, {
+    style: "currency",
+    currency: "USD",
+    currencyDisplay: "narrowSymbol",
+  }).format(amount);
 ---
 
-<LinkButton label={text.buy} href={href} variant="secondary" />
-{
-  <strong data-launch hidden style="flex-basis:100%;font-size:0.95rem">
-    {text.offer}
-  </strong>
-}
+<div class="purchase">
+  <div class="purchase-row">
+    <a class="buy" href={checkout.href} data-slot="button" data-variant="default">
+      {text.buy}
+      <span class="pricing">
+        <strong data-sale hidden>
+          {price(9.99)}
+        </strong>
+        <span class="regular">{price(14.99)}</span>
+      </span>
+      <ArrowUpRight size={20} aria-hidden="true" />
+    </a>
+    <button
+      type="button"
+      class="ticket"
+      data-launch
+      hidden
+      data-copied={text.copied}
+      data-manual={text.manual}
+      title={text.copy}
+    >
+      <span class="instructions">
+        <b>{text.launch}</b>
+        <span aria-live="polite">{text.hint}</span>
+      </span>
+      <span class="coupon">
+        <code>MACSTART</code>
+        <Copy size={17} aria-hidden="true" />
+        <Check size={18} aria-hidden="true" />
+      </span>
+      <span class="sr-only">{text.copy}</span>
+    </button>
+  </div>
+  <div class="more">
+    {actions ? (
+      actions.map(({ href, label }) => (
+        <a href={href}>
+          {href === "#film" ? (
+            <Play size={15} aria-hidden="true" />
+          ) : (
+            <Columns2 size={16} aria-hidden="true" />
+          )}
+          {label}
+        </a>
+      ))
+    ) : (
+      <a class="download" href={installer.href}>
+        <Download size={17} aria-hidden="true" />
+        {download ?? installer.label}
+      </a>
+    )}
+  </div>
+</div>
 <script>
   const end = Date.parse("2027-01-15T13:00:00Z");
+  const offers = document.querySelectorAll<HTMLButtonElement>(".ticket[data-launch]");
   function refreshOffer() {
-    for (const note of document.querySelectorAll<HTMLElement>("[data-launch]")) {
-      note.hidden = Date.now() >= end;
-    }
+    for (const item of document.querySelectorAll<HTMLElement>(
+      ".purchase :is([data-sale],[data-launch])",
+    ))
+      item.hidden = Date.now() >= end;
   }
   refreshOffer();
-  if (end > Date.now()) setTimeout(refreshOffer, end - Date.now() + 100);
+  const delay = end - Date.now();
+  if (delay > 0 && delay < 2147483647) setTimeout(refreshOffer, delay + 10);
   window.addEventListener("pageshow", refreshOffer);
   document.addEventListener("visibilitychange", refreshOffer);
+  for (const button of offers) {
+    const code = button.querySelector("code")!;
+    const hint = button.querySelector<HTMLElement>("[aria-live]")!;
+    const initial = hint.textContent;
+    let timer: number;
+    button.addEventListener("click", async () => {
+      if (Date.now() >= end) return refreshOffer();
+      clearTimeout(timer);
+      try {
+        await navigator.clipboard.writeText(code.innerText);
+        button.dataset.state = "copied";
+        hint.textContent = button.dataset.copied!;
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(code);
+        const selection = window.getSelection();
+        selection?.removeAllRanges();
+        selection?.addRange(range);
+        button.dataset.state = "manual";
+        hint.textContent = button.dataset.manual!;
+      }
+      timer = window.setTimeout(() => {
+        delete button.dataset.state;
+        hint.textContent = initial;
+      }, 3500);
+    });
+  }
 </script>
+<style>
+  .purchase {
+    display: grid;
+    gap: 10px;
+    max-width: 100%;
+    justify-items: center;
+    text-align: center;
+  }
+  .purchase-row,
+  .buy,
+  .ticket,
+  .pricing,
+  .coupon,
+  .more,
+  .more a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .purchase-row {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .purchase [hidden] {
+    display: none;
+  }
+  .purchase .buy,
+  .ticket {
+    min-height: 60px;
+    gap: 14px;
+    padding: 8px 22px;
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: 650;
+    line-height: 1.25;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .purchase .buy {
+    color: #fff;
+    background: linear-gradient(#343945, #151922);
+    box-shadow:
+      0 3px 7px #18233728,
+      inset 0 1px #ffffff38;
+    border: 1px solid #111622;
+  }
+  .purchase .buy:hover {
+    background: #111622;
+  }
+  .pricing {
+    gap: 7px;
+    font-size: 21px;
+    letter-spacing: -0.04em;
+    font-weight: 700;
+  }
+  .pricing strong {
+    color: #ffda8e;
+  }
+  .pricing strong:not([hidden]) + .regular {
+    color: #d3d6dc;
+    text-decoration: line-through;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+  .ticket {
+    background: #fff2d9;
+    color: #693a04;
+    border: 1px solid #edc278;
+    box-shadow: 0 2px 4px #6139000b;
+    padding-inline: 16px;
+    width: 304px;
+    max-width: 100%;
+    transition: background 0.15s;
+  }
+  .ticket:hover {
+    background: #ffe6b4;
+  }
+  .instructions {
+    display: grid;
+    text-align: start;
+    gap: 2px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  .instructions b {
+    font-size: 14px;
+  }
+  .coupon {
+    align-self: stretch;
+    gap: 8px;
+    padding-inline-start: 14px;
+    border-inline-start: 1px dashed #b88a46;
+  }
+  .coupon code {
+    font:
+      750 17px/1.2 ui-monospace,
+      monospace;
+    letter-spacing: 0.035em;
+    color: #582c00;
+    user-select: all;
+  }
+  .ticket:not([data-state="copied"]) .coupon :global(svg:last-child),
+  .ticket[data-state="copied"] .coupon :global(svg:first-of-type) {
+    display: none;
+  }
+  .ticket[data-state="copied"] {
+    background: #e2f6e8;
+    border-color: #96c7a4;
+    color: #175535;
+  }
+  .ticket[data-state="copied"] code {
+    color: inherit;
+  }
+  .more {
+    gap: 0 24px;
+    flex-wrap: wrap;
+  }
+  .more a {
+    gap: 6px;
+    min-height: 40px;
+    color: #535a65;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 550;
+  }
+  .more a:hover {
+    color: #171d26;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .more .download {
+    font-size: 16px;
+    color: var(--foreground);
+    font-weight: 650;
+  }
+  .purchase :is(a, button):focus-visible {
+    outline: 3px solid #3265c9;
+    outline-offset: 3px;
+  }
+  @media (max-width: 660px) {
+    .purchase {
+      width: min(100%, calc(100vw - 48px));
+      min-width: min(324px, calc(100vw - 48px));
+    }
+    .purchase-row {
+      width: 100%;
+    }
+    .purchase-row {
+      flex-direction: column;
+      gap: 10px;
+    }
+    .purchase .buy,
+    .ticket {
+      width: min(100%, 350px);
+      min-height: 56px;
+      gap: 10px;
+      padding-inline: 12px;
+    }
+    .more {
+      gap: 0 14px;
+    }
+    .more a {
+      font-size: 13px;
+    }
+  }
+</style>

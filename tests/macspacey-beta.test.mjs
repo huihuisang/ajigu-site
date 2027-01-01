@@ -18,7 +18,7 @@ test("MacSpacey download and pricing are consistent in all locales", async () =>
     const faq = page.sections.find(({ id }) => id === "faq");
     assert.equal(closing.links[0].href, download);
     assert.equal(closing.links[1].href, "https://www.creem.io/product/prod_1mBqmblLmGvrN4Wh9F4J7w");
-    assert.match(closing.body, /MACSTART/);
+    assert.doesNotMatch(closing.body, /MACSTART/);
     for (const content of [closing.body, faq.questions.map(({ answer }) => answer).join(" ")]) {
       assert.match(content, /14\.99/);
       assert.match(content, /1\.x/);

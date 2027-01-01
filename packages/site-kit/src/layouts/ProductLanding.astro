@@ -71,13 +71,14 @@ const workflowIntro =
     >
       <slot name="hero-art" slot="art" />
       <Fragment slot="actions">
-        {page.actions.map((link, index) => (
-          <LinkButton
-            {...link}
-            variant={index === 0 ? "default" : index === 1 ? "outline" : "link"}
-          />
-        ))}
-        <slot name="hero-action" />
+        <slot name="hero-actions">
+          {page.actions.map((link, index) => (
+            <LinkButton
+              {...link}
+              variant={index === 0 ? "default" : index === 1 ? "outline" : "link"}
+            />
+          ))}
+        </slot>
       </Fragment>
       {reviews && <ReviewProof slot="proof" locale={page.locale} data={reviews} />}
     </ProductHero>
@@ -164,9 +165,11 @@ const workflowIntro =
         <h2>{formatShortText(closing?.title || page.actions[0].label)}</h2>
       </header>
       <div class="story-store">
-        {links.map((link) => (
-          <LinkButton {...link} />
-        ))}
+        <slot name="closing-actions">
+          {links.map((link) => (
+            <LinkButton {...link} />
+          ))}
+        </slot>
       </div>
       {closing?.body && <div class="story-download-note prose" set:html={closing.body} />}
     </section>

@@ -1,6 +1,9 @@
 import type { ComponentProps } from "react";
 export {
   Download,
+  Copy,
+  Check,
+  Columns2,
   ChevronDown,
   Languages,
   Menu,

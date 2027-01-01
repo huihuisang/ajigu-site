@@ -68,4 +68,3 @@ export const blogFor = (slug: string) =>
 export const guideCovers = Object.fromEntries(
   [...pages[0].tutorials, ...guides].map((g) => [g.slug, g.cover]),
 );
-export const downloadURL = pages[0].sections.find((s) => s.id === "download")!.links![0].href;

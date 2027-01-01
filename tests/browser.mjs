@@ -388,7 +388,7 @@ async function run() {
       await expect(page.locator("#film figcaption")).toHaveText(detail.cues[2].text);
       await expect(film).toHaveJSProperty("paused", true);
     }
-    await expect(page.locator("#download a").first()).toHaveAttribute(
+    await expect(page.locator('#download a[href$=".dmg"]')).toHaveAttribute(
       "href",
       detail.sections.find((s) => s.id === "download").links[0].href,
     );
@@ -398,7 +398,7 @@ async function run() {
     );
     await page.locator("#guides .story-guide-card a").first().click();
     await page.waitForURL(preview.origins.ajigu + "/macspacey/guides/switch-spaces" + home);
-    await expect(page.locator("#download a").first()).toHaveAttribute(
+    await expect(page.locator('#download a[href$=".dmg"]')).toHaveAttribute(
       "href",
       detail.sections.find((s) => s.id === "download").links[0].href,
     );

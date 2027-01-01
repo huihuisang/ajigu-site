@@ -139,8 +139,10 @@ async function inspect(page, entry, width) {
     } else {
       assert.match(href, /^https:\/\/ajigu\.com\/macspacey\/downloads\/MacSpacey-[\w.-]+\.dmg$/);
     }
-    assert.equal(metrics.primaryAction, new URL("#film", page.url()).href);
-    assert.equal(metrics.closingAction, new URL(href, page.url()).href);
+    assert.equal(metrics.primaryAction, "https://www.creem.io/product/prod_1mBqmblLmGvrN4Wh9F4J7w");
+    assert.equal(metrics.closingAction, metrics.primaryAction);
+    assert.equal(await page.locator('.product-actions a[href="#film"]').count(), 1);
+    assert.equal(await page.locator("#download a.download").getAttribute("href"), href);
   } else {
     assert.equal(metrics.closingAction, metrics.primaryAction);
   }
