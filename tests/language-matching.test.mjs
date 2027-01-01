@@ -102,7 +102,7 @@ test("English guides target the product locale without duplicating language URLs
   assert.equal(explicitLanguageHref("/moodsk/", "en"), "/moodsk/?lang=en-GB");
   assert.equal(
     explicitLanguageHref("/gosleep/en-gb/#features", "en-GB"),
-    "/gosleep/en-gb/#features",
+    "/gosleep/en-gb/?lang=en-GB#features",
   );
   assert.equal(explicitLanguageHref("/moodsk/tutorials/", "en"), "/moodsk/tutorials/?lang=en");
   assert.deepEqual(redirect({ href: "https://ajigu.com/?lang=en", saved: "ko" }), []);
