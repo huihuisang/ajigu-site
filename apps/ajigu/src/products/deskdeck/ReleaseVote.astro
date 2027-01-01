@@ -23,7 +23,7 @@ const [label, pending, done, retry] = labels[locale as keyof typeof labels];
 
 <script>
   const button = document.querySelector<HTMLButtonElement>("#release-vote");
-  if (button && import.meta.env.PUBLIC_MACSPACEY_RELEASE_VOTE === "1") {
+  if (button) {
     const key = "macspacey.release-vote.v1";
     const text = button.querySelector("span")!;
     function show(state: "pending" | "done" | "retry") {
@@ -40,14 +40,17 @@ const [label, pending, done, retry] = labels[locale as keyof typeof labels];
       const id = localStorage.getItem(key) || crypto.randomUUID();
       if (id === "done") return;
       localStorage.setItem(key, id);
-      const response = await fetch("/api/macspacey/release-vote", {
-        method: "POST",
-        body: id,
-        credentials: "omit",
-        referrerPolicy: "no-referrer",
-        redirect: "error",
-        signal: AbortSignal.timeout(8000),
-      });
+      const response = await fetch(
+        "https://macspacey-release-votes.linsyorozuya.workers.dev/api/macspacey/release-vote",
+        {
+          method: "POST",
+          body: id,
+          credentials: "omit",
+          referrerPolicy: "no-referrer",
+          redirect: "error",
+          signal: AbortSignal.timeout(8000),
+        },
+      );
       if (response.status !== 204) throw new Error("Vote not acknowledged");
       localStorage.setItem(key, "done");
     }

@@ -1,0 +1,12 @@
+{
+  "name": "macspacey-release-votes",
+  "main": "index.mjs",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "macspacey-release-votes",
+    "database_id": "26217eb1-ba25-4a4b-a1c7-47c99ab65e71"
+  }]
+}

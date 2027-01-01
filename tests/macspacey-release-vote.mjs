@@ -1,4 +1,3 @@
-// Build with PUBLIC_MACSPACEY_RELEASE_VOTE=1. This UI test intercepts requests locally.
 import assert from "node:assert/strict";
 import { chromium, expect } from "@playwright/test";
 import { startPreview } from "../scripts/preview-workspace.mjs";
@@ -19,7 +18,10 @@ try {
     assert.equal(request.method(), "POST");
     assert.equal(request.headers().referer, undefined);
     requests.push(request.postData());
-    await route.fulfill({ status: requests.length === 1 ? 503 : 204 });
+    await route.fulfill({
+      headers: { "access-control-allow-origin": preview.origins.ajigu },
+      status: requests.length === 1 ? 503 : 204,
+    });
   });
   for (const [locale, [label]] of Object.entries(labels)) {
     await page.goto(root + (locale === "en" ? "" : locale.toLowerCase() + "/"));

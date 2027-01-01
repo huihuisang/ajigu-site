@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS release_votes (
+  browser_hash TEXT PRIMARY KEY NOT NULL
+) WITHOUT ROWID;
