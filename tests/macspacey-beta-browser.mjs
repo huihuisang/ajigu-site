@@ -10,7 +10,7 @@ const preview = await startPreview({
 const browser = await chromium.launch({ channel: "chrome", headless: true });
 try {
   const page = await browser.newPage();
-  const url = "https://downloads.ajigu.com/deskdeck/releases/1.0.0/MacSpacey-1.0.0-8.dmg";
+  const url = "https://ajigu.com/macspacey/downloads/MacSpacey-1.0.0-8.dmg";
   for (const locale of ["", "zh-hans/", "zh-hant/", "ja/", "ko/"]) {
     for (const route of [`/macspacey/${locale}`, `/macspacey/guides/switch-spaces/${locale}`]) {
       await page.goto(preview.origins.ajigu + route);
@@ -31,10 +31,10 @@ try {
     assert.equal(await card.getAttribute("href"), `/macspacey/${locale}`);
   }
   const response = await page.request.get(
-    preview.origins.ajigu + "/macspacey/downloads/MacSpacey-0.1.0-7.dmg",
+    preview.origins.ajigu + "/macspacey/downloads/MacSpacey-1.0.0-8.dmg",
   );
   assert.equal(response.status(), 200);
-  assert.equal((await response.body()).length, 13160241);
+  assert.equal((await response.body()).length, 13163313);
 } finally {
   await browser.close();
   await preview.close();
