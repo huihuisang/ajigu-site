@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 
 const read = async (path) =>
   JSON.parse(await readFile(new URL(`../${path}`, import.meta.url), "utf8"));
-const download = "https://ajigu.com/macspacey/downloads/MacSpacey-1.0.0-8.dmg";
+const download = "https://ajigu.com/macspacey/downloads/MacSpacey-1.0.1-9.dmg";
 
 test("MacSpacey download and pricing are consistent in all locales", async () => {
   const pages = await read("apps/ajigu/src/products/deskdeck/content/pages.json");
