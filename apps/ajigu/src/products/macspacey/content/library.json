@@ -67,7 +67,8 @@
     "languages": "언어",
     "sources": "참고 자료",
     "next": "함께 읽기",
-    "skip": "본문으로 이동"
+    "skip": "본문으로 이동",
+    "blogTip": "데스크탑을 바꿔도 같은 파일이 보인다면 먼저 데스크탑 폴더를 공유하는 이유부터 읽어 보세요. 업무용 자료와 개인 사진을 구분하고 싶다면 아이콘을 따로 표시하는 방법을 살펴보세요. 윈도우 PC에서 맥으로 옮겨 왔다면 두 운영체제의 전환 단축키부터 비교할 수 있습니다."
   },
   "de": {
     "language": "Deutsch",
@@ -81,7 +82,9 @@
     "languages": "Sprache",
     "sources": "Quellen",
     "next": "Weiterlesen",
-    "skip": "Zum Inhalt"
+    "skip": "Zum Inhalt",
+    "blogTip": "Wenn beim Wechsel nur die Fenster verschwinden, die Dateien aber bleiben, beginnen Sie mit dem Beitrag über den gemeinsamen Schreibtischordner. Für den Umstieg von Windows finden Sie einen Vergleich der Tastenkürzel und der Funktionen beider Systeme.",
+    "guideTip": "Richten Sie zuerst zwei Projekte mit je einer Testdatei ein. Prüfen Sie dann, ob beim Wechsel die erwarteten Dateien erscheinen. Wenn sich nur die Fenster ändern, lesen Sie die Anleitung zum Verknüpfen von Schreibtischen. Vor einer Präsentation hilft der Beitrag zum Ausblenden der Symbole."
   },
   "fr": {
     "language": "Français",

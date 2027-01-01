@@ -230,6 +230,10 @@
         {
           "title": "Revenez en arrière",
           "body": "Rouvrez le premier espace pour réafficher les fichiers et restaurer les positions enregistrées. La restauration nécessite l’autorisation d’automatisation de Finder."
+        },
+        {
+          "title": "Tester la disposition avec deux icônes",
+          "body": "Placez un dossier vide à gauche et un document de test à droite. Passez sur un autre espace, puis revenez. Si les deux éléments réapparaissent à la mauvaise place, ouvrez les Réglages Système. Dans Confidentialité et sécurité, puis Automatisation, vérifiez que MacSpacey peut contrôler le Finder. Replacez les icônes et refaites le test."
         }
       ]
     },

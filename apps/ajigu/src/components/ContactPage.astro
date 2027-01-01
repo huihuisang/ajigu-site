@@ -82,6 +82,11 @@ const channels = page.contactLinks.map((link) => ({
       ))}
     </div>
     <p class="contact-note">{content.note}</p>
+    <section class="report-help" aria-labelledby="report-heading">
+      <h2 id="report-heading">{content.reportHeading}</h2>
+      <p>{content.reportTips}</p>
+      <a href={page.route + "#apps"}>{content.findApps}</a>
+    </section>
   </main>
   <SiteFooter signatureLabel={copy.signatureLabel} client:load links={page.contactLinks} />
 </SiteLayout>

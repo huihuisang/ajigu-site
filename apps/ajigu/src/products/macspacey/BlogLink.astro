@@ -1,6 +1,10 @@
 ---
 import { copy, pathFor, blogFor, library } from "./library";
-const { locale, slug } = Astro.props as { locale: string; slug?: string };
+const {
+  locale,
+  slug,
+  directory = false,
+} = Astro.props as { locale: string; slug?: string; directory?: boolean };
 const posts = library(locale).blog;
 ---
 
@@ -10,6 +14,15 @@ const posts = library(locale).blog;
   </a>
   {slug &&
     blogFor(slug).map((key) => <a href={pathFor(locale, "blog", key)}>{posts[key].title}</a>)}
+  {directory && (
+    <ul>
+      {Object.entries(posts).map(([key, post]) => (
+        <li>
+          <a href={pathFor(locale, "blog", key)}>{post.title}</a>
+        </li>
+      ))}
+    </ul>
+  )}
 </aside>
 <style>
   aside {
@@ -18,6 +31,16 @@ const posts = library(locale).blog;
     flex-wrap: wrap;
     padding-block: 1.2rem;
     align-items: baseline;
+  }
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    gap: 0.75rem 1.5rem;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow-wrap: anywhere;
   }
   aside a {
     font-weight: 550;

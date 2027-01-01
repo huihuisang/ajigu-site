@@ -187,6 +187,10 @@
     "route": "/tutu/support/",
     "paragraphs": [
       "If a photo will not open, check Photos access and download the original from iCloud. For an editing issue, tell us which tool you used and whether it happens with other images.",
+      "## Try a second image",
+      "Take a new screenshot without personal details. Open it in TUTU, apply the same edit and save the result. Check the saved copy in Photos. If the screenshot works, compare the original photo’s format and location with the test image. If the edit appears in the preview but disappears after saving, mention that distinction in your report.",
+      "## Check the save step",
+      "If you can open the image but cannot save it, check whether the app can add images to Photos. If you see a purchase prompt after buying Premium, try restoring your purchase.",
       "## Restore purchases",
       "Sign in to the App Store with the Apple Account used for the purchase, then restore purchases from the purchase screen.",
       "## Contact support",
@@ -201,6 +205,10 @@
     "route": "/tutu/support/zh-hans/",
     "paragraphs": [
       "照片无法打开时，请检查照片权限，并确认 iCloud 原图已下载。反馈编辑问题时，请说明使用的工具，以及其他图片是否也能复现。",
+      "## 用一张新截图排查问题",
+      "请先截一张不含个人信息的画面，用 TUTU 打开它，重复刚才的编辑步骤并保存。回到「照片」查看新生成的副本。如果这次可以正常操作，请对比两张图的文件格式和存储位置，检查原图是否仍在等待从 iCloud 下载。",
+      "## 预览正常，保存后却看不到修改",
+      "请说明是没有生成新图片，还是已经生成副本但看不到标注或编辑效果。如果无法写入相册，请检查是否允许 TUTU 添加照片。若已购买会员却再次出现购买提示，请按下方步骤恢复购买。反馈时可以描述操作前后的变化，无需提供原始照片。",
       "## 恢复购买",
       "请使用购买时的 Apple 账户登录 App Store，再到应用的购买页面恢复购买。",
       "## 联系支持",
@@ -215,6 +223,10 @@
     "route": "/dailyapod/support/",
     "paragraphs": [
       "If an image is missing, check the network and try another date. Some days feature a video. For widget issues, include the date shown in the app and the date on the widget.",
+      "## Check one date at a time",
+      "Open a previous date that worked, then return to the day you want to see. If the description loads but the image does not, tell us which part is missing. For a video, note whether the player opens and whether playback begins.",
+      "## Compare the widget with the app",
+      "Open DailyApod and compare the picture title and date with the widget. If the widget still shows yesterday’s picture, note your time zone and when you last saw it update. A cropped screenshot showing only the widget can help illustrate the problem.",
       "## Restore purchases",
       "Sign in to the App Store with the Apple Account used for the purchase, then restore purchases from the purchase screen.",
       "## Contact support",
@@ -229,6 +241,10 @@
     "route": "/dailyapod/support/zh-hans/",
     "paragraphs": [
       "图片无法加载时，请检查网络并尝试其他日期。部分日期的内容是视频。反馈小组件问题时，请注明应用和小组件各自显示的日期。",
+      "## 先确认是哪一天的内容无法打开",
+      "选一个之前可以正常查看的日期，再回到出现问题的那一天。如果文字说明已经出现，但图片位置一直空白，请记录当天的标题和日期。如果当天发布的是视频，请说明是无法打开播放器，还是打开后无法播放。也可以切换网络后再试一次，看看是否只有某个网络受影响。",
+      "## 小组件还停留在昨天",
+      "打开 DailyApod，对比应用内与小组件上的图片标题、日期。若显示不同，请记下当前时区、发现问题的时间和上一次正常更新的时间。需要截图时请裁剪到小组件范围，避免露出桌面上的私人信息。",
       "## 恢复购买",
       "请使用购买时的 Apple 账户登录 App Store，再到应用的购买页面恢复购买。",
       "## 联系支持",
@@ -243,6 +259,10 @@
     "route": "/loglift/support/",
     "paragraphs": [
       "Check the camera model and Log profile against your source clip. For export problems, check write access and free space in the destination folder. Include the codec, resolution and error message.",
+      "## Test a short clip first",
+      "Select one short recording from the same camera and use the same Log profile. Check that the source contains one video track and at most one audio track. HLG and PQ footage are not supported. If the clip is rejected, note the exact message before changing export settings.",
+      "## Separate import and export issues",
+      "If the preview opens but the export fails, try saving a short sample to a writable folder on your Mac. Use a new filename and keep the original intact. Tell us whether the failure happens before conversion starts or partway through the export.",
       "## Contact support",
       "Email support@ajigu.com with the app and system versions, steps to reproduce the issue and what you expected. Do not attach private photos, videos, passwords or payment details."
     ]
@@ -255,6 +275,10 @@
     "route": "/loglift/support/zh-hans/",
     "paragraphs": [
       "请核对相机型号及素材的 Log 格式。导出失败时，检查目标文件夹的写入权限与剩余空间，并提供视频编码、分辨率和报错信息。",
+      "## 先用一段短片测试",
+      "选择同一台相机拍摄的短片，使用与原素材一致的 Log 配置。请检查源文件是否只有一条视频轨道，音频轨道是否不超过一条。当前版本不支持 HLG 和 PQ 输入。如果添加文件时就出现提示，请记下原文，暂时不要更改导出设置。",
+      "## 区分导入失败和导出失败",
+      "如果能打开素材却无法完成转换，请尝试把短片导出到 Mac 上有写入权限的本地文件夹，使用新的文件名并保留原片。记录转换是没有开始，还是在中途停止。如果只有个别视频受影响，可对比它们与正常视频的拍摄模式、编码和分辨率。",
       "## 联系支持",
       "请发送应用版本、系统版本、复现步骤和预期结果至 support@ajigu.com。请勿附带私人照片、视频、密码或支付资料。"
     ]

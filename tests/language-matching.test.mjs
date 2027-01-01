@@ -96,3 +96,14 @@ test("TypeNote keeps URL and saved-language precedence before browser matching",
   assert.equal(resolveLanguage("?lang=zh-HK", null, ["en-US"]), "zht");
   assert.equal(resolveLanguage("", "invalid", ["fr-FR", "ko-KR"]), "ko");
 });
+
+test("English guides target the product locale without duplicating language URLs", () => {
+  assert.equal(explicitLanguageHref("/gosleep/", "en"), "/gosleep/?lang=en-US");
+  assert.equal(explicitLanguageHref("/moodsk/", "en"), "/moodsk/?lang=en-GB");
+  assert.equal(
+    explicitLanguageHref("/gosleep/en-gb/#features", "en-GB"),
+    "/gosleep/en-gb/#features",
+  );
+  assert.equal(explicitLanguageHref("/moodsk/tutorials/", "en"), "/moodsk/tutorials/?lang=en");
+  assert.deepEqual(redirect({ href: "https://ajigu.com/?lang=en", saved: "ko" }), []);
+});

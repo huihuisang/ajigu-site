@@ -19,7 +19,15 @@ const { locale } = Astro.props;
 const copy = story[locale];
 const suffix = locale === "en" ? "" : `${locale.toLowerCase()}/`;
 const helpHref = `/tutu/help/${suffix}`;
+const shortcutLabel = {
+  en: "Shortcuts and URL Scheme",
+  "zh-Hans": "快捷指令与 URL Scheme",
+  "zh-Hant": "捷徑與 URL Scheme",
+  ja: "ショートカットと URL スキーム",
+  ko: "단축어와 URL 스킴",
+}[locale];
 const links = [
+  { href: `/tutu/shortcuts/${suffix}`, label: shortcutLabel },
   {
     href: `/tutu/privacy/${locale === "zh-Hans" ? "zh-hans/" : ""}`,
     label: copy.privacy,

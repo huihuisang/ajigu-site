@@ -8,7 +8,10 @@
     "feedbackBody": "Found a bug or have a feature request? Open an issue on GitHub. A GitHub account is required, and issues are public.",
     "githubTitle": "Find me on GitHub",
     "githubBody": "Explore my projects, source code, and recent work.",
-    "note": "For app support, include the app name, your device and OS version, and what happened. Please leave personal information out of public issues."
+    "note": "For app support, include the app name, your device and OS version, and what happened. Please leave personal information out of public issues.",
+    "reportHeading": "What helps reproduce a bug?",
+    "reportTips": "Start with the last thing that worked. Say which button you pressed, what you expected and what you saw instead. For example, if a photo won’t save, tell us whether the same thing happens with a new photo. Copy the exact error message and crop out names, faces and notifications before sharing a screenshot.",
+    "findApps": "Find the app and its guides"
   },
   "zh-Hans": {
     "heading": "聊聊你的想法。",
@@ -19,7 +22,10 @@
     "feedbackBody": "发现问题或有功能建议？可以在 GitHub 提交反馈。需要 GitHub 账号，提交的内容会公开显示。",
     "githubTitle": "在 GitHub 找到我",
     "githubBody": "看看我正在做的项目、开源代码和最近的更新。",
-    "note": "反馈产品问题时，请附上产品名称、设备与系统版本，以及具体遇到的情况。请勿在公开反馈中填写个人信息。"
+    "note": "反馈产品问题时，请附上产品名称、设备与系统版本，以及具体遇到的情况。请勿在公开反馈中填写个人信息。",
+    "reportHeading": "怎样描述问题，方便复现？",
+    "reportTips": "从最后一个正常的步骤写起。你点了哪个按钮？原本想看到什么，实际又发生了什么？比如照片保存失败，可以说明换一张新拍的照片后是否也会失败。如果有错误提示，请保留原文。发送截图前，先裁掉姓名、头像和通知内容。",
+    "findApps": "查找应用与使用指南"
   },
   "zh-Hant": {
     "heading": "聊聊你的想法。",
@@ -30,7 +36,10 @@
     "feedbackBody": "發現問題或有功能建議？可以在 GitHub 提交回饋。需要 GitHub 帳號，提交的內容會公開顯示。",
     "githubTitle": "在 GitHub 找到我",
     "githubBody": "看看我正在做的專案、開放原始碼和最近的更新。",
-    "note": "回報產品問題時，請附上產品名稱、裝置與系統版本，以及具體遇到的情況。請勿在公開回饋中填寫個人資訊。"
+    "note": "回報產品問題時，請附上產品名稱、裝置與系統版本，以及具體遇到的情況。請勿在公開回饋中填寫個人資訊。",
+    "reportHeading": "如何描述問題，方便重現？",
+    "reportTips": "從最後一個正常的步驟寫起。你點了哪個按鈕？預期會看到什麼，實際又發生了什麼？例如照片無法儲存，可以說明換一張剛拍的照片後是否也遇到相同情況。若有錯誤訊息，請保留原文。傳送截圖前，記得裁掉姓名、頭像和通知內容。",
+    "findApps": "尋找 App 與使用指南"
   },
   "ja": {
     "heading": "気軽にご連絡ください。",
@@ -41,7 +50,10 @@
     "feedbackBody": "不具合や機能のご要望は GitHub の Issue へ。GitHub アカウントが必要です。投稿内容は公開されます。",
     "githubTitle": "GitHub を見る",
     "githubBody": "プロジェクト、ソースコード、最近の更新をご覧いただけます。",
-    "note": "お問い合わせには、アプリ名、端末と OS のバージョン、問題の詳細を添えてください。公開の Issue に個人情報を記載しないでください。"
+    "note": "お問い合わせには、アプリ名、端末と OS のバージョン、問題の詳細を添えてください。公開の Issue に個人情報を記載しないでください。",
+    "reportHeading": "不具合を再現するために",
+    "reportTips": "最後にうまくいった操作から順に、押したボタン、期待していた結果、実際に起きたことを教えてください。たとえば写真を保存できない場合は、撮ったばかりの写真でも同じ現象が起きるかどうかが手がかりになります。エラーの文面はそのまま写し、画面を送る前に氏名や顔、通知を切り取ってください。",
+    "findApps": "アプリと使い方を探す"
   },
   "ko": {
     "heading": "편하게 연락해 주세요.",
@@ -52,6 +64,9 @@
     "feedbackBody": "버그를 발견했거나 필요한 기능이 있나요? GitHub에 이슈를 남겨 주세요. GitHub 계정이 필요하며, 작성한 내용은 공개됩니다.",
     "githubTitle": "GitHub에서 만나기",
     "githubBody": "프로젝트, 소스 코드와 최근 업데이트를 살펴보세요.",
-    "note": "앱 지원을 요청할 때는 앱 이름, 기기와 OS 버전, 문제 상황을 알려 주세요. 공개 이슈에는 개인정보를 남기지 마세요."
+    "note": "앱 지원을 요청할 때는 앱 이름, 기기와 OS 버전, 문제 상황을 알려 주세요. 공개 이슈에는 개인정보를 남기지 마세요.",
+    "reportHeading": "문제가 생긴 상황을 어떻게 설명하면 좋을까요?",
+    "reportTips": "마지막으로 잘 작동했던 단계부터 차례로 적어 주세요. 어떤 버튼을 눌렀는지, 어떤 결과를 기대했는지, 화면에는 실제로 무엇이 나타났는지 알려 주시면 원인을 찾는 데 도움이 됩니다. 예를 들어 사진이 저장되지 않는다면 방금 찍은 사진으로 다시 시도했을 때도 같은 일이 생기는지 알려 주세요. 가끔만 문제가 생긴다면 언제 정상적으로 작동했는지도 함께 적어 주세요. 오류 메시지는 화면에 표시된 그대로 옮겨 주세요. 스크린샷을 보낼 때는 이름이나 얼굴, 알림이 담긴 부분을 먼저 잘라 주세요.",
+    "findApps": "앱과 사용 설명서 찾기"
   }
 }

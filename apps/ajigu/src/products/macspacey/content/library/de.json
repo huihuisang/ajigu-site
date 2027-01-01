@@ -218,6 +218,10 @@
         {
           "title": "Zurückkehren",
           "body": "Öffnen Sie den ersten Space erneut. Dateien erscheinen wieder und gespeicherte Symbolpositionen werden wiederhergestellt. Dafür ist die Finder-Automatisierungsberechtigung nötig."
+        },
+        {
+          "title": "Die Anordnung mit zwei Objekten prüfen",
+          "body": "Legen Sie einen leeren Testordner links und ein neues Textdokument rechts auf dem Schreibtisch ab. Wechseln Sie zum zweiten Space und wieder zurück. Sind beide Objekte sichtbar, aber an anderen Stellen? Prüfen Sie in den Systemeinstellungen unter „Datenschutz & Sicherheit“ und „Automation“, ob MacSpacey den Finder steuern darf. Ordnen Sie die Symbole anschließend erneut an und wiederholen Sie den Wechsel. Lassen Sie das Dokument dabei geschlossen, damit Sie das Symbol nicht mit einem geöffneten Fenster verwechseln."
         }
       ]
     },

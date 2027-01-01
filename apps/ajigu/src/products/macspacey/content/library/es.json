@@ -216,6 +216,10 @@
         {
           "title": "Vuelve y revisa",
           "body": "Regresa para mostrar los archivos y restaurar sus posiciones guardadas. La restauración requiere permiso de automatización de Finder."
+        },
+        {
+          "title": "Comprueba el resultado con dos iconos",
+          "body": "Coloca una carpeta vacía a la izquierda y un documento de prueba a la derecha. Cambia de espacio y vuelve. Si aparecen los dos archivos pero en otra posición, abre Ajustes del Sistema, entra en Privacidad y seguridad y revisa en Automatización si MacSpacey puede controlar el Finder. Reordena los iconos y repite la prueba."
         }
       ]
     },
