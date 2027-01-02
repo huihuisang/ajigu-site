@@ -143,15 +143,15 @@
     "translations": {
       "en": {
         "title": "How to hide desktop icons on Mac without deleting files",
-        "description": "Hide files before sharing your screen, keep them accessible in Finder, or remove just the Macintosh HD icon. Here’s how to bring everything back.",
+        "description": "Remove icons from your Mac desktop without deleting files. Hide everything for a screen share, hide only Macintosh HD, or bring your desktop icons back.",
         "steps": [
           {
             "title": "How to hide your Mac desktop before screen sharing",
             "body": "For a client review, share just the slide window in Zoom or your meeting app. Check the preview with the slides open, then leave the slideshow and check again. If you need the whole screen for a live demo, close private windows and silence notifications first."
           },
           {
-            "title": "Hide desktop items and keep your files in Finder",
-            "body": "On macOS Sonoma 14 or later, open System Settings → Desktop & Dock. Under Show Items, turn off On Desktop. If you use Stage Manager, check In Stage Manager too. Open Finder and press Shift–Command–D to check that your Desktop files are still there."
+            "title": "How to remove icons from your Mac desktop without deleting files",
+            "body": "On macOS Sonoma 14 or later, open System Settings → Desktop & Dock. Under Show Items, turn off On Desktop. If you use Stage Manager, check In Stage Manager too. Open Finder and press Shift–Command–D to check that your Desktop files are still there. To show the icons again, turn On Desktop back on in Desktop & Dock."
           },
           {
             "title": "Why do the icons come back when I click the wallpaper?",
@@ -284,7 +284,7 @@
         "steps": [
           {
             "title": "How to separate work and personal life on one Mac",
-            "body": "Start with a calendar you use in both roles. In Safari 17 or later, choose Safari → Settings → Profiles. Create a Work profile with a distinct color. Your old browsing data stays in the default Personal profile. Sign in to your work calendar in a Work window, then check your usual calendar in a Personal window."
+            "body": "Start with a calendar you use in both roles. In Safari 17 or later, choose Safari → Settings → Profiles. Create a Work profile with a distinct color. Your old browsing data stays in the default Personal profile. Sign in to your work calendar in a Work window, then check your usual calendar in a Personal window. Keep both windows open and compare the account names before accepting a meeting invite. If the same account appears twice, check the profile of each window before signing out."
           },
           {
             "title": "Do Safari profiles share cookies, history or passwords?",

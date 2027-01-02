@@ -299,11 +299,11 @@
     },
     "mac-work-personal-profiles": {
       "title": "Como separar trabalho e uso pessoal em um Mac",
-      "description": "Escolha perfis do Safari, Foco, espaços ou contas de usuário conforme a separação necessária.",
+      "description": "Veja como alternar entre perfis do Safari no MacBook, separar as contas de trabalho e pessoais e decidir quando usar outro usuário do macOS.",
       "steps": [
         {
-          "title": "Crie um perfil no Safari",
-          "body": "No Safari 17 ou posterior, abra Safari → Ajustes → Perfis e crie um perfil de trabalho. Entre no calendário profissional e confira o pessoal em outra janela."
+          "title": "Como alternar entre perfis do Safari no MacBook?",
+          "body": "No Safari 17 ou posterior, abra Safari → Ajustes → Perfis e crie o perfil Trabalho. No menu Arquivo, abra uma nova janela do perfil Trabalho. Mantenha a janela pessoal aberta e alterne entre as duas pelo menu Janela. Confira a conta na agenda antes de enviar um convite."
         },
         {
           "title": "Saiba o que é compartilhado",
