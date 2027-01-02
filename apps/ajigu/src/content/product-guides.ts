@@ -148,7 +148,8 @@ const desktopDirectoryCopy: Record<string, { title: string; description: string 
   },
   "zh-Hant": {
     title: "MacSpacey · Mac 桌面整理與切換教學",
-    description: "在 Mac 切換多個桌面、分享螢幕前隱藏圖像，並分開工作與個人檔案。",
+    description:
+      "想在 Mac 上切換桌面、隱藏桌面圖示，還是把工作和私人檔案分開？從下方選一篇教學，跟著步驟操作，分享螢幕前再確認對方會看到哪些內容。",
   },
   ja: {
     title: "MacSpacey · Macのデスクトップ整理ガイド",
