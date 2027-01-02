@@ -147,7 +147,12 @@ const dates = new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UT
       })}
     </div>
   </main>
-  <SiteFooter signatureLabel={copy.signatureLabel} client:load links={page.contactLinks} />
+  <SiteFooter
+    locale={page.locale}
+    signatureLabel={copy.signatureLabel}
+    client:load
+    links={page.contactLinks}
+  />
 </SiteLayout>
 <script>
   for (const preview of document.querySelectorAll<HTMLElement>("[data-preview]")) {

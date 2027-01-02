@@ -11,7 +11,9 @@
     "note": "For app support, include the app name, your device and OS version, and what happened. Please leave personal information out of public issues.",
     "reportHeading": "What helps reproduce a bug?",
     "reportTips": "Start with the last thing that worked. Say which button you pressed, what you expected and what you saw instead. For example, if a photo won’t save, tell us whether the same thing happens with a new photo. Copy the exact error message and crop out names, faces and notifications before sharing a screenshot.",
-    "findApps": "Find the app and its guides"
+    "findApps": "Find the app and its guides",
+    "socialTitle": "Follow along",
+    "socialBody": "See new apps, behind-the-scenes updates, and experiments in progress."
   },
   "zh-Hans": {
     "heading": "聊聊你的想法。",
@@ -25,7 +27,9 @@
     "note": "反馈产品问题时，请附上产品名称、设备与系统版本，以及具体遇到的情况。请勿在公开反馈中填写个人信息。",
     "reportHeading": "怎样描述问题，方便复现？",
     "reportTips": "从最后一个正常的步骤写起。你点了哪个按钮？原本想看到什么，实际又发生了什么？比如照片保存失败，可以说明换一张新拍的照片后是否也会失败。如果有错误提示，请保留原文。发送截图前，先裁掉姓名、头像和通知内容。",
-    "findApps": "查找应用与使用指南"
+    "findApps": "查找应用与使用指南",
+    "socialTitle": "关注我的动态",
+    "socialBody": "我会在这些平台分享新作品、开发日常和一些有趣的尝试。"
   },
   "zh-Hant": {
     "heading": "聊聊你的想法。",
@@ -39,7 +43,9 @@
     "note": "回報產品問題時，請附上產品名稱、裝置與系統版本，以及具體遇到的情況。請勿在公開回饋中填寫個人資訊。",
     "reportHeading": "如何描述問題，方便重現？",
     "reportTips": "從最後一個正常的步驟寫起。你點了哪個按鈕？預期會看到什麼，實際又發生了什麼？例如照片無法儲存，可以說明換一張剛拍的照片後是否也遇到相同情況。若有錯誤訊息，請保留原文。傳送截圖前，記得裁掉姓名、頭像和通知內容。",
-    "findApps": "尋找 App 與使用指南"
+    "findApps": "尋找 App 與使用指南",
+    "socialTitle": "追蹤我的動態",
+    "socialBody": "我會在這些平台分享新作品、開發日常和一些有趣的嘗試。"
   },
   "ja": {
     "heading": "気軽にご連絡ください。",
@@ -53,7 +59,9 @@
     "note": "お問い合わせには、アプリ名、端末と OS のバージョン、問題の詳細を添えてください。公開の Issue に個人情報を記載しないでください。",
     "reportHeading": "不具合を再現するために",
     "reportTips": "最後にうまくいった操作から順に、押したボタン、期待していた結果、実際に起きたことを教えてください。たとえば写真を保存できない場合は、撮ったばかりの写真でも同じ現象が起きるかどうかが手がかりになります。エラーの文面はそのまま写し、画面を送る前に氏名や顔、通知を切り取ってください。",
-    "findApps": "アプリと使い方を探す"
+    "findApps": "アプリと使い方を探す",
+    "socialTitle": "SNS でフォロー",
+    "socialBody": "新作や開発の裏側、試作中のアイデアを紹介しています。"
   },
   "ko": {
     "heading": "편하게 연락해 주세요.",
@@ -67,6 +75,8 @@
     "note": "앱 지원을 요청할 때는 앱 이름, 기기와 OS 버전, 문제 상황을 알려 주세요. 공개 이슈에는 개인정보를 남기지 마세요.",
     "reportHeading": "문제가 생긴 상황을 어떻게 설명하면 좋을까요?",
     "reportTips": "마지막으로 잘 작동했던 단계부터 차례로 적어 주세요. 어떤 버튼을 눌렀는지, 어떤 결과를 기대했는지, 화면에는 실제로 무엇이 나타났는지 알려 주시면 원인을 찾는 데 도움이 됩니다. 예를 들어 사진이 저장되지 않는다면 방금 찍은 사진으로 다시 시도했을 때도 같은 일이 생기는지 알려 주세요. 가끔만 문제가 생긴다면 언제 정상적으로 작동했는지도 함께 적어 주세요. 오류 메시지는 화면에 표시된 그대로 옮겨 주세요. 스크린샷을 보낼 때는 이름이나 얼굴, 알림이 담긴 부분을 먼저 잘라 주세요.",
-    "findApps": "앱과 사용 설명서 찾기"
+    "findApps": "앱과 사용 설명서 찾기",
+    "socialTitle": "소식 받아보기",
+    "socialBody": "새로운 앱과 개발 일상, 실험 중인 아이디어를 공유해요."
   }
 }

@@ -1,4 +1,5 @@
 ---
+import { SocialLinks } from "@ajigu/site-kit/components/SocialLinks";
 import { migrateContent } from "@ajigu/site-kit/urls";
 import { explicitLanguageHref } from "@ajigu/site-kit/scripts/language";
 import pages from "../content/home.json";
@@ -274,6 +275,7 @@ const platforms = [
           </a>
         </div>
         <p>{page.headline}</p>
+        <SocialLinks locale={page.locale} />
       </div>
       {platforms.map(({ title, matches }) => (
         <div class="directory-column">

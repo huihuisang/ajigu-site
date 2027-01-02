@@ -1,5 +1,6 @@
 import type { LanguageLink, Link } from "../models";
 import { AppIcon } from "./AppIcon";
+import { SocialLinks } from "./SocialLinks";
 import { StudioSignature } from "./StudioSignature";
 import { getCopy } from "../copy";
 import { getStoryCopy } from "../story-copy";
@@ -195,6 +196,7 @@ export function ProductStoryFooter({
             <p>{copyright || `© 2026 ${name}`}</p>
             <StudioSignature label={nav.signatureLabel} />
           </div>
+          <SocialLinks locale={locale} />
           {languages.length > 1 && (
             <nav aria-label={copy.language} className="story-footer-languages">
               {languages.map((entry) => (

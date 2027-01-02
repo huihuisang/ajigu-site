@@ -89,3 +89,25 @@
   text-decoration: underline;
   text-underline-offset: 0.18em;
 }
+
+.contact-social {
+  margin-top: var(--space-10);
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--hairline);
+}
+.contact-social h2 {
+  font-size: var(--type-section);
+}
+.contact-social p {
+  margin: var(--space-3) 0 var(--space-4);
+}
+@media (max-width: 540px) {
+  .contact-social .social-expanded {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .contact-social .social-expanded a {
+    padding-inline: var(--space-1);
+    font-size: 14px;
+  }
+}

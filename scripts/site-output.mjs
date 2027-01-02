@@ -1,3 +1,4 @@
+import { socialProfiles } from "../packages/site-kit/src/components/social-profiles.mjs";
 import { load } from "cheerio";
 import legacySnippets from "../packages/site-kit/src/search/legacy.json" with { type: "json" };
 import { cp, mkdir, readdir, readFile, writeFile } from "node:fs/promises";
@@ -70,6 +71,26 @@ export function addMoodskAbout($, filename) {
   for (const text of copy) marker.before($("<p>").addClass("source-note").text(text));
 }
 
+// Frozen static pages do not load the shared React footer or its styles.
+function addSocialLinks($) {
+  const footer = $("footer").last();
+  if (!footer.length || footer.find(".social-links").length) return;
+  const row = $(
+    '<div class="social-links" style="display:flex;justify-content:center;flex-wrap:wrap"></div>',
+  );
+  for (const { href, label, size, path } of socialProfiles($("html").attr("lang") || "en")) {
+    const link = $(
+      '<a target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;color:inherit"></a>',
+    );
+    link.attr({ href, title: label, "aria-label": label });
+    link.append(
+      `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${path}"/></svg>`,
+    );
+    row.append(link);
+  }
+  footer.append(row);
+}
+
 export function rewriteHTML(source, site, filename = "") {
   const $ = load(source);
   $("[href],[src],[poster],[action]").each((_, element) => {
@@ -128,6 +149,7 @@ export function rewriteHTML(source, site, filename = "") {
     );
   }
   if (site === "moodsk") addMoodskAbout($, filename);
+  addSocialLinks($);
   return $.html();
 }
 export function rewriteStatic(source, site, filename) {
@@ -202,6 +224,10 @@ export async function writeProductLLMDocuments(root, directory) {
 }
 
 export async function transformPublic(root, directory) {
+  const errorPage = path.join(directory, "404.html");
+  const $ = load(await readFile(errorPage, "utf8"));
+  addSocialLinks($);
+  await writeFile(errorPage, $.html());
   const allURLs = [];
   const robotRules = [];
   const rootSitemap = await readFile(path.join(directory, "sitemap.xml"), "utf8");

@@ -1,4 +1,5 @@
 ---
+import { SocialLinks } from "@ajigu/site-kit/components/SocialLinks";
 import Purchase from "./Purchase.astro";
 import { explicitLanguageHref } from "@ajigu/site-kit/scripts/language";
 import BlogLink from "./BlogLink.astro";
@@ -275,6 +276,7 @@ if (article) metadata.meta.find((tag) => tag.property === "og:type")!.content = 
         </>
       )}
     </nav>
+    <SocialLinks locale={locale} />
     <nav id="languages" aria-label={words.languages}>
       {languages.map((l) => (
         <a

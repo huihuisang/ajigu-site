@@ -39,6 +39,20 @@ for (const home of homes) {
   );
   assert.ok(sitemap.includes(`<loc>https://ajigu.com${route}</loc>`));
   assert.equal($("main a[href='mailto:support@ajigu.com']").text().trim(), "support@ajigu.com");
+  const profiles = $(".contact-social a")
+    .map((_, a) => $(a).attr("href"))
+    .get();
+  assert.ok(profiles.some((url) => url.startsWith("https://www.xiaohongshu.com/user/profile/")));
+  for (const dom of [$home, $]) {
+    const links = dom("footer .social-links a");
+    assert.deepEqual(links.map((_, a) => dom(a).attr("href")).get(), profiles);
+    for (const a of links) {
+      assert.ok(dom(a).attr("aria-label"));
+      assert.equal(dom(a).find("svg").length, 1);
+      assert.equal(dom(a).text().trim(), "");
+    }
+  }
+  for (const a of $(".contact-social a")) assert.equal($(a).text().trim(), $(a).attr("aria-label"));
   for (const link of home.contactLinks)
     assert.equal($("main a").filter((_, el) => $(el).attr("href") === link.href).length, 1);
 }

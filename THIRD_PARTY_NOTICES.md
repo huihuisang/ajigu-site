@@ -74,3 +74,5 @@ The image was generated in Gemini and the preview was recorded from the interact
 renderer. The approach to isolating lights is based on
 [KANA's demonstration](https://x.com/KanaWorks_AI/status/2130907191117062567).
 Three.js runs on the independent experiment page, which includes its MIT notice.
+
+Social platform marks use [Simple Icons 16.42.0](https://github.com/simple-icons/simple-icons/tree/16.42.0) (CC0). Trademarks belong to their respective owners.

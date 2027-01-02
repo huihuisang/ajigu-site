@@ -1,4 +1,5 @@
 ---
+import { SocialLinks } from "@ajigu/site-kit/components/SocialLinks";
 import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
 import { SiteHeader } from "@ajigu/site-kit/components/SiteHeader";
 import { SiteFooter } from "@ajigu/site-kit/components/SiteFooter";
@@ -87,6 +88,16 @@ const channels = page.contactLinks.map((link) => ({
       <p>{content.reportTips}</p>
       <a href={page.route + "#apps"}>{content.findApps}</a>
     </section>
+    <section class="contact-social" aria-labelledby="social-heading">
+      <h2 id="social-heading">{content.socialTitle}</h2>
+      <p>{content.socialBody}</p>
+      <SocialLinks locale={page.locale} expanded />
+    </section>
   </main>
-  <SiteFooter signatureLabel={copy.signatureLabel} client:load links={page.contactLinks} />
+  <SiteFooter
+    locale={page.locale}
+    signatureLabel={copy.signatureLabel}
+    client:load
+    links={page.contactLinks}
+  />
 </SiteLayout>

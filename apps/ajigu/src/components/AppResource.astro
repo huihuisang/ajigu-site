@@ -1,4 +1,5 @@
 ---
+import { SocialLinks } from "@ajigu/site-kit/components/SocialLinks";
 import SiteLayout from "@ajigu/site-kit/layouts/SiteLayout.astro";
 import pages from "../content/app-resources.json";
 
@@ -65,11 +66,10 @@ const email = "support@ajigu.com";
         </p>
       ),
     )}
-    {related && (
-      <footer>
-        <a href={related.route}>{related.title} →</a>
-      </footer>
-    )}
+    <footer>
+      {related && <a href={related.route}>{related.title} →</a>}
+      <SocialLinks locale={lang} />
+    </footer>
   </main>
 </SiteLayout>
 <style>
