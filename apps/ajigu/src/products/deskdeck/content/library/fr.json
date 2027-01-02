@@ -261,15 +261,15 @@
     },
     "switch-desktops-on-mac": {
       "title": "Changer de bureau sur Mac : raccourcis et ordre des espaces",
-      "description": "Créez plusieurs bureaux et vérifiez les réglages Mission Control.",
+      "description": "Pour passer d’un bureau à un autre sur Mac, utilisez Contrôle et les flèches. Découvrez les gestes du trackpad et les réglages de Mission Control.",
       "steps": [
         {
           "title": "Ajoutez un bureau",
           "body": "Appuyez sur Control–flèche haut, puis sur + dans la barre des espaces. Faites glisser une fenêtre calendrier vers Bureau 2 et cliquez sur sa vignette."
         },
         {
-          "title": "Quel raccourci pour changer de bureau sur Mac ?",
-          "body": "Utilisez Control–flèche gauche ou droite, ou balayez le trackpad avec trois ou quatre doigts. Si les touches ne fonctionnent pas, vérifiez Réglages Système → Clavier → Raccourcis clavier → Mission Control."
+          "title": "Quels raccourcis Mac pour changer de bureau ?",
+          "body": "Depuis Bureau 1, appuyez sur Contrôle + flèche droite pour passer au Bureau 2, puis sur Contrôle + flèche gauche pour revenir. Sur le trackpad, balayez horizontalement avec trois ou quatre doigts. Si rien ne bouge, vérifiez les raccourcis dans Réglages Système → Clavier → Raccourcis clavier → Mission Control."
         },
         {
           "title": "Fixez leur ordre",
